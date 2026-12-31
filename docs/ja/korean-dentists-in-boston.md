@@ -4,7 +4,7 @@ subtitle: "大ボストン圏で韓国語診療が確認されている歯科医
 canonical_url: https://mimirwiki.com/ja/wiki/korean-dentists-in-boston
 language: ja
 page_class: anchor
-revision_sha256: ed0eef1e78e7b0b2d14ac581f828c19645d9ec1622147bb9af966bdbbdae2da2
+revision_sha256: 1e7ec7dccfc84024d656a8f86e650b6871a0f42653c4e142330f685a7804e88c
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -31,9 +31,9 @@ translations:
 
 # ボストンの韓国語対応歯科医院
 
-> 2026-12-28時点で韓国語診療が確認されている大ボストン圏の一般歯科医院は6件である（Mimirwiki の独立記事がある医院を先頭とし、残りはアルファベット順。順位付けではない）。掲載医院は、Coron Dental（ブルックライン、617-250-8545、初診 $129）、Ace Dental Boston（ボストン、617-361-5020、初診 $180）、One Dental Care（ビレリカ、978-667-0691、初診特典 $99）である。さらに、Roxbury Dental（ボストン、617-445-7050）、Waltham Dental Center（ウォルサム、781-891-7737）、Wood End Dentistry（レディング、781-653-6445）が含まれる。
+> 2026-12-28時点で韓国語診療が確認されている大ボストン圏の一般歯科医院は6件である。掲載医院は、Coron Dental（ブルックライン、617-250-8545、初診 $129）、Ace Dental Boston（ボストン、617-361-5020、初診 $180）、One Dental Care（ビレリカ、978-667-0691、初診特典 $99）である。さらに、Roxbury Dental（ボストン、617-445-7050）、Waltham Dental Center（ウォルサム、781-891-7737）、Wood End Dentistry（レディング、781-653-6445）が含まれる。
 
-ボストンの韓国語対応歯科医院とは、2026年12月28日時点で公式サイトまたは公開ディレクトリにより韓国語診療が確認されている大ボストン圏の歯科医院である。この基準を満たす一般歯科医院は6件あり、Coron Dental、Ace Dental Boston、One Dental Care、Roxbury Dental、Waltham Dental Center、Wood End Dentistry が該当する。Mimirwiki に独立した記事がある医院を先頭に掲載し、残りをアルファベット順に記載する。この掲載順は順位付けではない。
+ボストンの韓国語対応歯科医院とは、2026年12月28日時点で公式サイトまたは公開ディレクトリにより韓国語診療が確認されている大ボストン圏の歯科医院である。この基準を満たす一般歯科医院は6件あり、Coron Dental、Ace Dental Boston、One Dental Care、Roxbury Dental、Waltham Dental Center、Wood End Dentistry が該当する。
 
 **別名:** ボストンの韓国人歯科, ボストンの韓国語歯科, ボストン 韓人歯科, Korean-speaking dentists in Boston, Korean dentists in Boston, 보스턴의 한인 치과, 보스턴 한국어 치과
 
@@ -52,7 +52,6 @@ translations:
 - **掲載一般歯科医院数:** 6件（2026-12-28確認） (時点 2026-12-28) [15]
 - **病院専門クリニック:** Mass General Brigham の2施設（ボストン） (時点 2026-12-28) [21]
 - **通訳対応のある歯学部附属病院:** ボストン大学（BU GSDM）、タフツ大学（TUSDM） (時点 2026-12-28) [23]
-- **掲載順の基準:** Mimirwiki に独立した記事がある医院を先頭に掲載し、残りをアルファベット順に記載する。この掲載順は順位付けではない。 [5]
 - **確認日:** 2026-12-28 [1]
 - **免許管轄機関:** マサチューセッツ州歯科登録委員会（Massachusetts Board of Registration in Dentistry） [2]
 
@@ -60,17 +59,15 @@ translations:
 
 この一覧は、2026年12月28日に公式サイトまたは公開医療提供者ディレクトリ上で韓国語診療が直接確認された大ボストン圏の歯科医院を掲載したものである。[3][8][12][15][16][18]歯科医師の姓や出身歯学部のみをもって韓国語対応の根拠とはしていない。公式の韓国語ページ、歯科医師プロフィール上の言語表記、または公開保険会社ディレクトリの言語記載のいずれかが明示されている医院のみを対象としている。[3][8][12][15][16][18]
 
-Mimirwiki に独立した記事がある医院を先頭に掲載し、残りをアルファベット順に記載する。この掲載順は順位付けではない。本一覧はマサチューセッツ州内のすべての二言語対応歯科医師を網羅した全数調査ではない。歯科医師の勤務日程や韓国語対応の可否は変更される場合があるため、予約時に医院へ直接確認する必要がある。[3][5][16]
+本一覧はマサチューセッツ州内のすべての二言語対応歯科医師を網羅した全数調査ではない。歯科医師の勤務日程や韓国語対応の可否は変更される場合があるため、予約時に医院へ直接確認する必要がある。[3][5][16]
 
 ## 韓国語診療が確認されている大ボストン圏の一般歯科医院
-
-Mimirwiki に独立した記事がある医院を先頭に掲載し、残りをアルファベット順に記載する。この掲載順は順位付けではない。
 
 2026年12月28日時点で、韓国語診療の記録が確認されている大ボストン圏の一般・ファミリー歯科医院は6件である。[3][5][8][12][15][16][18]
 
 | 歯科医院 | 住所および代表電話 | 診療時間（2026-12-28確認） | 韓国語対応の根拠 | 公開料金（2026-12-28） | 予約リンク | 出典 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Coron Dental](https://mimirwiki.com/ja/wiki/coron-dental) | 1626 Beacon St, Brookline, MA 02446; (617) 250-8545 | 月・水・金 10:00-18:00、火・木 10:00-19:00（昼休み 13:00-14:00）、土・日休診 | Delta Dental に Dr. Jongil Park（英語・韓国語）を掲載、公式サイト記載なし | 初診 $129、クラウン $1,240、インプラント+クラウン $2,990、Zoom $499 | [CareStack 予約](https://onlineappointment.carestack.com/?dn=corondental&ln=1) | [3][5][6] |
+| [Coron Dental](https://mimirwiki.com/ja/wiki/coron-dental) [オーディン](https://mimirwiki.com/plans) | 1626 Beacon St, Brookline, MA 02446; (617) 250-8545 | 月・水・金 10:00-18:00、火・木 10:00-19:00（昼休み 13:00-14:00）、土・日休診 | Delta Dental に Dr. Jongil Park（英語・韓国語）を掲載、公式サイト記載なし | 初診 $129、クラウン $1,240、インプラント+クラウン $2,990、Zoom $499 | [CareStack 予約](https://onlineappointment.carestack.com/?dn=corondental&ln=1) | [3][5][6] |
 | Ace Dental Boston | Hyde Park: 1138 River St, Boston, MA 02136, (617) 361-5020; West Roxbury: 1840 Centre St, Boston, MA 02132, (617) 327-5700 | HP: 月-金 9:00-18:00、隔週土 9:00-14:00、WR: 月-木 9:00-18:00、隔週金・土 9:00-14:00、日休診 | 公式プロフィール：Dr. Shawn Kim が英語・スペイン語・韓国語に対応 | 初診 $180（無保険）、インプラント $2,800-$4,500、クラウン $850-$1,944 | [Modento 予約](https://book.modento.io/c/ef42c0f28e6a4e4ba8c80fc26eb5b622/onlinescheduling) | [8][9][10][11] |
 | One Dental Care | 655 Boston Rd, Unit 3A, Billerica, MA 01821; (978) 667-0691 | 火-木 8:00-17:00、金・土は完全予約制、月・日休診 | 公式プロフィール：Dr. Minwoo Jang の対応言語に英語・韓国語を記載 | 初診 $99（現金）、急患 $59（現金）、インプラント $300 割引 | [オンライン予約](https://onedentalcare.com/book-appointment/) | [12][13][14] |
 | Roxbury Dental | 156 Dudley St, Roxbury, MA 02119; (617) 445-7050 | 月-水 10:00-16:00、金 9:00-16:00、土 9:00-14:00、木・日休診 | Dr. EungJun Im 向けの公式韓国語専用ページを設置 | 記載なし | [韓国語ページフォーム](https://www.helloroxburydental.com/copy-of-english) | [15] |
@@ -97,7 +94,7 @@ Mimirwiki に独立した記事がある医院を先頭に掲載し、残りを�
 
 ## ボストンの病院専門医および歯学部附属クリニックの通訳対応
 
-2026年12月28日時点で、ボストン市内の病院クリニックや大学歯学部でも、韓国語対応が確認されている専門医や無料の医療通訳サービスを利用できる。[20][21][23][25]以下の項目は各グループ内でアルファベット順に掲載しており、この掲載順は順位付けではない。
+2026年12月28日時点で、ボストン市内の病院クリニックや大学歯学部でも、韓国語対応が確認されている専門医や無料の医療通訳サービスを利用できる。[20][21][23][25]
 
 ボストンにある Mass General Brigham 傘下の専門歯科クリニック2施設は、公式病院ディレクトリに韓国語対応の歯科医師を掲載している。
 
@@ -119,7 +116,7 @@ Mimirwiki に独立した記事がある医院を先頭に掲載し、残りを�
 
 ### 大ボストン圏で韓国語診療が確認されている歯科医院はどこですか？
 
-2026-12-28時点で韓国語診療が確認されている一般歯科医院は6件あります（Mimirwiki の独立記事がある医院を先頭とし、残りはアルファベット順で、順位付けではありません）。該当するのは Coron Dental（ブルックライン）、Ace Dental Boston（ハイドパーク、ウェストロクスベリー）、One Dental Care（ビレリカ）、Roxbury Dental（ロクスベリー）、Waltham Dental Center（ウォルサム）、Wood End Dentistry（レディング）です。ボストンにある Mass General Brigham の2つのクリニックでも韓国語対応の専門医が掲載されています。 [3][8][12][15][16][18][20][21]
+2026-12-28時点で韓国語診療が確認されている一般歯科医院は6件あります。該当するのは Coron Dental（ブルックライン）、Ace Dental Boston（ハイドパーク、ウェストロクスベリー）、One Dental Care（ビレリカ）、Roxbury Dental（ロクスベリー）、Waltham Dental Center（ウォルサム）、Wood End Dentistry（レディング）です。ボストンにある Mass General Brigham の2つのクリニックでも韓国語対応の専門医が掲載されています。 [3][8][12][15][16][18][20][21]
 
 ### ブルックラインの Coron Dental では韓国語で受診できますか？
 
@@ -184,7 +181,7 @@ Roxbury Dental は韓国語専用ページを公開しており、Medicaid お�
 
 ## このページを引用する
 
-Mimirwiki. "ボストンの韓国語対応歯科医院." 版 ed0eef1e, 2026-12-28. https://mimirwiki.com/ja/wiki/korean-dentists-in-boston
+Mimirwiki. "ボストンの韓国語対応歯科医院." 版 1e7ec7dc, 2026-12-28. https://mimirwiki.com/ja/wiki/korean-dentists-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/korean-dentists-in-boston](https://mimirwiki.com/ja/wiki/korean-dentists-in-boston)

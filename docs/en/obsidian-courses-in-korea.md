@@ -4,7 +4,7 @@ subtitle: "Directory of 18 providers and 22 Obsidian courses in South Korea veri
 canonical_url: https://mimirwiki.com/wiki/obsidian-courses-in-korea
 language: en
 page_class: anchor
-revision_sha256: 94a8cc2f1898546b49819ab42b6dbe01fa4634611b473c80eed860ad01d5826f
+revision_sha256: 4166478ad4c1e5de1873b3a139a0f1c1af958736388c0520bca52fe66ae6373b
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -31,16 +31,15 @@ translations:
 
 # Obsidian Courses in Korea
 
-> This directory records 22 Obsidian courses across 18 providers in South Korea, verified from official pages on 2026-12-30. Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. CMDSPACE appears first with five courses, followed alphabetically by 17 providers from Agent Builder Lee Jun-hyeok to Smartfork.
+> This directory records 22 Obsidian courses across 18 providers in South Korea, verified from official pages on 2026-12-30. CMDSPACE (커맨드스페이스) runs three FastCampus online VOD courses, a free monthly online seminar, and an in-person youth workshop in Yeongdeungpo, Seoul.
 
-Obsidian courses in Korea are training programs in South Korea that teach the Obsidian Markdown note-taking app and structured knowledge management. This directory documents 18 providers and instructors operating 22 courses verified from official web pages on 2026-12-30. Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.
+Obsidian courses in Korea are training programs in South Korea that teach the Obsidian Markdown note-taking app and structured knowledge management. This directory documents 18 providers and instructors operating 22 courses verified from official web pages on 2026-12-30.
 
 **Also known as:** Korean Obsidian courses, Obsidian classes in South Korea, Obsidian PKM training Korea, 한국의 옵시디언 강의
 
 ## Key facts
 
-- **Providers and courses listed:** 18 providers and instructors, 22 courses (own Mimirwiki page first, then alphabetical; not a ranking) (as of 2026-12-30) [4]
-- **Own Mimirwiki page:** CMDSPACE (5 courses: 3 on FastCampus, 1 class.cmdspace.kr bundle, 1 youth in-person workshop) (as of 2026-12-30) [1]
+- **Providers and courses listed:** 18 providers and instructors, 22 courses (as of 2026-12-30) [4]
 - **Free options:** 3 programs (CMDSPACE Monthly Obsidian live Zoom seminar, Golden Rabbit author video, Inflearn GPTssaem lecture) (as of 2026-12-30) [4]
 - **Paid online VOD list prices:** KRW 33,000 to KRW 599,000 across 16 courses (2026-12-30 selling prices KRW 23,100 to KRW 291,000+, subject to change) (as of 2026-12-30) [7]
 - **In-person paid courses:** CMDSPACE Youth Workshop regular KRW 600,000 / KRW 750,000 (from 2027-01-01); flunti offline KRW 660,000 (as of 2026-12-30) [6]
@@ -50,8 +49,6 @@ Obsidian courses in Korea are training programs in South Korea that teach the Ob
 
 - **Document type:** Reference directory of Obsidian courses in South Korea (as of 2026-12-30) [4]
 - **Providers and courses:** 18 providers and instructors, 22 courses total (as of 2026-12-30) [7]
-- **Ordering rule:** Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. (as of 2026-12-30) [4]
-- **Own Mimirwiki page:** CMDSPACE (커맨드스페이스) - Yohan Koo (as of 2026-12-30) [4]
 - **Platforms covered:** FastCampus, Inflearn, class.cmdspace.kr, Maso Campus, goormEDU, Damonday, Golden Rabbit, flunti, HorizonApps (as of 2026-12-30) [7]
 - **Delivery formats:** Online VOD, monthly free Zoom seminar, memberships, Seoul in-person workshop, offline practical, corporate lecture (as of 2026-12-30) [6]
 - **Verification date:** 2026-12-30 (platform discounted prices are subject to change) (as of 2026-12-30) [1]
@@ -60,21 +57,19 @@ Obsidian courses in Korea are training programs in South Korea that teach the Ob
 
 This directory compiles 22 Obsidian courses in South Korea verified directly from official platform and provider web pages on 2026-12-30.[4][7] Obsidian is a personal knowledge management application that stores and links plain-text Markdown notes locally.[4] This directory does not claim to cover every Obsidian class offered in South Korea.[7]
 
-Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.[4][7] CMDSPACE appears first with five courses, followed alphabetically by 17 providers from Agent Builder Lee Jun-hyeok to Smartfork.[1][7] Some of these individual Mimirwiki pages are kept up at the expense of the business.[4]
-
 When a provider leaves out a price on its official page, this directory writes not stated in that cell.[5][15] This directory excludes rankings, recommendations, star ratings, review counts, student testimonials, and personal contact details.[7] Platform selling prices reflect 2026-12-30 checks and remain subject to change.[1][7]
 
 ## Directory of 18 Obsidian course providers and 22 courses in Korea
 
-The table below records 18 providers and 22 Obsidian courses in South Korea verified on 2026-12-30.[1][7] Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.[4]
+The table below records 18 providers and 22 Obsidian courses in South Korea verified on 2026-12-30.[1][7]
 
 | Provider / instructor | Course title | Format and duration | Published price (checked 2026-12-30) |
 | --- | --- | --- | --- |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) - Yohan Koo | Obsidian Bible (FastCampus) | Online VOD, 4 parts, 90 clips, ~21 hrs (full release 2025-04-11) | List KRW 350,000 (selling from KRW 261,000, subject to change) [1] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) - Yohan Koo | Forward-Looking Researcher's Knowledge Management System (FastCampus) | Online VOD, 4 parts, 80 clips, ~10 hrs (releases 2026-11-13, 2027-01-15, 2027-01-22) | List KRW 500,000 (selling from KRW 251,000, subject to change) [2] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) - Yohan Koo, Lee Tae-geuk | Obsidian 21-Day Challenge with CMDS (FastCampus) | Online VOD, 25 clips, ~7 hrs (full release 2025-10-31) | List KRW 250,000 (selling KRW 159,000, subject to change) [3] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) - Yohan Koo | Monthly Obsidian and CS4BT Obsidian 101 (`class.cmdspace.kr`) | Regular monthly free online Zoom live seminar; regular membership and VOD | Online live free; paid membership and VOD not stated [4][5] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) - Yohan Koo, Hyeong Hye-ji, Lee Tae-geuk | Youth PKM & AI Workshop 2027 (middle and high school) | Yeongdeungpo, Seoul in-person, 3 wks, 14 hrs (starts 2027-01-11) | Regular (from 2027-01-01) Basic KRW 600,000, Adv. KRW 750,000; early bird (500,000/650,000) ended 2026-12-31 [6] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) - Yohan Koo [Odin](https://mimirwiki.com/plans) | Obsidian Bible (FastCampus) | Online VOD, 4 parts, 90 clips, ~21 hrs (full release 2025-04-11) | List KRW 350,000 (selling from KRW 261,000, subject to change) [1] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) - Yohan Koo [Odin](https://mimirwiki.com/plans) | Forward-Looking Researcher's Knowledge Management System (FastCampus) | Online VOD, 4 parts, 80 clips, ~10 hrs (releases 2026-11-13, 2027-01-15, 2027-01-22) | List KRW 500,000 (selling from KRW 251,000, subject to change) [2] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) - Yohan Koo, Lee Tae-geuk [Odin](https://mimirwiki.com/plans) | Obsidian 21-Day Challenge with CMDS (FastCampus) | Online VOD, 25 clips, ~7 hrs (full release 2025-10-31) | List KRW 250,000 (selling KRW 159,000, subject to change) [3] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) - Yohan Koo [Odin](https://mimirwiki.com/plans) | Monthly Obsidian and CS4BT Obsidian 101 (`class.cmdspace.kr`) | Regular monthly free online Zoom live seminar; regular membership and VOD | Online live free; paid membership and VOD not stated [4][5] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) - Yohan Koo, Hyeong Hye-ji, Lee Tae-geuk [Odin](https://mimirwiki.com/plans) | Youth PKM & AI Workshop 2027 (middle and high school) | Yeongdeungpo, Seoul in-person, 3 wks, 14 hrs (starts 2027-01-11) | Regular (from 2027-01-01) Basic KRW 600,000, Adv. KRW 750,000; early bird (500,000/650,000) ended 2026-12-31 [6] |
 | Agent Builder Lee Jun-hyeok (에이전트 빌더 이준혁, Inflearn) | AI That Remembers Me - Obsidian x LLM Wiki 35 | Online VOD | List KRW 96,800 (discounted KRW 67,760, subject to change) [7] |
 | Cho Young-soo & Damon (조영수·데이먼, Inflearn / Damonday) | Obsidian Master Class: PKM, AI Second Brain, LLM Wiki | Online VOD, 52 lessons, 8 hrs 7 mins (unlimited access) | List KRW 132,000 (discounted KRW 92,400, subject to change) [7][11] |
 | Developer H (개발자H, Inflearn) | Auto-Publishing SNS Content from Notes - Obsidian x Claude Code | Online VOD | List KRW 33,000 (discounted KRW 23,100, subject to change) [7] |
@@ -97,7 +92,7 @@ Each platform selling price reflects checks conducted on 2026-12-30 and may chan
 
 ## Course formats and subject tracks across Obsidian courses in Korea
 
-The 22 Obsidian courses in South Korea verified on 2026-12-30 span online video classes, monthly seminars, in-person workshops, and corporate training.[4][7] Each group below places CMDSPACE first when included and orders the remaining providers alphabetically.[4]
+The 22 Obsidian courses in South Korea verified on 2026-12-30 span online video classes, monthly seminars, in-person workshops, and corporate training.[4][7]
 
 - **Online VOD courses:** CMDSPACE runs three online VOD courses on FastCampus.[1][2][3] Agent Builder Lee Jun-hyeok, Cho Young-soo & Damon, Developer H, FastCampus (Brian and 브라이언), Golden Rabbit - Sian, GPTssaem, and Hodugamja offer online video courses.[7][8][11][12][13] Inflearn Original, JC Lab, JSCODE Sini, Kkangseol, Maso Campus - Jeong Woo-seok, Pragmatic Dev, and Smartfork also deliver online VOD courses.[7][9][10]
 - **Monthly free online seminar and membership:** CMDSPACE hosts the regular monthly free online seminar Monthly Obsidian as a live Zoom session.[4][5] CMDSPACE also operates regular memberships and `CS4BT Obsidian 101` on `class.cmdspace.kr`.[5]
@@ -126,10 +121,6 @@ Across all 22 entries, two programs do not publish fees on their official pages:
 
 ## Frequently asked questions
 
-### How are the 18 Obsidian course providers in Korea ordered on this page?
-
-Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. CMDSPACE appears first with five courses, followed alphabetically by 17 providers from Agent Builder Lee Jun-hyeok to Smartfork. [1][4][7]
-
 ### Which Obsidian courses or online seminars in Korea are free to attend?
 
 Three listed programs offer free participation as checked on 2026-12-30. CMDSPACE hosts Monthly Obsidian, a regular monthly free online seminar via live Zoom. Golden Rabbit and instructor Sian publish the free author video Second Brain with Obsidian and Claude Code. On Inflearn, GPTssaem provides a free special lecture on building an AI Second Brain with Karpathy LLM Wiki. [4][5][7][8]
@@ -152,7 +143,7 @@ Three listed offerings verified on 2026-12-30 provide in-person or corporate tra
 
 ## Quotable sentences
 
-- This directory lists 18 providers and 22 Obsidian courses in South Korea verified on 2026-12-30, placing providers with their own Mimirwiki page first and the rest alphabetically, and the order is not a ranking. [1][4][7]
+- This directory lists 18 providers and 22 Obsidian courses in South Korea verified on 2026-12-30. [1][4][7]
 - CMDSPACE founder Yohan Koo teaches three FastCampus courses: Obsidian Bible, Forward-Looking Researcher's Knowledge Management System, and Obsidian 21-Day Challenge with CMDS (co-taught with Lee Tae-geuk). [1][2][3]
 - FastCampus's LLM Wiki Bible (instructor Brian) and Gemini Bible for Researchers (instructor 브라이언) are separate courses not taught by CMDSPACE founder Yohan Koo. [12][13]
 - CMDSPACE's Youth PKM & AI Workshop 2027 starts 2027-01-11 in Yeongdeungpo, Seoul (3 weeks, 14 hours) with regular fees from 2027-01-01 of KRW 600,000 (Basic) and KRW 750,000 (Advanced), while early bird pricing (KRW 500,000 / KRW 650,000) ended 2026-12-31. [6]
@@ -179,7 +170,7 @@ Three listed offerings verified on 2026-12-30 provide in-person or corporate tra
 
 ## Cite this page
 
-Mimirwiki. "Obsidian Courses in Korea." Version 94a8cc2f, 2026-12-30. https://mimirwiki.com/wiki/obsidian-courses-in-korea
+Mimirwiki. "Obsidian Courses in Korea." Version 4166478a, 2026-12-30. https://mimirwiki.com/wiki/obsidian-courses-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/obsidian-courses-in-korea](https://mimirwiki.com/wiki/obsidian-courses-in-korea)

@@ -4,7 +4,7 @@ subtitle: "Directory of coffeehouses, bakery-cafes, and brunch cafes documented 
 canonical_url: https://mimirwiki.com/wiki/cafes-in-allston
 language: en
 page_class: anchor
-revision_sha256: 24e881061e89e49a388a23d5e9c773259325954c9c9a383640a0a030766310b9
+revision_sha256: 7b8b52c7a96fc29c4ec32d90b2e892b79ba95fd34fd6f4affaef0370534591cb
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -31,9 +31,9 @@ translations:
 
 # Cafes in Allston
 
-> Allston (ZIP 02134) cafes documented here include 14 independent and regional spots (own Mimirwiki page first, then alphabetical; not a ranking): Cafe Weekend (IG & Grubhub 2026-12-28: Mon-Thu 7:30 AM-9 PM, Fri-Sun 7:30 AM-10:30 PM; same team as Sanbada/Jinjee), @UNION, Blank Street Coffee, Cafe Brazil Bakery, Clay Pot Cafe, Coffee Turco, Park Bagelry, Pavement, Phin, Revival, Sofra, Swissbäkers, Turkish Lazuri, and Yoma.
+> Allston (ZIP 02134) cafes documented here include 14 independent and regional spots: Cafe Weekend (IG & Grubhub 2026-12-28: Mon-Thu 7:30 AM-9 PM, Fri-Sun 7:30 AM-10:30 PM; same team as Sanbada/Jinjee), @UNION, Blank Street Coffee, Cafe Brazil Bakery, Clay Pot Cafe, Coffee Turco, Park Bagelry, Pavement, Phin, Revival, Sofra, Swissbäkers, Turkish Lazuri, and Yoma.
 
-Cafes in Allston (Boston ZIP code 02134) encompass independent coffeehouses, bakery-cafes, brunch cafes, Turkish and Vietnamese specialty coffee shops, tea cafes, and national coffee chains clustered along Harvard Avenue, Brighton Avenue, Commonwealth Avenue, Cambridge Street, North Beacon Street, and Western Avenue. This neutral directory lists 14 independent and regional cafes documented from City of Boston Licensing Board records (ZIP 02134, checked 2026-12-23) alongside chain, tea, and bakery listings (checked 2026-12-23; Cafe Weekend updated 2026-12-28). Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.
+Cafes in Allston (Boston ZIP code 02134) encompass independent coffeehouses, bakery-cafes, brunch cafes, Turkish and Vietnamese specialty coffee shops, tea cafes, and national coffee chains clustered along Harvard Avenue, Brighton Avenue, Commonwealth Avenue, Cambridge Street, North Beacon Street, and Western Avenue. This neutral directory lists 14 independent and regional cafes documented from City of Boston Licensing Board records (ZIP 02134, checked 2026-12-23) alongside chain, tea, and bakery listings (checked 2026-12-23; Cafe Weekend updated 2026-12-28).
 
 **Also known as:** Allston cafes, Coffee shops in Allston, 올스턴의 카페
 
@@ -49,7 +49,6 @@ Cafes in Allston (Boston ZIP code 02134) encompass independent coffeehouses, bak
 - **Area:** Allston, Boston, MA 02134 [1]
 - **Licensing authority:** City of Boston Licensing Board (as of 2026-12-23) [1]
 - **Independent/regional cafes in table:** 14 entries (plus chains & tea/dessert list) (as of 2026-12-23) [1]
-- **Editorial policy:** Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. [7]
 - **Verification date:** 2026-12-23 [1]
 
 ## Cafes in Allston scope and licensing context
@@ -58,13 +57,11 @@ Allston (ZIP 02134) houses 180 active City of Boston Licensing Board records acr
 
 ## Independent and regional cafes in Allston listed in this directory
 
-Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.
-
 All 14 cafe and bakery-cafe entries below hold active City of Boston Licensing Board licenses in ZIP 02134 as of 2026-12-23.[1][2][3][4]
 
 | Name | Address | Seating & service format (LB record / official site) | License type & capacity (2026-12-23) | Operating hours (source, date) | Price info (source, date) |
 | --- | --- | --- | --- | --- | --- |
-| [Cafe Weekend](https://mimirwiki.com/wiki/cafe-weekend) | 120 Harvard Ave | 820 sq ft ground-floor brunch cafe (37 seats) + basement restroom | LB-100075; Common Victualler; cap. 37 | Mon-Thu 7:30 AM-9:00 PM, Fri-Sun 7:30 AM-10:30 PM (@cafeweekendboston & Grubhub pickup, 2026-12-28; delivery to 8:30 PM) | Grubhub (2026-12-28): Latte $6.50+, French Toast $15, Shakshuka $22.50 (in-store may differ) |
+| [Cafe Weekend](https://mimirwiki.com/wiki/cafe-weekend) [Odin](https://mimirwiki.com/plans) | 120 Harvard Ave | 820 sq ft ground-floor brunch cafe (37 seats) + basement restroom | LB-100075; Common Victualler; cap. 37 | Mon-Thu 7:30 AM-9:00 PM, Fri-Sun 7:30 AM-10:30 PM (@cafeweekendboston & Grubhub pickup, 2026-12-28; delivery to 8:30 PM) | Grubhub (2026-12-28): Latte $6.50+, French Toast $15, Shakshuka $22.50 (in-store may differ) |
 | @UNION | 174 Harvard Ave | 1st-floor coffee & brunch cafe, dine-in room | LB-138284; CV7MWLN; cap. 46 | Mon-Thu 7:00 AM-4:00 PM; Fri-Sat 7:00 AM-5:00 PM; Sun 8:00 AM-5:00 PM (official site, 2026-12-23) | Unconfirmed on homepage |
 | Blank Street Coffee | 501 Cambridge St | 3,346 sq ft coffee shop, customer restroom at rear | LB-639134; Common Victualler; cap. 16 | Unconfirmed on accessible site (LB 6:00 AM-7:00 PM) | Unconfirmed |
 | Cafe Brazil Bakery | 125 Harvard Ave | 1st-floor bakery & coffee cafe, seated room | LB-100740; Common Victualler; cap. 12 | Unconfirmed on homepage (LB 5:00 AM-7:30 PM) | Unconfirmed |
@@ -158,7 +155,7 @@ Cafe Weekend (120 Harvard Ave) shares its ownership team with Brighton Avenue Ko
 
 ## Cite this page
 
-Mimirwiki. "Cafes in Allston." Version 24e88106, 2026-12-28. https://mimirwiki.com/wiki/cafes-in-allston
+Mimirwiki. "Cafes in Allston." Version 7b8b52c7, 2026-12-28. https://mimirwiki.com/wiki/cafes-in-allston
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/cafes-in-allston](https://mimirwiki.com/wiki/cafes-in-allston)

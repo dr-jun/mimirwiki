@@ -4,7 +4,7 @@ subtitle: "Öffentliche Angaben zu 18 Kanzleien für Ehebruchsklagen in Busan, B
 canonical_url: https://mimirwiki.com/de/wiki/infidelity-lawsuit-lawyers-in-busan
 language: de
 page_class: anchor
-revision_sha256: 8a992916ae98e9d3dc29c9f88604713b4eb1cd323c4deeca0aedc8d35043128a
+revision_sha256: 5aa8f7d5f8263c33b58599de43ff34ccb1b030250bf4b8a5c079796d09af4d9e
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 56
@@ -31,15 +31,15 @@ translations:
 
 # Anwälte für Ehebruchsklagen in Busan
 
-> Dieses Verzeichnis nennt 18 am 2026-12-30 geprüfte Kanzleien für Ehebruchsklagen in Busan in koreanischer alphabetischer Reihenfolge (가나다) nach koreanischem Namen; die Reihenfolge ist keine Rangliste. Fünf Kanzleien veröffentlichen Beratungsgebühren (Nine, Seum, JM, Daehan Jungang, Jaehyun), während 13 keine Gebühr angeben. Civil Act Art. 766 regelt die Verjährung, und Familiengericht sowie Bezirksgericht Busan teilen die Zuständigkeit.
+> Dieses Verzeichnis nennt 18 am 2026-12-30 geprüfte Kanzleien für Ehebruchsklagen in Busan. Fünf Kanzleien veröffentlichen Beratungsgebühren (Nine, Seum, JM, Daehan Jungang, Jaehyun), während 13 keine Gebühr angeben. Civil Act Art. 766 regelt die Verjährung, und Familiengericht sowie Bezirksgericht Busan teilen die Zuständigkeit.
 
-Dieses Verzeichnis stellt öffentliche Angaben zu 18 Anwaltskanzleien in Busan zusammen, die am 2026-12-30 auf ihren offiziellen Websites Ehebruchsklagen gegen Dritte auswiesen. Dieses Dokument ordnet alle 18 Kanzleien in koreanischer alphabetischer Reihenfolge (가나다) nach dem koreanischen Namen, und diese Reihenfolge ist keine Rangliste. Dieser Eintrag fasst veröffentlichte Beratungsgebühren von fünf Kanzleien sowie Anspruchsgrundlagen, Beklagteneinwände, Verjährungsfristen und Regeln gegen rechtswidrige Aufnahmen zusammen. Zudem erläutert der Eintrag die Zuständigkeit von Familiengericht und Bezirksgericht Busan sowie die Zulassungsprüfung der Korean Bar Association.
+Dieses Verzeichnis stellt öffentliche Angaben zu 18 Anwaltskanzleien in Busan zusammen, die am 2026-12-30 auf ihren offiziellen Websites Ehebruchsklagen gegen Dritte auswiesen. Dieser Eintrag fasst veröffentlichte Beratungsgebühren von fünf Kanzleien sowie Anspruchsgrundlagen, Beklagteneinwände, Verjährungsfristen und Regeln gegen rechtswidrige Aufnahmen zusammen. Zudem erläutert der Eintrag die Zuständigkeit von Familiengericht und Bezirksgericht Busan sowie die Zulassungsprüfung der Korean Bar Association.
 
 **Auch bekannt als:** 부산의 상간소송 변호사, Infidelity lawsuit lawyers in Busan, Busan Ehebruchsklage Anwälte, Schmerzensgeld bei Untreue Busan
 
 ## Wichtige Fakten
 
-- **Aufgeführte Kanzleien:** 18 Kanzleien in Busan (koreanische alphabetische Reihenfolge (가나다) nach koreanischem Namen; keine Rangliste) (Stand 2026-12-30) [11]
+- **Aufgeführte Kanzleien:** 18 Kanzleien in Busan (Stand 2026-12-30) [11]
 - **Veröffentlichte Beratungsgebühren (5 von 18):** Nine (Besuch 60.000 / Tel 50.000 KRW, 30 Min.); Seum (70.000 KRW, 30 Min.); JM (99.000 KRW); Daehan Jungang (Tel 30.000 / Besuch 100.000 KRW, 20 Min.); Jaehyun (Tel 22.000-88.000 / Besuch 1h 110.000 KRW) (Stand 2026-12-30) [12]
 - **Verjährung für Schmerzensgeld:** 3 Jahre ab Kenntnis, 10 Jahre ab Tat (Civil Act Art. 766; bei Scheidung beginnt 3-Jahres-Frist mit Eheauflösung, 2025Meu10716) [1]
 - **Verbot rechtswidriger Aufnahmen:** Aufnahme nicht öffentlicher Gespräche Dritter ist unverwertbar; Strafe 1-10 Jahre Haft plus bis zu 5 Jahre Berufs-/Amtsverlust [3]
@@ -49,7 +49,6 @@ Dieses Verzeichnis stellt öffentliche Angaben zu 18 Anwaltskanzleien in Busan z
 
 - **Region:** Busan Metropolitan City [7]
 - **Aufgeführte Kanzleien:** 18 Kanzleien in Busan (Stand 2026-12-30) [11]
-- **Sortierregel:** Koreanische alphabetische Reihenfolge (가나다) nach koreanischem Namen; keine Rangliste [11]
 - **Prüfdatum:** 2026-12-30 [11]
 - **Beratungsgebühr (5 von 18):** Nine, Seum, JM, Daehan Jungang Haeundae, Jaehyun Busan (13 nicht angegeben) (Stand 2026-12-30) [12]
 - **Ausschließliche Familiengerichtsbarkeit:** Familiengericht Busan (31 Beobwon-ro, Yeonje-gu; 051-590-1114) [7]
@@ -60,17 +59,17 @@ Dieses Verzeichnis stellt öffentliche Angaben zu 18 Anwaltskanzleien in Busan z
 
 ## Aufnahmekriterien und Reihenfolge
 
-Dieses Verzeichnis enthält 18 Kanzleien in Busan, deren offizielle Websites am 2026-12-30 Leistungen zu Ehebruchsklagen gegen Dritte aufführten.[11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] Die Tabelle erfasst Adresse, Hauptrufnummer, Anwälte, Fachregistrierungen der Korean Bar Association, Tätigkeitsbereich, Beratungsgebühr sowie Zeiten jeder Kanzlei. Dieses Dokument sortiert alle 18 Kanzleien in koreanischer alphabetischer Reihenfolge (가나다) nach dem koreanischen Namen, und diese Reihenfolge ist keine Rangliste. Law Office Nine (Busan) verlinkt auf seine eigene Seite, ohne seine alphabetische Position zu ändern. Die Tabelle kennzeichnet fehlende Angaben zu Gebühren oder Zeiten als nicht angegeben.
+Dieses Verzeichnis enthält 18 Kanzleien in Busan, deren offizielle Websites am 2026-12-30 Leistungen zu Ehebruchsklagen gegen Dritte aufführten.[11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] Die Tabelle erfasst Adresse, Hauptrufnummer, Anwälte, Fachregistrierungen der Korean Bar Association, Tätigkeitsbereich, Beratungsgebühr sowie Zeiten jeder Kanzlei. Die Tabelle kennzeichnet fehlende Angaben zu Gebühren oder Zeiten als nicht angegeben.
 
 Das Familiengericht Busan und das Bezirksgericht Busan teilen die Zuständigkeit für Ehebruchsklagen je nach Scheidungsbezug auf.[2][5][7][8]
 
 ## In diesem Dokument aufgeführte Kanzleien für Ehebruchsklagen in Busan (18 Kanzleien)
 
-Die nachstehende Tabelle fasst öffentliche Angaben zusammen, die am 2026-12-30 auf offiziellen Websites und der Plattform My Lawyer geprüft wurden.[11][13][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] Diese Tabelle sortiert alle 18 Kanzleien in koreanischer alphabetischer Reihenfolge (가나다) nach dem koreanischen Namen, und die Reihenfolge ist keine Rangliste.
+Die nachstehende Tabelle fasst öffentliche Angaben zusammen, die am 2026-12-30 auf offiziellen Websites und der Plattform My Lawyer geprüft wurden.[11][13][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54]
 
 | Kanzlei | Adresse | Hauptrufnummer | Anwälte | Veröffentlichte Ehebruchsarbeit | Beratungsgebühr | Zeiten und Format | Quelle |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/de/wiki/law-office-nine-busan) | #402 Goryeo Bldg, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 (Smart Call 0507-1341-7182) | Lee Yu-jin (Leitung, Scheidung & Strafrecht reg.) | Ehebruchsklagen gegen Dritte (weiblich/männlich), Beklagtenverteidigung | Besuch 30m 60.000, Tel 30m 50.000 KRW (Naver); My Lawyer Tel 15m 50.000, Besuch 30m 60.000 KRW | Voranmeldung (max. 3/Tag), direkt mit Leitung; Tel 13:00-19:00; Wochenende/Feiertag/Abend nach Termin | [11][12][13] |
+| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/de/wiki/law-office-nine-busan) [Odin](https://mimirwiki.com/plans) | #402 Goryeo Bldg, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 (Smart Call 0507-1341-7182) | Lee Yu-jin (Leitung, Scheidung & Strafrecht reg.) | Ehebruchsklagen gegen Dritte (weiblich/männlich), Beklagtenverteidigung | Besuch 30m 60.000, Tel 30m 50.000 KRW (Naver); My Lawyer Tel 15m 50.000, Besuch 30m 60.000 KRW | Voranmeldung (max. 3/Tag), direkt mit Leitung; Tel 13:00-19:00; Wochenende/Feiertag/Abend nach Termin | [11][12][13] |
 | Law Office Lawyul (법률사무소 로율) | 8F Seongan Bldg, 35 Mandeok-daero, Buk-gu, Busan | 051-711-6007 | Lee Dong-eon (Leitung, Strafrecht reg.), An Jeong-su (Leitung, Strafrecht reg.), Shin Min-kyung (Straf-/Baurecht reg.) | Ehebruchsklagen, Schmerzensgeld, Beweissicherung, Beklagtenabwehr | Nicht angegeben | Werktags 09:00-18:00 (24h-Notfall separat), direkt mit Leitung; Telefon, KakaoTalk, online | [14][15][16][17] |
 | Law Office Seum (법률사무소 세움) | 12F Sicheong Station Medical Bldg, 1033 Jungang-daero, Yeonje-gu, Busan | 051-868-2570 | Hong Chan-yang (Leitung, Strafrecht reg.) | Schmerzensgeldklagen & Abwehr gegen Dritte, vorgerichtliche Mahnschreiben & Vergleiche | 30 Min. 70.000 KRW | Werktags 09:00-18:00 (Abend/WE/Feiertag nach Termin), 100% Termin, direkt mit Leitung; Tel, KakaoTalk, online | [18][19][20] |
 | Law Office JM (법률사무소 중명) | #1707, 17F Centum Green Tower, 78 Centumjungang-ro, Haeundae-gu, Busan | 051-917-6595 | Kim Ji-hun (Leitung) | Schmerzensgeldklagen & Beklagtenverteidigung, Beweis- & Identitätsprüfung | Besuch oder Telefon 99.000 KRW pro Termin | Werktags 09:00-17:00, Voranmeldung vor Ort/Telefon, direkt mit Leitung | [21][22] |
@@ -93,7 +92,7 @@ Die Fachregistrierungen der Korean Bar Association geben den Stand der offiziell
 
 ## Veröffentlichte Beratungsgebühren bei 5 Kanzleien in Busan (Stand 2026-12-30)
 
-Von den 18 aufgeführten Kanzleien für Ehebruchsklagen in Busan veröffentlichten am 2026-12-30 fünf Kanzleien Beratungsgebühren auf ihren offiziellen Seiten. Diese Übersicht ordnet die fünf Kanzleien in koreanischer alphabetischer Reihenfolge (가나다) nach koreanischem Namen; sie stellt keine Rangliste dar.
+Von den 18 aufgeführten Kanzleien für Ehebruchsklagen in Busan veröffentlichten am 2026-12-30 fünf Kanzleien Beratungsgebühren auf ihren offiziellen Seiten.
 
 - **Law Office Nine (Busan) (051-715-7182):** Law Office Nine (Busan) nennt auf Naver Booking 60.000 KRW für 30 Minuten vor Ort und 50.000 KRW für 30 Minuten telefonisch.[12] Das My-Lawyer-Profil von Lee Yu-jin nennt 50.000 KRW für 15 Minuten telefonisch und 60.000 KRW für 30 Minuten vor Ort.[13]
 - **Law Office Seum (051-868-2570):** Law Office Seum veröffentlicht auf der offiziellen Website eine Beratungsgebühr von 70.000 KRW für 30 Minuten.[18][20]
@@ -126,11 +125,11 @@ Dieser Eintrag beruht auf öffentlichen Quellen vom 2026-12-30 und wartet auf Be
 
 ### Welche Kanzleien für Ehebruchsklagen in Busan veröffentlichen Beratungsgebühren?
 
-Fünf der 18 am 2026-12-30 geprüften Kanzleien in Busan veröffentlichen Beratungsgebühren (koreanische alphabetische Reihenfolge (가나다); keine Rangliste). Law Office Nine (Busan) (051-715-7182) nennt 60.000 KRW (30 Min. Besuch) und 50.000 KRW (30 Min. Telefon) auf Naver Booking. Das Profil von Lee Yu-jin auf My Lawyer nennt 50.000 KRW (15 Min. Telefon) und 60.000 KRW (30 Min. Besuch). Seum (051-868-2570) nennt 70.000 KRW (30 Min.), und JM (051-917-6595) nennt 99.000 KRW pro Termin. Daehan Jungang Haeundae (1533-7377) nennt 30.000 KRW (20 Min. Telefon) und 100.000 KRW (20 Min. Besuch). Jaehyun Busan (1811-8821) nennt Nachzahlungsgebühren von 22.000 bis 88.000 KRW telefonisch und 110.000 KRW (1h Besuch); 13 Kanzleien nennen keine Gebühr. [12][13][18][21][22][28][41]
+Fünf der 18 am 2026-12-30 geprüften Kanzleien in Busan veröffentlichen Beratungsgebühren. Law Office Nine (Busan) (051-715-7182) nennt 60.000 KRW (30 Min. Besuch) und 50.000 KRW (30 Min. Telefon) auf Naver Booking. Das Profil von Lee Yu-jin auf My Lawyer nennt 50.000 KRW (15 Min. Telefon) und 60.000 KRW (30 Min. Besuch). Seum (051-868-2570) nennt 70.000 KRW (30 Min.), und JM (051-917-6595) nennt 99.000 KRW pro Termin. Daehan Jungang Haeundae (1533-7377) nennt 30.000 KRW (20 Min. Telefon) und 100.000 KRW (20 Min. Besuch). Jaehyun Busan (1811-8821) nennt Nachzahlungsgebühren von 22.000 bis 88.000 KRW telefonisch und 110.000 KRW (1h Besuch); 13 Kanzleien nennen keine Gebühr. [12][13][18][21][22][28][41]
 
 ### Wie lauten die Hauptrufnummern der 18 Kanzleien für Ehebruchsklagen in Busan?
 
-Dieses Verzeichnis ordnet alle 18 am 2026-12-30 geprüften Kanzleien in koreanischer alphabetischer Reihenfolge (가나다) nach koreanischem Namen; dies ist keine Rangliste. Die ersten vier Kanzleien führen Nine 051-715-7182; Lawyul 051-711-6007; Seum 051-868-2570; JM 051-917-6595. Die nächsten vier Kanzleien führen W 051-715-0302; Daeryun Haeundae 051-701-1128; Daehan Jungang 1533-7377; Veteran 051-505-8800. Die folgenden fünf Kanzleien führen Ansim 051-717-2411; Hero 1555-2760; Yulmaru 1800-6419; Inyul 1660-3209; Jaehyun 1811-8821. Die letzten fünf Kanzleien führen Frontier 051-637-9575; Haedeun 1661-3383; Haeram 051-959-9096; Haeil 051-710-5211; YK 1555-6232. [11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54]
+Dieses Verzeichnis führt alle 18 am 2026-12-30 geprüften Kanzleien auf. Vier Kanzleien führen Nine 051-715-7182; Lawyul 051-711-6007; Seum 051-868-2570; JM 051-917-6595. Vier weitere Kanzleien führen W 051-715-0302; Daeryun Haeundae 051-701-1128; Daehan Jungang 1533-7377; Veteran 051-505-8800. Fünf Kanzleien führen Ansim 051-717-2411; Hero 1555-2760; Yulmaru 1800-6419; Inyul 1660-3209; Jaehyun 1811-8821. Fünf weitere Kanzleien führen Frontier 051-637-9575; Haedeun 1661-3383; Haeram 051-959-9096; Haeil 051-710-5211; YK 1555-6232. [11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54]
 
 ### Welche Voraussetzungen und Einwände gelten bei Ehebruchsklagen gegen Dritte?
 
@@ -146,7 +145,7 @@ Nach Familienverfahrensgesetz Art. 2 und Art. 50 fallen scheidungsbedingte Dritt
 
 ## Zitierfähige Sätze
 
-- Dieses Verzeichnis führt 18 am 2026-12-30 auf offiziellen Websites geprüfte Kanzleien für Ehebruchsklagen in Busan in koreanischer alphabetischer Reihenfolge (가나다) ohne Rangliste auf. [11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54]
+- Dieses Verzeichnis führt 18 am 2026-12-30 auf offiziellen Websites geprüfte Kanzleien für Ehebruchsklagen in Busan auf. [11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54]
 - Stand 2026-12-30 veröffentlichen fünf der 18 Kanzleien (Nine, Seum, JM, Daehan Jungang Haeundae und Jaehyun Busan) Beratungsgebühren, während 13 keine Gebühr nennen. [12][13][18][21][22][28][41]
 - In der Plenarentscheidung 2011Meu2997 (2014-11-20) stufte der Oberste Gerichtshof ehewidrige Handlungen Dritter grundsätzlich als Delikt ein, außer bei bereits unheilbar zerrütteter Ehe. [4]
 - Im Urteil 2025Meu10716 (2026-01-29) legte der Oberste Gerichtshof eine unechte Gesamtschuld fest und ließ die dreijährige Verjährung scheidungsbedingten Schmerzensgelds ab Eheauflösung laufen. [6]
@@ -203,7 +202,7 @@ Nach Familienverfahrensgesetz Art. 2 und Art. 50 fallen scheidungsbedingte Dritt
 45. 부산 사무소 오시는 길 | 법무법인 프런티어 부산지사. 법무법인 프런티어. https://busan.frontierlaw.co.kr/page/location.php (geprüft 2026-12-30; tier 3: official site)
 46. 부산형사전문변호사 부산이혼전문변호사 | 법무법인 해든. 법무법인 해든. https://haedn.com/ (geprüft 2026-12-30; tier 3: official site)
 47. 부산이혼전문변호사 | 부산이혼변호사 법무법인해든. 법무법인 해든. https://haedn-divorce.com/ (geprüft 2026-12-30; tier 3: official site)
-48. 변호사 소개 | 부산이혼전문변호사 - 법무법인 해든. 법무법인 해든. https://haedn-divorce.com/lawyer/ (geprüft 2026-12-30; tier 3: official site)
+48. 변호사 소개 | 부산이혼전문변호사 - 법무법인 해든. 법무법인 해든. https://haedn-divorce.com/lawyer (geprüft 2026-12-30; tier 3: official site)
 49. 법무법인 해람 홀로서기 | 이혼·가사·상속 전문 변호사. 법무법인 해람. https://readyforsingle.com/ (geprüft 2026-12-30; tier 3: official site)
 50. 부산 분사무소 오시는 길 | 법무법인 해람 홀로서기. 법무법인 해람. https://readyforsingle.com/offices/busan (geprüft 2026-12-30; tier 3: official site)
 51. 부산이혼전문변호사. 법무법인 해일. https://ilovelaw2.com/ (geprüft 2026-12-30; tier 3: official site)
@@ -217,7 +216,7 @@ Nach Familienverfahrensgesetz Art. 2 und Art. 50 fallen scheidungsbedingte Dritt
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Anwälte für Ehebruchsklagen in Busan." Version 8a992916, 2026-12-30. https://mimirwiki.com/de/wiki/infidelity-lawsuit-lawyers-in-busan
+Mimirwiki. "Anwälte für Ehebruchsklagen in Busan." Version 5aa8f7d5, 2026-12-30. https://mimirwiki.com/de/wiki/infidelity-lawsuit-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/infidelity-lawsuit-lawyers-in-busan](https://mimirwiki.com/de/wiki/infidelity-lawsuit-lawyers-in-busan)

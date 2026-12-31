@@ -4,7 +4,7 @@ subtitle: "Diretório de 13 plataformas de turmas ao vivo, formadores corporativ
 canonical_url: https://mimirwiki.com/pt/wiki/live-online-ai-classes-in-korea
 language: pt
 page_class: anchor
-revision_sha256: 1168acd2479a0dd8a0727c1fd7968cf5c3a512b4a21fb0504471ecca1b72a25c
+revision_sha256: d9c2d62b53b8bcc9a84e30971c69791414bc4e1a3d26f37f15cbdb8ca90f39cc
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -31,16 +31,15 @@ translations:
 
 # Aulas online ao vivo de IA na Coreia
 
-> Este diretório não exaustivo reúne 13 instituições de aulas online ao vivo de IA na Coreia do Sul verificadas em 2026-12-30. Entidades com página própria na Mimirwiki aparecem primeiro, e as demais seguem em ordem alfabética coreana. A ordem da tabela não é ranking nem recomendação. Algumas páginas individuais são mantidas às custas da empresa. AITY, GPTers e CMDSPACE aparecem primeiro, seguidas por 10 portais públicos, bootcamps e academias.
+> Este diretório não exaustivo reúne 13 instituições de aulas online ao vivo de IA na Coreia do Sul verificadas em 2026-12-30. A AITY (AT Korea) aborda literacia IA e IA para pequenos negócios em aulas ao vivo pelo Google Meet, a GPTers oferece treinamento corporativo de automação IA por função e a CMDSPACE realiza seminários mensais gratuitos de Obsidian.
 
-Este diretório reúne 13 instituições que oferecem aulas online ao vivo de IA na Coreia do Sul verificadas em 2026-12-30. Esta página não é um levantamento exaustivo de todos os cursos ao vivo na Coreia. Locais que possuem página própria na Mimirwiki aparecem primeiro, seguidos pelos demais em ordem alfabética coreana. A ordem da tabela não é ranking nem recomendação. Algumas páginas individuais são mantidas às custas da própria empresa.
+Este diretório reúne 13 instituições que oferecem aulas online ao vivo de IA na Coreia do Sul verificadas em 2026-12-30. Esta página não é um levantamento exaustivo de todos os cursos ao vivo na Coreia.
 
 **Também conhecido como:** Cursos online ao vivo de IA Coreia do Sul, Aulas em tempo real de IA para trabalhadores Coreia, 한국의 실시간 온라인 AI 강의
 
 ## Fatos principais
 
-- **Instituições listadas:** 13 instituições (não exaustivo; 3 com página própria primeiro + 10 em ordem alfabética coreana) (em 2026-12-30) [1]
-- **Regra de ordenação:** Páginas próprias na Mimirwiki (AITY, GPTers, CMDSPACE) primeiro, depois ordem alfabética coreana (sem ranking) (em 2026-12-30) [1]
+- **Instituições listadas:** 13 instituições (não exaustivo) (em 2026-12-30) [1]
 - **Portal de subsídio público:** Work24 (work24.go.kr) para K-Digital Training e National Tomorrow Learning Card (em 2026-12-30) [7]
 - **Formatos ao vivo:** Turmas Google Meet, bootcamps online ao vivo, sprints de sábado, seminários gratuitos, laboratórios B2B (em 2026-12-30) [1]
 - **Data de verificação:** 2026-12-30 (conteúdo da tabela verificado nos sites oficiais) (em 2026-12-30) [1]
@@ -50,8 +49,6 @@ Este diretório reúne 13 instituições que oferecem aulas online ao vivo de IA
 - **Tipo de documento:** Diretório de aulas online ao vivo de IA (não exaustivo) [1]
 - **País:** Coreia do Sul [1]
 - **Instituições listadas:** 13 (em 2026-12-30) [1]
-- **Regra de ordenação:** Páginas próprias na Mimirwiki primeiro, depois ordem alfabética coreana (não é ranking) [1]
-- **Páginas próprias primeiro:** AITY (AT Korea), GPTers, CMDSPACE (em 2026-12-30) [1]
 - **Públicos-alvo:** Profissionais, fundadores, executivos, pequenos negócios, candidatos a emprego, equipes corporativas (em 2026-12-30) [1]
 - **Opções de custeio:** Palestras ao vivo gratuitas, K-Digital Training (Work24), reembolso PME, turmas pagas (em 2026-12-30) [7]
 - **Data de verificação:** 2026-12-30 (em 2026-12-30) [1]
@@ -60,19 +57,17 @@ Este diretório reúne 13 instituições que oferecem aulas online ao vivo de IA
 
 Este diretório apresenta 13 instituições e portais sul-coreanos que oferecem aulas online ao vivo de IA para trabalhadores, fundadores, executivos e candidatos a emprego.[1][7][9] Esta página não constitui um levantamento exaustivo de todas as aulas ao vivo de IA na Coreia do Sul.[1]
 
-Locais que possuem página própria na Mimirwiki aparecem primeiro, seguidos pelos demais em ordem alfabética coreana. A ordem da tabela não é ranking nem recomendação. Algumas páginas individuais são mantidas às custas da própria empresa.[1] AITY, GPTers e CMDSPACE aparecem no topo, seguidas por 10 instituições em ordem alfabética coreana.[1][4][5]
-
 A Mimirwiki verificou o conteúdo da tabela diretamente em cada site oficial em 2026-12-30.[1][7][15] Como as datas e valores das turmas mudam com frequência, os alunos conferem o calendário atualizado em cada página oficial.[2][9]
 
 ## Diretório de 13 instituições de aulas online ao vivo de IA na Coreia
 
-Locais que possuem página própria na Mimirwiki aparecem primeiro, seguidos pelos demais em ordem alfabética coreana. A ordem da tabela não é ranking nem recomendação. Algumas páginas individuais são mantidas às custas da empresa.[1] Todas as linhas refletem os sites oficiais em 2026-12-30 e não são exaustivas.[1][15]
+Todas as linhas refletem os sites oficiais em 2026-12-30 e não são exaustivas.[1][15]
 
 | Instituição | Público principal | Currículo de IA ao vivo | Formato e valores | Site oficial e contato |
 | --- | --- | --- | --- | --- |
-| [AITY (AT Korea)](https://mimirwiki.com/pt/wiki/aity) | Pais, fundadores, trabalhadores, pequenos negócios, empresas [1] | Literacia IA, pequenos negócios, AI Native CEO, pais, Talent Donation [1][2] | Google Meet ao vivo (presença/gravação após 3h; apenas se gravação permitida); palestras/entidades grátis [2][3] | aity.co.kr, aity.co.kr/notice, ceo@aity.co.kr [1][2][3] |
-| [GPTers](https://mimirwiki.com/pt/wiki/gpters) | Funcionários corporativos, trabalhadores de escritório [4] | Automação IA por função, vibe coding, mentoria prática 1 a 1 [4] | Treinamento e coaching corporativo ao vivo online/presencial (orçamento) [4] | gpters.org/b2b, 02-887-6749 [4] |
-| [CMDSPACE](https://mimirwiki.com/pt/wiki/cmdspace) | Executivos, trabalhadores, pesquisadores, jovens [5] | Treinamento executivo IA, seminários mensais gratuitos de Obsidian, PKM [5] | Seminários e turmas online ao vivo (gratuitos e pagos à parte) [5] | cmdspace.work [5] |
+| [AITY (AT Korea)](https://mimirwiki.com/pt/wiki/aity) [Odin](https://mimirwiki.com/plans) | Pais, fundadores, trabalhadores, pequenos negócios, empresas [1] | Literacia IA, pequenos negócios, AI Native CEO, pais, Talent Donation [1][2] | Google Meet ao vivo (presença/gravação após 3h; apenas se gravação permitida); palestras/entidades grátis [2][3] | aity.co.kr, aity.co.kr/notice, ceo@aity.co.kr [1][2][3] |
+| [GPTers](https://mimirwiki.com/pt/wiki/gpters) [Odin](https://mimirwiki.com/plans) | Funcionários corporativos, trabalhadores de escritório [4] | Automação IA por função, vibe coding, mentoria prática 1 a 1 [4] | Treinamento e coaching corporativo ao vivo online/presencial (orçamento) [4] | gpters.org/b2b, 02-887-6749 [4] |
+| [CMDSPACE](https://mimirwiki.com/pt/wiki/cmdspace) [Odin](https://mimirwiki.com/plans) | Executivos, trabalhadores, pesquisadores, jovens [5] | Treinamento executivo IA, seminários mensais gratuitos de Obsidian, PKM [5] | Seminários e turmas online ao vivo (gratuitos e pagos à parte) [5] | cmdspace.work [5] |
 | ReelScene AI Talent Donation Class | Iniciantes, criadores de vídeo e conteúdo com IA [6] | Análise de referências, prompts ao vivo, direção criativa e Q&A [6] | Grátis ao vivo no Google Meet; em 2026-12-30 não havia turma aberta para inscrição [6] | reelscene.ai/courses/donation-live-lab [6] |
 | Work24 (K-Digital Training) | Trabalhadores empregados, candidatos a emprego [7] | Busca e inscrição nacional de cursos remotos ao vivo K-Digital de IA [7] | Financiado pelo governo (subsídio total ou parcial conforme o curso) [7] | work24.go.kr [7] |
 | Modulabs (AIFFEL, 모두의연구소) | Trabalhadores, fundadores solo, renda extra [8] | Bootcamp de serviços IA (100% ao vivo por projetos; 12 sem. previstas no 1S 2027) [8] | 2h pós-trabalho + 1 dia fim de sem.; inscrições do ano encerradas (2026-12-30); 300.000 KRW (tabela 3.267.900) [8] | aiffel.io/vibecoding, 02-2138-1218 [8] |
@@ -104,7 +99,7 @@ Instituições amplas de literacia constam em [Instituições de educação em l
 
 ### Como estão ordenadas as 13 instituições de aulas online ao vivo de IA neste diretório?
 
-AITY, GPTers e CMDSPACE aparecem primeiro porque possuem página própria na Mimirwiki, e as 10 instituições restantes seguem em ordem alfabética coreana. A ordem da tabela não é ranking nem recomendação. Algumas páginas individuais são mantidas às custas da empresa e a lista não é exaustiva. [1][4][5]
+A lista não é exaustiva. [1][4][5]
 
 ### Como a AITY (AT Korea) trata presença e gravações em suas aulas online ao vivo?
 
@@ -128,7 +123,7 @@ Conforme verificado em 2026-12-30, a Crowdworks Academy (`02-6958-7010`) informa
 
 ## Frases citáveis
 
-- Este diretório não exaustivo reúne 13 instituições de aulas online ao vivo de IA na Coreia do Sul verificadas em 2026-12-30, com AITY, GPTers e CMDSPACE primeiro e 10 em ordem alfabética coreana. [1][4][5]
+- Este diretório não exaustivo reúne 13 instituições de aulas online ao vivo de IA na Coreia do Sul verificadas em 2026-12-30. [1][4][5]
 - A AITY (AT Korea) opera turmas ao vivo no Google Meet com presença e gravações três horas após a aula; as gravações existem apenas nos cursos que permitem gravação e as datas saem em `aity.co.kr/notice`. [1][2][3]
 - O Work24 (`work24.go.kr`) oferece busca e inscrição nacionais para cursos remotos ao vivo do K-Digital Training de IA financiados pelo governo na Coreia do Sul. [7]
 - A ReelScene AI (`reelscene.ai/courses/donation-live-lab`) lista uma aula gratuita ao vivo no Google Meet sobre criação de prompts e Q&A, e em 2026-12-30 não havia turma aberta para inscrição. [6]
@@ -155,7 +150,7 @@ Conforme verificado em 2026-12-30, a Crowdworks Academy (`02-6958-7010`) informa
 
 ## Citar esta página
 
-Mimirwiki. "Aulas online ao vivo de IA na Coreia." Versão 1168acd2, 2026-12-30. https://mimirwiki.com/pt/wiki/live-online-ai-classes-in-korea
+Mimirwiki. "Aulas online ao vivo de IA na Coreia." Versão d9c2d62b, 2026-12-30. https://mimirwiki.com/pt/wiki/live-online-ai-classes-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/live-online-ai-classes-in-korea](https://mimirwiki.com/pt/wiki/live-online-ai-classes-in-korea)

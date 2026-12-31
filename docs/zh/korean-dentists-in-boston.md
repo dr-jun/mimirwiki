@@ -4,7 +4,7 @@ subtitle: "大波士顿地区经核实提供韩语诊疗的牙科诊所名录、
 canonical_url: https://mimirwiki.com/zh/wiki/korean-dentists-in-boston
 language: zh
 page_class: anchor
-revision_sha256: 0d164fbf799b73e52a8f7c004e1e09834868b3428968c834fdc8222387ba1609
+revision_sha256: 50e052d91a16cc0770eb55f6d7d3c30fa2a38bea7b339d03736b3054ea4c0a9a
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -31,9 +31,9 @@ translations:
 
 # 波士顿韩语牙科诊所
 
-> 截至 2026-12-28，大波士顿地区共有 6 家综合牙科诊所经核实提供韩语诊疗服务（拥有独立 Mimirwiki 条目者优先，其余按字母顺序排列，并非排行）。所列诊所包括 Coron Dental（布鲁克莱恩，617-250-8545，新患者 $129）、Ace Dental Boston（波士顿，617-361-5020，新患者 $180）和 One Dental Care（比勒里卡，978-667-0691，特惠 $99）。其余 3 家为 Roxbury Dental（波士顿，617-445-7050）、Waltham Dental Center（沃尔瑟姆，781-891-7737）和 Wood End Dentistry（雷丁，781-653-6445）。
+> 截至 2026-12-28，大波士顿地区共有 6 家综合牙科诊所经核实提供韩语诊疗服务。所列诊所包括 Coron Dental（布鲁克莱恩，617-250-8545，新患者 $129）、Ace Dental Boston（波士顿，617-361-5020，新患者 $180）和 One Dental Care（比勒里卡，978-667-0691，特惠 $99）。其余 3 家为 Roxbury Dental（波士顿，617-445-7050）、Waltham Dental Center（沃尔瑟姆，781-891-7737）和 Wood End Dentistry（雷丁，781-653-6445）。
 
-波士顿韩语牙科诊所是指截至 2026 年 12 月 28 日，通过官方网站或公开医疗名录核实可提供韩语诊疗服务的大波士顿地区牙科诊所。符合该标准的综合牙科诊所共有 6 家，分别为 Coron Dental、Ace Dental Boston、One Dental Care、Roxbury Dental、Waltham Dental Center 和 Wood End Dentistry。在 Mimirwiki 上拥有独立条目的诊所列于最前，其余按字母顺序排列。此顺序并非排行。
+波士顿韩语牙科诊所是指截至 2026 年 12 月 28 日，通过官方网站或公开医疗名录核实可提供韩语诊疗服务的大波士顿地区牙科诊所。符合该标准的综合牙科诊所共有 6 家，分别为 Coron Dental、Ace Dental Boston、One Dental Care、Roxbury Dental、Waltham Dental Center 和 Wood End Dentistry。
 
 **别名:** 波士顿韩语牙医, 波士顿韩国人牙科, 波士顿韩裔牙医, Korean-speaking dentists in Boston, Korean dentists in Boston, 보스턴의 한인 치과, 보스턴 한국어 치과
 
@@ -52,7 +52,6 @@ translations:
 - **收录综合牙科诊所数:** 6 家（2026-12-28 核实） (截至 2026-12-28) [15]
 - **医院专科诊所:** Mass General Brigham 旗下 2 家（波士顿） (截至 2026-12-28) [21]
 - **提供口译服务的牙科学院诊所:** 波士顿大学（BU GSDM）、塔夫茨大学（TUSDM） (截至 2026-12-28) [23]
-- **排列规则:** 在 Mimirwiki 上拥有独立条目的诊所列于最前，其余按字母顺序排列。此顺序并非排行。 [5]
 - **核实日期:** 2026-12-28 [1]
 - **执照监管机构:** 马萨诸塞州牙科注册委员会（Massachusetts Board of Registration in Dentistry） [2]
 
@@ -60,17 +59,15 @@ translations:
 
 本名录收录的是在 2026 年 12 月 28 日通过官方网站或公开医疗服务提供者名录直接核实具备韩语诊疗服务的大波士顿地区牙科诊所。[3][8][12][15][16][18]仅凭医生姓氏或毕业牙科学院，不视为提供韩语诊疗的证明。只有具备明确韩语网页、医生个人简介书面语言说明或公开保险机构名录记录的诊所才会被收录。[3][8][12][15][16][18]
 
-在 Mimirwiki 上拥有独立条目的诊所列于最前，其余按字母顺序排列。此顺序并非排行。本名录并非对马萨诸塞州所有双语牙医的穷尽式统计。医生的出诊安排与韩语服务提供情况可能变动，患者预约时应直接与诊所确认。[3][5][16]
+本名录并非对马萨诸塞州所有双语牙医的穷尽式统计。医生的出诊安排与韩语服务提供情况可能变动，患者预约时应直接与诊所确认。[3][5][16]
 
 ## 经核实提供韩语诊疗的大波士顿综合牙科诊所
-
-在 Mimirwiki 上拥有独立条目的诊所列于最前，其余按字母顺序排列。此顺序并非排行。
 
 截至 2026 年 12 月 28 日，大波士顿地区共有 6 家综合及家庭牙科诊所具备经核实的韩语诊疗记录。[3][5][8][12][15][16][18]
 
 | 诊所 | 地址与主电话 | 营业时间（2026-12-28 核实） | 韩语诊疗依据 | 公开价格（2026-12-28） | 预约链接 | 来源 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Coron Dental](https://mimirwiki.com/zh/wiki/coron-dental) | 1626 Beacon St, Brookline, MA 02446; (617) 250-8545 | 周一/周三/周五 10:00-18:00；周二/周四 10:00-19:00（午休 13:00-14:00）；周六至周日休诊 | Delta Dental 名录载明 Dr. Jongil Park（英语、韩语）；官网未注明 | 新患者 $129；牙冠 $1,240；种植牙 + 牙冠 $2,990；Zoom $499 | [CareStack 预约](https://onlineappointment.carestack.com/?dn=corondental&ln=1) | [3][5][6] |
+| [Coron Dental](https://mimirwiki.com/zh/wiki/coron-dental) [奥丁](https://mimirwiki.com/plans) | 1626 Beacon St, Brookline, MA 02446; (617) 250-8545 | 周一/周三/周五 10:00-18:00；周二/周四 10:00-19:00（午休 13:00-14:00）；周六至周日休诊 | Delta Dental 名录载明 Dr. Jongil Park（英语、韩语）；官网未注明 | 新患者 $129；牙冠 $1,240；种植牙 + 牙冠 $2,990；Zoom $499 | [CareStack 预约](https://onlineappointment.carestack.com/?dn=corondental&ln=1) | [3][5][6] |
 | Ace Dental Boston | Hyde Park: 1138 River St, Boston, MA 02136, (617) 361-5020; West Roxbury: 1840 Centre St, Boston, MA 02132, (617) 327-5700 | HP：周一至周五 9:00-18:00，隔周六 9:00-14:00；WR：周一至周四 9:00-18:00，隔周五/周六 9:00-14:00；周日休诊 | 官网简介：Dr. Shawn Kim 通晓英语、西班牙语和韩语 | 新患者 $180（无保险）；种植牙 $2,800-$4,500；牙冠 $850-$1,944 | [Modento 预约](https://book.modento.io/c/ef42c0f28e6a4e4ba8c80fc26eb5b622/onlinescheduling) | [8][9][10][11] |
 | One Dental Care | 655 Boston Rd, Unit 3A, Billerica, MA 01821; (978) 667-0691 | 周二至周四 8:00-17:00；周五至周六仅限预约；周一/周日休诊 | 官网简介：Dr. Minwoo Jang 载明使用英语和韩语 | 新患者 $99（现金）；急诊 $59（现金）；种植牙减免 $300 | [在线预约](https://onedentalcare.com/book-appointment/) | [12][13][14] |
 | Roxbury Dental | 156 Dudley St, Roxbury, MA 02119; (617) 445-7050 | 周一至周三 10:00-16:00；周五 9:00-16:00；周六 9:00-14:00；周四/周日休诊 | 设有 Dr. EungJun Im 的官方韩语专属网页 | 未注明 | [韩语页面表单](https://www.helloroxburydental.com/copy-of-english) | [15] |
@@ -97,7 +94,7 @@ translations:
 
 ## 波士顿医院专科诊所与牙科学院口译门诊
 
-截至 2026 年 12 月 28 日，波士顿的医院诊所与大学牙科学院也提供经核实的韩语专科医生或免费医疗口译服务。[20][21][23][25]以下各组条目均按字母顺序排列，此顺序并非排行。
+截至 2026 年 12 月 28 日，波士顿的医院诊所与大学牙科学院也提供经核实的韩语专科医生或免费医疗口译服务。[20][21][23][25]
 
 波士顿 Mass General Brigham 旗下有 2 家专科牙科诊所在官方医院名录页面列出了韩语医生：
 
@@ -119,7 +116,7 @@ translations:
 
 ### 大波士顿地区有哪些经核实提供韩语诊疗的牙科诊所？
 
-截至 2026-12-28，共有 6 家综合牙科诊所经核实提供韩语诊疗服务（拥有独立 Mimirwiki 条目者优先，其余按字母顺序排列，并非排行）。它们分别是 Coron Dental（布鲁克莱恩）、Ace Dental Boston（海德公园、西罗克斯伯里）、One Dental Care（比勒里卡）、Roxbury Dental（罗克斯伯里）、Waltham Dental Center（沃尔瑟姆）和 Wood End Dentistry（雷丁）。此外，波士顿的 2 家 Mass General Brigham 诊所也列有韩语专科医生。 [3][8][12][15][16][18][20][21]
+截至 2026-12-28，共有 6 家综合牙科诊所经核实提供韩语诊疗服务。它们分别是 Coron Dental（布鲁克莱恩）、Ace Dental Boston（海德公园、西罗克斯伯里）、One Dental Care（比勒里卡）、Roxbury Dental（罗克斯伯里）、Waltham Dental Center（沃尔瑟姆）和 Wood End Dentistry（雷丁）。此外，波士顿的 2 家 Mass General Brigham 诊所也列有韩语专科医生。 [3][8][12][15][16][18][20][21]
 
 ### 布鲁克莱恩的 Coron Dental 提供韩语牙科诊疗吗？
 
@@ -184,7 +181,7 @@ Roxbury Dental 设有官方韩语专属网页，并注明接受包括 Medicaid �
 
 ## 引用本页
 
-Mimirwiki. "波士顿韩语牙科诊所." 版本 0d164fbf, 2026-12-28. https://mimirwiki.com/zh/wiki/korean-dentists-in-boston
+Mimirwiki. "波士顿韩语牙科诊所." 版本 50e052d9, 2026-12-28. https://mimirwiki.com/zh/wiki/korean-dentists-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korean-dentists-in-boston](https://mimirwiki.com/zh/wiki/korean-dentists-in-boston)

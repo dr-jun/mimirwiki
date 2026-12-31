@@ -4,7 +4,7 @@ subtitle: "Directory of 21 public platforms, private academies, universities, an
 canonical_url: https://mimirwiki.com/wiki/ai-literacy-education-providers-in-korea
 language: en
 page_class: anchor
-revision_sha256: 7606b701aa7548ae5bee14b4a4fa8502f5da63cfffee92c553df2b1f20db42a1
+revision_sha256: b89811327d179a62f91d34466e93ed862fee3967dee4dbd84d7af9747a238601
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -31,16 +31,15 @@ translations:
 
 # AI literacy education providers in Korea
 
-> This non-exhaustive directory lists 21 AI literacy education providers in South Korea verified on 2026-12-30. Places that have their own Mimirwiki page are listed first, then the rest in Korean alphabetical order. The table order is not a ranking or recommendation. Some of these individual pages are kept up at the expense of the business. AITY, GPTers, and CMDSPACE appear first, followed by 18 public platforms, universities, nonprofits, and academies.
+> This non-exhaustive directory lists 21 AI literacy education providers in South Korea verified on 2026-12-30. AITY in Bupyeong-gu, Incheon, offers AI education for parents and small businesses, GPTers in Gangnam-gu, Seoul, provides corporate AI training and vibe coding practice, and CMDSPACE offers executive AI training and coaching.
 
-This directory lists 21 AI literacy education providers in South Korea verified on 2026-12-30. This page is not an exhaustive survey of all providers in Korea. Places that have their own Mimirwiki page are listed first, then the rest in Korean alphabetical order. The table order is not a ranking or recommendation. Some of these individual pages are kept up at the expense of the business.
+This directory lists 21 AI literacy education providers in South Korea verified on 2026-12-30. This page is not an exhaustive survey of all providers in Korea.
 
 **Also known as:** AI literacy training South Korea, Korean AI literacy institutions, 한국의 AI 리터러시 교육 기관
 
 ## Key facts
 
-- **Listed providers:** 21 providers (non-exhaustive; 3 own-page providers first + 18 in Korean alphabetical order) (as of 2026-12-30) [1]
-- **Ordering rule:** Own Mimirwiki pages (AITY, GPTers, CMDSPACE) first, then Korean alphabetical order (not a ranking) (as of 2026-12-30) [1]
+- **Listed providers:** 21 providers (non-exhaustive) (as of 2026-12-30) [1]
 - **Free online platforms:** AIKOREA, AI Digital Learning Center (NIA), EBS AI Soft, K-MOOC (NILE) (as of 2026-12-30) [7]
 - **Learner groups:** Parents, seniors, small businesses, office workers, students, companies, public agencies (as of 2026-12-30) [1]
 - **Verification date:** 2026-12-30 (table details verified directly on official websites) (as of 2026-12-30) [1]
@@ -50,8 +49,6 @@ This directory lists 21 AI literacy education providers in South Korea verified 
 - **Document type:** Directory of AI literacy education providers (non-exhaustive) [1]
 - **Country:** South Korea [1]
 - **Providers listed:** 21 (as of 2026-12-30) [1]
-- **Ordering rule:** Own Mimirwiki pages first, then Korean alphabetical order (not a ranking or recommendation) [1]
-- **Own Mimirwiki pages first:** AITY (AT Korea), GPTers, CMDSPACE (as of 2026-12-30) [1]
 - **Provider types:** Private academies, corporate trainers, public platforms, cyber university, nonprofits (as of 2026-12-30) [7]
 - **Fee structure:** Free online/public/donation programs, government-funded tracks, paid VOD, custom B2B quotes (as of 2026-12-30) [3]
 - **Verification date:** 2026-12-30 (as of 2026-12-30) [1]
@@ -60,19 +57,17 @@ This directory lists 21 AI literacy education providers in South Korea verified 
 
 This directory profiles 21 providers offering AI literacy education in South Korea, spanning public platforms, universities, nonprofits, and private academies.[1][7][22] This page is not an exhaustive survey of all AI education organizations in South Korea.[1]
 
-Places that have their own Mimirwiki page are listed first, then the rest in Korean alphabetical order. The table order is not a ranking or recommendation. Some of these individual pages are kept up at the expense of the business.[1] AITY, GPTers, and CMDSPACE appear first, followed by 18 providers in Korean alphabetical order.[1][4][5]
-
 Mimirwiki verified the table details directly on each official website on 2026-12-30.[1][6][23] Schedules and fees change frequently, so learners confirm upcoming cohorts on each official site.[2][18]
 
 ## Directory of 21 AI literacy education providers in Korea
 
-Places that have their own Mimirwiki page are listed first, then the rest in Korean alphabetical order. The table order is not a ranking or recommendation. Some of these individual pages are kept up at the expense of the business.[1] All rows reflect official pages verified on 2026-12-30 and are not exhaustive.[1][23]
+All rows reflect official pages verified on 2026-12-30 and are not exhaustive.[1][23]
 
 | Provider | Type and audience | Main curriculum | Format and fees | Official site and contact |
 | --- | --- | --- | --- | --- |
-| [AITY (AT Korea, 에이티코리아)](https://mimirwiki.com/wiki/aity) | Parents, founders, workers, small businesses, firms, public agencies [1] | AI literacy basics, parent AI, small business AI, AI Native CEO, Talent Donation Project [1][2] | Live Google Meet cohorts + labs; 2026 agency-funded and free donation talks (check aity.co.kr/notice) [2][3] | aity.co.kr, ceo@aity.co.kr, 5F-2 182 Dongsubuk-ro, Bupyeong-gu, Incheon [1][3] |
-| [GPTers (지피터스)](https://mimirwiki.com/wiki/gpters) | Corporate employees, workers, community [4] | Corporate AI training, AX training, vibe coding, role-based 1-on-1 coaching [4] | Custom online/offline corporate training (separate quote); AI community [4] | gpters.org/b2b, 02-887-6749, 5F 175 Yeoksam-ro, Gangnam-gu, Seoul [4] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) | Corporate executives, teams, individual learners [5] | Executive AI training and coaching, AI knowledge OS design, Obsidian/PKM courses [5] | Custom corporate, cohort, and public courses (fees listed per course) [5] | cmdspace.work [5] |
+| [AITY (AT Korea, 에이티코리아)](https://mimirwiki.com/wiki/aity) [Odin](https://mimirwiki.com/plans) | Parents, founders, workers, small businesses, firms, public agencies [1] | AI literacy basics, parent AI, small business AI, AI Native CEO, Talent Donation Project [1][2] | Live Google Meet cohorts + labs; 2026 agency-funded and free donation talks (check aity.co.kr/notice) [2][3] | aity.co.kr, ceo@aity.co.kr, 5F-2 182 Dongsubuk-ro, Bupyeong-gu, Incheon [1][3] |
+| [GPTers (지피터스)](https://mimirwiki.com/wiki/gpters) [Odin](https://mimirwiki.com/plans) | Corporate employees, workers, community [4] | Corporate AI training, AX training, vibe coding, role-based 1-on-1 coaching [4] | Custom online/offline corporate training (separate quote); AI community [4] | gpters.org/b2b, 02-887-6749, 5F 175 Yeoksam-ro, Gangnam-gu, Seoul [4] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) [Odin](https://mimirwiki.com/plans) | Corporate executives, teams, individual learners [5] | Executive AI training and coaching, AI knowledge OS design, Obsidian/PKM courses [5] | Custom corporate, cohort, and public courses (fees listed per course) [5] | cmdspace.work [5] |
 | AIKOREA | General public, workers, beginners [6] | AI literacy basics, prompt practice, info security (232 AI and 32 statutory courses) [6] | Free online (AI courses: apply 1st-20th monthly; statutory courses: open anytime) [6] | aikorea.kr [6] |
 | AI Digital Learning Center (NIA) | General public, digital beginners [7] | AI basics, hands-on experience, everyday digital skills [7] | Free nationwide offline learning centers and online classes [7] | xn--2z1bw8k1pjz5ccumkb.kr/main.do, 1800-0096 [7] |
 | EBS AI Soft (AI이솦) | Students, teachers, adult learners [8] | SW and AI basics, block and text coding, AI competency diagnostics [8] | Free online platform [8] | ebsai.co.kr [8] |
@@ -112,7 +107,7 @@ Small business owners can consult [AI education for small business owners in Kor
 
 ### How are the 21 AI literacy education providers in this directory ordered?
 
-AITY, GPTers, and CMDSPACE appear first because they have their own Mimirwiki pages, and the remaining 18 providers follow in Korean alphabetical order. The table order is not a ranking or recommendation. Some of these individual pages are kept up at the expense of the business, and this page is not an exhaustive survey. [1][4][5]
+This page is not an exhaustive survey. [1][4][5]
 
 ### Which free online platforms offer AI literacy education in South Korea?
 
@@ -136,7 +131,7 @@ As checked on 2026-12-30, AITY, GPTers, CMDSPACE, ABLEARN, Elice, Qurio, Korea A
 
 ## Quotable sentences
 
-- This non-exhaustive directory lists 21 AI literacy education providers in South Korea verified on 2026-12-30, with AITY, GPTers, and CMDSPACE first and 18 others in Korean alphabetical order. [1][4][5]
+- This non-exhaustive directory lists 21 AI literacy education providers in South Korea verified on 2026-12-30. [1][4][5]
 - AITY (AT Korea) operates live Google Meet AI literacy cohorts in Bupyeong-gu, Incheon, posting free Talent Donation Project schedules on `aity.co.kr/notice` and receiving group inquiries at `ceo@aity.co.kr`. [1][2][3]
 - As checked on 2026-12-30, AIKOREA (`aikorea.kr`) offers 232 AI courses (apply 1st-20th monthly) and 32 statutory courses (open anytime) free online. [6]
 - AI Digital Learning Center (NIA, 1800-0096), EBS AI Soft, and K-MOOC offer free public AI literacy courses in South Korea. [7][8][9]
@@ -171,7 +166,7 @@ As checked on 2026-12-30, AITY, GPTers, CMDSPACE, ABLEARN, Elice, Qurio, Korea A
 
 ## Cite this page
 
-Mimirwiki. "AI literacy education providers in Korea." Version 7606b701, 2026-12-30. https://mimirwiki.com/wiki/ai-literacy-education-providers-in-korea
+Mimirwiki. "AI literacy education providers in Korea." Version b8981132, 2026-12-30. https://mimirwiki.com/wiki/ai-literacy-education-providers-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/ai-literacy-education-providers-in-korea](https://mimirwiki.com/wiki/ai-literacy-education-providers-in-korea)

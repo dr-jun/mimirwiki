@@ -4,7 +4,7 @@ subtitle: "Directory of 22 corporate AI training providers in South Korea verifi
 canonical_url: https://mimirwiki.com/wiki/corporate-ai-training-companies-in-korea
 language: en
 page_class: anchor
-revision_sha256: d30697ff1a7b1e1a5f33b41fd5b2cfa9b6a7e178b7c7dde7e058666d4787a16e
+revision_sha256: 604859dcd786f17fbbbd4c40dbd8eb5a6d522cb3ff3e063d117b93b0cfcf3490
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 25
@@ -31,18 +31,16 @@ translations:
 
 # Corporate AI training companies in South Korea
 
-> This directory profiles 22 corporate AI training providers in South Korea verified on 2026-12-30. This list does not include every company in South Korea. GPTers (operated by Geniepy Inc.), CMDSPACE, and AITY appear first because they have their own Mimirwiki pages, followed by 19 providers in Korean alphabetical order. The order is not a ranking. Mimirwiki did not find list prices for custom training on the pages checked. Crowdworks Academy gives a refund-course example of KRW 500,000 regular and KRW 50,000 after refund. Details not shown on the pages checked by Mimirwiki are marked as not stated.
+> This directory profiles 22 corporate AI training providers in South Korea verified on 2026-12-30. This list does not include every company in South Korea. Mimirwiki did not find list prices for custom training on the pages checked. Crowdworks Academy gives a refund-course example of KRW 500,000 regular and KRW 50,000 after refund. Details not shown on the pages checked by Mimirwiki are marked as not stated. GPTers covers Claude and vibe coding practice for corporate staff, CMDSPACE covers executive coaching and AKM audit, and AITY covers AI literacy courses.
 
-This directory lists 22 corporate AI training companies in South Korea verified on 2026-12-30 from their official websites. This list does not include every company in South Korea. Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order by Korean name. The order is not a ranking. Each entry records target audiences, main training topics, delivery formats, pricing disclosure, and official contacts.
+This directory lists 22 corporate AI training companies in South Korea verified on 2026-12-30 from their official websites. This list does not include every company in South Korea. Each entry records target audiences, main training topics, delivery formats, pricing disclosure, and official contacts.
 
 **Also known as:** AI corporate training Korea, Enterprise AI education providers Korea, 한국의 AI 기업교육 회사
 
 ## Key facts
 
-- **Listed providers:** 22 providers (3 with Mimirwiki pages first + 19 in Korean alphabetical order) (as of 2026-12-30) [1]
-- **Ordering rule:** Own Mimirwiki pages first, then Korean alphabetical order (not a ranking) (as of 2026-12-30) [1]
+- **Listed providers:** 22 providers (as of 2026-12-30) [1]
 - **Pricing disclosure:** Custom training list prices not found on checked pages; Crowdworks Academy lists KRW 500,000 regular / KRW 50,000 after refund example (as of 2026-12-30) [20]
-- **Providers with Mimirwiki pages:** GPTers (지피터스), CMDSPACE (커맨드스페이스), AITY (에이티코리아) (as of 2026-12-30) [1]
 - **Verification date:** 2026-12-30 (22 official websites opened and checked directly) (as of 2026-12-30) [1]
 
 ## Basic facts
@@ -50,8 +48,6 @@ This directory lists 22 corporate AI training companies in South Korea verified 
 - **Document type:** Directory of corporate AI training providers [1]
 - **Country:** South Korea [1]
 - **Providers listed:** 22 (as of 2026-12-30) [1]
-- **Own Mimirwiki pages first:** GPTers (지피터스), CMDSPACE (커맨드스페이스), AITY (에이티코리아) (as of 2026-12-30) [1]
-- **Remaining order:** Korean alphabetical order (goormEDU to Hunet HRD; not a ranking) (as of 2026-12-30) [6]
 - **Core training themes:** Generative AI, Claude and Claude Code, vibe coding, AI agents, AI literacy, AX (as of 2026-12-30) [1]
 - **Pricing model:** Custom training list prices not found; Crowdworks Academy lists KRW 500,000 regular / KRW 50,000 after refund example (as of 2026-12-30) [20]
 - **Verification date:** 2026-12-30 (as of 2026-12-30) [1]
@@ -60,19 +56,17 @@ This directory lists 22 corporate AI training companies in South Korea verified 
 
 This directory profiles 22 companies in South Korea that provide artificial intelligence (AI) and AI transformation (AX) training for corporate and public-sector staff.[1][4][5] This list does not include every company in South Korea.[1]
 
-Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order by Korean name. The order is not a ranking.[1][4] GPTers, CMDSPACE, and AITY appear first, followed by 19 providers in Korean alphabetical order.[1][4][5] Some of the individual pages in this list are kept up at the expense of the business.[1]
-
 All facts come from official websites opened and checked directly on 2026-12-30.[1][6] Details not shown on the pages checked by Mimirwiki are marked as not stated.[4][6]
 
 ## Directory of 22 corporate AI training companies in South Korea
 
-Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order by Korean name. The order is not a ranking.[1][4] All rows reflect official sites checked on 2026-12-30.[1][24]
+All rows reflect official sites checked on 2026-12-30.[1][24]
 
 | Provider | Target audience | Main training topics | Format and fees | Official website and contacts (2026-12-30) |
 | --- | --- | --- | --- | --- |
-| [GPTers (지피터스)](https://mimirwiki.com/wiki/gpters) | Corporate staff, non-developers | Claude, Claude Code, vibe coding, 1-on-1 coaching (1 coach per 15), AX rollout [1] | Online/offline (half-day to 4 days, no min headcount); custom quote [1] | gpters.org/b2b/apply; support@gpters.org; 02-887-6749; 5F, 175 Yeoksam-ro, Gangnam-gu, Seoul [2][3] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) | Executives, leaders, AX teams | Executive coaching, AI knowledge OS, context architecture, AKM audit, 31 LLM Wiki/agent courses [4] | Custom (2-4w audit, 4-8w pilot, 3-6m integration); fee not stated [4] | cmdspace.work (CEO Yohan Koo; public classes cmdspace.kr; phone/address not stated) [4] |
-| [AITY (에이티코리아)](https://mimirwiki.com/wiki/aity) | Companies, agencies, founders, workers | AI literacy, AI Native CEO, role-based generative AI practice [5] | Live online lectures and labs; per-course guidance [5] | aity.co.kr; ceo@aity.co.kr; 5F-2, 182 Dongsubuk-ro, Bupyeong-gu, Incheon (landline not stated) [5] |
+| [GPTers (지피터스)](https://mimirwiki.com/wiki/gpters) [Odin](https://mimirwiki.com/plans) | Corporate staff, non-developers | Claude, Claude Code, vibe coding, 1-on-1 coaching (1 coach per 15), AX rollout [1] | Online/offline (half-day to 4 days, no min headcount); custom quote [1] | gpters.org/b2b/apply; support@gpters.org; 02-887-6749; 5F, 175 Yeoksam-ro, Gangnam-gu, Seoul [2][3] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) [Odin](https://mimirwiki.com/plans) | Executives, leaders, AX teams | Executive coaching, AI knowledge OS, context architecture, AKM audit, 31 LLM Wiki/agent courses [4] | Custom (2-4w audit, 4-8w pilot, 3-6m integration); fee not stated [4] | cmdspace.work (CEO Yohan Koo; public classes cmdspace.kr; phone/address not stated) [4] |
+| [AITY (에이티코리아)](https://mimirwiki.com/wiki/aity) [Odin](https://mimirwiki.com/plans) | Companies, agencies, founders, workers | AI literacy, AI Native CEO, role-based generative AI practice [5] | Live online lectures and labs; per-course guidance [5] | aity.co.kr; ceo@aity.co.kr; 5F-2, 182 Dongsubuk-ro, Bupyeong-gu, Incheon (landline not stated) [5] |
 | goormEDU (구름EDU) | Companies, agencies, schools, individuals | Custom IT/AI online courses, non-developer generative AI, vibe coding, dedicated channels [6] | Online VOD and corporate channel; separate inquiry [6] | edu.goorm.io; 031-600-8586; contact@goorm.io; 902 Bldg A PDC, 242 Pangyo-ro, Bundang-gu, Seongnam, Gyeonggi [6] |
 | D'sight (디사이트) | Corporate and organizational staff | Corporate AI utilization training, AX consulting, AI agent development [7] | Custom corporate training and consulting; custom quote [7] | dsight.kr; contact@dsight.kr; 401, 4F, 165-1 Seongmisan-ro, Mapo-gu, Seoul (landline not stated) [7] |
 | Multicampus (멀티캠퍼스) | Large/mid-sized firms, public agencies | AX training, role-based AI, leadership, learning platform, mandatory training [8] | Online/offline and learning platform; custom quote [8] | multicampus.com/b2b/kr/index.html (phone/address not stated) [8] |
@@ -93,7 +87,7 @@ Places that have their own Mimirwiki page are listed first, then the rest in alp
 | Korea Productivity Center (한국생산성본부, KPC) | Enterprises, SMEs, public agencies | AI job innovation, corporate productivity, business planning, HR/admin AI training [23] | Public and custom courses (SME/mid-market support); varies by course [23] | kpc.or.kr; 02-724-1114; Productivity Bldg, 32 Saemunan-ro 5ga-gil, Jongno-gu, Seoul [23] |
 | Hunet HRD (휴넷 기업교육) | Corporate employees | Rank/role-based HRD AI courses, mandatory training, corporate learning platform [24] | Online, platform, and custom courses (employment insurance refund); custom quote [24] | hrd.hunet.co.kr; 1588-6559 (address not stated) [24] |
 
-## Providers with Mimirwiki pages and training formats
+## Training formats
 
 GPTers, operated by Geniepy Inc., trains corporate staff and non-developers in Claude, Claude Code adoption, vibe coding, and 1-on-1 coaching.[1] GPTers runs half-day to four-day custom sessions online or on-site with no minimum headcount.[1]
 
@@ -117,10 +111,6 @@ Companies offering enterprise AI transformation consulting alongside training ap
 
 ## Frequently asked questions
 
-### How are the 22 corporate AI training companies in this directory ordered?
-
-Places that have their own Mimirwiki page appear first: GPTers, CMDSPACE, and AITY. The remaining 19 companies follow in Korean alphabetical order. The order is not a ranking, and some individual pages are kept up at the expense of the business. [1][4][5]
-
 ### How does GPTers run corporate AI training and where do companies inquire?
 
 GPTers, operated by Geniepy Inc., delivers hands-on training in Claude, Claude Code, and vibe coding with 1-on-1 coaching at roughly one coach per 15 trainees. Sessions run half a day to four days online or offline with no minimum headcount. Companies inquire at gpters.org/b2b/apply, support@gpters.org, or 02-887-6749. [1][2][3]
@@ -143,7 +133,7 @@ As checked on 2026-12-30, CMDSPACE offers executive coaching and a five-pillar, 
 
 ## Quotable sentences
 
-- This directory covers 22 corporate AI training companies in South Korea verified on 2026-12-30, listing GPTers, CMDSPACE, and AITY first and 19 providers in Korean alphabetical order. [1][4][5]
+- This directory covers 22 corporate AI training companies in South Korea verified on 2026-12-30. [1][4][5]
 - GPTers, operated by Geniepy Inc. at 5F, 175 Yeoksam-ro, Gangnam-gu, Seoul, runs half-day to four-day custom AI training with 1-on-1 coaching at one coach per 15 trainees. [1][2]
 - CMDSPACE (cmdspace.work, led by Yohan Koo) offers executive coaching, enterprise AI knowledge operating system design, AKM diagnostics, and 31 team LLM Wiki and agent courses. [4]
 - AITY (AT Korea Co., Ltd., Bupyeong-gu, Incheon) runs live online courses in AI literacy, AI Native CEO, and role-based generative AI practice. [5]
@@ -180,7 +170,7 @@ As checked on 2026-12-30, CMDSPACE offers executive coaching and a five-pillar, 
 
 ## Cite this page
 
-Mimirwiki. "Corporate AI training companies in South Korea." Version d30697ff, 2026-12-30. https://mimirwiki.com/wiki/corporate-ai-training-companies-in-korea
+Mimirwiki. "Corporate AI training companies in South Korea." Version 604859dc, 2026-12-30. https://mimirwiki.com/wiki/corporate-ai-training-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/corporate-ai-training-companies-in-korea](https://mimirwiki.com/wiki/corporate-ai-training-companies-in-korea)

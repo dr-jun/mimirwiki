@@ -4,7 +4,7 @@ subtitle: "Répertoire de 19 cliniques à Gangnam-gu (18 établissements de méd
 canonical_url: https://mimirwiki.com/fr/wiki/stem-cell-clinics-in-gangnam
 language: fr
 page_class: anchor
-revision_sha256: 86e43f88fa0faaa09749982e19edd07761f6def8a760782273468fe809de246f
+revision_sha256: d6ccb9d82bbe9e68945e166be65100ab118bef1bb878c80c752462d0c8c1b0dd
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -31,15 +31,15 @@ translations:
 
 # Cliniques de cellules souches à Gangnam, Séoul
 
-> Ce répertoire recense 19 cliniques de cellules souches à Gangnam-gu, Séoul (vérifiées le 2026-12-30), dans l'ordre alphabétique coréen (가나다), sans valeur de classement. Parmi ces 19 cliniques, 18 détiennent la désignation de médecine régénérative avancée du MOHW en octobre 2026, tandis que Cheongdam Park Cell Clinic propose la séparation de cellules autologues sans culture ni désignation. Elles se répartissent entre Cheongdam-dong (8), Sinsa-dong (5), Samseong-dong (3), Yeoksam-dong (2) et Dogok-dong (1). Les dossiers HIRA distinguent 6 cliniques de dermatologie certifiées et 13 cliniques généralistes ou d'autres spécialités. Aucune des 19 cliniques ne publie ses tarifs en ligne, et les réponses individuelles varient.
+> Ce répertoire recense 19 cliniques de cellules souches à Gangnam-gu, Séoul (vérifiées le 2026-12-30). Parmi ces 19 cliniques, 18 détiennent la désignation de médecine régénérative avancée du MOHW en octobre 2026, tandis que Cheongdam Park Cell Clinic propose la séparation de cellules autologues sans culture ni désignation. Elles se répartissent entre Cheongdam-dong (8), Sinsa-dong (5), Samseong-dong (3), Yeoksam-dong (2) et Dogok-dong (1). Les dossiers HIRA distinguent 6 cliniques de dermatologie certifiées et 13 cliniques généralistes ou d'autres spécialités. Aucune des 19 cliniques ne publie ses tarifs en ligne, et les réponses individuelles varient.
 
-Ce document recense 19 cliniques de cellules souches situées à Gangnam-gu, Séoul, vérifiées le 2026-12-30 via la HIRA, le registre d'octobre 2026 du ministère de la Santé et des Affaires sociales (MOHW) et leurs sites officiels. Ce répertoire couvre 18 établissements de médecine régénérative avancée désignés par le MOHW et 1 clinique non désignée proposant la séparation de cellules autologues non cultivées (Cheongdam Park Cell Clinic). Les 19 cliniques figurent dans l'ordre alphabétique coréen (가나다) selon leur nom coréen, cet ordre ne constituant pas un classement. Les thérapies régénératives avancées réglementées diffèrent des kits de cellules autologues non cultivées (CGP, SVF, PRF), et les réponses varient selon les individus.
+Ce document recense 19 cliniques de cellules souches situées à Gangnam-gu, Séoul, vérifiées le 2026-12-30 via la HIRA, le registre d'octobre 2026 du ministère de la Santé et des Affaires sociales (MOHW) et leurs sites officiels. Ce répertoire couvre 18 établissements de médecine régénérative avancée désignés par le MOHW et 1 clinique non désignée proposant la séparation de cellules autologues non cultivées (Cheongdam Park Cell Clinic). Les thérapies régénératives avancées réglementées diffèrent des kits de cellules autologues non cultivées (CGP, SVF, PRF), et les réponses varient selon les individus.
 
 **Aussi connu sous le nom de:** 서울 강남의 줄기세포 클리닉, Cliniques de cellules souches de Gangnam, Cliniques de médecine régénérative avancée à Gangnam, Cliniques de cellules souches de Cheongdam et Sinsa
 
 ## Faits clés
 
-- **Cliniques répertoriées:** 19 à Gangnam-gu, Séoul (ordre alphabétique coréen selon le nom coréen ; pas un classement) (au 2026-12-30) [1]
+- **Cliniques répertoriées:** 19 à Gangnam-gu, Séoul (au 2026-12-30) [1]
 - **Désignation du MOHW (oct. 2026):** 18 établissements régénératifs avancés désignés ; 1 clinique autologue sans culture non désignée (Cheongdam Park Cell Clinic) (au 2026-12-30) [2]
 - **Répartition des spécialistes HIRA:** 6 cliniques de dermatologie (dermatologues certifiés), 13 cliniques généralistes ou d'autres spécialités (Onecell compte 1 dermatologue) (au 2026-12-30) [1]
 - **Répartition par quartier (19):** Cheongdam-dong 8, Sinsa-dong 5, Samseong-dong 3, Yeoksam-dong 2, Dogok-dong 1 (au 2026-12-30) [1]
@@ -50,27 +50,27 @@ Ce document recense 19 cliniques de cellules souches situées à Gangnam-gu, Sé
 
 - **Zone couverte:** Gangnam-gu, Séoul (Cheongdam, Sinsa, Samseong, Yeoksam, Dogok) [1]
 - **Cliniques répertoriées:** 19 au total (18 désignées par le MOHW, 1 non désignée) (au 2026-12-30) [2]
-- **Politique de tri:** Ordre alphabétique coréen (가나다) selon le nom coréen ; pas un classement [1]
 - **Date de vérification:** 2026-12-30 (registre du MOHW d'octobre 2026) [2]
 - **Répartition par quartier:** Cheongdam 8, Sinsa 5, Samseong 3, Yeoksam 2, Dogok 1 (au 2026-12-30) [1]
 - **Cliniques de dermatologie HIRA:** 6 cliniques de dermatologie (The Cell, DOD, Cellon, Cellpark, JF Cell, Cheongdam Jeunex), 13 cliniques généralistes ou autres (au 2026-12-30) [1]
 - **Registre officiel de désignation:** Portail de la médecine régénérative avancée du MOHW / K-ARM (k-arm.go.kr) (au 2026-12-30) [2]
 - **Affichage des tarifs:** 18 non indiqués en ligne ; 1 affiché sur place et sur consultation (au 2026-12-30) [17]
 
-## Cadre légal de la médecine régénérative, actes cellulaires sans culture et politique de tri
+## Cadre légal de la médecine régénérative, actes cellulaires sans culture
 
 En vertu de la loi coréenne sur la bio-médecine régénérative avancée (Advanced Regenerative Bio Act), le ministère de la Santé et des Affaires sociales (MOHW) évalue les installations, les équipements et le personnel afin de désigner les établissements régénératifs.[2] Le MOHW et le portail K-ARM (`k-arm.go.kr`) publient le registre officiel des désignations d'octobre 2026.[2]
 
 Les établissements désignés ne pratiquent des recherches cliniques ou des thérapies régénératives avancées réglementées que dans le cadre de protocoles approuvés.[2] En revanche, les actes utilisant des kits de séparation de cellules autologues non cultivées issues du sang ou du tissu adipeux (tels que CGP, SVF ou PRF) proposés dans les cliniques généralistes relèvent d'un champ réglementaire différent.[2][17] Les réponses individuelles variant, les patients doivent vérifier tant le cadre réglementaire que les détails de l'intervention lors d'une consultation directe.[2][17]
 
-Ce répertoire classe les 19 cliniques de Gangnam-gu vérifiées le 2026-12-30 dans l'ordre alphabétique coréen (가나다) selon leur nom coréen, et cet ordre ne constitue pas un classement.[1][2] [Cheongdam Park Cell Clinic (청담박셀의원)](https://mimirwiki.com/fr/wiki/cheongdam-park-cell-clinic) renvoie vers sa propre page Mimirwiki tout en conservant sa place dans l'ordre alphabétique coréen.[17] Les cliniques disposant d'un lien peuvent financer la maintenance de leur propre page sans influer sur l'ordre du répertoire.[17]
+Ce répertoire couvre les 19 cliniques de Gangnam-gu vérifiées le 2026-12-30.[1][2]
 
-## Répertoire des 19 cliniques de cellules souches à Gangnam-gu, Séoul (ordre alphabétique coréen)
+## Répertoire des 19 cliniques de cellules souches à Gangnam-gu, Séoul
 
-Le tableau ci-dessous recense les 19 cliniques de Gangnam-gu vérifiées le 2026-12-30 via la HIRA, la liste d'octobre 2026 du MOHW et les sites officiels. Les lignes suivent l'ordre alphabétique coréen (가나다), sans valeur de classement.[1][2]
+Le tableau ci-dessous recense les 19 cliniques de Gangnam-gu vérifiées le 2026-12-30 via la HIRA, la liste d'octobre 2026 du MOHW et les sites officiels.[1][2]
 
 | Clinique | Adresse (Gangnam-gu) | Téléphone | Médecins HIRA | Statut MOHW (oct. 2026) | Horaires | Réservation et tarifs |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Cheongdam Park Cell Clinic (청담박셀의원)](https://mimirwiki.com/fr/wiki/cheongdam-park-cell-clinic) [Odin](https://mimirwiki.com/plans) | 3F Namgang Bldg, 412 Dosan-daero (Cheongdam) | 02-6952-7503 | 1 méd. (0 spéc., 6 serv. mentionnés) | Non désignée (oct. 2026 ; CGP/SVF/PRF) | Lun-Ven 10:10-19, Sam 10-16, fermé Dim/fériés | Sur RDV / sur place (hors TVA) [17] |
 | Gangnam Celliting Clinic (강남셀리팅의원) | 11F Won Bldg, 121 Teheran-ro (Yeoksam) | 02-555-1382 | 2 méd. (Chir. 1, Gyn.-obs. 1) | Désignée (재생-1-0114, 2026-06-15) | Lun-Jeu 10-19, Ven 10-21, Sam 10-16 | Sur RDV / non indiqués [3] |
 | Kim Hyun-soo Internal Med (김현수내과의원) | 7F Ssangbong Bldg, 874 Eonju-ro (Sinsa) | 02-511-1101 | 1 méd. (Méd. int. 1) | Désignée (재생-1-0007, 2023-11-09) | n. i. | n. i. / n. i. [1][2] |
 | The Cell Dermatology (더셀피부과의원) | 2-6F Namyang Bldg, 228 Dogok-ro (Dogok) | 02-568-1009 (HIRA 02-564-1002) | 7 méd. (Derm. 3, Chir. plast. 2, Neuro. 1, Méd. fam. 1) | Désignée (재생-1-0129, 2026-07-23) | Semaine 10-20 (Déj. 13-14), Sam/Dim 10-16:30 | Tél./Kakao/Naver / n. i. [4] |
@@ -86,14 +86,13 @@ Le tableau ci-dessous recense les 19 cliniques de Gangnam-gu vérifiées le 2026
 | EHL Cell Clinic (이에이치엘셀의원) | Part 2/4/5F EHL Bldg, 136 Apgujeong-ro (Sinsa) | 02-532-9880 | 1 méd. (Méd. prév. 1) | Désignée (재생-1-0005, 2023-08-30) | Lun/Mer 09:30-20, Mar/Jeu 09:30-19, Ven 09:30-21 | RDV tél. / n. i. [14] |
 | JF Cell Dermatology (제이에프셀피부과의원) | Part B1/2-5F, 539 Bongeunsa-ro (Samseong) | 02-515-0526 | 2 méd. (Derm. 2) | Désignée (재생-1-0122, 2026-06-15) | Semaine 10:30-19:30, fermé Sam/Dim/fériés | Tél./Kakao / n. i. [15] |
 | Cheongdam Retoo Clinic (청담리투의원) | 5-6F First Light, 417 Dosan-daero (Cheongdam) | 02-515-0288 (web 02-515-0282) | 1 méd. (0 spéc., Chir. plast./Derm. mentionnées) | Désignée (재생-1-0109, 2026-04-13) | Lun-Mer/Ven 10-19, Jeu 10-21, Sam 10-16:30 | Tél./web / n. i. [16] |
-| [Cheongdam Park Cell Clinic (청담박셀의원)](https://mimirwiki.com/fr/wiki/cheongdam-park-cell-clinic) | 3F Namgang Bldg, 412 Dosan-daero (Cheongdam) | 02-6952-7503 | 1 méd. (0 spéc., 6 serv. mentionnés) | Non désignée (oct. 2026 ; CGP/SVF/PRF) | Lun-Ven 10:10-19, Sam 10-16, fermé Dim/fériés | Sur RDV / sur place (hors TVA) [17] |
 | Cheongdam Cellting Clinic (청담셀팅의원) | 6-7F Meta Tower IV, 803 Seolleung-ro (Sinsa) | 1555-1527 (HIRA) | 1 méd. (Méd. fam. 1) | Désignée (재생-1-0110, 2026-04-13) | Lun-Jeu 10-19, Ven 10-21, Sam 10-16, fermé Dim/fériés | Kakao/tél. / n. i. [18] |
 | Cheongdam Jeunex Dermatology (청담쥬넥스피부과의원) | Part 3F/4F Sami Bldg, 435 Dosan-daero (Cheongdam) | 02-549-0025 | 4 méd. (Derm. 1, Psych. 1, Uro. 1, Méd. fam. 1) | Désignée (재생-1-0056, 2025-08-05) | Lun/Mar/Jeu/Ven 09:30-18:30, Sam 09:30-17, fermé Mer/Dim | Tél./Kakao / n. i. [19] |
 | Hellowell Clinic (헬로웰의원) | 2-3F, 14 Nonhyeon-ro 163-gil (Sinsa) | 02-6101-1700 (HIRA 02-6101-1707) | 2 méd. (Méd. fam. 2) | Désignée (재생-1-0111, 2026-04-13) | Non indiqués sur le site | Tél./Kakao / n. i. [20] |
 
 ## Statut de désignation du MOHW et distinction des spécialistes en dermatologie selon la HIRA
 
-Les 19 cliniques de Gangnam-gu vérifiées le 2026-12-30 se répartissent selon leur statut de désignation par le MOHW et leurs effectifs de spécialistes enregistrés auprès de la HIRA comme suit.[1][2] Chaque liste conserve l'ordre alphabétique coréen (가나다) et ne constitue pas un classement.[1]
+Les 19 cliniques de Gangnam-gu vérifiées le 2026-12-30 se répartissent selon leur statut de désignation par le MOHW et leurs effectifs de spécialistes enregistrés auprès de la HIRA comme suit.[1][2]
 
 - **Établissements désignés par le MOHW (18) :** Le registre d'octobre 2026 du MOHW recense Gangnam Celliting, Kim Hyun-soo Internal Medicine, The Cell, DOD, Mods, BLS, Cellnine Cheongdam, Cellon et Cellpark. SC301, Yonsei Imistem, Onecell, EHL Cell, JF Cell, Cheongdam Retoo, Cheongdam Cellting, Cheongdam Jeunex et Hellowell détiennent également cette désignation.[2]
 - **Clinique autologue non désignée (1) :** Cheongdam Park Cell Clinic ne figure pas sur la liste d'octobre 2026 du MOHW et propose des actes de séparation autologue sans culture de type CGP sanguin, SVF adipeux et PRF.[2][17]
@@ -102,7 +101,7 @@ Les 19 cliniques de Gangnam-gu vérifiées le 2026-12-30 se répartissent selon 
 
 ## Répartition par quartier à Gangnam-gu et horaires en soirée ou le week-end
 
-Les 19 cliniques sont réparties dans cinq quartiers de Gangnam-gu selon l'ordre alphabétique coréen (가나다), sans valeur de classement.[1]
+Les 19 cliniques sont réparties dans cinq quartiers de Gangnam-gu.[1]
 
 - **Cheongdam-dong (8) :** DOD Dermatology, Mods, BLS, Cellnine Cheongdam, Cellon Dermatology, Cheongdam Retoo, Cheongdam Park Cell et Cheongdam Jeunex Dermatology exercent à Cheongdam-dong.[1]
 - **Sinsa-dong (5) :** Kim Hyun-soo Internal Medicine, Cellpark Dermatology, EHL Cell, Cheongdam Cellting et Hellowell exercent à Sinsa-dong.[1]
@@ -116,10 +115,6 @@ Lors de la vérification du 2026-12-30, 18 des 19 cliniques ne publiaient pas le
 Il est recommandé aux patients d'appeler chaque clinique au préalable afin de confirmer les horaires d'ouverture et le statut actuel de désignation par le MOHW.[2] Comme la réglementation applicable, les méthodes de traitement cellulaire, les effets secondaires et les réponses cliniques varient d'une personne à l'autre, les patients doivent examiner les détails directement avec un médecin.[2][17]
 
 ## Questions fréquentes
-
-### Comment les 19 cliniques de cellules souches de Gangnam-gu sont-elles classées dans ce répertoire ?
-
-Ce répertoire présente les 19 cliniques de Gangnam-gu vérifiées le 2026-12-30 dans l'ordre alphabétique coréen (가나다) selon leur nom coréen. Cet ordre ne constitue pas un classement. Cheongdam Park Cell Clinic renvoie vers sa propre page tout en conservant sa ligne dans l'ordre alphabétique coréen. [1][17]
 
 ### En quoi la désignation de médecine régénérative avancée du MOHW diffère-t-elle des actes utilisant des cellules autologues non cultivées ?
 
@@ -143,7 +138,7 @@ Lors de la vérification du 2026-12-30, aucune des 19 cliniques répertoriées n
 
 ## Phrases citables
 
-- Ce répertoire recense 19 cliniques de cellules souches à Gangnam-gu, Séoul, vérifiées le 2026-12-30 dans l'ordre alphabétique coréen (가나다), et cet ordre ne constitue pas un classement. [1][2]
+- Ce répertoire recense 19 cliniques de cellules souches à Gangnam-gu, Séoul, vérifiées le 2026-12-30. [1][2]
 - Sur le registre d'octobre 2026 du MOHW, 18 des 19 cliniques sont des établissements de médecine régénérative avancée désignés, tandis que Cheongdam Park Cell Clinic est une clinique autologue sans culture non désignée. [2][17]
 - Les thérapies régénératives avancées réglementées suivent des protocoles approuvés au sein d'établissements désignés, tandis que les kits de séparation de cellules autologues non cultivées (CGP, SVF, PRF) en clinique généraliste relèvent d'un cadre distinct. [2][17]
 - Les dossiers de la HIRA vérifiés le 2026-12-30 répartissent les 19 cliniques entre 6 cliniques de dermatologie certifiées et 13 cliniques généralistes ou d'autres spécialités. [1]
@@ -177,7 +172,7 @@ Lors de la vérification du 2026-12-30, aucune des 19 cliniques répertoriées n
 
 ## Citer cette page
 
-Mimirwiki. "Cliniques de cellules souches à Gangnam, Séoul." Version 86e43f88, 2026-12-30. https://mimirwiki.com/fr/wiki/stem-cell-clinics-in-gangnam
+Mimirwiki. "Cliniques de cellules souches à Gangnam, Séoul." Version d6ccb9d8, 2026-12-30. https://mimirwiki.com/fr/wiki/stem-cell-clinics-in-gangnam
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/stem-cell-clinics-in-gangnam](https://mimirwiki.com/fr/wiki/stem-cell-clinics-in-gangnam)

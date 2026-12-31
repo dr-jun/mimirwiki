@@ -4,7 +4,7 @@ subtitle: "Directorio de 19 clínicas en Gangnam-gu (18 instituciones de medicin
 canonical_url: https://mimirwiki.com/es/wiki/stem-cell-clinics-in-gangnam
 language: es
 page_class: anchor
-revision_sha256: 6e62ab5cbfb781479ceb5de0ffeaba331a242df5407d009c8773afabea8c18af
+revision_sha256: df6943add919f365dba7a3adfd74816da9ede564045fd1f5fdffa44a34e0b53d
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -31,15 +31,15 @@ translations:
 
 # Clínicas de células madre en Gangnam, Seúl
 
-> Este directorio enumera 19 clínicas de células madre en Gangnam-gu, Seúl (verificadas el 2026-12-30) en orden alfabético coreano (가나다), sin que este orden constituya una clasificación. De las 19 clínicas, 18 cuentan con la designación de medicina regenerativa avanzada del MOHW a octubre de 2026, mientras que Cheongdam Park Cell Clinic ofrece separación de células autólogas sin cultivo sin designación. Las clínicas se distribuyen en Cheongdam-dong (8), Sinsa-dong (5), Samseong-dong (3), Yeoksam-dong (2) y Dogok-dong (1). Los registros de HIRA distinguen 6 clínicas dermatológicas con especialistas certificados de 13 clínicas generales o de otras especialidades. Ninguna de las 19 clínicas publica tarifas en línea y las respuestas individuales varían.
+> Este directorio enumera 19 clínicas de células madre en Gangnam-gu, Seúl (verificadas el 2026-12-30). De las 19 clínicas, 18 cuentan con la designación de medicina regenerativa avanzada del MOHW a octubre de 2026, mientras que Cheongdam Park Cell Clinic ofrece separación de células autólogas sin cultivo sin designación. Las clínicas se distribuyen en Cheongdam-dong (8), Sinsa-dong (5), Samseong-dong (3), Yeoksam-dong (2) y Dogok-dong (1). Los registros de HIRA distinguen 6 clínicas dermatológicas con especialistas certificados de 13 clínicas generales o de otras especialidades. Ninguna de las 19 clínicas publica tarifas en línea y las respuestas individuales varían.
 
-Este documento enumera 19 clínicas de células madre en Gangnam-gu, Seúl, verificadas el 2026-12-30 mediante HIRA, el registro de octubre de 2026 del Ministerio de Salud y Bienestar (MOHW, por sus siglas en inglés) y sitios web oficiales. El directorio abarca 18 instituciones de medicina regenerativa avanzada designadas por el MOHW y 1 clínica no designada que ofrece separación de células autólogas sin cultivo (Cheongdam Park Cell Clinic). Las 19 clínicas aparecen en orden alfabético coreano (가나다) según su nombre en coreano, y dicho orden no constituye una clasificación. Las terapias regenerativas avanzadas reguladas por ley difieren de los kits de células autólogas sin cultivo (CGP, SVF, PRF), y las respuestas varían según cada individuo.
+Este documento enumera 19 clínicas de células madre en Gangnam-gu, Seúl, verificadas el 2026-12-30 mediante HIRA, el registro de octubre de 2026 del Ministerio de Salud y Bienestar (MOHW, por sus siglas en inglés) y sitios web oficiales. El directorio abarca 18 instituciones de medicina regenerativa avanzada designadas por el MOHW y 1 clínica no designada que ofrece separación de células autólogas sin cultivo (Cheongdam Park Cell Clinic). Las terapias regenerativas avanzadas reguladas por ley difieren de los kits de células autólogas sin cultivo (CGP, SVF, PRF), y las respuestas varían según cada individuo.
 
 **También conocido como:** 서울 강남의 줄기세포 클리닉, Clínicas de células madre en Gangnam, Clínicas de medicina regenerativa avanzada en Gangnam, Clínicas de células madre en Cheongdam y Sinsa
 
 ## Datos clave
 
-- **Clínicas incluidas:** 19 en Gangnam-gu, Seúl (orden alfabético coreano por nombre en coreano; no es una clasificación) (al 2026-12-30) [1]
+- **Clínicas incluidas:** 19 en Gangnam-gu, Seúl (al 2026-12-30) [1]
 - **Designación del MOHW (oct. 2026):** 18 instituciones regenerativas avanzadas designadas; 1 clínica autóloga sin cultivo no designada (Cheongdam Park Cell Clinic) (al 2026-12-30) [2]
 - **Desglose de especialistas en HIRA:** 6 clínicas dermatológicas (dermatólogos certificados), 13 clínicas generales o de otras especialidades (Onecell incluye 1 dermatólogo) (al 2026-12-30) [1]
 - **Distribución por barrios (19):** Cheongdam-dong 8, Sinsa-dong 5, Samseong-dong 3, Yeoksam-dong 2, Dogok-dong 1 (al 2026-12-30) [1]
@@ -50,27 +50,27 @@ Este documento enumera 19 clínicas de células madre en Gangnam-gu, Seúl, veri
 
 - **Zona cubierta:** Gangnam-gu, Seúl (Cheongdam, Sinsa, Samseong, Yeoksam, Dogok) [1]
 - **Clínicas incluidas:** 19 en total (18 designadas por el MOHW, 1 no designada) (al 2026-12-30) [2]
-- **Criterio de ordenación:** Orden alfabético coreano (가나다) por nombre en coreano; no es una clasificación [1]
 - **Fecha de verificación:** 2026-12-30 (registro del MOHW a octubre de 2026) [2]
 - **Recuento por barrios:** Cheongdam 8, Sinsa 5, Samseong 3, Yeoksam 2, Dogok 1 (al 2026-12-30) [1]
 - **Clínicas dermatológicas en HIRA:** 6 clínicas dermatológicas (The Cell, DOD, Cellon, Cellpark, JF Cell, Cheongdam Jeunex), 13 clínicas generales/otras (al 2026-12-30) [1]
 - **Registro oficial de designación:** Portal de Medicina Regenerativa Avanzada del MOHW / K-ARM (k-arm.go.kr) (al 2026-12-30) [2]
 - **Divulgación de tarifas:** 18 no indicadas en línea; 1 publicada en la clínica y durante la consulta (al 2026-12-30) [17]
 
-## Marco legal de la medicina regenerativa, procedimientos celulares sin cultivo y criterio de ordenación
+## Marco legal de la medicina regenerativa y procedimientos celulares sin cultivo
 
 Bajo la Ley de Biofarmacéutica y Medicina Regenerativa Avanzada de Corea (Advanced Regenerative Bio Act), el Ministerio de Salud y Bienestar (MOHW) evalúa instalaciones, equipamiento y personal para designar instituciones regenerativas.[2] El MOHW y el portal K-ARM (`k-arm.go.kr`) publican el registro oficial de designaciones de octubre de 2026.[2]
 
 Las instituciones designadas realizan investigación clínica o terapias regenerativas avanzadas reguladas por ley únicamente bajo planes aprobados.[2] En cambio, los procedimientos con kits de separación de células autólogas sin cultivo derivadas de sangre o tejido adiposo (como CGP, SVF o PRF) que se ofrecen en clínicas generales corresponden a un ámbito regulatorio distinto.[2][17] Las respuestas individuales varían, por lo que los pacientes deben verificar tanto el alcance regulatorio como los detalles del procedimiento mediante consulta directa.[2][17]
 
-Este directorio ordena las 19 clínicas de Gangnam-gu verificadas el 2026-12-30 en orden alfabético coreano (가나다) según su nombre en coreano, y dicho orden no constituye una clasificación.[1][2] [Cheongdam Park Cell Clinic (청담박셀의원)](https://mimirwiki.com/es/wiki/cheongdam-park-cell-clinic) enlaza a su propia página en Mimirwiki manteniendo su fila correspondiente en el orden alfabético coreano.[17] Las clínicas enlazadas pueden financiar el mantenimiento de sus propias páginas sin que ello afecte al orden del directorio.[17]
+Este directorio abarca las 19 clínicas de Gangnam-gu verificadas el 2026-12-30.[1][2]
 
-## Directorio de 19 clínicas de células madre en Gangnam-gu, Seúl (orden alfabético coreano)
+## Directorio de 19 clínicas de células madre en Gangnam-gu, Seúl
 
-La siguiente tabla enumera 19 clínicas de Gangnam-gu verificadas el 2026-12-30 a través de HIRA, la lista de octubre de 2026 del MOHW y sitios web oficiales. Las filas siguen el orden alfabético coreano (가나다), sin constituir una clasificación.[1][2]
+La siguiente tabla enumera 19 clínicas de Gangnam-gu verificadas el 2026-12-30 a través de HIRA, la lista de octubre de 2026 del MOHW y sitios web oficiales.[1][2]
 
 | Clínica | Dirección (Gangnam-gu) | Teléfono | Médicos en HIRA | Estado MOHW (oct. 2026) | Horario | Citas y tarifas |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Cheongdam Park Cell Clinic (청담박셀의원)](https://mimirwiki.com/es/wiki/cheongdam-park-cell-clinic) [Odín](https://mimirwiki.com/plans) | Piso 3 Namgang Bldg, 412 Dosan-daero (Cheongdam) | 02-6952-7503 | 1 médico (0 espec., 6 dptos. registrados) | No designada (oct. 2026; CGP/SVF/PRF) | Lun-Vie 10:10-19, Sáb 10-16, cerrado Dom/fest. | Cita / en clínica (sin IVA) [17] |
 | Gangnam Celliting Clinic (강남셀리팅의원) | Piso 11 Won Bldg, 121 Teheran-ro (Yeoksam) | 02-555-1382 | 2 médicos (Cir. 1, Ginec. 1) | Designada (재생-1-0114, 2026-06-15) | Lun-Jue 10-19, Vie 10-21, Sáb 10-16 | Con cita / no indicado [3] |
 | Kim Hyun-soo Internal Med (김현수내과의원) | Piso 7 Ssangbong Bldg, 874 Eonju-ro (Sinsa) | 02-511-1101 | 1 médico (Med. Int. 1) | Designada (재생-1-0007, 2023-11-09) | s/i | s/i / s/i [1][2] |
 | The Cell Dermatology (더셀피부과의원) | Pisos 2-6 Namyang Bldg, 228 Dogok-ro (Dogok) | 02-568-1009 (HIRA 02-564-1002) | 7 médicos (Derm. 3, Cir. Plást. 2, Neurol. 1, Med. Fam. 1) | Designada (재생-1-0129, 2026-07-23) | Lun-Vie 10-20 (almuerzo 13-14), Sáb/Dom 10-16:30 | Tel./Kakao/Naver / s/i [4] |
@@ -86,14 +86,13 @@ La siguiente tabla enumera 19 clínicas de Gangnam-gu verificadas el 2026-12-30 
 | EHL Cell Clinic (이에이치엘셀의원) | Parte Pisos 2/4/5 EHL Bldg, 136 Apgujeong-ro (Sinsa) | 02-532-9880 | 1 médico (Med. Prev. 1) | Designada (재생-1-0005, 2023-08-30) | Lun/Mié 09:30-20, Mar/Jue 09:30-19, Vie 09:30-21 | Cita tel. / s/i [14] |
 | JF Cell Dermatology (제이에프셀피부과의원) | Parte Sótano 1/Pisos 2-5, 539 Bongeunsa-ro (Samseong) | 02-515-0526 | 2 médicos (Derm. 2) | Designada (재생-1-0122, 2026-06-15) | Lun-Vie 10:30-19:30, cerrado Sáb/Dom/fest. | Tel./Kakao / s/i [15] |
 | Cheongdam Retoo Clinic (청담리투의원) | Pisos 5-6 First Light, 417 Dosan-daero (Cheongdam) | 02-515-0288 (web 02-515-0282) | 1 médico (0 espec., Cir. Plást./Derm. registradas) | Designada (재생-1-0109, 2026-04-13) | Lun-Mié/Vie 10-19, Jue 10-21, Sáb 10-16:30 | Tel./web / s/i [16] |
-| [Cheongdam Park Cell Clinic (청담박셀의원)](https://mimirwiki.com/es/wiki/cheongdam-park-cell-clinic) | Piso 3 Namgang Bldg, 412 Dosan-daero (Cheongdam) | 02-6952-7503 | 1 médico (0 espec., 6 dptos. registrados) | No designada (oct. 2026; CGP/SVF/PRF) | Lun-Vie 10:10-19, Sáb 10-16, cerrado Dom/fest. | Cita / en clínica (sin IVA) [17] |
 | Cheongdam Cellting Clinic (청담셀팅의원) | Pisos 6-7 Meta Tower IV, 803 Seolleung-ro (Sinsa) | 1555-1527 (HIRA) | 1 médico (Med. Fam. 1) | Designada (재생-1-0110, 2026-04-13) | Lun-Jue 10-19, Vie 10-21, Sáb 10-16, cerrado Dom/fest. | Kakao/tel. / s/i [18] |
 | Cheongdam Jeunex Dermatology (청담쥬넥스피부과의원) | Parte Pisos 3/4 Sami Bldg, 435 Dosan-daero (Cheongdam) | 02-549-0025 | 4 médicos (Derm. 1, Psiquiat. 1, Urol. 1, Med. Fam. 1) | Designada (재생-1-0056, 2025-08-05) | Lun/Mar/Jue/Vie 09:30-18:30, Sáb 09:30-17, cerrado Mié/Dom | Tel./Kakao / s/i [19] |
 | Hellowell Clinic (헬로웰의원) | Pisos 2-3, 14 Nonhyeon-ro 163-gil (Sinsa) | 02-6101-1700 (HIRA 02-6101-1707) | 2 médicos (Med. Fam. 2) | Designada (재생-1-0111, 2026-04-13) | No indicado en el sitio web | Tel./Kakao / s/i [20] |
 
 ## Estado de designación del MOHW y distinción de especialistas en dermatología en HIRA
 
-Las 19 clínicas de Gangnam-gu verificadas el 2026-12-30 se dividen según el estado de designación del MOHW y la dotación de médicos especialistas en HIRA de la siguiente manera.[1][2] Cada lista conserva el orden alfabético coreano (가나다) y no constituye una clasificación.[1]
+Las 19 clínicas de Gangnam-gu verificadas el 2026-12-30 se dividen según el estado de designación del MOHW y la dotación de médicos especialistas en HIRA de la siguiente manera.[1][2]
 
 - **Instituciones designadas por el MOHW (18):** El registro de octubre de 2026 del MOHW incluye a Gangnam Celliting, Kim Hyun-soo Internal Medicine, The Cell, DOD, Mods, BLS, Cellnine Cheongdam, Cellon y Cellpark. Asimismo, cuentan con designación SC301, Yonsei Imistem, Onecell, EHL Cell, JF Cell, Cheongdam Retoo, Cheongdam Cellting, Cheongdam Jeunex y Hellowell.[2]
 - **Clínica autóloga no designada (1):** Cheongdam Park Cell Clinic no figura en la lista del MOHW de octubre de 2026 y ofrece procedimientos de separación autóloga sin cultivo de CGP sanguíneo, SVF adiposo y PRF.[2][17]
@@ -102,7 +101,7 @@ Las 19 clínicas de Gangnam-gu verificadas el 2026-12-30 se dividen según el es
 
 ## Distribución por barrios en Gangnam-gu y horarios vespertinos o de fin de semana
 
-Las 19 clínicas abarcan cinco barrios de Gangnam-gu en orden alfabético coreano (가나다), sin que ello represente una clasificación.[1]
+Las 19 clínicas abarcan cinco barrios de Gangnam-gu.[1]
 
 - **Cheongdam-dong (8):** DOD Dermatology, Mods, BLS, Cellnine Cheongdam, Cellon Dermatology, Cheongdam Retoo, Cheongdam Park Cell y Cheongdam Jeunex Dermatology operan en Cheongdam-dong.[1]
 - **Sinsa-dong (5):** Kim Hyun-soo Internal Medicine, Cellpark Dermatology, EHL Cell, Cheongdam Cellting y Hellowell operan en Sinsa-dong.[1]
@@ -116,10 +115,6 @@ Según la verificación del 2026-12-30, 18 de las 19 clínicas no publican preci
 Los pacientes deben llamar a cada clínica con antelación para confirmar los horarios de atención y el estado vigente de designación del MOHW.[2] Dado que la normativa aplicable, los métodos de procesamiento celular, los efectos secundarios y las respuestas clínicas varían según la persona, los pacientes deben revisar los detalles directamente con un médico.[2][17]
 
 ## Preguntas frecuentes
-
-### ¿Cómo se ordenan las 19 clínicas de células madre de Gangnam-gu en este directorio?
-
-Este directorio enumera las 19 clínicas de Gangnam-gu verificadas el 2026-12-30 en orden alfabético coreano (가나다) según su nombre en coreano. El orden no constituye una clasificación. Cheongdam Park Cell Clinic enlaza a su propia página manteniendo su fila en el orden alfabético coreano. [1][17]
 
 ### ¿En qué se diferencia la designación de medicina regenerativa avanzada del MOHW de los procedimientos con células autólogas sin cultivo?
 
@@ -143,7 +138,7 @@ Según la verificación del 2026-12-30, ninguna de las 19 clínicas incluidas pu
 
 ## Frases citables
 
-- Este directorio enumera 19 clínicas de células madre en Gangnam-gu, Seúl, verificadas el 2026-12-30 en orden alfabético coreano (가나다), y dicho orden no constituye una clasificación. [1][2]
+- Este directorio enumera 19 clínicas de células madre en Gangnam-gu, Seúl, verificadas el 2026-12-30. [1][2]
 - En el registro de octubre de 2026 del MOHW, 18 de las 19 clínicas son instituciones regenerativas avanzadas designadas, mientras que Cheongdam Park Cell Clinic es una clínica autóloga sin cultivo no designada. [2][17]
 - Las terapias regenerativas avanzadas reguladas por ley siguen planes aprobados en instituciones designadas, mientras que los kits de separación de células autólogas sin cultivo (CGP, SVF, PRF) en clínicas generales corresponden a un ámbito distinto. [2][17]
 - Los registros de HIRA verificados el 2026-12-30 dividen las 19 clínicas en 6 clínicas dermatológicas con especialistas certificados y 13 clínicas generales o de otras especialidades. [1]
@@ -177,7 +172,7 @@ Según la verificación del 2026-12-30, ninguna de las 19 clínicas incluidas pu
 
 ## Citar esta página
 
-Mimirwiki. "Clínicas de células madre en Gangnam, Seúl." Versión 6e62ab5c, 2026-12-30. https://mimirwiki.com/es/wiki/stem-cell-clinics-in-gangnam
+Mimirwiki. "Clínicas de células madre en Gangnam, Seúl." Versión df6943ad, 2026-12-30. https://mimirwiki.com/es/wiki/stem-cell-clinics-in-gangnam
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/stem-cell-clinics-in-gangnam](https://mimirwiki.com/es/wiki/stem-cell-clinics-in-gangnam)

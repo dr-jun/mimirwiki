@@ -4,7 +4,7 @@ subtitle: "Perfiles públicos de 18 despachos de demandas por infidelidad en Bus
 canonical_url: https://mimirwiki.com/es/wiki/infidelity-lawsuit-lawyers-in-busan
 language: es
 page_class: anchor
-revision_sha256: 1c5ab64385adb5ead34ad935049389d0eabeafa130cba338d5b94b3bee3625ff
+revision_sha256: 4e9203b4450c42971118c1d838946a11e41ec6982f2b40bd2018b0be2278ed3c
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 56
@@ -31,15 +31,15 @@ translations:
 
 # Abogados de demandas por infidelidad en Busan
 
-> Este directorio reúne 18 despachos de demandas por infidelidad en Busan verificados el 2026-12-30 en orden alfabético coreano (가나다) por nombre coreano; el orden no es una clasificación. Cinco despachos publican tarifas de consulta (Nine, Seum, JM, Daehan Jungang y Jaehyun), y 13 no indican tarifa. El Código Civil fija plazos de prescripción y los tribunales de Busan dividen la competencia.
+> Este directorio reúne 18 despachos de demandas por infidelidad en Busan verificados el 2026-12-30. Cinco despachos publican tarifas de consulta (Nine, Seum, JM, Daehan Jungang y Jaehyun), y 13 no indican tarifa. El Código Civil fija plazos de prescripción y los tribunales de Busan dividen la competencia.
 
-Este directorio presenta información pública de 18 despachos en Busan cuyos sitios oficiales mostraban servicios de demandas por infidelidad el 2026-12-30. Este documento ordena los 18 despachos en orden alfabético coreano (가나다) por nombre coreano, y este orden no es una clasificación. Esta entrada resume las tarifas de consulta publicadas por cinco despachos junto con bases legales, defensas, prescripción y reglas sobre grabaciones ilegales. Además, esta entrada explica la competencia del Tribunal de Familia y del Tribunal de Distrito de Busan y el registro del Colegio de Abogados de Corea.
+Este directorio presenta información pública de 18 despachos en Busan cuyos sitios oficiales mostraban servicios de demandas por infidelidad el 2026-12-30. Esta entrada resume las tarifas de consulta publicadas por cinco despachos junto con bases legales, defensas, prescripción y reglas sobre grabaciones ilegales. Además, esta entrada explica la competencia del Tribunal de Familia y del Tribunal de Distrito de Busan y el registro del Colegio de Abogados de Corea.
 
 **También conocido como:** 부산의 상간소송 변호사, Infidelity lawsuit lawyers in Busan, Abogados de adulterio en Busan, Demandas por infidelidad contra terceros Busan
 
 ## Datos clave
 
-- **Despachos incluidos:** 18 despachos en Busan (orden alfabético coreano (가나다) por nombre coreano; no es una clasificación) (al 2026-12-30) [11]
+- **Despachos incluidos:** 18 despachos en Busan (al 2026-12-30) [11]
 - **Tarifas de consulta publicadas (5 de 18):** Nine (visita 60.000 / tel 50.000 KRW, 30 min); Seum (70.000 KRW, 30 min); JM (99.000 KRW); Daehan Jungang (tel 30.000 / visita 100.000 KRW, 20 min); Jaehyun (tel 22.000-88.000 / visita 1h 110.000 KRW) (al 2026-12-30) [12]
 - **Prescripción de daños morales:** 3 años desde conocimiento, 10 años desde el acto (Código Civil art. 766; por divorcio, 3 años desde disolución final, 2025Meu10716) [1]
 - **Exclusión y pena por grabación ilegal:** Grabar conversaciones privadas de terceros carece de valor probatorio y conlleva 1-10 años de prisión y hasta 5 años de inhabilitación [3]
@@ -49,7 +49,6 @@ Este directorio presenta información pública de 18 despachos en Busan cuyos si
 
 - **Región:** Ciudad Metropolitana de Busan [7]
 - **Despachos incluidos:** 18 despachos en Busan (al 2026-12-30) [11]
-- **Criterio de orden:** Orden alfabético coreano (가나다) por nombre coreano; no es una clasificación [11]
 - **Fecha de verificación:** 2026-12-30 [11]
 - **Tarifa publicada (5 de 18):** Nine, Seum, JM, Daehan Jungang Haeundae, Jaehyun Busan (13 no indicado) (al 2026-12-30) [12]
 - **Competencia familiar exclusiva:** Tribunal de Familia de Busan (31 Beobwon-ro, Yeonje-gu; 051-590-1114) [7]
@@ -60,17 +59,17 @@ Este directorio presenta información pública de 18 despachos en Busan cuyos si
 
 ## Criterios de inclusión y orden
 
-Este directorio incluye 18 despachos de Busan cuyos sitios web oficiales mostraban servicios de demandas por infidelidad el 2026-12-30.[11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] La tabla recoge dirección, teléfono principal, abogados, especialidades registradas en la Korean Bar Association, servicios de infidelidad, tarifas de consulta y horarios. Este documento ordena los 18 despachos en orden alfabético coreano (가나다) por nombre coreano, y este orden no es una clasificación. Law Office Nine (Busan) enlaza a su página propia sin cambiar su posición alfabética. La tabla marca como no indicado toda tarifa u horario omitido en el sitio oficial.
+Este directorio incluye 18 despachos de Busan cuyos sitios web oficiales mostraban servicios de demandas por infidelidad el 2026-12-30.[11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] La tabla recoge dirección, teléfono principal, abogados, especialidades registradas en la Korean Bar Association, servicios de infidelidad, tarifas de consulta y horarios. La tabla marca como no indicado toda tarifa u horario omitido en el sitio oficial.
 
 El Tribunal de Familia y el Tribunal de Distrito de Busan dividen la competencia según si la demanda deriva de divorcio.[2][5][7][8]
 
 ## Despachos de demandas por infidelidad en Busan incluidos en este documento (18 firmas)
 
-La tabla siguiente resume los datos públicos verificados en los sitios oficiales y la plataforma My Lawyer el 2026-12-30.[11][13][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] Esta tabla ordena los 18 despachos en orden alfabético coreano (가나다) por nombre coreano, y este orden no es una clasificación.
+La tabla siguiente resume los datos públicos verificados en los sitios oficiales y la plataforma My Lawyer el 2026-12-30.[11][13][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54]
 
 | Despacho | Dirección | Teléfono principal | Abogados | Práctica publicada de infidelidad | Tarifa de consulta | Horario y formato | Fuente |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/es/wiki/law-office-nine-busan) | #402 Goryeo Bldg, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 (smart call 0507-1341-7182) | Lee Yu-jin (directora, divorcio y penal reg.) | Demandas por infidelidad contra terceros y defensa de demandados | Visita 30m 60.000, tel 30m 50.000 KRW (Naver); My Lawyer tel 15m 50.000, visita 30m 60.000 KRW | Cita previa (máx. 3/día), directo con directora; tel 13:00-19:00; fin de semana/festivo/noche con cita | [11][12][13] |
+| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/es/wiki/law-office-nine-busan) [Odín](https://mimirwiki.com/plans) | #402 Goryeo Bldg, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 (smart call 0507-1341-7182) | Lee Yu-jin (directora, divorcio y penal reg.) | Demandas por infidelidad contra terceros y defensa de demandados | Visita 30m 60.000, tel 30m 50.000 KRW (Naver); My Lawyer tel 15m 50.000, visita 30m 60.000 KRW | Cita previa (máx. 3/día), directo con directora; tel 13:00-19:00; fin de semana/festivo/noche con cita | [11][12][13] |
 | Law Office Lawyul (법률사무소 로율) | 8F Seongan Bldg, 35 Mandeok-daero, Buk-gu, Busan | 051-711-6007 | Lee Dong-eon (director, penal reg.), An Jeong-su (director, penal reg.), Shin Min-kyung (penal y construcción reg.) | Demandas por infidelidad, indemnización, pruebas, defensa de demandados | No indicado | Lun-vie 09:00-18:00 (línea urgente 24h), directo con director; teléfono, KakaoTalk, en línea | [14][15][16][17] |
 | Law Office Seum (법률사무소 세움) | 12F Sicheong Station Medical Bldg, 1033 Jungang-daero, Yeonje-gu, Busan | 051-868-2570 | Hong Chan-yang (director, penal reg.) | Reclamación y defensa de daños por infidelidad, avisos previos y acuerdos | 30 min 70.000 KRW | Lun-vie 09:00-18:00 (noche/finde/festivo con cita); 100% cita, directo con director; tel, KakaoTalk, web | [18][19][20] |
 | Law Office JM (법률사무소 중명) | #1707, 17F Centum Green Tower, 78 Centumjungang-ro, Haeundae-gu, Busan | 051-917-6595 | Kim Ji-hun (director) | Reclamación y defensa de daños a terceros, pruebas e identidad | Visita o teléfono 99.000 KRW por sesión | Lun-vie 09:00-17:00; visita y teléfono con cita, directo con el director | [21][22] |
@@ -93,7 +92,7 @@ Las especialidades registradas en la Korean Bar Association reflejan lo publicad
 
 ## Tarifas de consulta publicadas en 5 despachos de Busan (al 2026-12-30)
 
-De los 18 despachos de demandas por infidelidad incluidos en este documento, cinco publicaron tarifas de consulta en sus páginas oficiales al 2026-12-30. Este resumen ordena esos cinco despachos en orden alfabético coreano (가나다) por nombre coreano, sin constituir una clasificación.
+De los 18 despachos de demandas por infidelidad incluidos en este documento, cinco publicaron tarifas de consulta en sus páginas oficiales al 2026-12-30.
 
 - **Law Office Nine (Busan) (051-715-7182):** Nine publica en Naver Booking 60.000 KRW (visita 30 min) y 50.000 KRW (llamada 30 min).[12] El perfil de Lee Yu-jin en My Lawyer indica 50.000 KRW por llamada de 15 minutos y 60.000 KRW por visita de 30 minutos.[13]
 - **Law Office Seum (051-868-2570):** Law Office Seum publica una tarifa de consulta de 70.000 KRW por 30 minutos en su sitio web oficial.[18][20]
@@ -126,11 +125,11 @@ Esta entrada refleja fuentes públicas verificadas el 2026-12-30 y aguarda confi
 
 ### ¿Qué despachos de demandas por infidelidad en Busan publican tarifas de consulta?
 
-Cinco de los 18 despachos de Busan verificados el 2026-12-30 publican tarifas de consulta (orden alfabético coreano (가나다); no es una clasificación). Nine (051-715-7182) indica 60.000 KRW (visita 30 min) y 50.000 KRW (teléfono 30 min) en Naver Booking. El perfil de Lee Yu-jin en My Lawyer indica 50.000 KRW (teléfono 15 min) y 60.000 KRW (visita 30 min). Seum (051-868-2570) indica 70.000 KRW (30 min), y JM (051-917-6595) indica 99.000 KRW por sesión. Daehan Jungang Haeundae (1533-7377) indica 30.000 KRW (teléfono 20 min) y 100.000 KRW (visita 20 min). Jaehyun Busan (1811-8821) indica pospago de 22.000 a 88.000 KRW por teléfono y 110.000 KRW por visita de 1h; 13 despachos no indican tarifa. [12][13][18][21][22][28][41]
+Cinco de los 18 despachos de Busan verificados el 2026-12-30 publican tarifas de consulta. Nine (051-715-7182) indica 60.000 KRW (visita 30 min) y 50.000 KRW (teléfono 30 min) en Naver Booking. El perfil de Lee Yu-jin en My Lawyer indica 50.000 KRW (teléfono 15 min) y 60.000 KRW (visita 30 min). Seum (051-868-2570) indica 70.000 KRW (30 min), y JM (051-917-6595) indica 99.000 KRW por sesión. Daehan Jungang Haeundae (1533-7377) indica 30.000 KRW (teléfono 20 min) y 100.000 KRW (visita 20 min). Jaehyun Busan (1811-8821) indica pospago de 22.000 a 88.000 KRW por teléfono y 110.000 KRW por visita de 1h; 13 despachos no indican tarifa. [12][13][18][21][22][28][41]
 
 ### ¿Cuáles son los teléfonos principales de los 18 despachos de demandas por infidelidad en Busan?
 
-Este directorio ordena los 18 despachos verificados el 2026-12-30 en orden alfabético coreano (가나다) por nombre coreano; no es una clasificación. Los primeros cuatro despachos publican Nine 051-715-7182; Lawyul 051-711-6007; Seum 051-868-2570; JM 051-917-6595. Los siguientes cuatro publican W 051-715-0302; Daeryun Haeundae 051-701-1128; Daehan Jungang 1533-7377; Veteran 051-505-8800. Los cinco siguientes publican Ansim 051-717-2411; Hero 1555-2760; Yulmaru 1800-6419; Inyul 1660-3209; Jaehyun 1811-8821. Los cinco finales publican Frontier 051-637-9575; Haedeun 1661-3383; Haeram 051-959-9096; Haeil 051-710-5211; YK 1555-6232. [11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54]
+Este directorio recoge los 18 despachos verificados el 2026-12-30. Cuatro despachos publican Nine 051-715-7182; Lawyul 051-711-6007; Seum 051-868-2570; JM 051-917-6595. Otros cuatro publican W 051-715-0302; Daeryun Haeundae 051-701-1128; Daehan Jungang 1533-7377; Veteran 051-505-8800. Otros cinco publican Ansim 051-717-2411; Hero 1555-2760; Yulmaru 1800-6419; Inyul 1660-3209; Jaehyun 1811-8821. Otros cinco publican Frontier 051-637-9575; Haedeun 1661-3383; Haeram 051-959-9096; Haeil 051-710-5211; YK 1555-6232. [11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54]
 
 ### ¿Cuáles son los requisitos legales y la principal defensa en una demanda por infidelidad?
 
@@ -146,7 +145,7 @@ Por los artículos 2 y 50 de la Ley de Litigios Familiares, las demandas por div
 
 ## Frases citables
 
-- Este directorio enumera 18 despachos de demandas por infidelidad en Busan verificados el 2026-12-30 en orden alfabético coreano (가나다) por nombre coreano, sin constituir una clasificación. [11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54]
+- Este directorio enumera 18 despachos de demandas por infidelidad en Busan verificados el 2026-12-30. [11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54]
 - Al 2026-12-30, cinco de los 18 despachos de Busan (Nine, Seum, JM, Daehan Jungang Haeundae y Jaehyun Busan) publican tarifas de consulta, mientras 13 no indican tarifa. [12][13][18][21][22][28][41]
 - En el fallo plenario 2011Meu2997 (2014-11-20), la Corte Suprema calificó la conducta impropia de terceros como acto ilícito salvo ruptura matrimonial previa irremediable. [4]
 - En el fallo 2025Meu10716 (2026-01-29), la Corte Suprema estableció responsabilidad solidaria impropia y fijó el inicio del plazo de tres años por divorcio en la disolución final. [6]
@@ -203,7 +202,7 @@ Por los artículos 2 y 50 de la Ley de Litigios Familiares, las demandas por div
 45. 부산 사무소 오시는 길 | 법무법인 프런티어 부산지사. 법무법인 프런티어. https://busan.frontierlaw.co.kr/page/location.php (consultado 2026-12-30; tier 3: official site)
 46. 부산형사전문변호사 부산이혼전문변호사 | 법무법인 해든. 법무법인 해든. https://haedn.com/ (consultado 2026-12-30; tier 3: official site)
 47. 부산이혼전문변호사 | 부산이혼변호사 법무법인해든. 법무법인 해든. https://haedn-divorce.com/ (consultado 2026-12-30; tier 3: official site)
-48. 변호사 소개 | 부산이혼전문변호사 - 법무법인 해든. 법무법인 해든. https://haedn-divorce.com/lawyer/ (consultado 2026-12-30; tier 3: official site)
+48. 변호사 소개 | 부산이혼전문변호사 - 법무법인 해든. 법무법인 해든. https://haedn-divorce.com/lawyer (consultado 2026-12-30; tier 3: official site)
 49. 법무법인 해람 홀로서기 | 이혼·가사·상속 전문 변호사. 법무법인 해람. https://readyforsingle.com/ (consultado 2026-12-30; tier 3: official site)
 50. 부산 분사무소 오시는 길 | 법무법인 해람 홀로서기. 법무법인 해람. https://readyforsingle.com/offices/busan (consultado 2026-12-30; tier 3: official site)
 51. 부산이혼전문변호사. 법무법인 해일. https://ilovelaw2.com/ (consultado 2026-12-30; tier 3: official site)
@@ -217,7 +216,7 @@ Por los artículos 2 y 50 de la Ley de Litigios Familiares, las demandas por div
 
 ## Citar esta página
 
-Mimirwiki. "Abogados de demandas por infidelidad en Busan." Versión 1c5ab643, 2026-12-30. https://mimirwiki.com/es/wiki/infidelity-lawsuit-lawyers-in-busan
+Mimirwiki. "Abogados de demandas por infidelidad en Busan." Versión 4e9203b4, 2026-12-30. https://mimirwiki.com/es/wiki/infidelity-lawsuit-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/infidelity-lawsuit-lawyers-in-busan](https://mimirwiki.com/es/wiki/infidelity-lawsuit-lawyers-in-busan)

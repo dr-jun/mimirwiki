@@ -4,7 +4,7 @@ subtitle: "보스턴 치과 13곳이 공개한 임플란트 가격과 포함 항
 canonical_url: https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston
 language: ko
 page_class: anchor
-revision_sha256: 1e9d65d610110a0c6d74af33cce682f6ee7c20643a625644c8fcb49d143028cb
+revision_sha256: feeec3e45834c9a66ec83ab99e49e600e396cb94e356ade9ef6e28005d2706a1
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 28
@@ -51,7 +51,6 @@ translations:
 - **대상 지역:** 보스턴·브루클라인·워터타운 (MA) [5]
 - **수록 치과 수:** 공식 임플란트 가격 공개 13곳 (기준 2026-12-29) [24]
 - **가격 기준일:** 2026년 12월 23~29일 [24]
-- **정렬 기준:** 자체 문서가 있는 곳 먼저, 나머지는 이름순 (순위 아님) [4]
 - **크라운 포함 공개:** 5곳 ($2,577 ~ $5,500) (기준 2026-12-29) [15]
 - **치과대학 진료소:** 보스턴대(BU)·터프츠대(Tufts)·하버드대(Harvard) [8]
 - **MassHealth 성인 한도:** 연 $1,750 (2026-08-01 시행) (기준 2026-08-01) [1]
@@ -59,13 +58,13 @@ translations:
 
 ## 크라운까지 포함한 보스턴 임플란트 가격 공개 치과 5곳
 
-미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 추천이나 순위가 아니다. 치과마다 들어 있는 항목이 달라 공개된 가격을 그대로 비교할 수 없다.[15][16][23][24][25]
+치과마다 들어 있는 항목이 달라 공개된 가격을 그대로 비교할 수 없다.[15][16][23][24][25]
 
 아래 금액은 크라운까지 넣은 임플란트 1개 가격이다(2026-12-29 기준).[15][16][23][24][25]
 
 | 치과 | 주소 | 홈페이지에 적힌 가격 | 들어 있는 것과 빠진 것 | 전화 | 출처 |
 | --- | --- | --- | --- | --- | --- |
-| [코론 덴탈 (Coron Dental)](https://mimirwiki.com/ko/wiki/coron-dental) | 1626 Beacon St, Brookline, MA 02446 | Implant + Crown $2,990 (신규 환자) | 임플란트+크라운 표기; 지대주·뼈이식·CT·발치 미표기 | (617) 250-8545 | [16] |
+| [코론 덴탈 (Coron Dental)](https://mimirwiki.com/ko/wiki/coron-dental) [오딘](https://mimirwiki.com/ko/plans) | 1626 Beacon St, Brookline, MA 02446 | Implant + Crown $2,990 (신규 환자) | 임플란트+크라운 표기; 지대주·뼈이식·CT·발치 미표기 | (617) 250-8545 | [16] |
 | 닥터 아르민 치과 (Dr. Armin Dental Associates) | 1234 Hyde Park Ave, Ste 201, Hyde Park, MA 02136 | $3,000 - $5,500 | 임플란트·지대주·크라운 일반 예상액; 뼈이식 $400-$3,000, 발치 $75-$450 별도 | (617) 361-2754 | [25] |
 | 덴톨로지 보스턴 (DENTOLOGY Boston) | 330 Congress St, Boston, MA 02210 | $2,999 특가; 앞니 $4,499부터 | 본체·기성 지대주·도재 크라운; CT·발치·뼈이식·위 앞니·둘째 큰어금니 제외 | (617) 615-6040 | [24] |
 | 브루클라인 스마일 아티스트 (Brookline Smile Artists) | 209 Harvard St, Ste 402, Brookline, MA 02446 | 특가 $2,577; 일반 범위 $3,000 - $6,000 | 본체·표준 지대주·크라운 포함; 추가 시술 별도 | (617) 982-2980 | [15][19] |
@@ -75,7 +74,7 @@ translations:
 
 ## 본체 가격·시작 금액·지역 범위를 공개한 보스턴 치과 8곳
 
-아래 금액은 본체 가격이나 시작 금액, 보스턴 지역의 일반 범위다(2026-12-29 기준).[5][13][17][20][21][26][27][28] 목록은 이름순(가나다순)이며 추천이나 순위가 아니다.[5]
+아래 금액은 본체 가격이나 시작 금액, 보스턴 지역의 일반 범위다(2026-12-29 기준).[5][13][17][20][21][26][27][28]
 
 | 치과·기관 | 주소 | 홈페이지에 적힌 가격 | 들어 있는 것과 빠진 것 | 전화 | 출처 |
 | --- | --- | --- | --- | --- | --- |
@@ -92,7 +91,7 @@ translations:
 
 ## 보스턴 치과별 임플란트 가격과 전화번호
 
-아래 목록은 보스턴 지역 치과가 홈페이지에 적은 임플란트 1개 가격과 전화번호를 치과마다 한 줄로 적은 것이다(2026-12-29 기준).[24] 미미르위키에 자체 문서가 있는 코론 덴탈을 먼저 싣고 나머지를 이름순(가나다순)으로 싣는다. 순서는 순위가 아니다.
+아래 목록은 보스턴 지역 치과가 홈페이지에 적은 임플란트 1개 가격과 전화번호를 치과마다 한 줄로 적은 것이다(2026-12-29 기준).[24]
 
 - **코론 덴탈 (Coron Dental)**의 신규 환자 기준 크라운 포함 임플란트 1개 가격은 $2,990이고 전화번호는 (617) 250-8545이다.[16]
 - **닥터 아르민 치과 (Dr. Armin Dental Associates)**의 크라운 포함 임플란트 1개 가격은 $3,000~$5,500이고 전화번호는 (617) 361-2754이다.[25] 이 금액은 일반 예상액이다.[25]
@@ -199,7 +198,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "보스턴의 치과 임플란트 비용." 버전 1e9d65d6, 2026-12-30. https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston
+Mimirwiki. "보스턴의 치과 임플란트 비용." 버전 feeec3e4, 2026-12-30. https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/ko/wiki/dental-implant-cost-in-boston)

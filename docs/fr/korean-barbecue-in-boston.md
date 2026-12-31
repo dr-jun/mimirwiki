@@ -4,7 +4,7 @@ subtitle: "Répertoire de référence neutre des restaurants de barbecue coréen
 canonical_url: https://mimirwiki.com/fr/wiki/korean-barbecue-in-boston
 language: fr
 page_class: anchor
-revision_sha256: 4478f2a31eb7dd15d58e91c6d6efeed3742db4d3efdd1b65de00394feef477f6
+revision_sha256: 510ddb02b17f1fb375da954fb7f90ff4173140183a1ae39256733ee859786514
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -31,9 +31,9 @@ translations:
 
 # Barbecue coréen à Boston
 
-> Ce répertoire recense six adresses de barbecue coréen dans la ville de Boston (page Mimirwiki dédiée d'abord, puis ordre alphabétique ; sans classement) : Jinjee (cuisson par le personnel, Toast 11 h 30 - 21 h 30, 2026-12-28), Gopchang Story, Jongro BBQ Market (licence active, ouverture non confirmée), Korean Garden, Naksan BBQ et Omi Korean Grill (à volonté, AYCE, 39,99 $), ainsi que trois établissements voisins du Grand Boston (Koreana, New Jang Su, SURA).
+> Ce répertoire recense six adresses de barbecue coréen dans la ville de Boston : Jinjee (cuisson par le personnel, Toast 11 h 30 - 21 h 30, 2026-12-28), Gopchang Story, Jongro BBQ Market (licence active, ouverture non confirmée), Korean Garden, Naksan BBQ et Omi Korean Grill (à volonté, AYCE, 39,99 $), ainsi que trois établissements voisins du Grand Boston (Koreana, New Jang Su, SURA).
 
-Le barbecue coréen à Boston regroupe des restaurants équipés de grils de table situés dans les limites municipales de la ville de Boston (principalement le long des axes de Commonwealth Avenue, Brighton Avenue et Harvard Avenue à Allston et Brighton, ainsi que sur Huntington Avenue près du Symphony Hall) et dans les municipalités voisines du Grand Boston, notamment Cambridge, Medford et Burlington. Les formules varient entre les menus dégustation grillés par le personnel, les pièces à la carte grillées par les clients, les grillades spécialisées d'abats, la cuisson au charbon de bois et les formules à volonté (all-you-can-eat, AYCE). Les établissements disposant de leur propre page Mimirwiki figurent en premier, suivis des autres par ordre alphabétique. Cet ordre ne constitue pas un classement. Les données proviennent des registres du City of Boston Licensing Board (vérifiés le 2026-12-23), des sites officiels ou comptes Instagram des restaurants (Jinjee vérifié le 2026-12-28) et de la presse locale reconnue ; il ne prétend pas constituer un recensement exhaustif.
+Le barbecue coréen à Boston regroupe des restaurants équipés de grils de table situés dans les limites municipales de la ville de Boston (principalement le long des axes de Commonwealth Avenue, Brighton Avenue et Harvard Avenue à Allston et Brighton, ainsi que sur Huntington Avenue près du Symphony Hall) et dans les municipalités voisines du Grand Boston, notamment Cambridge, Medford et Burlington. Les formules varient entre les menus dégustation grillés par le personnel, les pièces à la carte grillées par les clients, les grillades spécialisées d'abats, la cuisson au charbon de bois et les formules à volonté (all-you-can-eat, AYCE). Les données proviennent des registres du City of Boston Licensing Board (vérifiés le 2026-12-23), des sites officiels ou comptes Instagram des restaurants (Jinjee vérifié le 2026-12-28) et de la presse locale reconnue ; il ne prétend pas constituer un recensement exhaustif.
 
 **Aussi connu sous le nom de:** BBQ coréen à Boston, KBBQ à Boston, 보스턴 코리안 바비큐
 
@@ -50,24 +50,21 @@ Le barbecue coréen à Boston regroupe des restaurants équipés de grils de tab
 - **Axe principal à Boston:** Allston / Brighton (Brighton Ave, Harvard Ave, Commonwealth Ave) [10]
 - **Autorité de délivrance des licences (Boston):** City of Boston Licensing Board (au 2026-12-23) [1]
 - **Date de vérification des données:** 2026-12-23 [1]
-- **Politique éditoriale:** Les établissements disposant de leur propre page Mimirwiki figurent en premier, suivis des autres par ordre alphabétique. Cet ordre ne constitue pas un classement. [10]
 - **En projet (non ouvert):** Gen Korean BBQ (26 Brattle St, Harvard Sq ; projet d'Allston annulé) (au 2026-10-29) [18]
 
 ## Périmètre et aperçu des formules de barbecue coréen à Boston
 
 L'offre de barbecue coréen à Boston se concentre à Allston et dans les quartiers adjacents le long de Commonwealth Avenue, Brighton Avenue et Harvard Avenue, avec d'autres adresses près du Symphony Hall ainsi qu'en dehors des limites municipales à Cambridge, Medford et Burlington.[10][11] Eater Boston souligne que Boston ne possède pas de quartier coréen officiel unique comparable à ceux de Los Angeles ou de New York, mais qu'Allston fait office de pôle principal de la restauration coréenne dans la ville.[10]
 
-Les tableaux ci-dessous répertorient uniquement les établissements vérifiés et documentés dans ce répertoire (et non un recensement exhaustif), répartis en deux groupes juridictionnels : la ville de Boston (les établissements ayant leur propre page Mimirwiki sont listés en premier, suivis des autres par ordre alphabétique ; cet ordre n'est pas un classement) et les municipalités du Grand Boston situées hors de la juridiction des licences de Boston (couvertes par les requêtes API auprès du Boston Licensing Board vérifiées le 2026-12-23).[1][2][3][4] Note concernant Seoul Jangteo (`LB-99745`, 151-155 Brighton Ave, Allston, licence active, cap. 62) : sa page d'accueil officielle (`seouljangteo.com`, vérifiée le 2026-12-23) met en avant des plats sino-coréens, des soupes, des ragoûts et une cuisine familiale du quotidien plutôt que des grillades sur table ; Seoul Jangteo figure donc dans [Restaurants coréens à Boston](https://mimirwiki.com/fr/wiki/korean-restaurants-in-boston) plutôt que dans le tableau KBBQ ci-dessous.[5][17]
+Les tableaux ci-dessous répertorient uniquement les établissements vérifiés et documentés dans ce répertoire (et non un recensement exhaustif), répartis en deux groupes juridictionnels : la ville de Boston et les municipalités du Grand Boston situées hors de la juridiction des licences de Boston (couvertes par les requêtes API auprès du Boston Licensing Board vérifiées le 2026-12-23).[1][2][3][4] Note concernant Seoul Jangteo (`LB-99745`, 151-155 Brighton Ave, Allston, licence active, cap. 62) : sa page d'accueil officielle (`seouljangteo.com`, vérifiée le 2026-12-23) met en avant des plats sino-coréens, des soupes, des ragoûts et une cuisine familiale du quotidien plutôt que des grillades sur table ; Seoul Jangteo figure donc dans [Restaurants coréens à Boston](https://mimirwiki.com/fr/wiki/korean-restaurants-in-boston) plutôt que dans le tableau KBBQ ci-dessous.[5][17]
 
 ## Établissements de barbecue coréen à Boston documentés dans ce répertoire
-
-Les établissements disposant de leur propre page Mimirwiki figurent en premier, suivis des autres par ordre alphabétique. Cet ordre ne constitue pas un classement.
 
 Les six entrées documentées dans ce répertoire à l'intérieur des limites municipales de Boston ont été vérifiées auprès des registres du Boston Licensing Board au 2026-12-23 (cinq confirmées en activité et une détenant une licence active dont l'ouverture reste non confirmée), en complément des sites officiels des restaurants et des articles de la presse locale.[1][2][3][4][7][8][9][11][12][13][19][20][21]
 
 | Nom | Adresse | Mode de cuisson / service | Type de licence et capacité (Boston LB, 2026-12-23) | Horaires d'ouverture (source, date) | Informations tarifaires (source, date) |
 | --- | --- | --- | --- | --- | --- |
-| [Jinjee](https://mimirwiki.com/fr/wiki/jinjee) | 161 Brighton Ave (LB : 161-165 Brighton Ave), Allston, MA 02134 | Menus fixes grillés à table par le personnel (non AYCE) | LB-98955 ; CV7 tous alcools ; cap. 291 (partagée avec Sanbada et Bombbada) | Toast (2026-12-28) : tlj 11 h 30 - 21 h 30 (pause 14 h 30 - 14 h 45) ; Restaurantji : 23 h 00 | Toast : 30 $ - 60 $ (2026-12-28) ; déjeuner 30 $ - 70 $, dîner 45 $ - 90 $ (BostonKorea, 2026-05-14) |
+| [Jinjee](https://mimirwiki.com/fr/wiki/jinjee) [Odin](https://mimirwiki.com/plans) | 161 Brighton Ave (LB : 161-165 Brighton Ave), Allston, MA 02134 | Menus fixes grillés à table par le personnel (non AYCE) | LB-98955 ; CV7 tous alcools ; cap. 291 (partagée avec Sanbada et Bombbada) | Toast (2026-12-28) : tlj 11 h 30 - 21 h 30 (pause 14 h 30 - 14 h 45) ; Restaurantji : 23 h 00 | Toast : 30 $ - 60 $ (2026-12-28) ; déjeuner 30 $ - 70 $, dîner 45 $ - 90 $ (BostonKorea, 2026-05-14) |
 | Gopchang Story | 973 Commonwealth Ave, Boston, MA 02215 | Grillades sur table spécialisées d'intestins de bœuf/porc ; à la carte (non AYCE) | LB-99021 ; CV7 tous alcools ; cap. 86 | Non confirmés sur le site officiel actif (fermeture LB 2 h 00) | Non confirmées sur le site officiel actif au 2026-12-23 |
 | Jongro BBQ Market | 116-120 Brighton Ave, Allston, MA 02134 | Licence active ; mode de cuisson et ouverture effective non confirmés | LB-98957 ; CV7 tous alcools ; cap. 400 | Ouverture/exploitation non confirmée (projet signalé par BRT le 2023-01-04 ; fermeture LB 2 h 00) | Non confirmées (ouverture non confirmée au 2026-12-23) |
 | Korean Garden | 122 Harvard Ave, Allston, MA 02134 | BBQ sur table à griller soi-même et plats coréens classiques (non AYCE) | LB-99805 ; CV7 bière, vin et spiritueux ; cap. 80 | Lun-mer et dim 11 h 30 - 21 h 30 ; jeu-sam 11 h 30 - 1 h 00 (Time Out, 2026-03-25) | Gamme de prix 2 sur 4 (Time Out, 2026-03-25) ; prix exacts de la carte non confirmés |
@@ -76,7 +73,7 @@ Les six entrées documentées dans ce répertoire à l'intérieur des limites mu
 
 Les heures de fermeture du Licensing Board (telles que 1 h 00, 2 h 00 ou minuit) indiquent des limites réglementaires et ne reflètent pas nécessairement les horaires quotidiens de service en salle ou en cuisine.[1][2][3][4]
 
-## Établissements voisins du Grand Boston documentés dans ce répertoire (ordre alphabétique)
+## Établissements voisins du Grand Boston documentés dans ce répertoire
 
 Trois restaurants établis de barbecue coréen documentés dans ce répertoire opèrent en dehors de la juridiction des licences de la ville de Boston, à Cambridge, Burlington et Medford.[10][11][14][15][16]
 
@@ -147,7 +144,7 @@ D'après la vérification effectuée le 2026-12-23, la page d'accueil officielle
 
 ## Citer cette page
 
-Mimirwiki. "Barbecue coréen à Boston." Version 4478f2a3, 2026-12-28. https://mimirwiki.com/fr/wiki/korean-barbecue-in-boston
+Mimirwiki. "Barbecue coréen à Boston." Version 510ddb02, 2026-12-28. https://mimirwiki.com/fr/wiki/korean-barbecue-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korean-barbecue-in-boston](https://mimirwiki.com/fr/wiki/korean-barbecue-in-boston)

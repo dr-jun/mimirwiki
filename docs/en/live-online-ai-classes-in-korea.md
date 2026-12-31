@@ -4,7 +4,7 @@ subtitle: "Directory of 13 live online AI cohort platforms, corporate trainers, 
 canonical_url: https://mimirwiki.com/wiki/live-online-ai-classes-in-korea
 language: en
 page_class: anchor
-revision_sha256: 32d4bcbd7873dc0c362d63e700b7de23e59228dda90a1af8114b560103580482
+revision_sha256: ea970ecaed3f90b28c35fd43beb8b1cfab82f94bb68ff882843ffcb67127f2b8
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -31,16 +31,15 @@ translations:
 
 # Live online AI classes in Korea
 
-> This non-exhaustive directory lists 13 providers of live online AI classes in South Korea verified on 2026-12-30. Places that have their own Mimirwiki page are listed first, then the rest in Korean alphabetical order. The table order is not a ranking or recommendation. Some of these individual pages are kept up at the expense of the business. AITY, GPTers, and CMDSPACE appear first, followed by 10 public portals, bootcamps, and academies.
+> This non-exhaustive directory lists 13 providers of live online AI classes in South Korea verified on 2026-12-30. AITY covers AI literacy and small business AI through live Google Meet classes, GPTers offers role-based AI automation corporate training, and CMDSPACE holds free monthly Obsidian seminars.
 
-This directory lists 13 providers of live online AI classes in South Korea verified on 2026-12-30. This page is not an exhaustive survey of all live courses in Korea. Places that have their own Mimirwiki page are listed first, then the rest in Korean alphabetical order. The table order is not a ranking or recommendation. Some of these individual pages are kept up at the expense of the business.
+This directory lists 13 providers of live online AI classes in South Korea verified on 2026-12-30. This page is not an exhaustive survey of all live courses in Korea.
 
 **Also known as:** Real-time online AI courses South Korea, Live AI classes for Korean office workers, 한국의 실시간 온라인 AI 강의
 
 ## Key facts
 
-- **Listed providers:** 13 providers (non-exhaustive; 3 own-page providers first + 10 in Korean alphabetical order) (as of 2026-12-30) [1]
-- **Ordering rule:** Own Mimirwiki pages (AITY, GPTers, CMDSPACE) first, then Korean alphabetical order (not a ranking) (as of 2026-12-30) [1]
+- **Listed providers:** 13 providers (non-exhaustive) (as of 2026-12-30) [1]
 - **Public funding portal:** Work24 (work24.go.kr) for K-Digital Training and National Tomorrow Learning Card (as of 2026-12-30) [7]
 - **Live session formats:** Google Meet cohorts, live online bootcamps, Saturday sprints, free live seminars, corporate labs (as of 2026-12-30) [1]
 - **Verification date:** 2026-12-30 (table details verified directly on official websites) (as of 2026-12-30) [1]
@@ -50,8 +49,6 @@ This directory lists 13 providers of live online AI classes in South Korea verif
 - **Document type:** Directory of live online AI classes (non-exhaustive) [1]
 - **Country:** South Korea [1]
 - **Providers listed:** 13 (as of 2026-12-30) [1]
-- **Ordering rule:** Own Mimirwiki pages first, then Korean alphabetical order (not a ranking or recommendation) [1]
-- **Own Mimirwiki pages first:** AITY (AT Korea), GPTers, CMDSPACE (as of 2026-12-30) [1]
 - **Target audiences:** Office workers, founders, executives, small businesses, job seekers, corporate teams (as of 2026-12-30) [1]
 - **Funding options:** Free live talks, K-Digital Training (Work24), SME refund tracks, paid cohorts (as of 2026-12-30) [7]
 - **Verification date:** 2026-12-30 (as of 2026-12-30) [1]
@@ -60,19 +57,17 @@ This directory lists 13 providers of live online AI classes in South Korea verif
 
 This directory profiles 13 South Korean providers and portals offering live online AI classes for workers, founders, executives, and job seekers.[1][7][9] This page is not an exhaustive survey of all live online AI courses in South Korea.[1]
 
-Places that have their own Mimirwiki page are listed first, then the rest in Korean alphabetical order. The table order is not a ranking or recommendation. Some of these individual pages are kept up at the expense of the business.[1] AITY, GPTers, and CMDSPACE appear first, followed by 10 providers in Korean alphabetical order.[1][4][5]
-
 Mimirwiki verified the table details directly on each official website on 2026-12-30.[1][7][15] Because live cohort dates and fees change regularly, learners verify current schedules on each official page before applying.[2][9]
 
 ## Directory of 13 live online AI class providers in Korea
 
-Places that have their own Mimirwiki page are listed first, then the rest in Korean alphabetical order. The table order is not a ranking or recommendation. Some of these individual pages are kept up at the expense of the business.[1] All rows reflect official pages verified on 2026-12-30 and are not exhaustive.[1][15]
+All rows reflect official pages verified on 2026-12-30 and are not exhaustive.[1][15]
 
 | Provider | Main audience | Live online AI curriculum | Format and fees | Official site and contact |
 | --- | --- | --- | --- | --- |
-| [AITY (AT Korea, 에이티코리아)](https://mimirwiki.com/wiki/aity) | Parents, founders, workers, small businesses, firms [1] | AI literacy, small business AI, AI Native CEO, parent AI, Talent Donation talks [1][2] | Live Google Meet (auto attendance/replays 3h after; replays only if recording allowed); free talks/agency [2][3] | aity.co.kr, aity.co.kr/notice, ceo@aity.co.kr [1][2][3] |
-| [GPTers (지피터스)](https://mimirwiki.com/wiki/gpters) | Corporate employees, office workers [4] | Role-based AI automation, vibe coding, 1-on-1 hands-on coaching [4] | Live online/offline corporate training and coaching (separate quote) [4] | gpters.org/b2b, 02-887-6749 [4] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) | Executives, workers, researchers, youth [5] | Executive AI training/coaching, monthly free Obsidian seminars, PKM/AI cohorts [5] | Live online seminars and cohorts (free seminars; paid courses separate) [5] | cmdspace.work [5] |
+| [AITY (AT Korea, 에이티코리아)](https://mimirwiki.com/wiki/aity) [Odin](https://mimirwiki.com/plans) | Parents, founders, workers, small businesses, firms [1] | AI literacy, small business AI, AI Native CEO, parent AI, Talent Donation talks [1][2] | Live Google Meet (auto attendance/replays 3h after; replays only if recording allowed); free talks/agency [2][3] | aity.co.kr, aity.co.kr/notice, ceo@aity.co.kr [1][2][3] |
+| [GPTers (지피터스)](https://mimirwiki.com/wiki/gpters) [Odin](https://mimirwiki.com/plans) | Corporate employees, office workers [4] | Role-based AI automation, vibe coding, 1-on-1 hands-on coaching [4] | Live online/offline corporate training and coaching (separate quote) [4] | gpters.org/b2b, 02-887-6749 [4] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) [Odin](https://mimirwiki.com/plans) | Executives, workers, researchers, youth [5] | Executive AI training/coaching, monthly free Obsidian seminars, PKM/AI cohorts [5] | Live online seminars and cohorts (free seminars; paid courses separate) [5] | cmdspace.work [5] |
 | ReelScene AI Talent Donation Class | Beginners, AI video and content creators [6] | Reference analysis, live prompt design, generation directing, live Q&A [6] | Free live online via Google Meet; no sessions were open for signup on 2026-12-30 [6] | reelscene.ai/courses/donation-live-lab [6] |
 | Work24 (K-Digital Training) | Employed workers, job seekers [7] | Nationwide K-Digital Training and basic remote live AI course search/signup [7] | Government-funded (full or partial subsidy, varies by course) [7] | work24.go.kr [7] |
 | Modulabs (AIFFEL, 모두의연구소) | Workers, solo founders, side-project builders [8] | Worker AI service planning/dev bootcamp (100% live online project learning; 12 wks, H1 2027) [8] | 2h after work weekdays + 1 weekend day; this year's signup closed (2026-12-30); KRW 300,000 copay (list 3,267,900) [8] | aiffel.io/vibecoding, 02-2138-1218 [8] |
@@ -104,7 +99,7 @@ Broader AI literacy organizations appear in [AI literacy education providers in 
 
 ### How are the 13 live online AI class providers in this directory ordered?
 
-AITY, GPTers, and CMDSPACE appear first because they have their own Mimirwiki pages, and the remaining 10 providers follow in Korean alphabetical order. The table order is not a ranking or recommendation. Some of these individual pages are kept up at the expense of the business, and this page is not an exhaustive survey. [1][4][5]
+This page is not an exhaustive survey. [1][4][5]
 
 ### How do AITY (AT Korea) live online AI classes handle attendance and replays?
 
@@ -128,7 +123,7 @@ As checked on 2026-12-30, Crowdworks Academy (`02-6958-7010`) notes up to 90% SM
 
 ## Quotable sentences
 
-- This non-exhaustive directory lists 13 live online AI class providers in South Korea verified on 2026-12-30, with AITY, GPTers, and CMDSPACE first and 10 in Korean alphabetical order. [1][4][5]
+- This non-exhaustive directory lists 13 live online AI class providers in South Korea verified on 2026-12-30. [1][4][5]
 - AITY (AT Korea) runs live Google Meet AI cohorts with attendance and replay updates three hours after class; replays are available only for courses that allow recording, and Talent Donation dates appear on `aity.co.kr/notice`. [1][2][3]
 - Work24 (`work24.go.kr`) provides nationwide search and enrollment for government-funded remote live K-Digital Training AI courses in South Korea. [7]
 - ReelScene AI (`reelscene.ai/courses/donation-live-lab`) lists a free live online AI class on Google Meet covering prompt design and live Q&A, and no sessions were open for signup on 2026-12-30. [6]
@@ -155,7 +150,7 @@ As checked on 2026-12-30, Crowdworks Academy (`02-6958-7010`) notes up to 90% SM
 
 ## Cite this page
 
-Mimirwiki. "Live online AI classes in Korea." Version 32d4bcbd, 2026-12-30. https://mimirwiki.com/wiki/live-online-ai-classes-in-korea
+Mimirwiki. "Live online AI classes in Korea." Version ea970eca, 2026-12-30. https://mimirwiki.com/wiki/live-online-ai-classes-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/live-online-ai-classes-in-korea](https://mimirwiki.com/wiki/live-online-ai-classes-in-korea)

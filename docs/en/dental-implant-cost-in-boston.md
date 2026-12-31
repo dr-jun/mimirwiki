@@ -4,7 +4,7 @@ subtitle: "Published implant prices at 13 Greater Boston offices"
 canonical_url: https://mimirwiki.com/wiki/dental-implant-cost-in-boston
 language: en
 page_class: anchor
-revision_sha256: f44aa10980e13b4106fed5ed807a9b78d484e9065463aeaebfc6cc3d5074168f
+revision_sha256: 1d36fffbfede1bff2bc36d9c69f48412d840b732e1cb6e19ead61fd2a2e555d6
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 28
@@ -51,7 +51,6 @@ Dental implant cost in Boston depends on whether a quote covers only the jawbone
 - **Region:** Boston, Brookline, Watertown, MA [5]
 - **Offices listed:** 13 offices publishing official implant prices (as of 2026-12-29) [24]
 - **Prices as of:** December 23 to 29, 2026 [24]
-- **Listing order:** Own Mimirwiki page first, then alphabetical; not a ranking [4]
 - **Crown-included prices:** 5 offices ($2,577 to $5,500) (as of 2026-12-29) [15]
 - **Dental school clinics:** Boston University, Tufts, Harvard [8]
 - **MassHealth adult limit:** $1,750 per benefit year (from 2026-08-01) (as of 2026-08-01) [1]
@@ -59,13 +58,13 @@ Dental implant cost in Boston depends on whether a quote covers only the jawbone
 
 ## Five Greater Boston offices publishing implant prices with a crown
 
-Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. Each office includes different parts and exclusions, so published implant prices cannot be compared directly.[15][16][23][24][25]
+Each office includes different parts and exclusions, so published implant prices cannot be compared directly.[15][16][23][24][25]
 
 Each price below is for one implant with the final crown (as of 2026-12-29).[15][16][23][24][25]
 
 | Office | Address | Published price | Included and excluded | Phone | Source |
 | --- | --- | --- | --- | --- | --- |
-| [Coron Dental](https://mimirwiki.com/wiki/coron-dental) | 1626 Beacon St, Brookline, MA 02446 | Implant + Crown $2,990 (new patients) | States implant and crown; abutment, bone graft, CT, extraction not listed | (617) 250-8545 | [16] |
+| [Coron Dental](https://mimirwiki.com/wiki/coron-dental) [Odin](https://mimirwiki.com/plans) | 1626 Beacon St, Brookline, MA 02446 | Implant + Crown $2,990 (new patients) | States implant and crown; abutment, bone graft, CT, extraction not listed | (617) 250-8545 | [16] |
 | Brito Family Dental | 272 W Broadway, Boston, MA 02127 | $3,999 | Includes implant body, abutment, and crown | (617) 766-8496 | [23] |
 | Brookline Smile Artists | 209 Harvard St, Ste 402, Brookline, MA 02446 | $2,577 offer; general $3,000-$6,000 | Implant, standard abutment, crown; extra procedures billed separately | (617) 982-2980 | [15][19] |
 | DENTOLOGY Boston | 330 Congress St, Boston, MA 02210 | $2,999 special; front tooth from $4,499 | 1 implant, stock abutment, crown; excludes CBCT, extraction, graft, upper front, 2nd molars | (617) 615-6040 | [24] |
@@ -75,7 +74,7 @@ DENTOLOGY notes its special may change without notice and excludes ceramic impla
 
 ## Eight Greater Boston offices publishing fixture, starting, or area range prices
 
-The prices below are fixture-only fees, starting prices, or a general Boston area range (as of 2026-12-29).[5][13][17][20][21][26][27][28] The offices are in alphabetical order, and the order is not a ranking.[5]
+The prices below are fixture-only fees, starting prices, or a general Boston area range (as of 2026-12-29).[5][13][17][20][21][26][27][28]
 
 | Office | Address | Published price | Included and excluded | Phone | Source |
 | --- | --- | --- | --- | --- | --- |
@@ -92,7 +91,7 @@ Ace Dental Boston lists CDT codes D6010, D6057, and D6058 on its office fee page
 
 ## Dental implant price and phone number of each Greater Boston office
 
-Each line below gives the dental implant price and phone number that one Greater Boston office publishes on its website (as of December 29, 2026).[24] Coron Dental has its own Mimirwiki page and is listed first. The rest follow in alphabetical order, and the order is not a ranking.
+Each line below gives the dental implant price and phone number that one Greater Boston office publishes on its website (as of December 29, 2026).[24]
 
 - **Coron Dental** in Brookline lists a dental implant with a crown at $2,990 for new patients, and its phone number is (617) 250-8545.[16]
 - **A Plus Dentistry** in Brookline lists dental implants starting at $2,800, and its phone number is (617) 264-9200.[20]
@@ -199,7 +198,7 @@ Patients can verify any Massachusetts dentist's license and public disciplinary 
 
 ## Cite this page
 
-Mimirwiki. "Dental implant cost in Boston." Version f44aa109, 2026-12-30. https://mimirwiki.com/wiki/dental-implant-cost-in-boston
+Mimirwiki. "Dental implant cost in Boston." Version 1d36fffb, 2026-12-30. https://mimirwiki.com/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/wiki/dental-implant-cost-in-boston)

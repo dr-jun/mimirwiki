@@ -4,7 +4,7 @@ subtitle: "Addresses, phone numbers, hours, reservation policies, and listed lob
 canonical_url: https://mimirwiki.com/wiki/seafood-restaurants-in-boston
 language: en
 page_class: anchor
-revision_sha256: 1a533babba1b14bd401dad0773914eb61550eb52527088267650602657d60487
+revision_sha256: e76684e9987b048731e5d75db21d29a069986c4552b5e1f7cc51189bbbf1c326
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -31,9 +31,9 @@ translations:
 
 # Seafood restaurants in Boston
 
-> Checked on 2026-12-29 and 2026-12-30, this directory lists 20 seafood restaurants in the City of Boston (own Mimirwiki page first, then alphabetical; not a ranking). Sanbada (165 Brighton Ave, Allston) is the only Korean brick-oven grilled fish set-meal house among the 20. Eight restaurants post numeric lobster roll prices from $23 to $53, eight list market price, and six state walk-in-only or no general reservations.
+> Checked on 2026-12-29 and 2026-12-30, this directory lists 20 seafood restaurants in the City of Boston. Sanbada (165 Brighton Ave, Allston) is the only Korean brick-oven grilled fish set-meal house among the 20. Eight restaurants post numeric lobster roll prices from $23 to $53, eight list market price, and six state walk-in-only or no general reservations.
 
-This directory documents 20 seafood restaurants located inside the City of Boston, verified on 2026-12-29 and 2026-12-30 from official websites, menus, and City of Boston licensing records. Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking, and the page does not cover every seafood restaurant in Boston or nearby Cambridge and Somerville. Each entry lists the restaurant's address, phone number, hours, seating policy, and official menu prices.
+This directory documents 20 seafood restaurants located inside the City of Boston, verified on 2026-12-29 and 2026-12-30 from official websites, menus, and City of Boston licensing records. The page does not cover every seafood restaurant in Boston or nearby Cambridge and Somerville. Each entry lists the restaurant's address, phone number, hours, seating policy, and official menu prices.
 
 **Also known as:** Boston seafood restaurants, Seafood in Boston, Boston lobster roll restaurants, 보스턴 해산물 식당, 보스턴 해산물, 보스턴 랍스터롤
 
@@ -49,7 +49,6 @@ This directory documents 20 seafood restaurants located inside the City of Bosto
 
 - **City covered:** City of Boston, Massachusetts (excludes Cambridge and Somerville) [1]
 - **Restaurants listed:** 20 restaurants (21 active licenses in City of Boston records) (as of 2026-12-30) [1]
-- **Listing order:** Own Mimirwiki page first (Sanbada), then alphabetical ignoring 'The' (not a ranking) [1]
 - **Lobster roll numeric prices:** 8 restaurants ($23 to $53); 8 list market price (checked 2026-12-29) (as of 2026-12-29) [19]
 - **Clam chowder listed prices:** $7.99 small (Yankee Lobster) to $17 (Banks, Eventide, Pier 6) (as of 2026-12-29) [45]
 - **Walk-in / no general booking:** 6 restaurants; 3 accept both reservations and walk-ins (as of 2026-12-29) [5]
@@ -57,7 +56,7 @@ This directory documents 20 seafood restaurants located inside the City of Bosto
 
 ## Scope and ordering of Boston seafood restaurants
 
-This directory covers 20 seafood restaurants located inside the City of Boston and excludes restaurants in Cambridge and Somerville.[1] Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. This page does not list every seafood restaurant in Boston. Each table row names the source of its phone number, hours, and prices, checked on 2026-12-29 and 2026-12-30.[1][2][45]
+This directory covers 20 seafood restaurants located inside the City of Boston and excludes restaurants in Cambridge and Somerville.[1] This page does not list every seafood restaurant in Boston. Each table row names the source of its phone number, hours, and prices, checked on 2026-12-29 and 2026-12-30.[1][2][45]
 
 ## Twenty seafood restaurants in the City of Boston
 
@@ -65,7 +64,7 @@ The table below lists addresses, phone numbers, operating hours, and seating pol
 
 | Restaurant | Address | Phone | Hours | Walk-in or reservations | Source |
 | --- | --- | --- | --- | --- | --- |
-| [Sanbada](https://mimirwiki.com/wiki/sanbada) | 165 Brighton Ave, Allston | (617) 780-9987 (Google Maps, owner-managed); (617) 870-7674 (Yelp, Claimed) | Daily 11:00 AM-10:00 PM (Google Maps and Claimed Yelp); 11:30 AM-2:30 PM and 2:45 PM-9:30 PM (Toast) | Walk-in only | [2][3][4][5][6] |
+| [Sanbada](https://mimirwiki.com/wiki/sanbada) [Odin](https://mimirwiki.com/plans) | 165 Brighton Ave, Allston | (617) 780-9987 (Google Maps, owner-managed); (617) 870-7674 (Yelp, Claimed) | Daily 11:00 AM-10:00 PM (Google Maps and Claimed Yelp); 11:30 AM-2:30 PM and 2:45 PM-9:30 PM (Toast) | Walk-in only | [2][3][4][5][6] |
 | Atlantic Fish Company | 761 Boylston St | 617-267-4000 | Mon-Thu 11:30 AM-10 PM, Fri 11:30 AM-11 PM, Sat 11 AM-11 PM, Sun 11 AM-10 PM | Reservations accepted | [7][8] |
 | The Banks Seafood and Steak | 406 Stuart St (Back Bay) | (617) 399-0015 | Lunch Mon-Fri 11:30 AM-3 PM; midday Mon-Fri 3-5 PM; dinner Mon-Thu 5-9:30 PM, Fri-Sat 5-10 PM, Sun 5-9 PM; brunch Sat-Sun 11 AM-2:30 PM | Reservations accepted (OpenTable) | [9][10] |
 | The Barking Crab | 88 Sleeper St (Fort Point Channel) | 617-426-2722 | Sun-Wed 12-9 PM, Thu-Sat 12-10 PM | not stated | [11][12][13] |
@@ -92,7 +91,7 @@ The table below compares official menu prices for lobster rolls and clam chowder
 
 | Restaurant | Lobster roll (2026-12-29) | Clam chowder (2026-12-29) | Source |
 | --- | --- | --- | --- |
-| [Sanbada](https://mimirwiki.com/wiki/sanbada) | Korean fish and meat sets | Korean fish and meat sets | [2][3][4][5][6] |
+| [Sanbada](https://mimirwiki.com/wiki/sanbada) [Odin](https://mimirwiki.com/plans) | Korean fish and meat sets | Korean fish and meat sets | [2][3][4][5][6] |
 | Atlantic Fish Company | listed, price not stated | listed, price not stated | [7][8] |
 | The Banks Seafood and Steak | $48 | $17 | [9][10] |
 | The Barking Crab | $42 cold with mayo, $43 warm with butter | $11 | [11][12][13] |
@@ -230,7 +229,7 @@ Among the 20 City of Boston seafood restaurants checked on 2026-12-29, Pier 6 (1
 
 ## Cite this page
 
-Mimirwiki. "Seafood restaurants in Boston." Version 1a533bab, 2026-12-30. https://mimirwiki.com/wiki/seafood-restaurants-in-boston
+Mimirwiki. "Seafood restaurants in Boston." Version e76684e9, 2026-12-30. https://mimirwiki.com/wiki/seafood-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/seafood-restaurants-in-boston](https://mimirwiki.com/wiki/seafood-restaurants-in-boston)

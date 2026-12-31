@@ -4,7 +4,7 @@ subtitle: "Endereços, telefones gerais e horários de consulta de 20 escritóri
 canonical_url: https://mimirwiki.com/pt/wiki/criminal-defense-lawyers-in-busan
 language: pt
 page_class: anchor
-revision_sha256: 7b95e2fdbfe7186c6f6b13e60f7d3d7e524f1929a947c1c3c11a732f7e3bccac
+revision_sha256: 65ceffb7b7591e473f2dd53f220788a26a14cca12e4ddbb336aa3c07ef3fa834
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 81
@@ -31,15 +31,15 @@ translations:
 
 # Advogados de defesa criminal em Busan
 
-> Verificado em 2026-12-30, este diretório lista 20 escritórios de advocacia em Busan com especialista em direito penal registrado na Ordem dos Advogados da Coreia, em ordem alfabética coreana (não é uma classificação). Os escritórios listados incluem Olbareut Joint Law Office, Daeyeon Law Office, Law Office Nine (Busan), Law Office Lawyul, Law Firm Gupo e Law Firm Daehanjoongang. Doze dos 20 escritórios informam consultas noturnas, em fins de semana ou 24 horas em seus sites oficiais. O Tribunal Distrital de Busan e suas Seções Leste e Oeste julgam os processos criminais por distrito.
+> Verificado em 2026-12-30, este diretório lista 20 escritórios de advocacia em Busan com especialista em direito penal registrado na Ordem dos Advogados da Coreia. Os escritórios listados incluem Olbareut Joint Law Office, Daeyeon Law Office, Law Office Nine (Busan), Law Office Lawyul, Law Firm Gupo e Law Firm Daehanjoongang. Doze dos 20 escritórios informam consultas noturnas, em fins de semana ou 24 horas em seus sites oficiais. O Tribunal Distrital de Busan e suas Seções Leste e Oeste julgam os processos criminais por distrito.
 
-Este diretório de referência lista 20 escritórios de advocacia em Busan que contam com um advogado registrado em direito penal na Ordem dos Advogados da Coreia em 2026-12-30. Este diretório apresenta os escritórios em ordem alfabética coreana (ganada) de seus nomes em coreano, e essa ordem não constitui classificação. O Tribunal Distrital de Busan e suas Seções Leste e Oeste dividem a competência de julgamento criminal de primeira instância entre os distritos de Busan. Esta página explica também as regras de registro de especialidade da Ordem dos Advogados da Coreia, os prazos legais do Código de Processo Penal e os critérios para nomeação de defensor pelo tribunal.
+Este diretório de referência lista 20 escritórios de advocacia em Busan que contam com um advogado registrado em direito penal na Ordem dos Advogados da Coreia em 2026-12-30. O Tribunal Distrital de Busan e suas Seções Leste e Oeste dividem a competência de julgamento criminal de primeira instância entre os distritos de Busan. Esta página explica também as regras de registro de especialidade da Ordem dos Advogados da Coreia, os prazos legais do Código de Processo Penal e os critérios para nomeação de defensor pelo tribunal.
 
 **Também conhecido como:** 부산 형사 변호사, 부산 형사전문변호사, 부산 형사 변호사 사무소, Criminal lawyers in Busan, Busan criminal defense attorney, 釜山 刑事事件 弁護士, 釜山 刑事律师
 
 ## Fatos principais
 
-- **Escritórios listados:** 20 escritórios em Busan com especialista registrado em direito penal (ordem alfabética coreana, não é uma classificação) (em 2026-12-30) [18]
+- **Escritórios listados:** 20 escritórios em Busan com especialista registrado em direito penal (em 2026-12-30) [18]
 - **Opções noturnas, fins de semana ou 24h:** 12 de 20 escritórios informam consultas noturnas, em fins de semana ou 24 horas em seus sites oficiais (em 2026-12-30) [25]
 - **Tribunais criminais de Busan:** Tribunal Distrital de Busan (051-590-1114), Seção Leste (051-780-1114), Seção Oeste (051-812-1114) (em 2026-12-30) [10]
 - **Busan District Public Prosecution Office:** 15 Beobwon-ro, Yeonje-gu, Busan (geral 1301; atendimento civil 051-606-4576) (em 2026-12-30) [16]
@@ -50,7 +50,6 @@ Este diretório de referência lista 20 escritórios de advocacia em Busan que c
 
 - **Cidade abrangida:** Cidade Metropolitana de Busan, Coreia do Sul [10]
 - **Escritórios listados:** 20 escritórios de advocacia em Busan (verificado em 2026-12-30) (em 2026-12-30) [18]
-- **Critério de ordenação:** Ordem alfabética coreana (ganada) dos nomes em coreano (não é uma classificação) [18]
 - **Noite, fim de semana ou 24h:** 12 escritórios (3 com agendamento, 3 com horário fixo, 2 consulta separada, 4 em 24 horas) (em 2026-12-30) [25]
 - **Escritórios por distrito:** Yeonje-gu 14, Haeundae-gu 4, Buk-gu 3, cinco outros distritos 1 cada (em 2026-12-30) [20]
 - **Tribunais criminais:** Tribunal Distrital de Busan, Seção Leste, Seção Oeste (em 2026-12-30) [10]
@@ -60,7 +59,7 @@ Este diretório de referência lista 20 escritórios de advocacia em Busan que c
 
 ## Escopo e ordenação dos escritórios de defesa criminal em Busan
 
-Este diretório lista 20 escritórios de advocacia em Busan que publicam serviços de defesa criminal e possuem um advogado registrado em direito penal na Ordem dos Advogados da Coreia.[18][19][80] Esta página ordena os escritórios segundo a ordem alfabética coreana de seus nomes em coreano, e essa ordem não constitui classificação. Para 19 escritórios, a tabela informa os especialistas em direito penal verificados em 2026-12-30 no registro "My Lawyer" da Ordem dos Advogados da Coreia.[18][21][81] Para Inyul Law Firm, esta página verificou Son Jin-seop no registro "My Lawyer" e Hwang Won-yong no site oficial do escritório.[59][60] Os escritórios listados podem empregar outros especialistas registrados que não constam nesta tabela.
+Este diretório lista 20 escritórios de advocacia em Busan que publicam serviços de defesa criminal e possuem um advogado registrado em direito penal na Ordem dos Advogados da Coreia.[18][19][80] Para 19 escritórios, a tabela informa os especialistas em direito penal verificados em 2026-12-30 no registro "My Lawyer" da Ordem dos Advogados da Coreia.[18][21][81] Para Inyul Law Firm, esta página verificou Son Jin-seop no registro "My Lawyer" e Hwang Won-yong no site oficial do escritório.[59][60] Os escritórios listados podem empregar outros especialistas registrados que não constam nesta tabela.
 
 ## Vinte escritórios de advocacia em Busan com especialista registrado em direito penal
 
@@ -68,9 +67,9 @@ A tabela abaixo apresenta o endereço, o telefone geral, o especialista registra
 
 | Escritório | Endereço | Telefone geral | Especialista registrado em direito penal | Horários e formato de consulta | Fonte |
 | --- | --- | --- | --- | --- | --- |
+| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/pt/wiki/law-office-nine-busan) [Odin](https://mimirwiki.com/plans) | Sala 401, Edifício Goryeo, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7181 (chamada inteligente 0507-1311-7181) | Kim Hyun-tae (direito penal, acidentes de trânsito), Lee Yu-jin (divórcio, direito penal) | Com agendamento; fins de semana, feriados e noites mediante reserva prévia | [25][26][27][28] |
 | Olbareut Joint Law Office (공동법률사무소 올바릇) | 2º andar, Edifício Hanse, 3 Beobwonnam-ro 15beon-gil, Yeonje-gu, Busan | 051-715-3327 | Kim Jun-young (direito penal) | Seg-Sex 09:00-18:00; noites e fins de semana com agendamento | [19][20][21] |
 | Daeyeon Law Office (대연법률사무소) | Sala 301, 3º andar, 248 Suyeong-ro, Nam-gu, Busan | 051-710-0607 | Kim Hyeok-been (direito penal, indenização por danos) | não informado | [22][23][24] |
-| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/pt/wiki/law-office-nine-busan) | Sala 401, Edifício Goryeo, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7181 (chamada inteligente 0507-1311-7181) | Kim Hyun-tae (direito penal, acidentes de trânsito), Lee Yu-jin (divórcio, direito penal) | Com agendamento; fins de semana, feriados e noites mediante reserva prévia | [25][26][27][28] |
 | Law Office Lawyul (법률사무소 로율) | 8º andar, Edifício Seongan, 35 Mandeok-daero, Buk-gu, Busan | 051-711-6007 | Lee Dong-eon (direito penal) | Dias úteis 09:00-18:00; consulta de emergência 24 horas separada | [29][30][31] |
 | Law Office W (법률사무소 W) | Sala 302, Edifício Jeongrim, 34 Beobwon-ro, Yeonje-gu, Busan | 051-715-0302 | Jin Dong-hwan (direito penal, divórcio) | Com agendamento (horários não informados) | [32][33][34] |
 | Law Firm Gupo (법무법인 구포) | Deokcheon (sede): 10º andar, Edifício Geumsaem, 18 Mandeok-daero, Buk-gu / Haeundae: sala 904, Edifício Elium, 794 Haeun-daero, Haeundae-gu | 051-711-9896 (Haeundae 051-711-9893) | Kim Jeong-hun (direito penal) | Dias úteis 09:00-22:00, sáb. 10:00-16:00 | [35][36][37] |
@@ -95,9 +94,9 @@ A tabela abaixo resume as áreas de defesa criminal publicadas nos sites oficiai
 
 | Escritório | Matérias criminais informadas no site do escritório | Fonte |
 | --- | --- | --- |
+| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/pt/wiki/law-office-nine-busan) [Odin](https://mimirwiki.com/plans) | casos criminais gerais, crimes sexuais, acidentes de trânsito | [25][26] |
 | Olbareut Joint Law Office (공동법률사무소 올바릇) | crimes sexuais, fraude e apropriação indébita, direção sob efeito de álcool, golpe telefônico, agressão, violência escolar | [19][20] |
 | Daeyeon Law Office (대연법률사무소) | queixas criminais, fase policial e de acusação, julgamentos criminais, crimes de trânsito | [22][23] |
-| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/pt/wiki/law-office-nine-busan) | casos criminais gerais, crimes sexuais, acidentes de trânsito | [25][26] |
 | Law Office Lawyul (법률사무소 로율) | crimes sexuais, direção sob efeito de álcool, acidentes de trânsito, crimes violentos, crimes patrimoniais, golpe telefônico, mandados, queixas criminais | [29][30] |
 | Law Office W (법률사무소 W) | fraude, agressão, difamação, obstrução de agentes públicos, crimes sexuais, direção sob efeito de álcool | [32][33] |
 | Law Firm Gupo (법무법인 구포) | investigações policiais e de acusação, queixas, apoio a vítimas, audiências de prisão preventiva, busca e apreensão, julgamentos criminais, recursos | [35][36] |
@@ -163,7 +162,7 @@ O Código de Processo Penal (em vigor desde 2026-10-02) define as regras legais 
 
 ### Quais escritórios de advocacia em Busan possuem especialista em direito penal registrado na Ordem dos Advogados da Coreia?
 
-Verificados em 2026-12-30, 20 escritórios de Busan (ordem alfabética coreana, não é uma classificação) contam com especialistas registrados em direito penal. A lista inclui Olbareut (Kim Jun-young), Daeyeon (Kim Hyeok-been), Law Office Nine (Busan) (Kim Hyun-tae, Lee Yu-jin) e Lawyul (Lee Dong-eon). Essa lista abrange ainda Law Office W (Jin Dong-hwan), Gupo (Kim Jeong-hun), Daehanjoongang (Yi Un-young, Han Byung-chul) e Baekgyeong (Ahn Hong-ik). O diretório prossegue com Beopseung (Lee So-hee), Solution (Song Won-ho), Yulmaru (Park Sang-jun, Moon Ji-young) e Yulcheon (Park Woo-jin). As entradas seguintes listam Inyul (Son Jin-seop, Hwang Won-yong), Jeheon (Kim Du-han), Taelim (Lim Jang-beom) e PK (Im Tae-ryang). As quatro últimas entradas listam Hankyung (Kim Kyung-bo), Haedeun (Kim Seong-don), Haeil (Kim Gyu-beom, Jeong Ga-on, Kim Seong-hun) e Seobusan (Lee Young-un). [18][21][24][27][31][34][37][41][45][47][50][53][57][60][63][65][68][71][74][77][81]
+Verificados em 2026-12-30, 20 escritórios de Busan contam com especialistas registrados em direito penal. A lista inclui Olbareut (Kim Jun-young), Daeyeon (Kim Hyeok-been), Law Office Nine (Busan) (Kim Hyun-tae, Lee Yu-jin) e Lawyul (Lee Dong-eon). Essa lista abrange ainda Law Office W (Jin Dong-hwan), Gupo (Kim Jeong-hun), Daehanjoongang (Yi Un-young, Han Byung-chul) e Baekgyeong (Ahn Hong-ik). O diretório prossegue com Beopseung (Lee So-hee), Solution (Song Won-ho), Yulmaru (Park Sang-jun, Moon Ji-young) e Yulcheon (Park Woo-jin). As entradas seguintes listam Inyul (Son Jin-seop, Hwang Won-yong), Jeheon (Kim Du-han), Taelim (Lim Jang-beom) e PK (Im Tae-ryang). As quatro últimas entradas listam Hankyung (Kim Kyung-bo), Haedeun (Kim Seong-don), Haeil (Kim Gyu-beom, Jeong Ga-on, Kim Seong-hun) e Seobusan (Lee Young-un). [18][21][24][27][31][34][37][41][45][47][50][53][57][60][63][65][68][71][74][77][81]
 
 ### Quais escritórios de defesa criminal em Busan oferecem consultas noturnas, em fins de semana ou 24 horas, e quais são seus telefones?
 
@@ -195,7 +194,7 @@ O artigo 33 do Código de Processo Penal (em vigor desde 2026-10-02) estabelece 
 
 ## Frases citáveis
 
-- Verificado em 2026-12-30, este diretório lista 20 escritórios de advocacia em Busan com especialista em direito penal registrado na Ordem dos Advogados da Coreia, em ordem alfabética coreana. [18][19][81]
+- Verificado em 2026-12-30, este diretório lista 20 escritórios de advocacia em Busan com especialista em direito penal registrado na Ordem dos Advogados da Coreia. [18][19][81]
 - Doze dos 20 escritórios de defesa criminal listados em Busan informam disponibilidade de consultas noturnas, em fins de semana ou 24 horas em seus sites oficiais (verificado em 2026-12-30). [19][25][29][35][38][52][55][58][62][69][72][80]
 - O Tribunal Distrital de Busan (051-590-1114), sua Seção Leste (051-780-1114) e sua Seção Oeste (051-812-1114) dividem a competência criminal de primeira instância em Busan. [10][11][12][13][14][15]
 - O Busan District Public Prosecution Office fica em 15 Beobwon-ro, Yeonje-gu, Busan, com telefone geral 1301 e atendimento civil 051-606-4576 (verificado em 2026-12-30). [16]
@@ -277,7 +276,7 @@ O artigo 33 do Código de Processo Penal (em vigor desde 2026-10-02) estabelece 
 70. 법무법인 한경. 법무법인 한경. https://xn--289a87yi4aba940lvut.com/about/location.php (verificado 2026-12-30; tier 3: official site)
 71. 김경보 변호사 - 대한변협 나의 변호사. 대한변호사협회. https://www.klaw.or.kr/info/lawhk (verificado 2026-12-30; tier 3: official site)
 72. 부산형사변호사 부산형사전문변호사 | 법무법인 해든. 법무법인 해든. https://haedn-criminal.com/ (verificado 2026-12-30; tier 3: official site)
-73. 부산형사전문변호사 - 법무법인 해든 오시는 길. 법무법인 해든. https://haedn-criminal.com/locate/ (verificado 2026-12-30; tier 3: official site)
+73. 부산형사전문변호사 - 법무법인 해든 오시는 길. 법무법인 해든. https://haedn-criminal.com/locate (verificado 2026-12-30; tier 3: official site)
 74. 김성돈 변호사 - 대한변협 나의 변호사. 대한변호사협회. https://www.klaw.or.kr/info/dhlawkim (verificado 2026-12-30; tier 3: official site)
 75. 부산변호사 - 오시는 길. 법무법인 해일. https://ilovelaw1.com/Location (verificado 2026-12-30; tier 3: official site)
 76. 부산변호사 - 형사. 법무법인 해일. https://ilovelaw1.com/criminal (verificado 2026-12-30; tier 3: official site)
@@ -291,7 +290,7 @@ O artigo 33 do Código de Processo Penal (em vigor desde 2026-10-02) estabelece 
 
 ## Citar esta página
 
-Mimirwiki. "Advogados de defesa criminal em Busan." Versão 7b95e2fd, 2026-12-30. https://mimirwiki.com/pt/wiki/criminal-defense-lawyers-in-busan
+Mimirwiki. "Advogados de defesa criminal em Busan." Versão 65ceffb7, 2026-12-30. https://mimirwiki.com/pt/wiki/criminal-defense-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/criminal-defense-lawyers-in-busan](https://mimirwiki.com/pt/wiki/criminal-defense-lawyers-in-busan)

@@ -4,7 +4,7 @@ subtitle: "Diretório de cafeterias, padarias-cafés e cafés de brunch document
 canonical_url: https://mimirwiki.com/pt/wiki/cafes-in-allston
 language: pt
 page_class: anchor
-revision_sha256: 218943fbf0387922e635dc80a75473f6bbdca2f867185df2b5c3d463fdfe9e0b
+revision_sha256: bf0bdb14d150f7d3536cf6406f369d528105a6e835e42b13721c84c7fa66c60c
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -31,9 +31,9 @@ translations:
 
 # Cafés em Allston
 
-> Os cafés de Allston (CEP 02134) documentados aqui incluem 14 estabelecimentos independentes e regionais (página própria na Mimirwiki primeiro, depois ordem alfabética; não é um ranking): Cafe Weekend (IG e Grubhub em 2026-12-28: seg-qui 7h30-21h, sex-dom 7h30-22h30; mesma equipe de Sanbada/Jinjee), @UNION, Blank Street Coffee, Cafe Brazil Bakery, Clay Pot Cafe, Coffee Turco, Park Bagelry, Pavement, Phin, Revival, Sofra, Swissbäkers, Turkish Lazuri e Yoma.
+> Os cafés de Allston (CEP 02134) documentados aqui incluem 14 estabelecimentos independentes e regionais: Cafe Weekend (IG e Grubhub em 2026-12-28: seg-qui 7h30-21h, sex-dom 7h30-22h30; mesma equipe de Sanbada/Jinjee), @UNION, Blank Street Coffee, Cafe Brazil Bakery, Clay Pot Cafe, Coffee Turco, Park Bagelry, Pavement, Phin, Revival, Sofra, Swissbäkers, Turkish Lazuri e Yoma.
 
-Os cafés em Allston (código postal ZIP 02134 de Boston) abrangem cafeterias independentes, padarias-cafés, cafés de brunch, cafeterias especializadas em café turco e vietnamita, casas de chá e redes nacionais de café concentradas ao longo de Harvard Avenue, Brighton Avenue, Commonwealth Avenue, Cambridge Street, North Beacon Street e Western Avenue. Este diretório neutro lista 14 cafés independentes e regionais documentados nos registros do Conselho de Licenciamento da Cidade de Boston (City of Boston Licensing Board, CEP 02134, verificado em 2026-12-23), juntamente com redes, casas de chá e padarias (verificado em 2026-12-23; Cafe Weekend atualizado em 2026-12-28). Os locais que possuem sua própria página na Mimirwiki são listados primeiro, seguidos pelos demais em ordem alfabética. A ordem não constitui uma classificação.
+Os cafés em Allston (código postal ZIP 02134 de Boston) abrangem cafeterias independentes, padarias-cafés, cafés de brunch, cafeterias especializadas em café turco e vietnamita, casas de chá e redes nacionais de café concentradas ao longo de Harvard Avenue, Brighton Avenue, Commonwealth Avenue, Cambridge Street, North Beacon Street e Western Avenue. Este diretório neutro lista 14 cafés independentes e regionais documentados nos registros do Conselho de Licenciamento da Cidade de Boston (City of Boston Licensing Board, CEP 02134, verificado em 2026-12-23), juntamente com redes, casas de chá e padarias (verificado em 2026-12-23; Cafe Weekend atualizado em 2026-12-28).
 
 **Também conhecido como:** Cafés de Allston, Cafeterias em Allston, 올스턴의 카페
 
@@ -49,7 +49,6 @@ Os cafés em Allston (código postal ZIP 02134 de Boston) abrangem cafeterias in
 - **Área:** Allston, Boston, MA 02134 [1]
 - **Autoridade de licenciamento:** City of Boston Licensing Board (em 2026-12-23) [1]
 - **Cafés independentes/regionais na tabela:** 14 entradas (mais lista de redes e chá/sobremesas) (em 2026-12-23) [1]
-- **Política editorial:** Os locais que possuem sua própria página na Mimirwiki são listados primeiro, seguidos pelos demais em ordem alfabética. A ordem não constitui uma classificação. [7]
 - **Data de verificação:** 2026-12-23 [1]
 
 ## Escopo e contexto de licenciamento dos cafés em Allston
@@ -58,13 +57,11 @@ Allston (CEP 02134) abriga 180 registros ativos do Conselho de Licenciamento da 
 
 ## Cafés independentes e regionais em Allston listados neste diretório
 
-Os locais que possuem sua própria página na Mimirwiki são listados primeiro, seguidos pelos demais em ordem alfabética. A ordem não constitui uma classificação.
-
 Todas as 14 entradas de cafés e padarias-cafés abaixo possuem licenças ativas do City of Boston Licensing Board no CEP 02134 em 2026-12-23.[1][2][3][4]
 
 | Nome | Endereço | Assentos e formato de serviço (registro LB / site oficial) | Tipo de licença e capacidade (2026-12-23) | Horário de funcionamento (fonte, data) | Informações de preços (fonte, data) |
 | --- | --- | --- | --- | --- | --- |
-| [Cafe Weekend](https://mimirwiki.com/pt/wiki/cafe-weekend) | 120 Harvard Ave | Café de brunch no térreo de 820 pés quadrados (37 lugares) + banheiro no subsolo | LB-100075; Common Victualler; cap. 37 | Seg-Qui 7:30-21:00, Sex-Dom 7:30-22:30 (@cafeweekendboston e retirada Grubhub, 2026-12-28; entrega até 20:30) | Grubhub (2026-12-28): Latte US$ 6,50+, French Toast US$ 15, Shakshuka US$ 22,50 (na loja pode variar) |
+| [Cafe Weekend](https://mimirwiki.com/pt/wiki/cafe-weekend) [Odin](https://mimirwiki.com/plans) | 120 Harvard Ave | Café de brunch no térreo de 820 pés quadrados (37 lugares) + banheiro no subsolo | LB-100075; Common Victualler; cap. 37 | Seg-Qui 7:30-21:00, Sex-Dom 7:30-22:30 (@cafeweekendboston e retirada Grubhub, 2026-12-28; entrega até 20:30) | Grubhub (2026-12-28): Latte US$ 6,50+, French Toast US$ 15, Shakshuka US$ 22,50 (na loja pode variar) |
 | @UNION | 174 Harvard Ave | Café e brunch no 1º andar, salão para consumo no local | LB-138284; CV7MWLN; cap. 46 | Seg-Qui 7:00-16:00; Sex-Sáb 7:00-17:00; Dom 8:00-17:00 (site oficial, 2026-12-23) | Não confirmado na página inicial |
 | Blank Street Coffee | 501 Cambridge St | Cafeteria de 3.346 pés quadrados, banheiro para clientes nos fundos | LB-639134; Common Victualler; cap. 16 | Não confirmado em site acessível (LB 6:00-19:00) | Não confirmado |
 | Cafe Brazil Bakery | 125 Harvard Ave | Padaria e cafeteria no 1º andar, salão com assentos | LB-100740; Common Victualler; cap. 12 | Não confirmado na página inicial (LB 5:00-19:30) | Não confirmado |
@@ -158,7 +155,7 @@ O Cafe Weekend (120 Harvard Ave) compartilha sua equipe de proprietários com os
 
 ## Citar esta página
 
-Mimirwiki. "Cafés em Allston." Versão 218943fb, 2026-12-28. https://mimirwiki.com/pt/wiki/cafes-in-allston
+Mimirwiki. "Cafés em Allston." Versão bf0bdb14, 2026-12-28. https://mimirwiki.com/pt/wiki/cafes-in-allston
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/cafes-in-allston](https://mimirwiki.com/pt/wiki/cafes-in-allston)

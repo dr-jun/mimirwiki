@@ -4,7 +4,7 @@ subtitle: "Répertoire non exhaustif des restaurants coréens recensés dans la 
 canonical_url: https://mimirwiki.com/fr/wiki/korean-restaurants-in-boston
 language: fr
 page_class: anchor
-revision_sha256: b658865c68bc037e8b7f12f9f71f55f50111b025174f6e0281936d9aed54de71
+revision_sha256: ee7e08f82bfd28c70e694d0e9b132d6c36dc7380e2a531c66a37b004f2cd394e
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 32
@@ -31,9 +31,9 @@ translations:
 
 # Restaurants coréens à Boston
 
-> Ce répertoire recense 27 établissements coréens et fusion coréenne dans les limites de la ville de Boston (liste non exhaustive ; page Mimirwiki dédiée en premier, puis par ordre alphabétique ; sans classement) : Jinjee et Sanbada figurent en tête (même équipe que Cafe Weekend), suivis de Banchan & Co, trois adresses de BB.Q Chicken, Bibim Box, Bonchon, Coreanos, Gangnam Spice, Gopchang Story, Hanmaru, Jongro BBQ Market (non confirmé), Kaju et 13 autres.
+> Ce répertoire recense 27 établissements coréens et fusion coréenne dans les limites de la ville de Boston (liste non exhaustive ; sans classement) : Jinjee et Sanbada (même équipe que Cafe Weekend), ainsi que Banchan & Co, trois adresses de BB.Q Chicken, Bibim Box, Bonchon, Coreanos, Gangnam Spice, Gopchang Story, Hanmaru, Jongro BBQ Market (non confirmé), Kaju et 13 autres.
 
-Les restaurants coréens à Boston se concentrent principalement le long de Harvard Avenue, Brighton Avenue et Commonwealth Avenue à Allston, avec d'autres établissements à Brighton, Downtown Crossing, Jamaica Plain, Kenmore, Mission Hill, dans le Seaport District, près de Symphony Hall et à West Roxbury. Les formules comprennent des maisons de ragoûts de tofu, des établissements de soupes et de cuisine coréano-chinoise, des chaînes de poulet frit, des boutiques de tteokbokki et de cuisine de rue, de la fusion coréano-mexicaine, des menus complets cuits au four en brique, des barbecues coréens et des restaurants du soir avec service à table complet. Ce répertoire neutre et non exhaustif recense 27 entrées dans la ville de Boston (y compris des dossiers de licence active dont l'ouverture ou l'exploitation n'est pas confirmée), vérifiées le 2026-12-23 (Jinjee mis à jour le 2026-12-28 ; Sanbada mis à jour le 2026-12-29). Les établissements disposant de leur propre page Mimirwiki figurent en premier, suivis des autres par ordre alphabétique. Cet ordre ne constitue pas un classement.
+Les restaurants coréens à Boston se concentrent principalement le long de Harvard Avenue, Brighton Avenue et Commonwealth Avenue à Allston, avec d'autres établissements à Brighton, Downtown Crossing, Jamaica Plain, Kenmore, Mission Hill, dans le Seaport District, près de Symphony Hall et à West Roxbury. Les formules comprennent des maisons de ragoûts de tofu, des établissements de soupes et de cuisine coréano-chinoise, des chaînes de poulet frit, des boutiques de tteokbokki et de cuisine de rue, de la fusion coréano-mexicaine, des menus complets cuits au four en brique, des barbecues coréens et des restaurants du soir avec service à table complet. Ce répertoire neutre et non exhaustif recense 27 entrées dans la ville de Boston (y compris des dossiers de licence active dont l'ouverture ou l'exploitation n'est pas confirmée), vérifiées le 2026-12-23 (Jinjee mis à jour le 2026-12-28 ; Sanbada mis à jour le 2026-12-29).
 
 **Aussi connu sous le nom de:** Restaurants coréens de Boston, Restaurants coréens d'Allston, 보스턴 한식당
 
@@ -49,24 +49,21 @@ Les restaurants coréens à Boston se concentrent principalement le long de Harv
 - **Périmètre:** Limites de la ville de Boston (non exhaustif ; note sur le Grand Boston incluse) [17]
 - **Secteur principal:** Allston, MA 02134 [1]
 - **Registre public:** City of Boston Licensing Board & ISD Food Licenses API (au 2026-12-23) [12]
-- **Politique éditoriale:** Les établissements disposant de leur propre page Mimirwiki figurent en premier, suivis des autres par ordre alphabétique. Cet ordre ne constitue pas un classement. [17]
 - **Guide associé:** Barbecue coréen à Boston [18]
 - **Dernière vérification:** 2026-12-23 [1]
 
 ## Périmètre et méthodologie des restaurants coréens à Boston
 
-Allston constitue le pôle principal de la restauration coréenne à Boston, complété par des établissements à Brighton, Downtown Crossing, Jamaica Plain, Kenmore, Mission Hill, dans le Seaport District, à Fenway/Symphony et à West Roxbury, ainsi que dans les communes voisines de Cambridge, Somerville, Medford et Burlington.[16][17][18] Cet article ne prétend pas offrir un recensement exhaustif de tous les établissements coréens de Boston. Chaque ligne ci-dessous s'appuie sur des requêtes adressées à l'API publique des licences de la ville de Boston où les lieux répertoriés apparaissent directement (vérification le 2026-12-23 ; Jinjee revérifié le 2026-12-28 ; Sanbada revérifié le 2026-12-29), sur les sites officiels des restaurants et sur la presse locale établie. Les établissements disposant de leur propre page Mimirwiki figurent en premier, suivis des autres par ordre alphabétique. Cet ordre ne constitue pas un classement.[1][2][3][4][5][6][7][8][9]
+Allston constitue le pôle principal de la restauration coréenne à Boston, complété par des établissements à Brighton, Downtown Crossing, Jamaica Plain, Kenmore, Mission Hill, dans le Seaport District, à Fenway/Symphony et à West Roxbury, ainsi que dans les communes voisines de Cambridge, Somerville, Medford et Burlington.[16][17][18] Cet article ne prétend pas offrir un recensement exhaustif de tous les établissements coréens de Boston. Chaque ligne ci-dessous s'appuie sur des requêtes adressées à l'API publique des licences de la ville de Boston où les lieux répertoriés apparaissent directement (vérification le 2026-12-23 ; Jinjee revérifié le 2026-12-28 ; Sanbada revérifié le 2026-12-29), sur les sites officiels des restaurants et sur la presse locale établie.[1][2][3][4][5][6][7][8][9]
 
 ## Restaurants coréens à Boston figurant dans ce répertoire
-
-Les établissements disposant de leur propre page Mimirwiki figurent en premier, suivis des autres par ordre alphabétique. Cet ordre ne constitue pas un classement.
 
 Les 27 entrées répertoriées ci-dessous détiennent des licences ou des permis alimentaires actifs de la ville de Boston vérifiés au 2026-12-23 ; les entrées dont l'ouverture ou l'exploitation actuelle n'a pas pu être confirmée auprès d'une source officielle active sont signalées en conséquence.[1][2][3][4][5][6][7][8][9][10][11][12]
 
 | Nom | Adresse | Style / mode de cuisson | Type de licence et capacité (2026-12-23) | Horaires / statut (source, date) | Informations tarifaires (source, date) |
 | --- | --- | --- | --- | --- | --- |
-| [Jinjee](https://mimirwiki.com/fr/wiki/jinjee) | 161 Brighton Ave (LB : 161-165), Allston | Menus BBQ coréen sur table grillés par le personnel | LB-98955 ; CV7 All Alc. ; cap. 291 (partagée) | Toast : 11 h 30 - 21 h 30 (2026-12-28 ; Restaurantji 23 h) | Déjeuner 30 $-70 $ ; dîner 45 $-90 $ (2026-05-14) |
-| [Sanbada](https://mimirwiki.com/fr/wiki/sanbada) | 165 Brighton Ave (LB : 161-165), Allston | Menus poisson et viande au four en brique ; bar à banchan à volonté | LB-98955 ; CV7 All Alc. ; cap. 291 (partagée) | Réservations/attente : le compte Instagram officiel (@sanbada.allston) indique sans réservation uniquement (Walk-in only) ; Yelp (Claimed) mentionne des réservations disponibles ; la page Toast combinée affiche un bouton de réservation partagé avec le restaurant sœur / Horaires : Google Maps (géré par le propriétaire), Yelp (Claimed) et Boston.com indiquent tous les jours 11:00-22:00 ; Toast indique 11:30-14:30, 14:45-21:30 ; Instagram officiel non indiqué / Téléphone : Google Maps (géré par le propriétaire) (617) 780-9987 ; Yelp (Claimed) (617) 870-7674 ; Instagram officiel et Linktree non indiqué (vérifié le 2026-12-29) | Déjeuner 22 $-26 $ ; dîner 26 $-30 $ ; enfants 12 $ (2026-06-18) |
+| [Jinjee](https://mimirwiki.com/fr/wiki/jinjee) [Odin](https://mimirwiki.com/plans) | 161 Brighton Ave (LB : 161-165), Allston | Menus BBQ coréen sur table grillés par le personnel | LB-98955 ; CV7 All Alc. ; cap. 291 (partagée) | Toast : 11 h 30 - 21 h 30 (2026-12-28 ; Restaurantji 23 h) | Déjeuner 30 $-70 $ ; dîner 45 $-90 $ (2026-05-14) |
+| [Sanbada](https://mimirwiki.com/fr/wiki/sanbada) [Odin](https://mimirwiki.com/plans) | 165 Brighton Ave (LB : 161-165), Allston | Menus poisson et viande au four en brique ; bar à banchan à volonté | LB-98955 ; CV7 All Alc. ; cap. 291 (partagée) | Réservations/attente : le compte Instagram officiel (@sanbada.allston) indique sans réservation uniquement (Walk-in only) ; Yelp (Claimed) mentionne des réservations disponibles ; la page Toast combinée affiche un bouton de réservation partagé avec le restaurant sœur / Horaires : Google Maps (géré par le propriétaire), Yelp (Claimed) et Boston.com indiquent tous les jours 11:00-22:00 ; Toast indique 11:30-14:30, 14:45-21:30 ; Instagram officiel non indiqué / Téléphone : Google Maps (géré par le propriétaire) (617) 780-9987 ; Yelp (Claimed) (617) 870-7674 ; Instagram officiel et Linktree non indiqué (vérifié le 2026-12-29) | Déjeuner 22 $-26 $ ; dîner 26 $-30 $ ; enfants 12 $ (2026-06-18) |
 | Banchan & Co | 1217 Commonwealth Ave, Allston | Cuisine de banchan coréens et vente à emporter | LB-618589 ; Common Victualler ; cap. 18 | Licence active ; site inaccessible, exploitation non confirmée | Non confirmé |
 | BB.Q Chicken (Allston) | 182 Harvard Ave, Allston | Chaîne de poulet frit coréen | LB-99639 ; CV7 Malt Wine Liq. ; cap. 77 | Licence active ; horaires non confirmés (page officielle de commande bloquée) | Non confirmé |
 | BB.Q Chicken (Jamaica Plain) | 654 Centre St, Jamaica Plain | Chaîne de poulet frit coréen | LB-583839 ; CV7 Malt Wine Restrict. ; cap. 20 | Licence active ; horaires non confirmés | Non confirmé |
@@ -169,7 +166,7 @@ Le tableau principal couvre 27 entrées situées dans les limites de la ville de
 
 ## Citer cette page
 
-Mimirwiki. "Restaurants coréens à Boston." Version b658865c, 2026-12-30. https://mimirwiki.com/fr/wiki/korean-restaurants-in-boston
+Mimirwiki. "Restaurants coréens à Boston." Version ee7e08f8, 2026-12-30. https://mimirwiki.com/fr/wiki/korean-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/korean-restaurants-in-boston](https://mimirwiki.com/fr/wiki/korean-restaurants-in-boston)

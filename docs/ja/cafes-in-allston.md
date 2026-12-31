@@ -4,7 +4,7 @@ subtitle: "オールストン（郵便番号02134）に記録されているコ�
 canonical_url: https://mimirwiki.com/ja/wiki/cafes-in-allston
 language: ja
 page_class: anchor
-revision_sha256: 82f98c12f000fadc7b90146e48798cd40daaf04dd0ecea403787fb3738b0d67e
+revision_sha256: e7f7d14595bacc0a43444e4b3d23d405d4e508b7a5454c437b522aacacb7010d
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -31,9 +31,9 @@ translations:
 
 # オールストンのカフェ
 
-> ここに記録されているオールストン（郵便番号02134）のカフェには、14軒の独立系および地域密着型店舗が含まれる（独自のMimirwikiページがある店舗が先、以降はアルファベット順でありランキングではない）。対象店舗は、Cafe Weekend（IGおよびGrubhubで2026年12月28日確認: 月～木 7:30～21:00、金～日 7:30～22:30。SanbadaやJinjeeと同じ運営チーム）、@UNION、Blank Street Coffee、Cafe Brazil Bakery、Clay Pot Cafe、Coffee Turco、Park Bagelry、Pavement、Phin、Revival、Sofra、Swissbäkers、Turkish Lazuri、およびYomaである。
+> ここに記録されているオールストン（郵便番号02134）のカフェには、14軒の独立系および地域密着型店舗が含まれる。対象店舗は、Cafe Weekend（IGおよびGrubhubで2026年12月28日確認: 月～木 7:30～21:00、金～日 7:30～22:30。SanbadaやJinjeeと同じ運営チーム）、@UNION、Blank Street Coffee、Cafe Brazil Bakery、Clay Pot Cafe、Coffee Turco、Park Bagelry、Pavement、Phin、Revival、Sofra、Swissbäkers、Turkish Lazuri、およびYomaである。
 
-オールストン（ボストン市、郵便番号02134）のカフェには、ハーバード・アベニュー（Harvard Avenue）、ブライトン・アベニュー（Brighton Avenue）、コモンウェルス・アベニュー（Commonwealth Avenue）、ケンブリッジ・ストリート（Cambridge Street）、ノース・ビーコン・ストリート（North Beacon Street）、およびウェスタン・アベニュー（Western Avenue）沿いに集まる独立系コーヒーハウス、ベーカリーカフェ、ブランチカフェ、トルコ式およびベトナム式のスペシャルティコーヒーショップ、ティーカフェ、ならびに全国展開のコーヒーチェーンが含まれる。この中立的なディレクトリでは、ボストン市ライセンス委員会（City of Boston Licensing Board）の記録（郵便番号02134、2026年12月23日確認）から文書化された14軒の独立系および地域密着型カフェと、チェーン店、ティーショップ、ベーカリーの一覧（2026年12月23日確認、Cafe Weekendは2026年12月28日更新）を掲載している。独自のMimirwikiページを持つ店舗を最初に掲載し、残りはアルファベット順としている。この順序はランキングではない。
+オールストン（ボストン市、郵便番号02134）のカフェには、ハーバード・アベニュー（Harvard Avenue）、ブライトン・アベニュー（Brighton Avenue）、コモンウェルス・アベニュー（Commonwealth Avenue）、ケンブリッジ・ストリート（Cambridge Street）、ノース・ビーコン・ストリート（North Beacon Street）、およびウェスタン・アベニュー（Western Avenue）沿いに集まる独立系コーヒーハウス、ベーカリーカフェ、ブランチカフェ、トルコ式およびベトナム式のスペシャルティコーヒーショップ、ティーカフェ、ならびに全国展開のコーヒーチェーンが含まれる。この中立的なディレクトリでは、ボストン市ライセンス委員会（City of Boston Licensing Board）の記録（郵便番号02134、2026年12月23日確認）から文書化された14軒の独立系および地域密着型カフェと、チェーン店、ティーショップ、ベーカリーの一覧（2026年12月23日確認、Cafe Weekendは2026年12月28日更新）を掲載している。
 
 **別名:** オールストンのカフェ一覧, オールストンのコーヒーショップ, 올스턴의 카페
 
@@ -49,7 +49,6 @@ translations:
 - **エリア:** マサチューセッツ州ボストン市オールストン 02134 [1]
 - **許認可当局:** ボストン市ライセンス委員会（City of Boston Licensing Board） (時点 2026-12-23) [1]
 - **表内の独立系・地域カフェ数:** 14件（チェーン店およびティー・デザート店一覧を除く） (時点 2026-12-23) [1]
-- **編集方針:** 独自のMimirwikiページを持つ店舗を最初に掲載し、残りはアルファベット順としている。この順序はランキングではない。 [7]
 - **確認日:** 2026-12-23 [1]
 
 ## オールストンのカフェの対象範囲と許認可の背景
@@ -58,13 +57,11 @@ translations:
 
 ## 本ディレクトリに掲載されているオールストンの独立系および地域カフェ
 
-独自のMimirwikiページを持つ店舗を最初に掲載し、残りはアルファベット順としている。この順序はランキングではない。
-
 以下のカフェおよびベーカリーカフェ全14件は、2026年12月23日現在、郵便番号02134においてボストン市ライセンス委員会の有効なライセンスを保有している。[1][2][3][4]
 
 | 店舗名 | 住所 | 座席・サービス形態（LB記録／公式サイト） | ライセンス種別・定員（2026-12-23） | 営業時間（出典、確認日） | 価格情報（出典、確認日） |
 | --- | --- | --- | --- | --- | --- |
-| [Cafe Weekend](https://mimirwiki.com/ja/wiki/cafe-weekend) | 120 Harvard Ave | 820平方フィートの1階ブランチカフェ（37席）＋地下トイレ | LB-100075; Common Victualler（一般飲食店営業許可）; 定員37 | 月～木 7:30～21:00、金～日 7:30～22:30（@cafeweekendbostonおよびGrubhub店頭受取、2026-12-28。配達は20:30まで） | Grubhub（2026-12-28）: ラテ 6.50ドル～、フレンチトースト 15ドル、シャクシュカ 22.50ドル（店内価格は異なる場合あり） |
+| [Cafe Weekend](https://mimirwiki.com/ja/wiki/cafe-weekend) [オーディン](https://mimirwiki.com/plans) | 120 Harvard Ave | 820平方フィートの1階ブランチカフェ（37席）＋地下トイレ | LB-100075; Common Victualler（一般飲食店営業許可）; 定員37 | 月～木 7:30～21:00、金～日 7:30～22:30（@cafeweekendbostonおよびGrubhub店頭受取、2026-12-28。配達は20:30まで） | Grubhub（2026-12-28）: ラテ 6.50ドル～、フレンチトースト 15ドル、シャクシュカ 22.50ドル（店内価格は異なる場合あり） |
 | @UNION | 174 Harvard Ave | 1階のコーヒー＆ブランチカフェ、イートインスペースあり | LB-138284; CV7MWLN; 定員46 | 月～木 7:00～16:00、金～土 7:00～17:00、日 8:00～17:00（公式サイト、2026-12-23） | ホームページ上で未確認 |
 | Blank Street Coffee | 501 Cambridge St | 3,346平方フィートのコーヒーショップ、奥に客用トイレあり | LB-639134; Common Victualler; 定員16 | アクセス可能なサイト上で未確認（LB記録では6:00～19:00） | 未確認 |
 | Cafe Brazil Bakery | 125 Harvard Ave | 1階のベーカリー＆コーヒーカフェ、着席スペースあり | LB-100740; Common Victualler; 定員12 | ホームページ上で未確認（LB記録では5:00～19:30） | 未確認 |
@@ -158,7 +155,7 @@ Boston.com（2026年3月18日）によると、Cafe Weekend（120 Harvard Ave）
 
 ## このページを引用する
 
-Mimirwiki. "オールストンのカフェ." 版 82f98c12, 2026-12-28. https://mimirwiki.com/ja/wiki/cafes-in-allston
+Mimirwiki. "オールストンのカフェ." 版 e7f7d145, 2026-12-28. https://mimirwiki.com/ja/wiki/cafes-in-allston
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/cafes-in-allston](https://mimirwiki.com/ja/wiki/cafes-in-allston)

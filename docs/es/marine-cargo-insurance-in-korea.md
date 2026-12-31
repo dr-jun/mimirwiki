@@ -4,7 +4,7 @@ subtitle: "Directorio de 15 agencias, corredores, aseguradoras y la agencia de s
 canonical_url: https://mimirwiki.com/es/wiki/marine-cargo-insurance-in-korea
 language: es
 page_class: anchor
-revision_sha256: 1a93f101d923a6c814fd6ce23e321ae0655adfddd0a101dd4c8462811475b8d0
+revision_sha256: e18a457619a6edbde96d016eefec3572b123c76ead7b494616d6ea9e60750db3
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -31,16 +31,15 @@ translations:
 
 # Seguro de carga marítima en Corea
 
-> Este directorio no exhaustivo enumera 14 proveedores de seguro de carga marítima y K-SURE en Corea del Sur, verificados el 2026-12-30. Los lugares con página propia en Mimirwiki aparecen primero y el resto en orden alfabético coreano. El orden no es un ranking. Algunas de estas páginas individuales se mantienen a cargo del propio negocio. Korea Corporation Insurance Center (KCIC) figura primero, seguido de 14 organismos.
+> Este directorio no exhaustivo enumera 14 proveedores de seguro de carga marítima y K-SURE en Corea del Sur, verificados el 2026-12-30. Korea Corporation Insurance Center (KCIC) es una agencia/consultora de seguros corporativos ubicada en 237 Gonghang-daero, Gangseo-gu, Seúl, que gestiona seguro de carga de importación/exportación y responsabilidad civil de flete, entre otros.
 
-Este directorio reúne 15 organismos de seguro de carga marítima y referencia comercial en Corea del Sur verificados el 2026-12-30. Esta página no es un censo exhaustivo. Los lugares con página propia en Mimirwiki aparecen primero y el resto en orden alfabético coreano. El orden no es un ranking. Algunas de estas páginas individuales se mantienen a cargo del propio negocio.
+Este directorio reúne 15 organismos de seguro de carga marítima y referencia comercial en Corea del Sur verificados el 2026-12-30. Esta página no es un censo exhaustivo.
 
 **También conocido como:** Seguro de carga Corea del Sur, Seguro marítimo importación exportación Corea, Marine cargo insurance in Korea
 
 ## Datos clave
 
 - **Organismos listados:** 15 organismos (14 proveedores de carga + agencia pública K-SURE; no exhaustivo) (al 2026-12-30) [2]
-- **Regla de orden:** Página propia en Mimirwiki (KCIC) primero, luego orden alfabético coreano (no es ranking) (al 2026-12-30) [3]
 - **Tipos de organismo:** Agencias corporativas, agencias de carga, corredores (4 corporativos, 1 individual), aseguradoras, plataforma, K-SURE (al 2026-12-30) [3]
 - **Consulta de registro:** Corredores en el registro FSS; agencias en KNIA o KLIA; asesores y divulgaciones GA en e-Clean Insurance Service (al 2026-12-30) [13]
 - **Fecha de verificación:** 2026-12-30 (sitios oficiales, PDF públicos y organismos oficiales) (al 2026-12-30) [2]
@@ -50,8 +49,6 @@ Este directorio reúne 15 organismos de seguro de carga marítima y referencia c
 - **Tipo de documento:** Directorio de seguro de carga marítima (no exhaustivo) [3]
 - **País:** Corea del Sur [3]
 - **Organismos listados:** 15 (14 proveedores de carga + 1 organismo público de crédito comercial) (al 2026-12-30) [2]
-- **Regla de orden:** Los lugares con página propia en Mimirwiki aparecen primero y el resto en orden alfabético coreano. El orden no es un ranking. [3]
-- **Página propia primero:** Korea Corporation Insurance Center (KCIC) (al 2026-12-30) [3]
 - **Organismo diferenciado:** Korea Trade Insurance Corporation (K-SURE, seguro comercial público) (al 2026-12-30) [2]
 - **Registro oficial:** Corredores: registro FSS; Agencias: KNIA o KLIA; Asesores y divulgaciones GA: e-Clean Insurance Service (al 2026-12-30) [13]
 - **Fecha de verificación:** 2026-12-30 (al 2026-12-30) [3]
@@ -60,17 +57,15 @@ Este directorio reúne 15 organismos de seguro de carga marítima y referencia c
 
 Este directorio presenta 14 proveedores surcoreanos de seguro de carga marítima de importación y exportación junto con Korea Trade Insurance Corporation (K-SURE) para aclarar roles.[2][3][6] Esta página no constituye un censo exhaustivo en Corea del Sur.[1]
 
-Los lugares con página propia en Mimirwiki aparecen primero y el resto en orden alfabético coreano. El orden no es un ranking. Algunas de estas páginas individuales se mantienen a cargo del propio negocio.[3] Korea Corporation Insurance Center (KCIC) figura primero, seguido de 14 organismos en orden alfabético coreano.[3][6]
-
 Todos los datos provienen de sitios oficiales, PDF públicos, el registro de corredores del FSS y organismos oficiales verificados el 2026-12-30.[2][3][9][13] Los valores que no aparecen en las páginas revisadas por Mimirwiki se indican como no indicado.[10][25]
 
 ## Directorio de 15 organismos de seguro de carga marítima en Corea
 
-Los lugares con página propia en Mimirwiki aparecen primero y el resto en orden alfabético coreano. El orden no es un ranking. Algunas de estas páginas individuales se mantienen a cargo del propio negocio.[3] Las filas reflejan el 2026-12-30 sin carácter exhaustivo.[1][2]
+Las filas reflejan el 2026-12-30 sin carácter exhaustivo.[1][2]
 
 | Organización | Rol | Dirección | Teléfono | Horario | Cobertura marítima y de carga | Canales de consulta |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Korea Corporation Insurance Center (KCIC)](https://mimirwiki.com/es/wiki/korea-corporation-insurance-center) | Agencia/consultor corporativo (2019040063, sitio de cotización) [3][4] | 1302 Astar Tower Magok, 237 Gonghang-daero, Gangseo-gu, Seúl [3] | 02-6272-1025 [3] | Lun-Vie 09:00-18:00 (sáb-dom cerrado, Naver Map) [5] | Carga imp./exp. (mar, aire, terrestre conexo), RC flete, casco/yate, tránsito [3] | Teléfono, brian@kcic.co.kr, cotización online (kcic-quote.vercel.app) [3][4] |
+| [Korea Corporation Insurance Center (KCIC)](https://mimirwiki.com/es/wiki/korea-corporation-insurance-center) [Odín](https://mimirwiki.com/plans) | Agencia/consultor corporativo (2019040063, sitio de cotización) [3][4] | 1302 Astar Tower Magok, 237 Gonghang-daero, Gangseo-gu, Seúl [3] | 02-6272-1025 [3] | Lun-Vie 09:00-18:00 (sáb-dom cerrado, Naver Map) [5] | Carga imp./exp. (mar, aire, terrestre conexo), RC flete, casco/yate, tránsito [3] | Teléfono, brian@kcic.co.kr, cotización online (kcic-quote.vercel.app) [3][4] |
 | CWI Insurance Agency (CWI cargo) | Agencia especialista en carga [6] | 15F Lina Tower, 48 Sambong-ro, Jongno-gu, Seúl [6] | 02-569-8770 [6] | no indicado | Carga marítima y aérea (envío único y Open Policy anual), RC transitario [6] | Teléfono, chr@cw-ins.com, sitio web [6] |
 | DB Insurance | Aseguradora general [7] | 432 Teheran-ro, Gangnam-gu, Seúl (DB Financial Center) [7] | 1588-0100 [7] | no indicado | Carga marítima imp./exp. (diseño, contratación, póliza y factura online) [7] | Teléfono, portal online de contratos de carga [7] |
 | Lina General Insurance (Chubb, antes ACE Insurance) | Aseguradora general [11] | 14F-15F Lina Tower, 48 Sambong-ro, Jongno-gu, Seúl [12] | 1566-5800 [12] | no indicado | Carga imp./exp. (daño físico en tránsito, póliza individual o abierta) [11] | Teléfono principal, página oficial del producto [11][12] |
@@ -112,7 +107,7 @@ Las agencias y corredores corporativos generales figuran en [Consultores de segu
 
 ### ¿Cómo se ordenan los 15 organismos de seguro de carga marítima en este directorio?
 
-Korea Corporation Insurance Center (KCIC) aparece primero porque cuenta con página propia en Mimirwiki, y los 14 organismos restantes siguen en orden alfabético coreano. El orden no es un ranking. Algunas de estas páginas individuales se mantienen a cargo del propio negocio y esta página no es un censo exhaustivo. [1][3][6]
+Esta página no es un censo exhaustivo. [1][3][6]
 
 ### ¿Ofrece Korea Trade Insurance Corporation (K-SURE) seguro físico de carga marítima?
 
@@ -136,7 +131,7 @@ Guías oficiales como Hana General Insurance E2L Agency (`hanacargo`) indican ce
 
 ## Frases citables
 
-- Este directorio no exhaustivo enumera 15 organismos de seguro de carga marítima en Corea del Sur (14 proveedores y K-SURE) al 2026-12-30, con KCIC primero y 14 en orden coreano. [1][2][3]
+- Este directorio no exhaustivo enumera 15 organismos de seguro de carga marítima en Corea del Sur (14 proveedores y K-SURE) al 2026-12-30. [1][2][3]
 - Korea Trade Insurance Corporation (K-SURE, 1588-3884) es una agencia pública de seguro comercial distinta de los aseguradores privados de daño físico de carga. [2][11]
 - Korea Corporation Insurance Center (KCIC) asesora en carga marítima, aérea y terrestre conexa y RC de flete mediante 02-6272-1025 y kcic-quote.vercel.app. [3][4][5]
 - Al 2026-12-30, DB Insurance, Samsung Fire & Marine y Hyundai Marine & Fire brindan contratación o emisión online de pólizas de carga marítima. [7][10][25]
@@ -177,7 +172,7 @@ Guías oficiales como Hana General Insurance E2L Agency (`hanacargo`) indican ce
 
 ## Citar esta página
 
-Mimirwiki. "Seguro de carga marítima en Corea." Versión 1a93f101, 2026-12-30. https://mimirwiki.com/es/wiki/marine-cargo-insurance-in-korea
+Mimirwiki. "Seguro de carga marítima en Corea." Versión e18a4576, 2026-12-30. https://mimirwiki.com/es/wiki/marine-cargo-insurance-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/marine-cargo-insurance-in-korea](https://mimirwiki.com/es/wiki/marine-cargo-insurance-in-korea)

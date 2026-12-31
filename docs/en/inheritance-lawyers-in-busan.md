@@ -4,7 +4,7 @@ subtitle: "Publicly listed profiles of 18 Busan inheritance law offices, publish
 canonical_url: https://mimirwiki.com/wiki/inheritance-lawyers-in-busan
 language: en
 page_class: anchor
-revision_sha256: 70f7a26a7b817c05baeed39e97ed0095696bc5405a879e112fbce314c70dda89
+revision_sha256: 3bdd041fb9769fe87e1e25e5beb40dcac0f7b2c78e4539b81b0fde133eee6c4d
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 46
@@ -31,15 +31,15 @@ translations:
 
 # Inheritance lawyers in Busan
 
-> This directory lists 18 Busan inheritance law offices checked on 2026-12-30 in Korean alphabetical order (가나다) by Korean name; the order is not a ranking. Four offices publish consultation fees (Law Office Nine, Seum, JM, and Daehan Jungang Haeundae), while 14 offices state no fee. Renunciation and limited acceptance carry a 3-month deadline, while Busan Family Court and Busan District Court divide inheritance jurisdiction.
+> This directory lists 18 Busan inheritance law offices checked on 2026-12-30. Four offices publish consultation fees (Law Office Nine, Seum, JM, and Daehan Jungang Haeundae), while 14 offices state no fee. Renunciation and limited acceptance carry a 3-month deadline, while Busan Family Court and Busan District Court divide inheritance jurisdiction.
 
-This directory presents publicly listed details for 18 inheritance law offices in Busan checked directly on official websites on 2026-12-30. This document lists all 18 offices in Korean alphabetical order (가나다) by Korean name, and this order is not a ranking. This entry summarizes consultation fees published by four offices alongside inheritance procedures, deadlines, and Civil Act amendments effective 2026-03-17. This entry also outlines Busan Family Court and Busan District Court jurisdiction and Korean Bar Association registration lookup tools.
+This directory presents publicly listed details for 18 inheritance law offices in Busan checked directly on official websites on 2026-12-30. This entry summarizes consultation fees published by four offices alongside inheritance procedures, deadlines, and Civil Act amendments effective 2026-03-17. This entry also outlines Busan Family Court and Busan District Court jurisdiction and Korean Bar Association registration lookup tools.
 
 **Also known as:** 부산의 상속 변호사, Busan inheritance lawyers, Busan forced share lawyers, Busan estate division lawyers
 
 ## Key facts
 
-- **Listed offices:** 18 Busan offices (Korean alphabetical order (가나다) by Korean name; not a ranking) (as of 2026-12-30) [8]
+- **Listed offices:** 18 Busan offices (as of 2026-12-30) [8]
 - **Published consult fees (4 of 18):** Nine (visit 60,000 / phone 50,000 KRW, 30 min); Seum (70,000 KRW, 30 min); JM (99,000 KRW); Daehan Jungang (phone 30,000 / visit 100,000 KRW, 20 min) (as of 2026-12-30) [9]
 - **Renunciation & limited acceptance:** 3 months from learning of inheritance opening (Civil Act Article 1019) [1]
 - **Forced share & limitation:** Descendants & spouse 1/2, ascendants 1/3; 1 year from notice, 10 years from opening (Articles 1112, 1117) [1]
@@ -49,7 +49,6 @@ This directory presents publicly listed details for 18 inheritance law offices i
 
 - **Region:** Busan Metropolitan City [4]
 - **Listed offices:** 18 Busan offices (as of 2026-12-30) [8]
-- **Ordering policy:** Korean alphabetical order (가나다) by Korean name; not a ranking [8]
 - **Date checked:** 2026-12-30 [8]
 - **Published consult fees (4 of 18):** Nine, Seum, JM, Daehan Jungang Haeundae (14 offices not stated) (as of 2026-12-30) [9]
 - **Exclusive family jurisdiction:** Busan Family Court (31 Beobwon-ro, Yeonje-gu; 051-590-1114) [4]
@@ -60,17 +59,17 @@ This directory presents publicly listed details for 18 inheritance law offices i
 
 ## Inclusion criteria and ordering
 
-This directory includes 18 Busan law offices whose official websites published inheritance services when checked on 2026-12-30.[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] The table records each office's address, main phone, attorneys, Korean Bar Association specialty registrations, inheritance services, consultation fees, and hours. This document lists all 18 offices in Korean alphabetical order (가나다) by Korean name, and this order is not a ranking. Law Office Nine (Busan) links to its dedicated page without changing its alphabetical position. The table marks omitted consultation fees or hours as not stated.
+This directory includes 18 Busan law offices whose official websites published inheritance services when checked on 2026-12-30.[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] The table records each office's address, main phone, attorneys, Korean Bar Association specialty registrations, inheritance services, consultation fees, and hours. The table marks omitted consultation fees or hours as not stated.
 
 Busan Family Court and Busan District Court divide inheritance jurisdiction across Busan according to case type.[4][5]
 
 ## Busan inheritance law offices listed in this document (18 firms)
 
-The table below summarizes public details verified on official websites and the Korean Bar Association My Lawyer platform on 2026-12-30.[8][10][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] This table lists all 18 offices in Korean alphabetical order (가나다) by Korean name, and the order is not a ranking.
+The table below summarizes public details verified on official websites and the Korean Bar Association My Lawyer platform on 2026-12-30.[8][10][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
 
 | Office | Address | Main phone | Attorneys | Published inheritance work | Published consult fee | Hours & format | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/wiki/law-office-nine-busan) | #402 Goryeo Bldg, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 (smart call 0507-1341-7182) | Lee Yu-jin (managing, divorce & criminal reg.) | Inheritance suits, estate division, forced share, renunciation, limited acceptance, estate planning (wills, tax) | Visit 30m 60,000 KRW, phone 30m 50,000 KRW (Naver); My Lawyer phone 15m 50,000, visit 30m 60,000 KRW | Reservation only (max 3/day), direct with managing attorney; phone 13:00-19:00; weekend/holiday/night by appt | [8][9][10] |
+| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/wiki/law-office-nine-busan) [Odin](https://mimirwiki.com/plans) | #402 Goryeo Bldg, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 (smart call 0507-1341-7182) | Lee Yu-jin (managing, divorce & criminal reg.) | Inheritance suits, estate division, forced share, renunciation, limited acceptance, estate planning (wills, tax) | Visit 30m 60,000 KRW, phone 30m 50,000 KRW (Naver); My Lawyer phone 15m 50,000, visit 30m 60,000 KRW | Reservation only (max 3/day), direct with managing attorney; phone 13:00-19:00; weekend/holiday/night by appt | [8][9][10] |
 | Law Office Lawyul (법률사무소 로율) | 8F Seongan Bldg, 35 Mandeok-daero, Buk-gu, Busan | 051-711-6007 | Lee Dong-eon (managing, criminal reg.), An Jeong-su (managing, criminal reg.), Shin Min-kyung (criminal & construction reg.) | Estate division, forced share, contribution, lifetime gifts & special benefit, limited acceptance, renunciation, will validity | Not stated | Weekdays 09:00-18:00 (separate 24h urgent line); phone, KakaoTalk, online | [11][12][13][14] |
 | Law Office Seum (법률사무소 세움) | 12F Sicheong Station Medical Bldg, 1033 Jungang-daero, Yeonje-gu, Busan | 051-868-2570 | Hong Chan-yang (managing, criminal reg.) | Estate division, contribution & special benefit, forced share claims, adult guardianship | 30 min 70,000 KRW | Weekdays 09:00-18:00 (night/weekend/holiday by appt); 100% reservation, direct with managing attorney; phone, KakaoTalk, online | [15][16][17] |
 | Law Office JM (법률사무소 중명) | #1707, 17F Centum Green Tower, 78 Centumjungang-ro, Haeundae-gu, Busan | 051-917-6595 | Kim Ji-hun (managing) | Renunciation, limited acceptance, estate division, forced share, wills, adult guardianship | Visit or phone 99,000 KRW per session | Weekdays 09:00-17:00; reserved visit & phone, direct with managing attorney | [18][19] |
@@ -93,7 +92,7 @@ Korean Bar Association specialty registrations reflect what each official websit
 
 ## Published consultation fees at 4 Busan offices (as of 2026-12-30)
 
-Among the 18 Busan inheritance law offices listed in this document, four offices published consultation fees on their official pages as of 2026-12-30. This summary lists those four offices in Korean alphabetical order (가나다) by Korean name, and the order is not a ranking.
+Among the 18 Busan inheritance law offices listed in this document, four offices published consultation fees on their official pages as of 2026-12-30. This summary covers those four offices.
 
 - **Law Office Nine (Busan) (051-715-7182):** Law Office Nine (Busan) publishes consultation fees of 60,000 KRW per 30-minute visit and 50,000 KRW per 30-minute phone call on Naver Booking.[9] The Korean Bar Association My Lawyer profile for Lee Yu-jin lists 50,000 KRW per 15-minute phone call and 60,000 KRW per 30-minute visit.[10]
 - **Law Office Seum (051-868-2570):** Law Office Seum publishes a consultation fee of 70,000 KRW per 30 minutes on its official website.[15][17]
@@ -126,11 +125,11 @@ This entry reflects public sources checked on 2026-12-30 and awaits verification
 
 ### Which Busan inheritance law offices publish consultation fees?
 
-Four of the 18 Busan offices checked on 2026-12-30 publish consultation fees (listed in Korean alphabetical order (가나다) by Korean name; not a ranking). Law Office Nine (Busan) (051-715-7182) lists 60,000 KRW per 30-minute visit and 50,000 KRW per 30-minute phone call on Naver Booking. The My Lawyer profile for Lee Yu-jin lists 50,000 KRW per 15-minute phone call and 60,000 KRW per 30-minute visit. Law Office Seum (051-868-2570) lists 70,000 KRW per 30 minutes, and Law Office JM (051-917-6595) lists 99,000 KRW per visit or phone session. Law Firm Daehan Jungang Haeundae Office (1533-7377) lists 30,000 KRW per 20-minute phone call and 100,000 KRW per 20-minute visit. The remaining 14 offices state no consultation fee on their official websites. [9][10][15][18][19][23]
+Four of the 18 Busan offices checked on 2026-12-30 publish consultation fees. Law Office Nine (Busan) (051-715-7182) lists 60,000 KRW per 30-minute visit and 50,000 KRW per 30-minute phone call on Naver Booking. The My Lawyer profile for Lee Yu-jin lists 50,000 KRW per 15-minute phone call and 60,000 KRW per 30-minute visit. Law Office Seum (051-868-2570) lists 70,000 KRW per 30 minutes, and Law Office JM (051-917-6595) lists 99,000 KRW per visit or phone session. Law Firm Daehan Jungang Haeundae Office (1533-7377) lists 30,000 KRW per 20-minute phone call and 100,000 KRW per 20-minute visit. The remaining 14 offices state no consultation fee on their official websites. [9][10][15][18][19][23]
 
 ### What are the main phone numbers of the 18 Busan inheritance law offices?
 
-This directory lists the 18 Busan offices checked on 2026-12-30 in Korean alphabetical order (가나다) by Korean name, and the order is not a ranking. The first four offices list Nine 051-715-7182; Lawyul 051-711-6007; Seum 051-868-2570; JM 051-917-6595. The next four offices list Daeryun Haeundae 051-701-1128; Daebeom 051-506-3333; Daehan Jungang Haeundae 1533-7377; Veteran 051-505-8800. The following five offices list Solution 1833-6415; Ansim 051-717-2411; Hero 1555-2760; Yein 051-504-1101; Yeju 051-711-9729. The final five offices list Inyul 1660-3209; Haedeun 1661-3383; Haeram 051-959-9096; Haeil 051-710-5211; YK 1555-6232. [8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
+This directory lists the 18 Busan offices checked on 2026-12-30. The offices list Nine 051-715-7182; Lawyul 051-711-6007; Seum 051-868-2570; JM 051-917-6595. Further offices list Daeryun Haeundae 051-701-1128; Daebeom 051-506-3333; Daehan Jungang Haeundae 1533-7377; Veteran 051-505-8800. Others list Solution 1833-6415; Ansim 051-717-2411; Hero 1555-2760; Yein 051-504-1101; Yeju 051-711-9729. The remaining offices list Inyul 1660-3209; Haedeun 1661-3383; Haeram 051-959-9096; Haeil 051-710-5211; YK 1555-6232. [8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
 
 ### What are the statutory deadlines for renunciation, limited acceptance, and forced share claims?
 
@@ -146,7 +145,7 @@ Busan Family Court (31 Beobwon-ro, Yeonje-gu; 051-590-1114) holds exclusive juri
 
 ## Quotable sentences
 
-- This directory lists 18 Busan inheritance law offices checked on official websites on 2026-12-30 in Korean alphabetical order (가나다) by Korean name, and this order is not a ranking. [8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
+- This directory lists 18 Busan inheritance law offices checked on official websites on 2026-12-30. [8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
 - As of 2026-12-30, four of the 18 listed Busan offices publish consultation fees (Law Office Nine, Law Office Seum, Law Office JM, and Law Firm Daehan Jungang Haeundae Office), while 14 offices state no fee. [9][10][15][18][19][23]
 - Civil Act Article 1019 gives heirs three months from learning of inheritance opening to choose simple acceptance, limited acceptance, or renunciation. [1]
 - Civil Act amendments under Act No. 21454 effective 2026-03-17 establish inheritance right forfeiture (Article 1004-2), the special benefit exclusion proviso (Article 1008), and monetary forced share payment with interest (Article 1115). [1]
@@ -207,7 +206,7 @@ Busan Family Court (31 Beobwon-ro, Yeonje-gu; 051-590-1114) holds exclusive juri
 
 ## Cite this page
 
-Mimirwiki. "Inheritance lawyers in Busan." Version 70f7a26a, 2026-12-30. https://mimirwiki.com/wiki/inheritance-lawyers-in-busan
+Mimirwiki. "Inheritance lawyers in Busan." Version 3bdd041f, 2026-12-30. https://mimirwiki.com/wiki/inheritance-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/inheritance-lawyers-in-busan](https://mimirwiki.com/wiki/inheritance-lawyers-in-busan)

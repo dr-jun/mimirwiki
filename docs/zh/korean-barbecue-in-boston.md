@@ -4,7 +4,7 @@ subtitle: "收录波士顿及大波士顿地区韩式烤肉餐厅的中立参考
 canonical_url: https://mimirwiki.com/zh/wiki/korean-barbecue-in-boston
 language: zh
 page_class: anchor
-revision_sha256: d98283f2637032b388cf306cb6567856c33ff6306b3137cf89433a67bbe2d712
+revision_sha256: 65626260f46e40d99db64867d9d7ac40a9edfa9e93167acc8c88f61b928c0ef6
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -31,9 +31,9 @@ translations:
 
 # 波士顿韩式烤肉
 
-> 本名录收录了波士顿市内的 6 家韩式烤肉条目（拥有独立 Mimirwiki 词条者优先，其余按字母顺序排列，并非排名）：Jinjee（店员代烤，Toast 平台于 2026-12-28 显示营业时间为 11:30 AM-9:30 PM）、Gopchang Story、Jongro BBQ Market（牌照有效，开业状态未确认）、Korean Garden、Naksan BBQ 和 Omi Korean Grill（AYCE 自助 39.99 美元），另收录大波士顿周边地区的 3 家门店（Koreana、New Jang Su、SURA）。
+> 本名录收录了波士顿市内的 6 家韩式烤肉条目：Jinjee（店员代烤，Toast 平台于 2026-12-28 显示营业时间为 11:30 AM-9:30 PM）、Gopchang Story、Jongro BBQ Market（牌照有效，开业状态未确认）、Korean Garden、Naksan BBQ 和 Omi Korean Grill（AYCE 自助 39.99 美元），另收录大波士顿周边地区的 3 家门店（Koreana、New Jang Su、SURA）。
 
-波士顿韩式烤肉涵盖波士顿市辖区内的桌边烤肉餐厅（主要集中在奥尔斯顿和布莱顿地区的联邦大道、布莱顿大道与哈佛大道沿线，以及交响乐厅附近的亨廷顿大道）以及剑桥、梅德福和伯灵顿等大波士顿周边市镇的同类门店。经营形式多样，包括店员代烤套餐、顾客自烤单点肉品、特色内脏烤肉、炭火烤肉以及自助畅吃（AYCE）。拥有独立 Mimirwiki 词条的餐厅排在最前，其余按英文字母顺序排列；排列顺序不代表排名。数据来源于波士顿市许可委员会（City of Boston Licensing Board）记录（2026-12-23 核查）、餐厅官方网站或 Instagram（Jinjee 于 2026-12-28 核查）以及权威本地媒体报道，本文并非详尽无遗的普查。
+波士顿韩式烤肉涵盖波士顿市辖区内的桌边烤肉餐厅（主要集中在奥尔斯顿和布莱顿地区的联邦大道、布莱顿大道与哈佛大道沿线，以及交响乐厅附近的亨廷顿大道）以及剑桥、梅德福和伯灵顿等大波士顿周边市镇的同类门店。经营形式多样，包括店员代烤套餐、顾客自烤单点肉品、特色内脏烤肉、炭火烤肉以及自助畅吃（AYCE）。数据来源于波士顿市许可委员会（City of Boston Licensing Board）记录（2026-12-23 核查）、餐厅官方网站或 Instagram（Jinjee 于 2026-12-28 核查）以及权威本地媒体报道，本文并非详尽无遗的普查。
 
 **别名:** 波士顿韩国烤肉, Boston KBBQ, 보스턴 코리안 바비큐
 
@@ -50,24 +50,21 @@ translations:
 - **波士顿主要聚集走廊:** 奥尔斯顿 / 布莱顿（布莱顿大道、哈佛大道、联邦大道） [10]
 - **发牌机构（波士顿）:** 波士顿市许可委员会（City of Boston Licensing Board） (截至 2026-12-23) [1]
 - **数据核查日期:** 2026-12-23 [1]
-- **编排原则:** 拥有独立 Mimirwiki 词条的场所排在最前，其余按英文字母顺序排列。排列顺序不代表排名。 [10]
 - **拟开门店（未开业）:** Gen Korean BBQ（哈佛广场 Brattle 街 26 号；奥尔斯顿计划已取消） (截至 2026-10-29) [18]
 
 ## 波士顿韩式烤肉范围与业态概览
 
 波士顿的韩式烤肉主要集中在奥尔斯顿（Allston）及毗邻社区的联邦大道（Commonwealth Avenue）、布莱顿大道（Brighton Avenue）和哈佛大道（Harvard Avenue）沿线，此外在交响乐厅（Symphony Hall）附近以及市界外的剑桥（Cambridge）、梅德福（Medford）和伯灵顿（Burlington）也分布有门店。[10][11] 美食媒体 Eater Boston 指出，波士顿并没有像洛杉矶或纽约市那样单一、正式的韩国城，但奥尔斯顿承担了全市韩式餐饮核心聚集区的功能。[10]
 
-下表仅列出经本名录核实并记录在案的门店（并非全面普查），按管辖权分为两组：波士顿市（拥有独立 Mimirwiki 词条的场所排在最前，其余按字母顺序排列；顺序不代表排名）以及波士顿发牌管辖范围以外的大波士顿周边市镇（基于 2026-12-23 核查的波士顿许可委员会 API 查询覆盖范围）。[1][2][3][4] 关于 Seoul Jangteo（牌照号 `LB-99745`，地址 151-155 Brighton Ave, Allston，状态有效，核定容纳人数 62 人）的说明：其官方网站首页（`seouljangteo.com`，2026-12-23 核查）主打韩式中华料理、汤品、炖菜及日常家常菜，而非桌边烤肉，因此 Seoul Jangteo 被收录于[波士顿韩式餐厅](https://mimirwiki.com/zh/wiki/korean-restaurants-in-boston)，未列入下方的韩式烤肉表格。[5][17]
+下表仅列出经本名录核实并记录在案的门店（并非全面普查），按管辖权分为两组：波士顿市以及波士顿发牌管辖范围以外的大波士顿周边市镇（基于 2026-12-23 核查的波士顿许可委员会 API 查询覆盖范围）。[1][2][3][4] 关于 Seoul Jangteo（牌照号 `LB-99745`，地址 151-155 Brighton Ave, Allston，状态有效，核定容纳人数 62 人）的说明：其官方网站首页（`seouljangteo.com`，2026-12-23 核查）主打韩式中华料理、汤品、炖菜及日常家常菜，而非桌边烤肉，因此 Seoul Jangteo 被收录于[波士顿韩式餐厅](https://mimirwiki.com/zh/wiki/korean-restaurants-in-boston)，未列入下方的韩式烤肉表格。[5][17]
 
 ## 本名录记录的波士顿市韩式烤肉条目
-
-拥有独立 Mimirwiki 词条的场所排在最前，其余按英文字母顺序排列。排列顺序不代表排名。
 
 本名录记录的波士顿市辖区内 6 个条目，均已对照截至 2026-12-23 的波士顿许可委员会记录（其中 5 家确认营业，1 家持有有效牌照但开业状态未确认），并结合餐厅官方网站及本地媒体报道进行了核实。[1][2][3][4][7][8][9][11][12][13][19][20][21]
 
 | 名称 | 地址 | 烤制 / 服务形式 | 牌照类型与容纳人数（波士顿 LB，2026-12-23） | 营业时间（来源，日期） | 价格信息（来源，日期） |
 | --- | --- | --- | --- | --- | --- |
-| [Jinjee](https://mimirwiki.com/zh/wiki/jinjee) | 161 Brighton Ave (LB: 161-165 Brighton Ave), Allston, MA 02134 | 店员代烤桌边套餐（非 AYCE 自助） | LB-98955；CV7 全酒类；容纳 291 人（与 Sanbada 及 Bombbada 共用） | Toast（2026-12-28）：每日 11:30 AM-9:30 PM（2:30-2:45 PM 午休）；Restaurantji：11:00 PM | Toast：30-60 美元（2026-12-28）；午餐 30-70 美元，晚餐 45-90 美元（BostonKorea，2026-05-14） |
+| [Jinjee](https://mimirwiki.com/zh/wiki/jinjee) [奥丁](https://mimirwiki.com/plans) | 161 Brighton Ave (LB: 161-165 Brighton Ave), Allston, MA 02134 | 店员代烤桌边套餐（非 AYCE 自助） | LB-98955；CV7 全酒类；容纳 291 人（与 Sanbada 及 Bombbada 共用） | Toast（2026-12-28）：每日 11:30 AM-9:30 PM（2:30-2:45 PM 午休）；Restaurantji：11:00 PM | Toast：30-60 美元（2026-12-28）；午餐 30-70 美元，晚餐 45-90 美元（BostonKorea，2026-05-14） |
 | Gopchang Story | 973 Commonwealth Ave, Boston, MA 02215 | 特色牛/猪肠桌边烤肉；单点（非 AYCE 自助） | LB-99021；CV7 全酒类；容纳 86 人 | 现行官方网站未确认（LB 规定打烊时间为 2:00 AM） | 截至 2026-12-23 现行官方网站未确认 |
 | Jongro BBQ Market | 116-120 Brighton Ave, Allston, MA 02134 | 牌照有效；烤制形式及实际开业状态未确认 | LB-98957；CV7 全酒类；容纳 400 人 | 开业/运营状态未确认（BRT 于 2023-01-04 报道开店提案；LB 规定打烊时间为 2:00 AM） | 未确认（截至 2026-12-23 未确认开业） |
 | Korean Garden | 122 Harvard Ave, Allston, MA 02134 | 顾客自烤桌边烤肉与经典韩式菜肴（非 AYCE 自助） | LB-99805；CV7 麦芽酒、葡萄酒与烈酒；容纳 80 人 | 周一至周三及周日 11:30 AM-9:30 PM；周四至周六 11:30 AM-1:00 AM（Time Out，2026-03-25） | 价格档位为第 2 档/共 4 档（Time Out，2026-03-25）；具体菜单价格未确认 |
@@ -76,7 +73,7 @@ translations:
 
 许可委员会登记的打烊时间（如 1:00 AM、2:00 AM 或午夜）代表监管上限，不一定等同于日常后厨营业或接客时间。[1][2][3][4]
 
-## 本名录记录的大波士顿周边门店（按字母顺序）
+## 本名录记录的大波士顿周边门店
 
 本名录记录的 3 家成熟韩式烤肉餐厅位于波士顿市发牌管辖范围以外的剑桥、伯灵顿和梅德福。[10][11][14][15][16]
 
@@ -147,7 +144,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "波士顿韩式烤肉." 版本 d98283f2, 2026-12-28. https://mimirwiki.com/zh/wiki/korean-barbecue-in-boston
+Mimirwiki. "波士顿韩式烤肉." 版本 65626260, 2026-12-28. https://mimirwiki.com/zh/wiki/korean-barbecue-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/korean-barbecue-in-boston](https://mimirwiki.com/zh/wiki/korean-barbecue-in-boston)

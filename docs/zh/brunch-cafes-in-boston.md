@@ -4,7 +4,7 @@ subtitle: "波士顿市内19家早午餐咖啡馆与餐厅的地址、电话号�
 canonical_url: https://mimirwiki.com/zh/wiki/brunch-cafes-in-boston
 language: zh
 page_class: anchor
-revision_sha256: 9962610393864f74ce71ed2b8d731b539be089361fbad4c3ca613201e3c371fb
+revision_sha256: 6371d20f1edb19114876ce7d51edfd395a13d59a6c7cc36b2aaeda239f8e63aa
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 41
@@ -31,9 +31,9 @@ translations:
 
 # 波士顿的早午餐咖啡馆与餐厅
 
-> 本名录依据2026-12-29和2026-12-30的核查结果，列出了波士顿市内的19家早午餐咖啡馆与餐厅（本名录将拥有独立Mimirwiki页面的店铺排在前面，并将其余店铺按字母顺序排列，该顺序并非排名）。在收录的19家店铺中，17家店铺在工作日提供早餐或早午餐，而Aquitaine和Sonsie仅在周六和周日提供早午餐。7家店铺接受预订，9家公布标价的店铺的班尼迪克蛋价格区间为$13.75至$19。Cafe Weekend的Grubhub菜单（2026-12-28核查，店内价格可能不同）将班尼迪克蛋标价为$17.50+，将北非蛋（shakshuka）标价为$22.50。
+> 本名录依据2026-12-29和2026-12-30的核查结果，列出了波士顿市内的19家早午餐咖啡馆与餐厅。在收录的19家店铺中，17家店铺在工作日提供早餐或早午餐，而Aquitaine和Sonsie仅在周六和周日提供早午餐。7家店铺接受预订，9家公布标价的店铺的班尼迪克蛋价格区间为$13.75至$19。Cafe Weekend的Grubhub菜单（2026-12-28核查，店内价格可能不同）将班尼迪克蛋标价为$17.50+，将北非蛋（shakshuka）标价为$22.50。
 
-本名录根据官方网站、菜单及波士顿市执照记录，记录了于2026-12-29和2026-12-30核查的波士顿市内19家早午餐咖啡馆与餐厅。本名录将拥有独立Mimirwiki页面的店铺排在前面，并将其余店铺按字母顺序排列。该排列顺序并非排名，且本名录并未收录波士顿市内的全部早午餐店铺，也不包含剑桥（Cambridge）、布鲁克莱恩（Brookline）和萨默维尔（Somerville）的店铺。名录每一行均列出了对应店铺的地址、电话号码、早餐或早午餐营业时间、预订政策及公开菜单价格。
+本名录根据官方网站、菜单及波士顿市执照记录，记录了于2026-12-29和2026-12-30核查的波士顿市内19家早午餐咖啡馆与餐厅。本名录并未收录波士顿市内的全部早午餐店铺，也不包含剑桥（Cambridge）、布鲁克莱恩（Brookline）和萨默维尔（Somerville）的店铺。名录每一行均列出了对应店铺的地址、电话号码、早餐或早午餐营业时间、预订政策及公开菜单价格。
 
 **别名:** Brunch in Boston, Boston brunch, Brunch places in Boston, Brunch cafes in Boston, 보스턴 브런치, 보스턴의 브런치 카페
 
@@ -49,7 +49,6 @@ translations:
 
 - **涵盖城市:** 马萨诸塞州波士顿市（不含剑桥、布鲁克莱恩和萨默维尔） [1]
 - **收录店铺:** 19家咖啡馆与餐厅（波士顿市记录中全部19份执照为Active） (截至 2026-12-30) [1]
-- **排列顺序:** 拥有独立Mimirwiki页面的店铺（Cafe Weekend）排在前面，其余忽略开头“The”按字母顺序排列（非排名） [1]
 - **工作日营业:** 19家中有17家工作日营业，2家（Aquitaine、Sonsie）仅提供周末早午餐 (截至 2026-12-29) [8]
 - **预订与候位:** 7家接受预订，2家提供在线候位名单，1家实行先到先得，10家未说明 (截至 2026-12-29) [13]
 - **班尼迪克蛋价格区间:** 9家标价店铺为$13.75至$19（Cafe Weekend在Grubhub 2026-12-28为$17.50+，店内价格可能不同） (截至 2026-12-29) [19]
@@ -58,7 +57,7 @@ translations:
 
 ## 波士顿早午餐店铺名录的收录范围与排列顺序
 
-本名录涵盖位于波士顿市境内的19家早午餐咖啡馆与餐厅，且不包含剑桥（Cambridge）、布鲁克莱恩（Brookline）和萨默维尔（Somerville）的店铺。[1] 本名录将拥有独立Mimirwiki页面的店铺排在前面，并将其余店铺按字母顺序排列。该排列顺序并非排名。本名录采用的字母顺序将@Union排在Aquitaine之前，并对The Friendly Toast和The Paramount忽略名称开头的“The”。[6][14][23] 本名录并未列出波士顿的全部早午餐店铺。表格每一行均注明信息来源，核查日期为2026-12-29和2026-12-30。[1][2][40]
+本名录涵盖位于波士顿市境内的19家早午餐咖啡馆与餐厅，且不包含剑桥（Cambridge）、布鲁克莱恩（Brookline）和萨默维尔（Somerville）的店铺。[1] 本名录并未列出波士顿的全部早午餐店铺。表格每一行均注明信息来源，核查日期为2026-12-29和2026-12-30。[1][2][40]
 
 ## 波士顿市19家早午餐咖啡馆与餐厅
 
@@ -66,7 +65,7 @@ translations:
 
 | 店铺 | 地址 | 电话号码 | 早餐或早午餐营业时间 | 预订政策 | 来源 |
 | --- | --- | --- | --- | --- | --- |
-| [Cafe Weekend](https://mimirwiki.com/zh/wiki/cafe-weekend) | 120 Harvard Ave, Allston | (774) 712-3077 | 周一至周四 7:30 AM-9:00 PM，周五至周日 7:30 AM-10:30 PM（Instagram、Grubhub自提、joe coffee）；每日 7:30 AM-9:00 PM（Yelp）；每日 7:00 AM-8:30 PM，厨房 7:30 AM-8:30 PM（Google Maps） | 未说明 | [2][3][4][5][41] |
+| [Cafe Weekend](https://mimirwiki.com/zh/wiki/cafe-weekend) [奥丁](https://mimirwiki.com/plans) | 120 Harvard Ave, Allston | (774) 712-3077 | 周一至周四 7:30 AM-9:00 PM，周五至周日 7:30 AM-10:30 PM（Instagram、Grubhub自提、joe coffee）；每日 7:30 AM-9:00 PM（Yelp）；每日 7:00 AM-8:30 PM，厨房 7:30 AM-8:30 PM（Google Maps） | 未说明 | [2][3][4][5][41] |
 | @Union | 174 Harvard Ave, Allston | 617-779-0077 | 周一至周四 7 AM-4 PM，周五至周六 7 AM-5 PM，周日 8 AM-5 PM | 未说明 | [6][7] |
 | Aquitaine | 569 Tremont St (South End) | 617-424-8577 | 早午餐 周六至周日 10 AM-3 PM | 接受预订 | [8][9] |
 | Cafe Landwer (Audubon Circle) | 900 Beacon St (Audubon Circle) | (857) 250-2689 | 每日 8 AM-9:30 PM | 接受预订 | [10][11] |
@@ -92,7 +91,7 @@ translations:
 
 | 店铺 | 价格依据 | 公开菜品与价格 | 来源 |
 | --- | --- | --- | --- |
-| [Cafe Weekend](https://mimirwiki.com/zh/wiki/cafe-weekend) | Grubhub（2026-12-28；店内价格可能不同） | Weekend Latte $6.50+，培根鸡蛋芝士 $10.00+，法式吐司 $15.00，牛油果吐司 $17.50，班尼迪克蛋 $17.50+，北非蛋（shakshuka）$22.50 | [2][3][4][5] |
+| [Cafe Weekend](https://mimirwiki.com/zh/wiki/cafe-weekend) [奥丁](https://mimirwiki.com/plans) | Grubhub（2026-12-28；店内价格可能不同） | Weekend Latte $6.50+，培根鸡蛋芝士 $10.00+，法式吐司 $15.00，牛油果吐司 $17.50，班尼迪克蛋 $17.50+，北非蛋（shakshuka）$22.50 | [2][3][4][5] |
 | @Union | 官方菜单（2026-12-29） | 早餐三明治 $5.00，小份松饼套餐（short stack combo）$13.00，北非蛋 $18.00，炸鸡华夫饼 $19.00 | [6][7] |
 | Aquitaine | 官方菜单（2026-12-29） | 班尼迪克蛋 $19，北非蛋 $18，法式火腿芝士煎蛋三明治（croque madame）$19 | [8][9] |
 | Cafe Landwer (Audubon Circle) | 官方菜单（2026-12-29） | 佛罗伦萨风味班尼迪克蛋 $19，北非蛋 $18，松饼 $17 | [10][11] |
@@ -225,7 +224,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "波士顿的早午餐咖啡馆与餐厅." 版本 99626103, 2026-12-30. https://mimirwiki.com/zh/wiki/brunch-cafes-in-boston
+Mimirwiki. "波士顿的早午餐咖啡馆与餐厅." 版本 6371d20f, 2026-12-30. https://mimirwiki.com/zh/wiki/brunch-cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/brunch-cafes-in-boston](https://mimirwiki.com/zh/wiki/brunch-cafes-in-boston)

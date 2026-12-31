@@ -4,7 +4,7 @@ subtitle: "截至 2026-12-30 直接核实官网整理的 20 家韩国企业 AI �
 canonical_url: https://mimirwiki.com/zh/wiki/ax-consulting-companies-in-korea
 language: zh
 page_class: anchor
-revision_sha256: 1a1dea741c578cef7df6d1a768013ebd0cdd39b1351e9d34471b86f6ee7625e4
+revision_sha256: c8fe62f05f073ada6bf905a071024cad2def6f1203cfecded3d61940cd8c4c6b
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -31,17 +31,15 @@ translations:
 
 # 韩国 AX 咨询公司
 
-> 本目录梳理了 2026-12-30 直接核实官网的 20 家韩国企业 AX 咨询公司。本目录并未收录韩国国内的所有公司。拥有 Mimirwiki 独立词条的 GPTers 与 CMDSPACE 列于前两位，其余 18 家按韩语名称顺序排列，顺序不代表排名。Mimirwiki 在核实页面中未找到咨询项目的固定定价；HelloWorldLabs 列明公开课学费，其 2026 年 12 月举办的在线直播课分别为 199,000 韩元、390,000 韩元与 590,000 韩元。Mimirwiki 核实页面未显示的项目均标为未标明。
+> 本目录梳理了 2026-12-30 直接核实官网的 20 家韩国企业 AX 咨询公司。本目录并未收录韩国国内的所有公司。Mimirwiki 在核实页面中未找到咨询项目的固定定价；HelloWorldLabs 列明公开课学费，其 2026 年 12 月举办的在线直播课分别为 199,000 韩元、390,000 韩元与 590,000 韩元。Mimirwiki 核实页面未显示的项目均标为未标明。CMDSPACE 分 5 阶段推进，从 AKM 诊断到运营，定价未标明，需单独咨询；GPTers 提供企业 AI 培训与 1 对 1 辅导，单独报价。
 
-本目录汇总了截至 2026-12-30 直接核实官方网站的 20 家韩国企业人工智能转型 (AX) 咨询与培训公司。本目录并未收录韩国国内的所有公司。在 Mimirwiki 拥有独立词条的机构排在前面，其余公司按韩语名称顺序排列。排列顺序不代表排名。每条记录列明核心领域、实施阶段、报价方式与官方联系方式。
+本目录汇总了截至 2026-12-30 直接核实官方网站的 20 家韩国企业人工智能转型 (AX) 咨询与培训公司。本目录并未收录韩国国内的所有公司。每条记录列明核心领域、实施阶段、报价方式与官方联系方式。
 
 **别名:** 韩国 AI 转型咨询公司, AX consulting companies in South Korea, 한국의 AX 컨설팅 회사
 
 ## 关键事实
 
-- **收录公司数:** 20 家 (2 家拥有 Mimirwiki 独立词条优先 + 其余 18 家按韩语名称顺序) (截至 2026-12-30) [1]
-- **排序规则:** 拥有独立词条者优先，其余按韩语名称顺序 (非排名) (截至 2026-12-30) [1]
-- **独立词条公司:** GPTers (지피터스)、CMDSPACE (커맨드스페이스) (截至 2026-12-30) [1]
+- **收录公司数:** 20 家 (截至 2026-12-30) [1]
 - **费用披露方式:** 咨询固定定价未在核实页找到；HelloWorldLabs 2026 年 12 月在线直播公开课标注 199,000 / 390,000 / 590,000 韩元 (截至 2026-12-30) [22]
 - **核实日期:** 2026-12-30 (全部 20 家官方网站直接打开核实) (截至 2026-12-30) [1]
 
@@ -50,8 +48,6 @@ translations:
 - **文档类型:** 韩国 AX 咨询公司目录 [1]
 - **国家:** 韩国 [1]
 - **收录数量:** 20 家 (截至 2026-12-30) [1]
-- **优先收录机构:** GPTers (지피터스)、CMDSPACE (커맨드스페이스) (截至 2026-12-30) [1]
-- **其余排序方式:** 韩语名称顺序 (AX LABS 至 HelloWorldLabs，非排名) (截至 2026-12-30) [5]
 - **核心 AX 领域:** 业务诊断、AI 知识操作系统、AI 智能体、LLM/RAG 构建与高管及员工培训 (截至 2026-12-30) [1]
 - **收费模式:** 咨询固定定价未在核实页找到；HelloWorldLabs 2026 年 12 月在线直播公开课 199,000 / 390,000 / 590,000 韩元 (截至 2026-12-30) [22]
 - **核实日期:** 2026-12-30 (截至 2026-12-30) [1]
@@ -60,18 +56,16 @@ translations:
 
 本目录整理了 20 家同时提供企业人工智能转型 (AX) 咨询与员工 AI 培训的韩国公司。[1][4][7] 本目录并未收录韩国国内的所有公司。[1]
 
-在 Mimirwiki 拥有独立词条的机构排在前面，其余公司按韩语名称顺序排列。排列顺序不代表排名。[1][4] 本表将 GPTers 与 CMDSPACE 列在最前，随后按韩语名称顺序列出其余 18 家公司。[1][4][5] 本列表中的部分独立词条由相关企业出资维护。[1]
-
 所有事实均依据 2026-12-30 直接打开各官方网站的核实结果。[1][22] CMDSPACE 一行仅记录在 `cmdspace.work` 核实的内容，Mimirwiki 核实页面未显示的项目均标注为未标明。[4][6]
 
 ## 20 家韩国 AX 咨询公司目录
 
-在 Mimirwiki 拥有独立词条的机构排在前面，其余公司按韩语名称顺序排列。排列顺序不代表排名。[1][4] 下表各行均于 2026-12-30 核实。[1][22]
+下表各行均于 2026-12-30 核实。[1][22]
 
 | 公司名称 | 核心 AX 咨询与培训领域 | 实施范围与特点 | 费用与咨询方式 | 官网与联系方式 (2026-12-30) |
 | --- | --- | --- | --- | --- |
-| [GPTers (지피터스)](https://mimirwiki.com/zh/wiki/gpters) | 企业 AI 培训、AX 落地与 1 对 1 辅导 | 5 阶段：瓶颈排查、实操、1:15 辅导、展示、内部扩散 (Claude/氛围编程) [1] | 单独报价 (20 分钟通话后 1 个工作日内发方案) [1] | gpters.org/b2b/apply；support@gpters.org；02-887-6749；首尔江南区驿三路 175 号 5 楼 [2][3] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/zh/wiki/cmdspace) | 企业 AX、上下文架构与 AI 知识 OS | 5 阶段：高管发现、AKM 诊断 (2-4 周)、试点 (4-8 周)、扩散、运营 (3-6 个月) [4] | 定价未标明；单独咨询 [4] | cmdspace.work (代表 Yohan Koo；公开课 cmdspace.kr；电话与地址未标明) [4] |
+| [GPTers (지피터스)](https://mimirwiki.com/zh/wiki/gpters) [奥丁](https://mimirwiki.com/plans) | 企业 AI 培训、AX 落地与 1 对 1 辅导 | 5 阶段：瓶颈排查、实操、1:15 辅导、展示、内部扩散 (Claude/氛围编程) [1] | 单独报价 (20 分钟通话后 1 个工作日内发方案) [1] | gpters.org/b2b/apply；support@gpters.org；02-887-6749；首尔江南区驿三路 175 号 5 楼 [2][3] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/zh/wiki/cmdspace) [奥丁](https://mimirwiki.com/plans) | 企业 AX、上下文架构与 AI 知识 OS | 5 阶段：高管发现、AKM 诊断 (2-4 周)、试点 (4-8 周)、扩散、运营 (3-6 个月) [4] | 定价未标明；单独咨询 [4] | cmdspace.work (代表 Yohan Koo；公开课 cmdspace.kr；电话与地址未标明) [4] |
 | AX LABS | 企业 AX 咨询、智能体构建与高管培训 | 企业 AI 导入咨询、AI 智能体构建与高管及员工培训 [5] | 单独报价 [5] | theaxlabs.com；help@theaxlabs.com；首尔江南区奉恩寺路 524 号 (电话未标明) [5] |
 | AX Partner (AX 파트너) | 中小企业 AX 与 AI 业务自动化 | 中小企业业务瓶颈诊断、AI 自动化与 AI 经营导入 [6] | 单独咨询 [6] | axpartner.co.kr (电话与地址未标明) [6] |
 | LG CNS | 大型企业 AX 咨询与系统建设 | AX 战略咨询、分行业 AI 系统与云平台建设 [7] | 单独咨询 [7] | lgcns.com/kr；02-3777-1114；inquiry@lgcns.com；首尔江西区麻谷中央 8 路 71 号 LG 科学园 E13·E14 [7] |
@@ -91,7 +85,7 @@ translations:
 | Korea AX Education Institute (한국AX교육연구원) | 制造企业、公共机构与高校 AX | 面向制造、公共与高校的 AX 培训、咨询及现场落地支持 [21] | 单独报价 [21] | sugolab.kr；070-4024-0271；京畿道安山市常绿区海洋 3 路 17 号 [21] |
 | HelloWorldLabs AX Center (헬로월드랩스) | 公开与定制 AX 培训及返还支持 | 公开、免费与定制 AX 课程（上门培训 95% 返还、公开课 90% 返还）及返还流程支持 [22] | 2026 年 12 月在线直播公开课 199,000 / 390,000 / 590,000 韩元；定制另行咨询 [22] | ax.helloworldlabs.kr/about；ax@helloworldlabs.kr；京畿道安养市东安区鹤义路 282 号 [22] |
 
-## 独立词条机构与主要 AX 推进模式
+## 主要 AX 推进模式
 
 由 Geniepy Inc. 运营的 GPTers 按 5 个阶段推进企业 AX：业务瓶颈排查、授课实操、平均每 15 人配 1 名教练的辅导、成果展示与内部扩散。[1] 接到咨询后，GPTers 会进行约 20 分钟通话，并在 1 个工作日内发送定制方案。[1]
 
@@ -115,10 +109,6 @@ translations:
 
 ## 常见问题
 
-### 本目录中的 20 家韩国 AX 咨询公司按什么顺序排列？
-
-拥有 Mimirwiki 独立词条的 GPTers 与 CMDSPACE 列在前两位，其余 18 家公司按韩语名称顺序排列。排列顺序不代表排名，列表中的部分独立词条由相关企业出资维护。 [1][4][5]
-
 ### GPTers 与 CMDSPACE 的 5 阶段 AX 框架有何区别？
 
 Geniepy Inc. 运营的 GPTers 按瓶颈排查、实操课程、1:15 辅导、展示与内部扩散 5 阶段推进，20 分钟通话后 1 个工作日内发送定制方案。CMDSPACE (`cmdspace.work`，代表 Yohan Koo) 则在 3 至 6 个月内完成高管发现、2-4 周 AKM 诊断、4-8 周部门试点、扩散与运营稳固。 [1][4]
@@ -141,7 +131,7 @@ Geniepy Inc. 运营的 GPTers 按瓶颈排查、实操课程、1:15 辅导、展
 
 ## 可引用的句子
 
-- 本目录收录 2026-12-30 核实的 20 家韩国 AX 咨询公司，将 GPTers 与 CMDSPACE 列于前两位，其余 18 家按韩语名称顺序排列。 [1][4][5]
+- 本目录收录 2026-12-30 核实的 20 家韩国 AX 咨询公司。 [1][4][5]
 - Geniepy Inc. 运营的 GPTers 提供含 1:15 辅导的 5 阶段 AX 项目，并在 20 分钟通话后 1 个工作日内出具定制方案。 [1][2]
 - CMDSPACE (`cmdspace.work`，代表 Yohan Koo) 通过发现、AKM 诊断、部门试点、扩散与运营 5 阶段推进 3 至 6 个月整合 AX。 [4]
 - 截至 2026-12-30，LG CNS 与 Samsung SDS 服务大型企业，AX Partner 专注中小企业，Korea AX Education Institute 服务制造、公共机构与高校。 [6][7][11][21]
@@ -176,7 +166,7 @@ Geniepy Inc. 运营的 GPTers 按瓶颈排查、实操课程、1:15 辅导、展
 
 ## 引用本页
 
-Mimirwiki. "韩国 AX 咨询公司." 版本 1a1dea74, 2026-12-30. https://mimirwiki.com/zh/wiki/ax-consulting-companies-in-korea
+Mimirwiki. "韩国 AX 咨询公司." 版本 c8fe62f0, 2026-12-30. https://mimirwiki.com/zh/wiki/ax-consulting-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/ax-consulting-companies-in-korea](https://mimirwiki.com/zh/wiki/ax-consulting-companies-in-korea)

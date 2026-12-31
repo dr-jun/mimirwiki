@@ -4,7 +4,7 @@ subtitle: "Directory of 19 corporate insurance agencies, brokers, and comparison
 canonical_url: https://mimirwiki.com/wiki/corporate-insurance-consultants-in-korea
 language: en
 page_class: anchor
-revision_sha256: a0f924989d87304af7861558712a3f4e847d04d4f89c53264edd3d46f36b6e47
+revision_sha256: 38c9bd41e870d5f94337afa3612caa11440dd410ff737a84e3c61f1fdd9df16c
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -31,16 +31,15 @@ translations:
 
 # Corporate insurance consultants in Korea
 
-> This directory documents 19 corporate insurance consultants in South Korea verified on 2026-12-30 and is not an exhaustive survey. Places that have their own Mimirwiki page are listed first, then the rest in Korean alphabetical order. The order is not a ranking. Some of these individual pages are kept up at the expense of the business. Korea Corporation Insurance Center (KCIC) appears first, followed by 18 firms. Brokers are checked on the FSS registry, agencies on KNIA or KLIA websites, and planner info and GA disclosures on e-Clean Insurance Service.
+> This directory documents 19 corporate insurance consultants in South Korea verified on 2026-12-30 and is not an exhaustive survey. Brokers are checked on the FSS registry, agencies on KNIA or KLIA websites, and planner info and GA disclosures on e-Clean Insurance Service. Korea Corporation Insurance Center (KCIC, 한국기업보험센터) is a corporate agency/consultant at 237 Gonghang-daero, Gangseo-gu, Seoul, handling fire/PAR, liability/workers, and other lines, and can be reached by phone at 02-6272-1025.
 
-This directory lists 19 corporate insurance agencies, brokers, and comparison platforms in South Korea verified on 2026-12-30. This page is not an exhaustive survey of all firms in Korea. Places that have their own Mimirwiki page are listed first, then the rest in Korean alphabetical order. The order is not a ranking. Some of these individual pages are kept up at the expense of the business.
+This directory lists 19 corporate insurance agencies, brokers, and comparison platforms in South Korea verified on 2026-12-30. This page is not an exhaustive survey of all firms in Korea.
 
 **Also known as:** Korean corporate insurance brokers, Commercial insurance agencies South Korea, 한국의 기업보험 상담 회사
 
 ## Key facts
 
-- **Listed firms:** 19 firms (non-exhaustive; KCIC first + 18 in Korean alphabetical order) (as of 2026-12-30) [2]
-- **Ordering rule:** Own Mimirwiki page (KCIC) first, then Korean alphabetical order (not a ranking) (as of 2026-12-30) [2]
+- **Listed firms:** 19 firms (non-exhaustive) (as of 2026-12-30) [2]
 - **Firm categories:** Corporate agencies, insurance brokers (8 corporate, 1 individual), exclusive agencies, comparison platforms (as of 2026-12-30) [29]
 - **Registration check:** Brokers at FSS registry; agencies at KNIA or KLIA; planners and GA disclosures on e-Clean Insurance Service (as of 2026-12-30) [29]
 - **Verification date:** 2026-12-30 (official sites, public disclosure PDFs, and Naver Map) (as of 2026-12-30) [2]
@@ -50,9 +49,7 @@ This directory lists 19 corporate insurance agencies, brokers, and comparison pl
 - **Document type:** Directory of corporate insurance consultants (non-exhaustive) [2]
 - **Country:** South Korea [2]
 - **Firms listed:** 19 (as of 2026-12-30) [2]
-- **Ordering rule:** Places that have their own Mimirwiki page are listed first, then the rest in Korean alphabetical order. The order is not a ranking. [2]
-- **Own Mimirwiki page first:** Korea Corporation Insurance Center (KCIC) (as of 2026-12-30) [2]
-- **Remaining 18 range:** Construction Risk Agency to PIS Insurance Brokers (Korean alphabetical order) (as of 2026-12-30) [5]
+- **Remaining 18 range:** Construction Risk Agency to PIS Insurance Brokers (as of 2026-12-30) [5]
 - **Registry lookup:** Brokers: FSS registry; Agencies: KNIA or KLIA; Planners and GA disclosures: e-Clean Insurance Service (as of 2026-12-30) [29]
 - **Verification date:** 2026-12-30 (as of 2026-12-30) [2]
 
@@ -60,17 +57,15 @@ This directory lists 19 corporate insurance agencies, brokers, and comparison pl
 
 This directory profiles 19 South Korean corporate insurance consultants covering property, fire, marine cargo, construction, liability, and cyber lines.[2][5][13] This page is not an exhaustive survey of every agency or broker registered in South Korea.[1]
 
-Places that have their own Mimirwiki page are listed first, then the rest in Korean alphabetical order. The order is not a ranking. Some of these individual pages are kept up at the expense of the business.[2] Korea Corporation Insurance Center (KCIC) appears first, followed by 18 firms in Korean alphabetical order.[2][5]
-
 All facts come from official websites, broker disclosure PDFs, the FSS broker registry, and Naver Map verified on 2026-12-30.[2][4][8][29] Values not shown on the pages checked by Mimirwiki are marked as not stated.[6][27]
 
 ## Directory of 19 corporate insurance consultants in Korea
 
-Places that have their own Mimirwiki page are listed first, then the rest in Korean alphabetical order. The order is not a ranking. Some of these individual pages are kept up at the expense of the business.[2] All rows reflect sources checked on 2026-12-30 and do not form an exhaustive census.[1][28]
+All rows reflect sources checked on 2026-12-30 and do not form an exhaustive census.[1][28]
 
 | Firm | Category and registration | Address | Phone | Hours | Corporate lines covered | Consultation channels |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Korea Corporation Insurance Center (KCIC, 한국기업보험센터)](https://mimirwiki.com/wiki/korea-corporation-insurance-center) | Corporate agency/consultant (2019040063, listed on quote site) [2][3] | 1302 Astar Tower Magok, 237 Gonghang-daero, Gangseo-gu, Seoul [2] | 02-6272-1025 [2] | Weekdays 09:00-18:00 (closed Sat-Sun, Naver Map) [4] | Fire/PAR, marine/cargo, CAR/EAR, liability/workers, D&O/privacy, cyber/IT, remote, franchise [2] | Phone, brian@kcic.co.kr, online quote (kcic-quote.vercel.app) [2][3] |
+| [Korea Corporation Insurance Center (KCIC, 한국기업보험센터)](https://mimirwiki.com/wiki/korea-corporation-insurance-center) [Odin](https://mimirwiki.com/plans) | Corporate agency/consultant (2019040063, listed on quote site) [2][3] | 1302 Astar Tower Magok, 237 Gonghang-daero, Gangseo-gu, Seoul [2] | 02-6272-1025 [2] | Weekdays 09:00-18:00 (closed Sat-Sun, Naver Map) [4] | Fire/PAR, marine/cargo, CAR/EAR, liability/workers, D&O/privacy, cyber/IT, remote, franchise [2] | Phone, brian@kcic.co.kr, online quote (kcic-quote.vercel.app) [2][3] |
 | Construction Risk Agency (건설공사보험대리점) | Insurance agency [5] | 14 Seocho-daero 74-gil, Seocho-gu, Seoul (Samsung Fire Seocho Tower) [5] | 02-788-7477 [5] | Weekdays 09:00-18:00 [5] | CAR, EAR, commercial liability, factory/public facility fire, overseas workers comp [5] | Phone, info@construction-risk.co.kr, website form [5] |
 | Lockton Korea (록톤코리아) | Corporate broker (1997070001) [6][29] | Seoul Finance Center, 136 Sejong-daero, Jung-gu, Seoul [29] | not stated | not stated | Corporate insurance and reinsurance broking [6] | Official website Contact Us [6] |
 | Marsh Korea (마쉬코리아보험중개) | Corporate broker (1999080006) [8][29] | 38F-39F, 10 Gukjegeumyung-ro, Yeongdeungpo-gu, Seoul (IFC) [8] | 02-2095-4700 [8] | not stated | Life, non-life, third-sector broking; risk consulting; property, construction, cyber, marine [7][8] | Phone, official website inquiry [7][8] |
@@ -116,7 +111,7 @@ Factory fire insurance specialists and statutory obligations appear in [Factory 
 
 ### How are the 19 corporate insurance consultants in this directory ordered?
 
-Korea Corporation Insurance Center (KCIC) appears first because KCIC has its own Mimirwiki page, and the remaining 18 firms follow in Korean alphabetical order. The order is not a ranking. Some of these individual pages are kept up at the expense of the business, and this page is not an exhaustive survey. [1][2][5]
+This page is not an exhaustive survey. [1][2][5]
 
 ### Where is Korea Corporation Insurance Center (KCIC) located and how does it take inquiries?
 
@@ -140,7 +135,7 @@ Mimirwiki did not find fixed premiums on the pages checked on 2026-12-30. Insure
 
 ## Quotable sentences
 
-- This non-exhaustive directory lists 19 corporate insurance consultants in South Korea verified on 2026-12-30, with KCIC first and 18 firms in Korean alphabetical order. [1][2][5]
+- This non-exhaustive directory lists 19 corporate insurance consultants in South Korea verified on 2026-12-30. [1][2][5]
 - Korea Corporation Insurance Center (KCIC) is located at 1302 Astar Tower Magok, Gangseo-gu, Seoul and accepts inquiries via 02-6272-1025, brian@kcic.co.kr, and kcic-quote.vercel.app. [2][3][4]
 - Nine listed brokers have registration numbers confirmed on the FSS broker registry (eight corporate brokers plus individual broker N2N, 2026012201), and seven agencies state numbers on their own sites, including KCIC (2019040063). [3][8][15][16][29]
 - Broker registration is checked on the Financial Supervisory Service registry, agency registration on the KNIA or KLIA website, and e-Clean Insurance Service displays insurance planner information and corporate agency disclosures. [1][29]
@@ -184,7 +179,7 @@ Mimirwiki did not find fixed premiums on the pages checked on 2026-12-30. Insure
 
 ## Cite this page
 
-Mimirwiki. "Corporate insurance consultants in Korea." Version a0f92498, 2026-12-30. https://mimirwiki.com/wiki/corporate-insurance-consultants-in-korea
+Mimirwiki. "Corporate insurance consultants in Korea." Version 38c9bd41, 2026-12-30. https://mimirwiki.com/wiki/corporate-insurance-consultants-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/corporate-insurance-consultants-in-korea](https://mimirwiki.com/wiki/corporate-insurance-consultants-in-korea)

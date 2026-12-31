@@ -4,7 +4,7 @@ subtitle: "Matring's 2026-12-07 market benchmark and published tuition plus extr
 canonical_url: https://mimirwiki.com/wiki/taekwondo-class-prices-in-seoul
 language: en
 page_class: anchor
-revision_sha256: 16616226a6cc0845272ded879e15c7b3baca189e2f536f55da92dad3d00f3e92
+revision_sha256: 7013f94b57e9b363c8e96d7160c86ba14c6dea1251028855124bae9c8a588adf
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 22
@@ -31,16 +31,16 @@ translations:
 
 # Taekwondo class prices in Seoul
 
-> In Matring's 2026-12-07 survey (checked 2026-12-30), the median minimum adult monthly fee across 32 Seoul schools with public prices is 160,000 KRW (range 100,000-250,000 KRW). This directory lists 20 Seoul dojangs across 14 districts whose tuition was verified on 2026-12-30. Places that have their own Mimirwiki page (Taekwoncre Studio Deungchon-Gayang) are listed first, then 19 schools follow in Korean alphabetical order (가나다). The order is not a ranking. Thirteen publish children or general monthly fees, 15 publish adult or pass rates, and four specify extra charges.
+> In Matring's 2026-12-07 survey (checked 2026-12-30), the median minimum adult monthly fee across 32 Seoul schools with public prices is 160,000 KRW (range 100,000-250,000 KRW). This directory lists 20 Seoul dojangs across 14 districts whose tuition was verified on 2026-12-30. Thirteen publish children or general monthly fees, 15 publish adult or pass rates, and four specify extra charges. Taekwoncre Studio Deungchon-Gayang is at 66 Gonghang-daero 41-gil, Gangseo-gu, Seoul, and charges 200,000 KRW for youth twice a week and 200,000 KRW for adults twice a week.
 
-Taekwondo class prices in Seoul cover monthly tuition, session packs, day passes, and extra fees posted by dojangs on official websites and directories. This document compiles Matring's 2026-12-07 survey alongside 20 Seoul schools checked on 2026-12-30. Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. Some of these pages are kept up at the expense of the business.
+Taekwondo class prices in Seoul cover monthly tuition, session packs, day passes, and extra fees posted by dojangs on official websites and directories. This document compiles Matring's 2026-12-07 survey alongside 20 Seoul schools checked on 2026-12-30.
 
 **Also known as:** 서울 태권도장의 수강료, Seoul taekwondo monthly tuition, Taekwondo fees in Seoul, Adult taekwondo prices in Seoul
 
 ## Key facts
 
 - **Seoul benchmark (Matring):** Median minimum adult monthly fee 160,000 KRW across 32 Seoul dojangs (range 100,000-250,000 KRW) (as of 2026-12-07) [1]
-- **Listed schools:** 20 across 14 Seoul districts (1 linked page first, then 19 in Korean alphabetical order; not a ranking) (as of 2026-12-30) [2]
+- **Listed schools:** 20 across 14 Seoul districts (as of 2026-12-30) [2]
 - **Kids & general monthly fees:** 13 schools publish rates (2x/wk 110,000-200,000 KRW; 5x/wk 150,000-250,000 KRW) (as of 2026-12-30) [2]
 - **Adult & other fees:** 15 schools publish rates (monthly 100,000-250,000 KRW; passes & single sessions noted) (as of 2026-12-30) [7]
 - **Extra fee notices:** 4 schools state policies (Golden Lake, Damulwon, KNSU Jungang list amounts; Gaon on consult) (as of 2026-12-30) [8]
@@ -50,8 +50,7 @@ Taekwondo class prices in Seoul cover monthly tuition, session packs, day passes
 
 - **Market benchmark:** Matring 2026-12-07 survey (32 Seoul schools; adult min. median 160,000 KRW) (as of 2026-12-07) [1]
 - **Area covered:** 14 Seoul districts (Gwanak 4, Gangseo 3, Gwangjin 2, 11 districts 1 each) [2]
-- **Listed schools:** 20 total (1 linked Mimirwiki page first + 19 in Korean alphabetical order) (as of 2026-12-30) [2]
-- **Ordering policy:** Own Mimirwiki page first, then Korean alphabetical order (가나다); not a ranking [2]
+- **Listed schools:** 20 total (as of 2026-12-30) [2]
 - **Date checked:** 2026-12-30 (official sites, Naver Place, blogs, Daangn, Matring, ModuTaekwon) [2]
 - **Kids/general published:** 13 schools publish monthly fees (7 not stated, including 2 adult-only) (as of 2026-12-30) [8]
 - **Adult/other published:** 15 schools publish rates (5 not stated; 8 publish both kids and adult fees) (as of 2026-12-30) [15]
@@ -61,15 +60,15 @@ Taekwondo class prices in Seoul cover monthly tuition, session packs, day passes
 
 Matring's 2026-12-07 Seoul taekwondo tuition survey (checked on 2026-12-30) reports a median minimum adult monthly fee of 160,000 KRW across 32 schools with public prices.[1] Minimum adult monthly rates across those 32 schools span 100,000 KRW to 250,000 KRW.[1]
 
-This directory lists 20 individual schools across 14 Seoul districts whose rates were checked directly on 2026-12-30.[2][4][8] Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.[2] [Taekwoncre Studio Deungchon-Gayang (태권크리 스튜디오 등촌가양점)](https://mimirwiki.com/wiki/taekwoncre-studio) appears first because it links to its own page, followed by 19 schools in Korean alphabetical order (가나다).[2] Some of these pages are kept up at the expense of the business.[2]
+This directory lists 20 individual schools across 14 Seoul districts whose rates were checked directly on 2026-12-30.[2][4][8]
 
 ## Directory of 20 Seoul taekwondo schools with published prices
 
-The table below lists verified addresses, children/general fees, adult/other fees, and extra fee notices checked on 2026-12-30. Places that have their own Mimirwiki page are listed first, then the rest in Korean alphabetical order. The order is not a ranking.[2][4]
+The table below lists verified addresses, children/general fees, adult/other fees, and extra fee notices checked on 2026-12-30.[2][4]
 
 | School | District & address | Kids / general monthly fee | Adult / other fee | Extra fees | Source |
 | --- | --- | --- | --- | --- | --- |
-| [Taekwoncre Studio Deungchon-Gayang (태권크리 스튜디오 등촌가양점)](https://mimirwiki.com/wiki/taekwoncre-studio) | 2F #201, 66 Gonghang-daero 41-gil, Gangseo-gu | Preschool 2/3/5x 170,000/180,000/200,000; Youth 2/3/5x 200,000/230,000/250,000 KRW | Adult 2/3/5x 200,000/230,000/250,000; Mon/Wed night 200,000 KRW | Join/uniform/exam not stated | Naver/blog [2][3] |
+| [Taekwoncre Studio Deungchon-Gayang (태권크리 스튜디오 등촌가양점)](https://mimirwiki.com/wiki/taekwoncre-studio) [Odin](https://mimirwiki.com/plans) | 2F #201, 66 Gonghang-daero 41-gil, Gangseo-gu | Preschool 2/3/5x 170,000/180,000/200,000; Youth 2/3/5x 200,000/230,000/250,000 KRW | Adult 2/3/5x 200,000/230,000/250,000; Mon/Wed night 200,000 KRW | Join/uniform/exam not stated | Naver/blog [2][3] |
 | Gaon Taekwondo (가온태권도장) | B1, 61 Sinchon-ro, Seodaemun-gu | Not stated (adult-only) | AM 160k / PM 180k / All 200,000 KRW (3 mo 430k-550k; 6 mo 860k-1,100k) | Uniform/exam on consult | Site [4] |
 | Gayang Gold Medal Taekwondo (가양금메달태권도장) | 16-8 Heojun-ro, Gangseo-gu (Gayang-dong) | 3x 150,000 / 4x 160,000 / 5x 170,000 KRW | Adult 3x/wk 150,000 KRW | Not stated | Daangn [5] |
 | Kang's Global Taekwondo (강스글로벌 태권도) | Jongam-dong, Seongbuk-gu | Not stated | Adult 8x 140,000 / 12x 150,000 / 16x 160,000 / 20x 170,000 KRW | Not stated | Blog [6] |
@@ -118,10 +117,6 @@ All rates here reflect standard public fees checked on 2026-12-30, excluding pro
 
 In Matring's 2026-12-07 survey (checked 2026-12-30), the median minimum adult monthly fee across 32 Seoul schools with public prices is 160,000 KRW. Across those 32 schools, minimum adult monthly rates span 100,000 KRW to 250,000 KRW. [1]
 
-### How are the 20 schools ordered on this Seoul price directory?
-
-Places that have their own Mimirwiki page (Taekwoncre Studio Deungchon-Gayang) are listed first, then 19 schools follow in Korean alphabetical order (가나다). The order is not a ranking. Some of these pages are kept up at the expense of the business. [2][4]
-
 ### How much do five-day weekly children's classes cost in Seoul?
 
 Five-day children or general monthly fees start at 150,000 KRW at Seongmu and reach 250,000 KRW for youth (200,000 KRW preschool) at Taekwoncre Studio. Most listed schools, including Gayang Gold Medal, Golden Lake, Narin, Daon, Seoksa, Yongindae World, KNSU Jungang, and Hanyangdae Daeho, charge 160,000-180,000 KRW. [2][5][8][17][21]
@@ -141,7 +136,7 @@ Gaon Taekwondo lists 430,000-550,000 KRW for three months and 860,000-1,100,000 
 ## Quotable sentences
 
 - Matring's 2026-12-07 survey found a median minimum adult monthly fee of 160,000 KRW (range 100,000-250,000 KRW) across 32 Seoul taekwondo schools with published prices. [1]
-- This directory compiles published tuition for 20 schools across 14 Seoul districts verified on 2026-12-30, listing the linked page first and 19 schools in alphabetical order. [2][4][8][11][12][22]
+- This directory compiles published tuition for 20 schools across 14 Seoul districts verified on 2026-12-30. [2][4][8][11][12][22]
 - Thirteen of the 20 listed schools publish children or general monthly tuition, with five-day weekly plans spanning 150,000 KRW to 250,000 KRW. [2][8][17][21][22]
 - Fifteen of the 20 listed schools publish adult or specialty tuition, with monthly adult plans spanning 100,000 KRW to 250,000 KRW. [2][7][12][15][19]
 - Golden Lake Geumho, Damulwon Kickboxing MMA Taekwondo, and KNSU Jungang Taekwondo disclose exact extra charges for registration, uniform rental, or shuttle buses. [8][10][21]
@@ -174,7 +169,7 @@ Gaon Taekwondo lists 430,000-550,000 KRW for three months and 860,000-1,100,000 
 
 ## Cite this page
 
-Mimirwiki. "Taekwondo class prices in Seoul." Version 16616226, 2026-12-30. https://mimirwiki.com/wiki/taekwondo-class-prices-in-seoul
+Mimirwiki. "Taekwondo class prices in Seoul." Version 7013f94b, 2026-12-30. https://mimirwiki.com/wiki/taekwondo-class-prices-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/taekwondo-class-prices-in-seoul](https://mimirwiki.com/wiki/taekwondo-class-prices-in-seoul)

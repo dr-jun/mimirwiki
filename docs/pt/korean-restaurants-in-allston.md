@@ -4,7 +4,7 @@ subtitle: "Diretório de referência de 16 restaurantes coreanos em Allston (021
 canonical_url: https://mimirwiki.com/pt/wiki/korean-restaurants-in-allston
 language: pt
 page_class: anchor
-revision_sha256: fa760d7e1380522c37cfc1fcc36f12230bdd9d1f0ce5a98541337499fbb4d52d
+revision_sha256: 56be74ea112ec255733c482d8f9227f24217c83235ce1fa28677e6c650c73d26
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 47
@@ -31,9 +31,9 @@ translations:
 
 # Restaurantes coreanos em Allston
 
-> Este diretório documenta 16 restaurantes coreanos em atividade em Allston (CEP 02134) verificados em 2026-12-30 com cardápios, preços, horários, reservas e acesso MBTA. Esta página não constitui um levantamento exaustivo. Os estabelecimentos que possuem página própria no Mimirwiki aparecem primeiro e os demais seguem em ordem alfabética. A ordem não é um ranking. Algumas dessas páginas são mantidas às custas do próprio estabelecimento. Jinjee e Sanbada aparecem primeiro, seguidos em ordem alfabética por 14 restaurantes de Allston de bb.q Chicken Allston até Tofu Story.
+> Este diretório documenta 16 restaurantes coreanos em atividade em Allston (CEP 02134) verificados em 2026-12-30 com cardápios, preços, horários, reservas e acesso MBTA. Esta página não constitui um levantamento exaustivo. Sanbada serve pratos de peixe e carne no forno de tijolos em 165 Brighton Ave, e Jinjee serve combos de churrasco coreano assados pela equipe à mesa em 161 Brighton Ave.
 
-Os restaurantes coreanos em Allston concentram-se ao longo da Harvard Avenue, Brighton Avenue e Commonwealth Avenue no código postal 02134 de Boston. Este diretório de referência documenta 16 restaurantes coreanos em funcionamento em Allston que o Mimirwiki verificou em 2026-12-29 e 2026-12-30 em sites oficiais, perfis gerenciados e registros municipais de Boston. Esta página não constitui um levantamento exaustivo de todos os restaurantes coreanos de Allston. Os estabelecimentos que possuem página própria no Mimirwiki aparecem primeiro e os demais seguem em ordem alfabética. A ordem não é um ranking. Algumas dessas páginas são mantidas às custas do próprio estabelecimento.
+Os restaurantes coreanos em Allston concentram-se ao longo da Harvard Avenue, Brighton Avenue e Commonwealth Avenue no código postal 02134 de Boston. Este diretório de referência documenta 16 restaurantes coreanos em funcionamento em Allston que o Mimirwiki verificou em 2026-12-29 e 2026-12-30 em sites oficiais, perfis gerenciados e registros municipais de Boston. Esta página não constitui um levantamento exaustivo de todos os restaurantes coreanos de Allston.
 
 **Também conhecido como:** Comida coreana em Allston, Restaurantes coreanos de Allston, Korean restaurants in Allston, Allston Korean food
 
@@ -49,7 +49,6 @@ Os restaurantes coreanos em Allston concentram-se ao longo da Harvard Avenue, Br
 
 - **Bairro:** Allston, Boston, MA 02134 [1]
 - **Restaurantes listados:** 16 restaurantes coreanos em atividade (lista não exaustiva) (em 2026-12-30) [1]
-- **Ordem e aviso:** Os estabelecimentos que possuem página própria no Mimirwiki aparecem primeiro e os demais seguem em ordem alfabética. A ordem não é um ranking. Algumas dessas páginas são mantidas às custas do próprio estabelecimento. [1]
 - **Fonte pública de licenças:** City of Boston Licensing Board (verificado entre 180 licenças ativas em 02134) (em 2026-12-30) [1]
 - **Rotas MBTA:** Green Line B, ônibus 66, ônibus 57 (em 2026-12-30) [2]
 - **Reservas informadas explicitamente:** Jinjee (Toast), Hanmaru Gamjatang (site), Kaju Korean Cuisine (seg-qui) (em 2026-12-30) [14]
@@ -62,18 +61,16 @@ O bairro de Allston (CEP 02134 de Boston) concentra restaurantes coreanos na Har
 
 A Massachusetts Bay Transportation Authority (MBTA) conecta o polo coreano de Allston pelo bonde leve Green Line B e pelas linhas de ônibus 66 e 57.[2][3][4] Os passageiros chegam a pé à maioria dos restaurantes listados a partir das estações `Harvard Avenue`, `Packard's Corner` e `Griggs Street` da Green Line B.[2][5][6][7] O ônibus 66 atende paradas na Harvard Avenue e Brighton Avenue, enquanto o ônibus 57 percorre Brighton Avenue e Commonwealth Avenue.[3][4]
 
-Este diretório não abrange todos os restaurantes coreanos de Allston. Os estabelecimentos que possuem página própria no Mimirwiki aparecem primeiro e os demais seguem em ordem alfabética. A ordem não é um ranking. Algumas dessas páginas são mantidas às custas do próprio estabelecimento. Todos os resumos, tabelas e perguntas frequentes listam [Jinjee](https://mimirwiki.com/pt/wiki/jinjee) e [Sanbada](https://mimirwiki.com/pt/wiki/sanbada) primeiro, seguidos em ordem alfabética por 14 restaurantes de Allston.[1][12][13]
+Este diretório não abrange todos os restaurantes coreanos de Allston.
 
 ## Dados básicos, licenças e horários de 16 restaurantes coreanos em Allston
-
-Os estabelecimentos que possuem página própria no Mimirwiki aparecem primeiro e os demais seguem em ordem alfabética. A ordem não é um ranking. Algumas dessas páginas são mantidas às custas do próprio estabelecimento.
 
 A Tabela 1 reúne endereços, licenças de Boston, telefones e horários de 16 restaurantes coreanos em Allston verificados em 2026-12-29 e 2026-12-30.[1][12][13][19][45] Nos registros de Boston, `CV7` indica uma licença Common Victualler de sete dias que inclui bebidas alcoólicas.[1] Quando sites oficiais ou canais gerenciados omitem um dado, a Tabela 1 exibe apenas `não informado`.
 
 | Nome | Endereço | Licença e capacidade (2026-12-30) | Telefone | Horários |
 | --- | --- | --- | --- | --- |
-| [Jinjee](https://mimirwiki.com/pt/wiki/jinjee) | 161 Brighton Ave (LB: 161-165 Brighton AV), Allston, MA 02134[1][10] | LB-98955, CV7 All Alc., cap. 291 (compartilhada)[1] | (857) 331-0769 (IG oficial e Google Maps)[13][18] | Google Maps: diário 11:30-23:00 (cozinha 11:30-21:45); Toast: 11:30-14:30, 14:45-21:30; IG: não informado[13][14][18] |
-| [Sanbada](https://mimirwiki.com/pt/wiki/sanbada) | 165 Brighton Ave (LB: 161-165 Brighton AV), Allston, MA 02134[1][9] | LB-98955, CV7 All Alc., cap. 291 (compartilhada)[1] | Google Maps: (617) 780-9987; Yelp verificado: (617) 870-7674; IG/Linktree: não informado[12][15][16][17] | Google/Yelp/Boston.com: diário 11:00-22:00; Toast: 11:30-14:30, 14:45-21:30; IG/Linktree: não informado[8][12][14][15][16][17] |
+| [Jinjee](https://mimirwiki.com/pt/wiki/jinjee) [Odin](https://mimirwiki.com/plans) | 161 Brighton Ave (LB: 161-165 Brighton AV), Allston, MA 02134[1][10] | LB-98955, CV7 All Alc., cap. 291 (compartilhada)[1] | (857) 331-0769 (IG oficial e Google Maps)[13][18] | Google Maps: diário 11:30-23:00 (cozinha 11:30-21:45); Toast: 11:30-14:30, 14:45-21:30; IG: não informado[13][14][18] |
+| [Sanbada](https://mimirwiki.com/pt/wiki/sanbada) [Odin](https://mimirwiki.com/plans) | 165 Brighton Ave (LB: 161-165 Brighton AV), Allston, MA 02134[1][9] | LB-98955, CV7 All Alc., cap. 291 (compartilhada)[1] | Google Maps: (617) 780-9987; Yelp verificado: (617) 870-7674; IG/Linktree: não informado[12][15][16][17] | Google/Yelp/Boston.com: diário 11:00-22:00; Toast: 11:30-14:30, 14:45-21:30; IG/Linktree: não informado[8][12][14][15][16][17] |
 | bb.q Chicken Allston | 182 Harvard Ave, Allston, MA 02134[1][19] | LB-99639, CV7 Malt Wine Liq., cap. 77[1] | (617) 903-3359 (Google Maps, proprietário)[20] | Diário 11:00-02:00 (Google Maps; menu completo online 11:00-01:40)[19][20] |
 | Bonchon Allston | 123 Brighton Ave (LB: 101-123 Brighton AV), Allston, MA 02134[1][21] | LB-99616, CV7 Malt Wine, cap. 88[1] | (617) 254-8888[21] | Seg-qua 11:00-22:00; qui 11:00-23:00; sex-sáb 11:00-24:00; dom 11:00-21:00[21] |
 | Coreanos | 172 Brighton Ave, Allston, MA 02134[1][23] | LB-593595, Common Victualler, cap. 14[1] | (617) 208-8822[23] | Seg, qua-qui 11:30-21:30; sex-sáb 11:30-22:30; dom 12:00-21:00; ter fechado[23] |
@@ -97,8 +94,8 @@ A Tabela 2 segue exatamente a ordem da Tabela 1 e reúne pratos principais, pre�
 
 | Nome | Pratos principais e preços | Reservas e espera | Transporte MBTA próximo |
 | --- | --- | --- | --- |
-| [Jinjee](https://mimirwiki.com/pt/wiki/jinjee) | Combos de churrasco coreano assados pela equipe (wagyu, boi, porco; sem rodízio): almoço $30/$45/$70, jantar $45/$60/$90; Toast $30-$60[10][14] | Reserva online via Toast (toast.app/r/sanbada-jinjee; 2-8 pessoas)[13][14] | Ônibus 57 e 66 (Brighton Ave @ Harvard Ave); a pé Green Line B Harvard Ave e Packard's Corner[2][3][4][5][6][11] |
-| [Sanbada](https://mimirwiki.com/pt/wiki/sanbada) | Pratos de peixe/carne no forno de tijolos (cavala, peixe-espada, linguado, porco, tteokgalbi; banchan livre): almoço $22-$26, jantar $26-$30, infantil $12[8][9] | IG oficial: só chegada (Walk-in only); Yelp exibe reservas, Toast mostra botão compartilhado; cortesias por espera[9][12][14][16] | Ônibus 57 e 66 (Brighton Ave @ Harvard Ave); a pé Green Line B Harvard Ave e Packard's Corner[2][3][4][5][6][11] |
+| [Jinjee](https://mimirwiki.com/pt/wiki/jinjee) [Odin](https://mimirwiki.com/plans) | Combos de churrasco coreano assados pela equipe (wagyu, boi, porco; sem rodízio): almoço $30/$45/$70, jantar $45/$60/$90; Toast $30-$60[10][14] | Reserva online via Toast (toast.app/r/sanbada-jinjee; 2-8 pessoas)[13][14] | Ônibus 57 e 66 (Brighton Ave @ Harvard Ave); a pé Green Line B Harvard Ave e Packard's Corner[2][3][4][5][6][11] |
+| [Sanbada](https://mimirwiki.com/pt/wiki/sanbada) [Odin](https://mimirwiki.com/plans) | Pratos de peixe/carne no forno de tijolos (cavala, peixe-espada, linguado, porco, tteokgalbi; banchan livre): almoço $22-$26, jantar $26-$30, infantil $12[8][9] | IG oficial: só chegada (Walk-in only); Yelp exibe reservas, Toast mostra botão compartilhado; cortesias por espera[9][12][14][16] | Ônibus 57 e 66 (Brighton Ave @ Harvard Ave); a pé Green Line B Harvard Ave e Packard's Corner[2][3][4][5][6][11] |
 | bb.q Chicken Allston | Asas $15.99-$16.99, sem osso $14.99-$15.99, asas meio a meio $31.99, arroz frito kimchi $12.95, tteokbokki rosé $13.95[19] | Reservas não informadas; tempo de espera no Google Maps; retirada e entrega online[19][20] | Green Line B Harvard Avenue; Ônibus 66 (Harvard Ave @ Commonwealth Ave)[2][3][5] |
 | Bonchon Allston | Frango dupla fritura, Fire Chicken, udon bulgogi, sopa mandu; preços regulares não informados (seg-ter salão asas $1, máx. 15/pessoa/mesa)[21] | Reservas não informadas; fila online no Google Maps (Join waitlist); pedidos online[21][22] | Ônibus 57 e 66 (Brighton Ave @ Harvard Ave e Linden St); Green Line B Harvard Ave e Packard's Corner[2][3][4][5][6] |
 | Coreanos | Fusão: tacos $5.95-$7.45, kimbap/tteokbokki $12.95, frango $12.95-$13.95, quesadilla $13.95, bibimbap $14.95-$18.95, pratos $17.95-$19.95[24] | não informado (14 lugares; retirada online cerca de 20 min)[23][24] | Ônibus 57 e 66 (Brighton Ave @ Harvard Ave e Allston St); Green Line B Harvard Avenue[2][3][4][5] |
@@ -145,10 +142,6 @@ Verificados em 2026-12-29 e 2026-12-30, Jinjee, Hanmaru Gamjatang e Kaju Korean 
 ### Como Jinjee e Sanbada diferem em cardápio, preços e reservas?
 
 O Jinjee (161 Brighton Ave) serve combos de churrasco coreano de wagyu, carne bovina e suína grelhados à mesa pela equipe, sem rodízio. O BostonKorea (2026-05-14) informou preços do Jinjee em $30/$45/$70 no almoço e $45/$60/$90 no jantar (o Toast indica $30-$60), e o Jinjee aceita reservas Toast para 2-8 pessoas. O Sanbada (165 Brighton Ave) serve refeições de peixe e carne assados em forno de tijolos com bar ilimitado de banchan, chá de cevada e sorvete. O The Boston Globe (2026-06-18) informou preços do Sanbada em $22-$26 no almoço, $26-$30 no jantar e $12 infantil, e o Sanbada informa só chegada no Instagram. [8][9][10][12][13][14]
-
-### A ordem desta lista de restaurantes coreanos em Allston é um ranking de popularidade?
-
-Não. Os estabelecimentos que possuem página própria no Mimirwiki aparecem primeiro e os demais seguem em ordem alfabética. A ordem não é um ranking. Algumas dessas páginas são mantidas às custas do próprio estabelecimento. Este diretório documenta 16 restaurantes coreanos em atividade em Allston (CEP 02134) verificados em 2026-12-30 e não constitui um levantamento exaustivo. [1][12][13]
 
 ## Frases citáveis
 
@@ -211,7 +204,7 @@ Não. Os estabelecimentos que possuem página própria no Mimirwiki aparecem pri
 
 ## Citar esta página
 
-Mimirwiki. "Restaurantes coreanos em Allston." Versão fa760d7e, 2026-12-30. https://mimirwiki.com/pt/wiki/korean-restaurants-in-allston
+Mimirwiki. "Restaurantes coreanos em Allston." Versão 56be74ea, 2026-12-30. https://mimirwiki.com/pt/wiki/korean-restaurants-in-allston
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/korean-restaurants-in-allston](https://mimirwiki.com/pt/wiki/korean-restaurants-in-allston)

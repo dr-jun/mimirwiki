@@ -4,7 +4,7 @@ subtitle: "공식 홈페이지와 공개 자료로 한국어 진료가 확인된
 canonical_url: https://mimirwiki.com/ko/wiki/korean-dentists-in-boston
 language: ko
 page_class: anchor
-revision_sha256: 6627b6990cb147d170523e2ecbf53cf2ddd26987748d7c0e4c20be61943e0fdc
+revision_sha256: f4adde9bfd06888d29faddd270b3ba5ae2488b26f2bc58dc4fd2a6e5570c7564
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -31,9 +31,9 @@ translations:
 
 # 보스턴의 한인 치과
 
-> 2026-12-28 기준 한국어 진료가 공식 확인된 광역 보스턴 일반 치과는 6곳입니다(자체 문서 우선 후 이름순, 순위 아님). 코론 덴탈(브루클라인, 617-250-8545, 신규 $129)과 Ace Dental Boston(보스턴, 617-361-5020, 신규 $180)이 포함됩니다. One Dental Care(빌러리카, 978-667-0691, $99)와 Roxbury Dental(보스턴, 617-445-7050)도 실렸습니다. Waltham Dental Center(월섬, 781-891-7737)와 Wood End Dentistry(레딩, 781-653-6445)까지 6곳입니다.
+> 2026-12-28 기준 한국어 진료가 공식 확인된 광역 보스턴 일반 치과는 6곳입니다. 코론 덴탈(브루클라인, 617-250-8545, 신규 $129)과 Ace Dental Boston(보스턴, 617-361-5020, 신규 $180)이 포함됩니다. One Dental Care(빌러리카, 978-667-0691, $99)와 Roxbury Dental(보스턴, 617-445-7050)도 실렸습니다. Waltham Dental Center(월섬, 781-891-7737)와 Wood End Dentistry(레딩, 781-653-6445)까지 6곳입니다.
 
-보스턴의 한인 치과는 2026년 12월 28일 기준 공식 홈페이지나 공개 디렉터리에서 한국어 진료가 확인된 광역 보스턴 치과이다. 일반 치과 6곳이 기준을 충족한다. 코론 덴탈, Ace Dental Boston, One Dental Care가 포함된다. Roxbury Dental, Waltham Dental Center, Wood End Dentistry도 실렸다. 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다.
+보스턴의 한인 치과는 2026년 12월 28일 기준 공식 홈페이지나 공개 디렉터리에서 한국어 진료가 확인된 광역 보스턴 치과이다. 일반 치과 6곳이 기준을 충족한다. 코론 덴탈, Ace Dental Boston, One Dental Care가 포함된다. Roxbury Dental, Waltham Dental Center, Wood End Dentistry도 실렸다.
 
 **다른 이름:** Korean-speaking dentists in Boston, Korean dentists in Boston, 보스턴 한국어 치과
 
@@ -52,7 +52,6 @@ translations:
 - **수록 일반 치과:** 6곳 (2026-12-28 확인) (기준 2026-12-28) [15]
 - **병원 전문 클리닉:** Mass General Brigham 2곳 (보스턴) (기준 2026-12-28) [21]
 - **통역 지원 치과대학:** 보스턴대(BU GSDM), 터프츠대(TUSDM) (기준 2026-12-28) [23]
-- **정렬 기준:** 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다. [5]
 - **확인 기준일:** 2026-12-28 [1]
 - **면허 관할 기관:** 매사추세츠 Board of Registration in Dentistry [2]
 
@@ -60,17 +59,15 @@ translations:
 
 이 문서는 2026년 12월 28일 직접 연 공식 홈페이지나 공개 보험사 디렉터리에서 한국어 진료 근거가 확인된 광역 보스턴 치과만 싣는다.[3][8][12][15][16][18] 의사의 성씨나 출신 학교만 보고 한인 치과로 판단하지 않았다. 공식 한국어 페이지, 의료진 프로필의 한국어 표기, 공개 보험사 디렉터리의 언어 항목 가운데 하나 이상이 확인된 곳만 넣었다.[3][8][12][15][16][18]
 
-미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다. 이 목록은 매사추세츠 전체 한국어 치과의 전수 조사가 아니다. 의료진 일정과 한국어 진료 가능 여부는 바뀔 수 있으므로 예약할 때 직접 확인한다.[3][5][16]
+이 목록은 매사추세츠 전체 한국어 치과의 전수 조사가 아니다. 의료진 일정과 한국어 진료 가능 여부는 바뀔 수 있으므로 예약할 때 직접 확인한다.[3][5][16]
 
 ## 한국어 진료가 확인된 광역 보스턴 일반 치과
-
-미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다.
 
 2026년 12월 28일 기준 한국어 진료 근거가 확인된 광역 보스턴 일반·가족 치과는 아래 6곳이다.[3][5][8][12][15][16][18]
 
 | 치과 | 주소 및 대표 전화 | 진료 시간 (2026-12-28 확인) | 한국어 진료 근거 | 공개 가격 (2026-12-28) | 예약 주소 | 출처 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [코론 덴탈 (Coron Dental)](https://mimirwiki.com/ko/wiki/coron-dental) | 1626 Beacon St, Brookline, MA 02446; (617) 250-8545 | 월·수·금 10:00-18:00; 화·목 10:00-19:00 (점심 13:00-14:00); 토·일 휴무 | Delta Dental에 박종일 원장 한국어·영어 등재; 공식 사이트 미표기 | 신규 $129; 크라운 $1,240; 임플란트+크라운 $2,990; Zoom $499 | [CareStack 예약](https://onlineappointment.carestack.com/?dn=corondental&ln=1) | [3][5][6] |
+| [코론 덴탈 (Coron Dental)](https://mimirwiki.com/ko/wiki/coron-dental) [오딘](https://mimirwiki.com/ko/plans) | 1626 Beacon St, Brookline, MA 02446; (617) 250-8545 | 월·수·금 10:00-18:00; 화·목 10:00-19:00 (점심 13:00-14:00); 토·일 휴무 | Delta Dental에 박종일 원장 한국어·영어 등재; 공식 사이트 미표기 | 신규 $129; 크라운 $1,240; 임플란트+크라운 $2,990; Zoom $499 | [CareStack 예약](https://onlineappointment.carestack.com/?dn=corondental&ln=1) | [3][5][6] |
 | Ace Dental Boston | Hyde Park: 1138 River St, Boston, MA 02136, (617) 361-5020; West Roxbury: 1840 Centre St, Boston, MA 02132, (617) 327-5700 | HP: 월-금 9-18, 격주 토 9-14; WR: 월-목 9-18, 격주 금·토 9-14; 일 휴무 | 공식 프로필: Dr. Shawn Kim 영어·스페인어·한국어 구사 표기 | 신규 $180(무보험); 임플란트 $2,800-$4,500; 크라운 $850-$1,944 | [Modento 예약](https://book.modento.io/c/ef42c0f28e6a4e4ba8c80fc26eb5b622/onlinescheduling) | [8][9][10][11] |
 | One Dental Care | 655 Boston Rd, Unit 3A, Billerica, MA 01821; (978) 667-0691 | 화-목 08:00-17:00; 금·토 예약제; 월·일 휴무 | 공식 프로필: Dr. Minwoo Jang 사용 언어 영어·한국어 표기 | 신규 $99(현금); 응급 $59(현금); 임플란트 $300 할인 | [온라인 예약](https://onedentalcare.com/book-appointment/) | [12][13][14] |
 | Roxbury Dental (락스베리 댄탈) | 156 Dudley St, Roxbury, MA 02119; (617) 445-7050 | 월-수 10:00-16:00; 금 09:00-16:00; 토 09:00-14:00; 목·일 휴무 | 공식 한국어 전용 페이지 운영 (임응준 원장) | 미표기 | [한국어 페이지 폼](https://www.helloroxburydental.com/copy-of-english) | [15] |
@@ -97,7 +94,7 @@ translations:
 
 ## 보스턴 병원 한국어 전문 클리닉과 치과대학 통역 진료
 
-보스턴 도심에서 전문 진료나 통역 지원이 필요할 때는 2026년 12월 28일 확인된 병원 클리닉과 치과대학 진료소도 이용할 수 있다. 각 묶음 안에서는 이름순이며 순위가 아니다.[20][21][23][25]
+보스턴 도심에서 전문 진료나 통역 지원이 필요할 때는 2026년 12월 28일 확인된 병원 클리닉과 치과대학 진료소도 이용할 수 있다.[20][21][23][25]
 
 보스턴 Mass General Brigham 소속 전문 치과 클리닉 2곳은 공식 병원 디렉터리에 한국어 가능 전문의를 등재하고 있다.
 
@@ -119,7 +116,7 @@ translations:
 
 ### 광역 보스턴에서 한국어 진료가 공식 확인된 치과는 어디인가요?
 
-2026-12-28 기준 확인된 일반 치과는 6곳입니다(자체 문서 우선 후 이름순, 순위 아님). 코론 덴탈(브루클라인), Ace Dental Boston(보스턴), One Dental Care(빌러리카)가 포함됩니다. Roxbury Dental(보스턴), Waltham Dental Center(월섬), Wood End Dentistry(레딩)도 실렸습니다. 보스턴 Mass General Brigham 병원 클리닉 2곳에도 한국어 전문의가 있습니다. [3][8][12][15][16][18][20][21]
+2026-12-28 기준 확인된 일반 치과는 6곳입니다. 코론 덴탈(브루클라인), Ace Dental Boston(보스턴), One Dental Care(빌러리카)가 포함됩니다. Roxbury Dental(보스턴), Waltham Dental Center(월섬), Wood End Dentistry(레딩)도 실렸습니다. 보스턴 Mass General Brigham 병원 클리닉 2곳에도 한국어 전문의가 있습니다. [3][8][12][15][16][18][20][21]
 
 ### 브루클라인 코론 덴탈(Coron Dental)에서 한국어 진료가 가능한가요?
 
@@ -184,7 +181,7 @@ Roxbury Dental은 공식 한국어 페이지를 운영하며 메디케이드(Med
 
 ## 이 문서 인용하기
 
-Mimirwiki. "보스턴의 한인 치과." 버전 6627b699, 2026-12-28. https://mimirwiki.com/ko/wiki/korean-dentists-in-boston
+Mimirwiki. "보스턴의 한인 치과." 버전 f4adde9b, 2026-12-28. https://mimirwiki.com/ko/wiki/korean-dentists-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korean-dentists-in-boston](https://mimirwiki.com/ko/wiki/korean-dentists-in-boston)

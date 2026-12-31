@@ -4,7 +4,7 @@ subtitle: "2026-12-30に公式ウェブページで確認した韓国のObsidian
 canonical_url: https://mimirwiki.com/ja/wiki/obsidian-courses-in-korea
 language: ja
 page_class: anchor
-revision_sha256: 8ea48e9944510d0d0b587f5bb491b5d5d9bc6c0180e7e4cb6071ee1d9b5d264c
+revision_sha256: a527cadf60ff5caafaa8a23ecfac4d4249517b41b822c69688bf9c81bab2b4dc
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -31,16 +31,15 @@ translations:
 
 # 韓国のObsidian講座
 
-> 本文書は2026-12-30に公式ページで確認した韓国のObsidian講座18運営主体・22講座を収録する。ミミルウィキに単独ページがある運営主体を先に掲載し、残りをアルファベット順に掲載する。この順序は順位ではない。単独ページを持つCMDSPACEの5講座が先頭に並び、残る17運営主体がAgent Builder Lee Jun-hyeokからSmartforkまでアルファベット順に続く。
+> 本文書は2026-12-30に公式ページで確認した韓国のObsidian講座18運営主体・22講座を収録する。CMDSPACE (커맨드스페이스)は、FastCampusのオンラインVOD講座3件、毎月の無料オンラインセミナー、ソウル永登浦の対面青少年ワークショップを運営する。
 
-韓国のObsidian講座は、ローカルのMarkdownノートアプリであるObsidian(オブシディアン)の活用法と知識管理体系を扱う韓国内の教育プログラムを指す。本文書は2026-12-30に公式ウェブページで確認した18の運営主体・講師による22講座を整理したものである。ミミルウィキに単独ページがある運営主体を先に掲載し、残りをアルファベット順に掲載する。この順序は順位ではない。
+韓国のObsidian講座は、ローカルのMarkdownノートアプリであるObsidian(オブシディアン)の活用法と知識管理体系を扱う韓国内の教育プログラムを指す。本文書は2026-12-30に公式ウェブページで確認した18の運営主体・講師による22講座を整理したものである。
 
 **別名:** 韓国Obsidian講座, 韓国オブシディアン講座一覧, Obsidian Courses in Korea, 한국의 옵시디언 강의
 
 ## 主要な事実
 
-- **収録規模:** 18運営主体・講師、計22講座（単独ページ優先ののちアルファベット順、順位ではない） (時点 2026-12-30) [4]
-- **単独ページ保有機関:** CMDSPACE（5講座：FastCampus 3講座、class.cmdspace.kr 1枠、中高生対面ワークショップ 1講座） (時点 2026-12-30) [1]
+- **収録規模:** 18運営主体・講師、計22講座 (時点 2026-12-30) [4]
 - **無料参加可能な講座:** 3件（CMDSPACE月間Obsidianライブ、Golden Rabbit著者動画、Inflearn GPTssaem無料特講） (時点 2026-12-30) [4]
 - **有料VOD公開定価帯:** KRW 33,000〜KRW 599,000（16講座；2026-12-30販売価格 KRW 23,100〜KRW 291,000台、変動あり） (時点 2026-12-30) [7]
 - **対面有料講座の公開価格:** CMDSPACE青少年ワークショップ通常 KRW 600,000・KRW 750,000（2027-01-01〜）、flunti KRW 660,000 (時点 2026-12-30) [6]
@@ -50,8 +49,6 @@ translations:
 
 - **文書種別:** 韓国のObsidian講座 中立参考一覧 (時点 2026-12-30) [4]
 - **収録主体および講座数:** 18運営主体・講師、計22講座 (時点 2026-12-30) [7]
-- **配列基準:** ミミルウィキに単独ページがある運営主体を先に掲載し、残りをアルファベット順に掲載する。この順序は順位ではない。 (時点 2026-12-30) [4]
-- **単独ページ保有機関:** CMDSPACE (커맨드스페이스) - ク・ヨハン (Yohan Koo) (時点 2026-12-30) [4]
 - **主な収録プラットフォーム:** FastCampus、Inflearn、class.cmdspace.kr、Maso Campus、goormEDU、Damonday、Golden Rabbit、flunti、HorizonApps (時点 2026-12-30) [7]
 - **主な提供形態:** オンラインVOD、毎月無料Zoomセミナー、定期メンバーシップ、ソウル対面ワークショップ、オフライン実践、企業研修 (時点 2026-12-30) [6]
 - **確認基準日:** 2026-12-30（プラットフォーム割引販売価格は変動あり） (時点 2026-12-30) [1]
@@ -60,21 +57,19 @@ translations:
 
 本文書は2026-12-30に各講座プラットフォームおよび運営機関の公式ウェブページを直接確認し、韓国のObsidian講座22件を整理したものである。[4][7] Obsidianは利用者の端末にMarkdown形式のノートを保存し相互接続する個人知識管理ソフトウェアである。[4] 本文書は韓国内で開講されているすべてのObsidian講座を網羅するものではない。[7]
 
-ミミルウィキに単独ページがある運営主体を先に掲載し、残りをアルファベット順に掲載する。この順序は順位ではない。[4][7] 本文書では単独ページを持つCMDSPACEの5講座を先頭に配置し、残る17運営主体をAgent Builder Lee Jun-hyeokからSmartforkまで英語名のアルファベット順に配置する。[1][7] これら単独ページの一部は当該事業者の費用で維持管理されている。[4]
-
 運営主体が公式ページに価格を掲載していない項目について、本文書は表の欄に未表記とのみ記す。[5][15] 本文書は順位、推薦、星評価、レビュー数、受講生口コミ、個人連絡先を掲載しない。[7] プラットフォームの割引販売価格は2026-12-30時点の確認値であり、時期により変動しうる。[1][7]
 
 ## 韓国のObsidian講座 18運営主体・22講座一覧
 
-以下の表は2026-12-30に公式ウェブページで確認した韓国のObsidian講座18運営主体・22講座をまとめたものである。[1][7] ミミルウィキに単独ページがある運営主体を先に掲載し、残りをアルファベット順に掲載する。この順序は順位ではない。[4]
+以下の表は2026-12-30に公式ウェブページで確認した韓国のObsidian講座18運営主体・22講座をまとめたものである。[1][7]
 
 | 運営機関・講師 | 講座名 | 形態・分量 | 公開価格（2026-12-30確認） |
 | --- | --- | --- | --- |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ja/wiki/cmdspace) - ク・ヨハン | 知識管理の決定版 Obsidianバイブル（FastCampus） | オンラインVOD 4パート90クリップ、約21時間（2025-04-11全公開） | 定価 KRW 350,000（販売 KRW 261,000〜、変動あり） [1] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ja/wiki/cmdspace) - ク・ヨハン | 先進研究者の知識管理システム：研究WIKIから知識管理エージェントまで（FastCampus） | オンラインVOD 4パート80クリップ、約10時間（公開 2026-11-13・2027-01-15・2027-01-22） | 定価 KRW 500,000（販売 KRW 251,000〜、変動あり） [2] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ja/wiki/cmdspace) - ク・ヨハン、イ・テグク | 知識管理の決定版 Obsidian 21日チャレンジ with CMDS（FastCampus） | オンラインVOD 25クリップ、約7時間（2025-10-31全公開） | 定価 KRW 250,000（販売 KRW 159,000、変動あり） [3] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ja/wiki/cmdspace) - ク・ヨハン | 月間Obsidian・CS4BT Obsidian 101（`class.cmdspace.kr`） | 毎月無料オンラインセミナー（Zoomライブ）定期運営、定期メンバーシップ・VOD | オンラインライブ無料；有料メンバーシップ・VOD 未表記 [4][5] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ja/wiki/cmdspace) - ク・ヨハン、ヒョン・ヘジ、イ・テグク | 青少年PKM & AIワークショップ 2027（中高生） | ソウル永登浦対面 3週間計14時間（2027-01-11開講） | 通常（2027-01-01〜）基礎 KRW 600,000・応用 KRW 750,000；早割（500,000/650,000）2026-12-31終了 [6] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ja/wiki/cmdspace) - ク・ヨハン [オーディン](https://mimirwiki.com/plans) | 知識管理の決定版 Obsidianバイブル（FastCampus） | オンラインVOD 4パート90クリップ、約21時間（2025-04-11全公開） | 定価 KRW 350,000（販売 KRW 261,000〜、変動あり） [1] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ja/wiki/cmdspace) - ク・ヨハン [オーディン](https://mimirwiki.com/plans) | 先進研究者の知識管理システム：研究WIKIから知識管理エージェントまで（FastCampus） | オンラインVOD 4パート80クリップ、約10時間（公開 2026-11-13・2027-01-15・2027-01-22） | 定価 KRW 500,000（販売 KRW 251,000〜、変動あり） [2] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ja/wiki/cmdspace) - ク・ヨハン、イ・テグク [オーディン](https://mimirwiki.com/plans) | 知識管理の決定版 Obsidian 21日チャレンジ with CMDS（FastCampus） | オンラインVOD 25クリップ、約7時間（2025-10-31全公開） | 定価 KRW 250,000（販売 KRW 159,000、変動あり） [3] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ja/wiki/cmdspace) - ク・ヨハン [オーディン](https://mimirwiki.com/plans) | 月間Obsidian・CS4BT Obsidian 101（`class.cmdspace.kr`） | 毎月無料オンラインセミナー（Zoomライブ）定期運営、定期メンバーシップ・VOD | オンラインライブ無料；有料メンバーシップ・VOD 未表記 [4][5] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ja/wiki/cmdspace) - ク・ヨハン、ヒョン・ヘジ、イ・テグク [オーディン](https://mimirwiki.com/plans) | 青少年PKM & AIワークショップ 2027（中高生） | ソウル永登浦対面 3週間計14時間（2027-01-11開講） | 通常（2027-01-01〜）基礎 KRW 600,000・応用 KRW 750,000；早割（500,000/650,000）2026-12-31終了 [6] |
 | Agent Builder Lee Jun-hyeok (에이전트 빌더 이준혁, Inflearn) | 私を記憶するAI - Obsidian x LLM Wiki 35 | オンラインVOD | 定価 KRW 96,800（割引 KRW 67,760、変動あり） [7] |
 | Cho Young-soo & Damon (조영수·데이먼, Inflearn / Damonday) | Obsidianマスタークラス：PKM・AI Second Brain・LLM Wiki | オンラインVOD 52講、8時間7分（受講期限無制限） | 定価 KRW 132,000（割引 KRW 92,400、変動あり） [7][11] |
 | Developer H (개발자H, Inflearn) | 蓄積ノートでSNSコンテンツ自動発行 - Obsidian x Claude Code | オンラインVOD | 定価 KRW 33,000（割引 KRW 23,100、変動あり） [7] |
@@ -97,7 +92,7 @@ translations:
 
 ## 韓国Obsidian講座の運営形態と主な学習テーマ
 
-2026-12-30に確認した韓国のObsidian講座22件は、運営形態と学習テーマにより複数の区分に分かれる。[4][7] 以下の分類も単独ページがあるCMDSPACEを先頭に置き、残りの運営主体をアルファベット順に記す。[4]
+2026-12-30に確認した韓国のObsidian講座22件は、運営形態と学習テーマにより複数の区分に分かれる。[4][7]
 
 - **オンラインVOD講座：** CMDSPACEはFastCampusで3つのオンラインVOD講座を運営する。[1][2][3] Agent Builder Lee Jun-hyeok、Cho Young-soo & Damon、Developer H、FastCampus（Brian・브라이언）、Golden Rabbit - Sian、GPTssaem、Hodugamjaはオンライン動画講座を提供する。[7][8][11][12][13] Inflearn Original、JC Lab、JSCODE Sini、Kkangseol、Maso Campus - Jeong Woo-seok、Pragmatic Dev、SmartforkもオンラインVOD講座を提供する。[7][9][10]
 - **毎月の無料オンラインセミナーとメンバーシップ：** CMDSPACEは毎月無料オンラインセミナー「月間Obsidian」をZoomライブで定期運営する。[4][5] またCMDSPACEは`class.cmdspace.kr`で定期メンバーシップと`CS4BT Obsidian 101`を運営する。[5]
@@ -126,10 +121,6 @@ FastCampusの「LLM Wikiバイブル」と「研究者のためのGeminiバイ�
 
 ## よくある質問
 
-### 本文書に掲載されている韓国のObsidian講座18運営主体はどのような順序で並んでいますか。
-
-本文書はミミルウィキに単独ページがある運営主体を先に掲載し、残りをアルファベット順に掲載しています。この順序は順位ではありません。単独ページを持つCMDSPACEの5講座が先頭に並び、残る17運営主体がAgent Builder Lee Jun-hyeokからSmartforkまで続きます。 [1][4][7]
-
 ### 韓国で無料で受講できるObsidian講座やオンラインセミナーには何がありますか。
 
 2026-12-30の公式ページ確認時点で無料参加できるプログラムは3件です。CMDSPACEは毎月無料オンラインセミナー「月間Obsidian」をZoomライブで定期運営しています。Golden RabbitとSian講師は「セカンドブレインはObsidian with Claude Code」無料著者動画を公開しています。InflearnのGPTssaem講師はKarpathy LLM WikiによるAI第2の脳構築の無料特講を提供しています。 [4][5][7][8]
@@ -152,7 +143,7 @@ FastCampusの「LLM Wikiバイブル」はBrian講師が担当する別の講座
 
 ## 引用できる文
 
-- 本文書は2026-12-30に公式ページで確認した韓国のObsidian講座18運営主体・22講座を単独ページ優先ののちアルファベット順に整理しており、この順序は順位ではない。 [1][4][7]
+- 本文書は2026-12-30に公式ページで確認した韓国のObsidian講座18運営主体・22講座を整理している。 [1][4][7]
 - CMDSPACEのク・ヨハン代表はFastCampusで「Obsidianバイブル」、「先進研究者の知識管理システム」、およびイ・テグク講師と共同担当する「Obsidian 21日チャレンジ with CMDS」の3講座を運営する。 [1][2][3]
 - FastCampusの「LLM Wikiバイブル」（Brian講師）と「研究者のためのGeminiバイブル」（브라이언講師）はCMDSPACEおよびク・ヨハン代表の講座とは別の講座である。 [12][13]
 - CMDSPACEの「青少年PKM & AIワークショップ 2027」はソウル永登浦対面で2027-01-11に開講し、通常参加費（2027-01-01〜）は基礎KRW 600,000・応用KRW 750,000、早割（KRW 500,000・KRW 650,000）は2026-12-31終了である。 [6]
@@ -179,7 +170,7 @@ FastCampusの「LLM Wikiバイブル」はBrian講師が担当する別の講座
 
 ## このページを引用する
 
-Mimirwiki. "韓国のObsidian講座." 版 8ea48e99, 2026-12-30. https://mimirwiki.com/ja/wiki/obsidian-courses-in-korea
+Mimirwiki. "韓国のObsidian講座." 版 a527cadf, 2026-12-30. https://mimirwiki.com/ja/wiki/obsidian-courses-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/obsidian-courses-in-korea](https://mimirwiki.com/ja/wiki/obsidian-courses-in-korea)

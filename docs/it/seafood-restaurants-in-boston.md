@@ -4,7 +4,7 @@ subtitle: "Indirizzi, numeri di telefono, orari, regole di prenotazione e prezzi
 canonical_url: https://mimirwiki.com/it/wiki/seafood-restaurants-in-boston
 language: it
 page_class: anchor
-revision_sha256: af3c86f52ec2f7f946a06e87fb87cb7d1c515c78cfa647fa455632c328aec6d7
+revision_sha256: 6609ce329822b4d819213ef1c082abac8548f668f526506fd370a30d3ccf6894
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -31,9 +31,9 @@ translations:
 
 # Ristoranti di pesce a Boston
 
-> Sulla base delle verifiche del 2026-12-29 e del 2026-12-30, questo elenco raccoglie 20 ristoranti di pesce nella Città di Boston (locali con propria pagina Mimirwiki per primi, poi gli altri in ordine alfabetico; l'ordine non costituisce una classifica). Il ristorante Sanbada (165 Brighton Ave, Allston) rappresenta l'unico locale tra questi 20 in cui la cucina serve pasti completi coreani di pesce grigliato nel forno a mattoni. Otto ristoranti pubblicano prezzi numerici del lobster roll da $23 a $53, otto locali indicano il prezzo di mercato e sei locali accettano solo ingressi senza prenotazione o escludono le prenotazioni generali.
+> Sulla base delle verifiche del 2026-12-29 e del 2026-12-30, questo elenco raccoglie 20 ristoranti di pesce nella Città di Boston. Il ristorante Sanbada (165 Brighton Ave, Allston) rappresenta l'unico locale tra questi 20 in cui la cucina serve pasti completi coreani di pesce grigliato nel forno a mattoni. Otto ristoranti pubblicano prezzi numerici del lobster roll da $23 a $53, otto locali indicano il prezzo di mercato e sei locali accettano solo ingressi senza prenotazione o escludono le prenotazioni generali.
 
-Questo elenco documenta 20 ristoranti di pesce situati all'interno della Città di Boston, i cui dati i redattori hanno verificato il 2026-12-29 e il 2026-12-30 tramite siti web ufficiali, menu e registri delle licenze della Città di Boston. I locali che hanno una propria pagina Mimirwiki sono elencati per primi, mentre gli altri locali seguono in ordine alfabetico. Questo ordine non costituisce una classifica, e questa pagina non copre ogni ristorante di pesce a Boston né nei comuni vicini di Cambridge e Somerville. Ogni scheda riporta l'indirizzo del ristorante, il numero di telefono, gli orari di apertura, le regole di accesso ai tavoli e i prezzi ufficiali del menu.
+Questo elenco documenta 20 ristoranti di pesce situati all'interno della Città di Boston, i cui dati i redattori hanno verificato il 2026-12-29 e il 2026-12-30 tramite siti web ufficiali, menu e registri delle licenze della Città di Boston. Questa pagina non copre ogni ristorante di pesce a Boston né nei comuni vicini di Cambridge e Somerville. Ogni scheda riporta l'indirizzo del ristorante, il numero di telefono, gli orari di apertura, le regole di accesso ai tavoli e i prezzi ufficiali del menu.
 
 **Noto anche come:** Boston seafood restaurants, Seafood in Boston, Boston lobster roll restaurants, 보스턴 해산물 식당, 보스턴 해산물, 보스턴 랍스터롤
 
@@ -49,7 +49,6 @@ Questo elenco documenta 20 ristoranti di pesce situati all'interno della Città 
 
 - **Città coperta:** Città di Boston, Massachusetts (esclusi Cambridge e Somerville) [1]
 - **Ristoranti elencati:** 20 ristoranti (21 licenze attive nei registri della Città di Boston) (al 2026-12-30) [1]
-- **Ordine dell'elenco:** Pagina Mimirwiki propria per prima (Sanbada), poi ordine alfabetico ignorando 'The' (non è una classifica) [1]
 - **Prezzi numerici del lobster roll:** 8 ristoranti (da $23 a $53); 8 ristoranti indicano il prezzo di mercato (verifica 2026-12-29) (al 2026-12-29) [19]
 - **Prezzi indicati della clam chowder:** Da $7.99 piccola (Yankee Lobster) a $17 (The Banks, Eventide, Pier 6) (al 2026-12-29) [45]
 - **Senza prenotazione / nessuna prenotazione generale:** 6 ristoranti; 3 ristoranti accettano sia prenotazioni sia ingressi senza prenotazione (al 2026-12-29) [5]
@@ -57,7 +56,7 @@ Questo elenco documenta 20 ristoranti di pesce situati all'interno della Città 
 
 ## Ambito e criterio di ordinamento dei ristoranti di pesce a Boston
 
-Questo elenco copre 20 ristoranti di pesce situati all'interno della Città di Boston ed esclude i ristoranti situati a Cambridge e Somerville.[1] I locali che hanno una propria pagina Mimirwiki sono elencati per primi, mentre gli altri locali seguono in ordine alfabetico. Questo ordine non costituisce una classifica. Questa pagina non elenca tutti i ristoranti di pesce di Boston, e ogni riga della tabella indica la fonte del telefono, degli orari e dei prezzi, verificati il 2026-12-29 e il 2026-12-30.[1][2][45]
+Questo elenco copre 20 ristoranti di pesce situati all'interno della Città di Boston ed esclude i ristoranti situati a Cambridge e Somerville.[1] Questa pagina non elenca tutti i ristoranti di pesce di Boston, e ogni riga della tabella indica la fonte del telefono, degli orari e dei prezzi, verificati il 2026-12-29 e il 2026-12-30.[1][2][45]
 
 ## Venti ristoranti di pesce nella Città di Boston
 
@@ -65,7 +64,7 @@ La tabella seguente elenca indirizzi, numeri di telefono, orari di apertura e re
 
 | Ristorante | Indirizzo | Telefono | Orari | Senza prenotazione o su prenotazione | Fonte |
 | --- | --- | --- | --- | --- | --- |
-| [Sanbada](https://mimirwiki.com/it/wiki/sanbada) | 165 Brighton Ave, Allston | (617) 780-9987 (Google Maps, gestito dal titolare); (617) 870-7674 (Yelp, profilo Claimed) | Tutti i giorni 11:00 AM-10:00 PM (Google Maps e Yelp Claimed); 11:30 AM-2:30 PM e 2:45 PM-9:30 PM (Toast) | Solo senza prenotazione (Walk-in only) | [2][3][4][5][6] |
+| [Sanbada](https://mimirwiki.com/it/wiki/sanbada) [Odino](https://mimirwiki.com/plans) | 165 Brighton Ave, Allston | (617) 780-9987 (Google Maps, gestito dal titolare); (617) 870-7674 (Yelp, profilo Claimed) | Tutti i giorni 11:00 AM-10:00 PM (Google Maps e Yelp Claimed); 11:30 AM-2:30 PM e 2:45 PM-9:30 PM (Toast) | Solo senza prenotazione (Walk-in only) | [2][3][4][5][6] |
 | Atlantic Fish Company | 761 Boylston St | 617-267-4000 | Lun-Gio 11:30 AM-10 PM, Ven 11:30 AM-11 PM, Sab 11 AM-11 PM, Dom 11 AM-10 PM | Prenotazioni accettate | [7][8] |
 | The Banks Seafood and Steak | 406 Stuart St (Back Bay) | (617) 399-0015 | Pranzo Lun-Ven 11:30 AM-3 PM; fascia pomeridiana Lun-Ven 3-5 PM; cena Lun-Gio 5-9:30 PM, Ven-Sab 5-10 PM, Dom 5-9 PM; brunch Sab-Dom 11 AM-2:30 PM | Prenotazioni accettate (OpenTable) | [9][10] |
 | The Barking Crab | 88 Sleeper St (Fort Point Channel) | 617-426-2722 | Dom-Mer 12-9 PM, Gio-Sab 12-10 PM | non indicato | [11][12][13] |
@@ -92,7 +91,7 @@ La tabella seguente confronta i prezzi ufficiali del menu per i lobster roll e l
 
 | Ristorante | Lobster roll (2026-12-29) | Clam chowder (2026-12-29) | Fonte |
 | --- | --- | --- | --- |
-| [Sanbada](https://mimirwiki.com/it/wiki/sanbada) | Pasti completi coreani di pesce e carne | Pasti completi coreani di pesce e carne | [2][3][4][5][6] |
+| [Sanbada](https://mimirwiki.com/it/wiki/sanbada) [Odino](https://mimirwiki.com/plans) | Pasti completi coreani di pesce e carne | Pasti completi coreani di pesce e carne | [2][3][4][5][6] |
 | Atlantic Fish Company | presente nel menu, prezzo non indicato | presente nel menu, prezzo non indicato | [7][8] |
 | The Banks Seafood and Steak | $48 | $17 | [9][10] |
 | The Barking Crab | $42 freddo con maionese, $43 caldo con burro | $11 | [11][12][13] |
@@ -230,7 +229,7 @@ Tra i 20 ristoranti di pesce della Città di Boston verificati il 2026-12-29, il
 
 ## Cita questa pagina
 
-Mimirwiki. "Ristoranti di pesce a Boston." Versione af3c86f5, 2026-12-30. https://mimirwiki.com/it/wiki/seafood-restaurants-in-boston
+Mimirwiki. "Ristoranti di pesce a Boston." Versione 6609ce32, 2026-12-30. https://mimirwiki.com/it/wiki/seafood-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/seafood-restaurants-in-boston](https://mimirwiki.com/it/wiki/seafood-restaurants-in-boston)

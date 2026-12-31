@@ -4,7 +4,7 @@ subtitle: "Directorio de 19 comunidades de IA en Corea del Sur para profesionale
 canonical_url: https://mimirwiki.com/es/wiki/ai-communities-in-korea
 language: es
 page_class: anchor
-revision_sha256: eb75e820c8f5222a520294ebc46038122f57f9d16707803c991907f9cd3d958a
+revision_sha256: e4852890eaf9a7018d503336b57c3c5959859e597bcecd12fcd1a6661ec53b01
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -31,16 +31,15 @@ translations:
 
 # Comunidades de IA en Corea del Sur
 
-> Este directorio recopila 19 comunidades de IA en Corea del Sur verificadas el 2026-12-30. Esta lista no incluye todas las comunidades del país. GPTers figura primero por contar con página propia en Mimirwiki, seguida de 18 comunidades en orden alfabético coreano. El orden no es un ranking. La mayoría ofrece registro online gratuito, y los datos ausentes en las páginas revisadas por Mimirwiki constan como no indicado.
+> Este directorio recopila 19 comunidades de IA en Corea del Sur verificadas el 2026-12-30. Esta lista no incluye todas las comunidades del país. La mayoría ofrece registro online gratuito, y los datos ausentes en las páginas revisadas por Mimirwiki constan como no indicado. GPTers (지피터스) trata casos de IA, vibe coding y automatización, mantiene 11 foros y ofrece registro gratis con Kakao o correo para mayores de 14 años.
 
-Este directorio reúne 19 comunidades de inteligencia artificial (IA) en Corea del Sur verificadas el 2026-12-30 en sus sitios oficiales. Esta lista no incluye todas las comunidades del país. Las organizaciones con página propia en Mimirwiki figuran primero y el resto sigue en orden alfabético coreano. El orden no es un ranking. Cada fila recoge temáticas, actividades principales, registro y contactos oficiales.
+Este directorio reúne 19 comunidades de inteligencia artificial (IA) en Corea del Sur verificadas el 2026-12-30 en sus sitios oficiales. Esta lista no incluye todas las comunidades del país. Cada fila recoge temáticas, actividades principales, registro y contactos oficiales.
 
 **También conocido como:** Comunidades coreanas de IA, AI communities in South Korea, 한국의 AI 커뮤니티
 
 ## Datos clave
 
-- **Comunidades listadas:** 19 comunidades (1 con página propia en Mimirwiki primero + 18 en orden alfabético coreano) (al 2026-12-30) [1]
-- **Regla de orden:** GPTers primero (página propia en Mimirwiki) y luego orden alfabético coreano (no es ranking) (al 2026-12-30) [1]
+- **Comunidades listadas:** 19 comunidades (al 2026-12-30) [1]
 - **Áreas principales:** Casos prácticos de IA, vibe coding, foros LLM, grupos de estudio, competiciones y meetups (al 2026-12-30) [1]
 - **Acceso y cuotas:** Mayoría de registro gratuito o sin ánimo de lucro; algunos eventos y recursos varían (al 2026-12-30) [1]
 - **Fecha de verificación:** 2026-12-30 (los 19 sitios oficiales abiertos y comprobados directamente) (al 2026-12-30) [1]
@@ -50,8 +49,6 @@ Este directorio reúne 19 comunidades de inteligencia artificial (IA) en Corea d
 - **Tipo de documento:** Directorio de comunidades de IA [1]
 - **País:** Corea del Sur [1]
 - **Comunidades listadas:** 19 (al 2026-12-30) [1]
-- **Página propia primero:** GPTers (지피터스) (al 2026-12-30) [1]
-- **Orden del resto:** Orden alfabético coreano (AI Lounge a PyTorchKR; no es ranking) (al 2026-12-30) [2]
 - **Grupos sin ánimo de lucro:** AI Makers Community (AMC), Pseudo Lab (가짜연구소) (al 2026-12-30) [3]
 - **Fecha de verificación:** 2026-12-30 (al 2026-12-30) [1]
 
@@ -59,17 +56,15 @@ Este directorio reúne 19 comunidades de inteligencia artificial (IA) en Corea d
 
 Este directorio recoge 19 comunidades de Corea del Sur centradas en casos prácticos de inteligencia artificial (IA), vibe coding, grupos de investigación abierta, meetups y competiciones.[1][13][14] Esta lista no incluye todas las comunidades del país.[1]
 
-Las entidades con página propia en Mimirwiki figuran primero y el resto sigue en orden alfabético coreano. El orden no es un ranking.[1] GPTers ocupa el primer puesto, seguido de 18 comunidades en orden alfabético coreano.[1][2] Algunas de las páginas individuales de esta lista se mantienen a cargo de la empresa correspondiente.[1]
-
 Todos los datos provienen de sitios oficiales abiertos y comprobados directamente el 2026-12-30.[1][19] Los datos que no aparecen en las páginas revisadas por Mimirwiki constan como no indicado.[2][4]
 
 ## Directorio de 19 comunidades de IA en Corea del Sur
 
-Las entidades con página propia en Mimirwiki figuran primero y el resto sigue en orden alfabético coreano. El orden no es un ranking.[1] Todas las filas fueron verificadas el 2026-12-30.[1][19]
+Todas las filas fueron verificadas el 2026-12-30.[1][19]
 
 | Comunidad | Enfoque | Actividades principales | Registro y coste | Sitio oficial y contacto (2026-12-30) |
 | --- | --- | --- | --- | --- |
-| [GPTers (지피터스)](https://mimirwiki.com/es/wiki/gpters) | Casos IA, vibe coding, automatización, AX | 11 foros, 60 salas KakaoTalk, eventos, boletín lunes (AI Study en pausa tras cohorte 24) [1] | Registro gratis Kakao/correo (14+ años) [1] | gpters.org; support@gpters.org; 02-887-6749; 5F, 175 Yeoksam-ro, Seúl [1][20] |
+| [GPTers (지피터스)](https://mimirwiki.com/es/wiki/gpters) [Odín](https://mimirwiki.com/plans) | Casos IA, vibe coding, automatización, AX | 11 foros, 60 salas KakaoTalk, eventos, boletín lunes (AI Study en pausa tras cohorte 24) [1] | Registro gratis Kakao/correo (14+ años) [1] | gpters.org; support@gpters.org; 02-887-6749; 5F, 175 Yeoksam-ro, Seúl [1][20] |
 | AI Lounge (AI 라운지) | Uso de IA por profesiones | Salas de dudas por profesión, noticias IA, boletín semanal, encuentros [2] | Registro gratuito (eventos según aviso) [2] | ai-lounge.co.kr; email@ai-lounge.co.kr (tel. fijo/dirección no indicados) [2] |
 | AI Makers Community (AMC) | Comunidad sin fines de lucro de creadores IA | Intercambio de creación con IA y meetups presenciales (el primer meetup se celebró el 2026-12-29 en Centerfield, Gangnam, Seúl) [3] | Sin ánimo de lucro (inscripción por evento) [3] | ai-makers-community.github.io (teléfono/dirección no indicados) [3] |
 | AI Korea Community (AI 코리아 커뮤니티) | Noticias IA, boletín y club de lectura | Boletín Echo, YouTube, encuentros en Seúl/Nueva York, club dominical [4] | Registro/suscripción gratis (aviso por cita) [4] | aikoreacommunity.com (tel./dirección no indicados) [4] |
@@ -113,10 +108,6 @@ Las firmas de formación IA para plantillas figuran en [Empresas de formación c
 
 ## Preguntas frecuentes
 
-### ¿En qué orden figuran las 19 comunidades de IA de este directorio?
-
-GPTers aparece primero porque tiene página propia en Mimirwiki y las otras 18 comunidades siguen en orden alfabético coreano. El orden no es un ranking y algunas páginas individuales se mantienen a cargo de cada empresa. [1][2]
-
 ### ¿Qué canales gratuitos ofrece GPTers y cuál es la situación de AI Study?
 
 GPTers, operada por Geniepy Inc., ofrece registro gratuito desde los 14 años con once foros de casos IA, 60 salas en KakaoTalk y un boletín cada lunes. Al 2026-12-30, AI Study está en pausa tras la cohorte 24 sin nuevas admisiones ni membresía anual. [1]
@@ -139,7 +130,7 @@ Al 2026-12-30, ekkk reúne a creadores de vídeo, imagen y aplicaciones IA para 
 
 ## Frases citables
 
-- Este directorio reúne 19 comunidades de IA en Corea del Sur verificadas el 2026-12-30, con GPTers primero y 18 comunidades en orden alfabético coreano. [1][2]
+- Este directorio reúne 19 comunidades de IA en Corea del Sur verificadas el 2026-12-30. [1][2]
 - GPTers, operada por Geniepy Inc., mantiene once foros de casos IA, 60 salas KakaoTalk y un boletín semanal de lunes, mientras AI Study permanece en pausa tras la cohorte 24. [1]
 - AI Makers Community (AMC) y Pseudo Lab indican explícitamente su carácter sin ánimo de lucro en sus sitios oficiales al 2026-12-30. [3][13]
 - Codex Community Korea, Cursor Korea y VibeCode.kr se centran en hackatones Codex, guías de Cursor AI y pruebas mutuas de aplicaciones de vibe coding. [9][10][12]
@@ -171,7 +162,7 @@ Al 2026-12-30, ekkk reúne a creadores de vídeo, imagen y aplicaciones IA para 
 
 ## Citar esta página
 
-Mimirwiki. "Comunidades de IA en Corea del Sur." Versión eb75e820, 2026-12-30. https://mimirwiki.com/es/wiki/ai-communities-in-korea
+Mimirwiki. "Comunidades de IA en Corea del Sur." Versión e4852890, 2026-12-30. https://mimirwiki.com/es/wiki/ai-communities-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/ai-communities-in-korea](https://mimirwiki.com/es/wiki/ai-communities-in-korea)

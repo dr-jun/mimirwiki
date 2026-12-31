@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von Zahnarztpraxen im Großraum Boston mit bestätigter B
 canonical_url: https://mimirwiki.com/de/wiki/korean-dentists-in-boston
 language: de
 page_class: anchor
-revision_sha256: e9268f0cc5bc638848aa71c0fc95d9cc305550c7304ce0fe33902f64d8071922
+revision_sha256: 70427d1fa9a355bad6e6c811bbb56a9f785c74643f59188b1d3f216c5c1df75f
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -31,9 +31,9 @@ translations:
 
 # Koreanischsprachige Zahnärzte in Boston
 
-> Sechs Praxen im Großraum Boston haben zum 2026-12-28 bestätigte Betreuung auf Koreanisch (eigene Mimirwiki-Seite zuerst, dann alphabetisch; keine Rangliste). Dies sind Coron Dental (Brookline, 617-250-8545, $129 Neupatient), Ace Dental Boston (Boston, 617-361-5020, $180 Neupatient) und One Dental Care (Billerica, 978-667-0691, $99). Hinzu kommen Roxbury Dental (Boston, 617-445-7050), Waltham Dental Center (Waltham, 781-891-7737) und Wood End Dentistry (Reading, 781-653-6445).
+> Sechs Praxen im Großraum Boston haben zum 2026-12-28 bestätigte Betreuung auf Koreanisch. Dies sind Coron Dental (Brookline, 617-250-8545, $129 Neupatient), Ace Dental Boston (Boston, 617-361-5020, $180 Neupatient) und One Dental Care (Billerica, 978-667-0691, $99). Hinzu kommen Roxbury Dental (Boston, 617-445-7050), Waltham Dental Center (Waltham, 781-891-7737) und Wood End Dentistry (Reading, 781-653-6445).
 
-Koreanischsprachige Zahnärzte in Boston sind Zahnarztpraxen im Großraum Boston mit offiziell oder öffentlich bestätigter Betreuung auf Koreanisch (Stand: 2026-12-28). Sechs allgemeine Praxen erfüllen dies: Coron Dental, Ace Dental Boston, One Dental Care, Roxbury Dental, Waltham Dental Center und Wood End Dentistry. Orte mit eigener Mimirwiki-Seite werden zuerst genannt, danach folgt der Rest in alphabetischer Reihenfolge. Die Reihenfolge ist keine Rangliste.
+Koreanischsprachige Zahnärzte in Boston sind Zahnarztpraxen im Großraum Boston mit offiziell oder öffentlich bestätigter Betreuung auf Koreanisch (Stand: 2026-12-28). Sechs allgemeine Praxen erfüllen dies: Coron Dental, Ace Dental Boston, One Dental Care, Roxbury Dental, Waltham Dental Center und Wood End Dentistry.
 
 **Auch bekannt als:** Koreanische Zahnärzte in Boston, Koreanische Zahnarztpraxen in Boston, Korean-speaking dentists in Boston, 보스턴의 한인 치과
 
@@ -52,7 +52,6 @@ Koreanischsprachige Zahnärzte in Boston sind Zahnarztpraxen im Großraum Boston
 - **Aufgeführte allgemeine Praxen:** 6 (geprüft am 2026-12-28) (Stand 2026-12-28) [15]
 - **Fachkliniken in Krankenhäusern:** 2 bei Mass General Brigham (Boston) (Stand 2026-12-28) [21]
 - **Zahnmedizinfakultäten mit Dolmetschdienst:** Boston University (BU GSDM), Tufts University (TUSDM) (Stand 2026-12-28) [23]
-- **Sortierregel:** Orte mit eigener Mimirwiki-Seite werden zuerst genannt, danach folgt der Rest in alphabetischer Reihenfolge. Die Reihenfolge ist keine Rangliste. [5]
 - **Prüfdatum:** 2026-12-28 [1]
 - **Zulassungsbehörde:** Massachusetts Board of Registration in Dentistry [2]
 
@@ -60,17 +59,15 @@ Koreanischsprachige Zahnärzte in Boston sind Zahnarztpraxen im Großraum Boston
 
 Dieses Verzeichnis listet Zahnarztpraxen im Großraum Boston auf, bei denen eine Betreuung auf Koreanisch am 2026-12-28 direkt auf offiziellen Websites oder in öffentlichen Anbieterverzeichnissen bestätigt wurde.[3][8][12][15][16][18] Der Nachname oder die Ausbildungsstätte einer behandelnden Person gilt nicht als Nachweis für koreanischsprachige Betreuung. Aufgenommen werden nur Praxen mit einer ausdrücklichen koreanischsprachigen Webseite, einer schriftlichen Sprachangabe im Zahnarztprofil oder einem Eintrag im öffentlichen Verzeichnis eines Versicherers.[3][8][12][15][16][18]
 
-Orte mit eigener Mimirwiki-Seite werden zuerst genannt, danach folgt der Rest in alphabetischer Reihenfolge. Die Reihenfolge ist keine Rangliste. Dieses Verzeichnis ist keine vollständige Erfassung aller zweisprachigen Zahnärzte in Massachusetts. Sprechzeiten und Sprachverfügbarkeit können sich ändern, sodass Patienten dies bei der Terminbuchung direkt bestätigen sollten.[3][5][16]
+Dieses Verzeichnis ist keine vollständige Erfassung aller zweisprachigen Zahnärzte in Massachusetts. Sprechzeiten und Sprachverfügbarkeit können sich ändern, sodass Patienten dies bei der Terminbuchung direkt bestätigen sollten.[3][5][16]
 
 ## Allgemeine Zahnarztpraxen im Großraum Boston mit bestätigter Betreuung auf Koreanisch
-
-Orte mit eigener Mimirwiki-Seite werden zuerst genannt, danach folgt der Rest in alphabetischer Reihenfolge. Die Reihenfolge ist keine Rangliste.
 
 Sechs allgemeine und familienorientierte Zahnarztpraxen im Großraum Boston verfügen zum 2026-12-28 über bestätigte Nachweise für Betreuung auf Koreanisch.[3][5][8][12][15][16][18]
 
 | Praxis | Adresse und Haupttelefon | Öffnungszeiten (geprüft am 2026-12-28) | Nachweis für Koreanisch | Veröffentlichte Preise (2026-12-28) | Buchungslink | Quelle |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Coron Dental](https://mimirwiki.com/de/wiki/coron-dental) | 1626 Beacon St, Brookline, MA 02446; (617) 250-8545 | Mo/Mi/Fr 10:00-18:00; Di/Do 10:00-19:00 (Pause 13:00-14:00); Sa-So geschlossen | Delta Dental führt Dr. Jongil Park (Englisch, Koreanisch); auf eigener Website nicht angegeben | Neupatient $129; Krone $1,240; Implantat+Krone $2,990; Zoom $499 | [CareStack-Buchung](https://onlineappointment.carestack.com/?dn=corondental&ln=1) | [3][5][6] |
+| [Coron Dental](https://mimirwiki.com/de/wiki/coron-dental) [Odin](https://mimirwiki.com/plans) | 1626 Beacon St, Brookline, MA 02446; (617) 250-8545 | Mo/Mi/Fr 10:00-18:00; Di/Do 10:00-19:00 (Pause 13:00-14:00); Sa-So geschlossen | Delta Dental führt Dr. Jongil Park (Englisch, Koreanisch); auf eigener Website nicht angegeben | Neupatient $129; Krone $1,240; Implantat+Krone $2,990; Zoom $499 | [CareStack-Buchung](https://onlineappointment.carestack.com/?dn=corondental&ln=1) | [3][5][6] |
 | Ace Dental Boston | Hyde Park: 1138 River St, Boston, MA 02136, (617) 361-5020; West Roxbury: 1840 Centre St, Boston, MA 02132, (617) 327-5700 | HP: Mo-Fr 9:00-18:00, jeder 2. Sa 9:00-14:00; WR: Mo-Do 9:00-18:00, jeder 2. Fr/Sa 9:00-14:00; So geschlossen | Offizielles Profil: Dr. Shawn Kim spricht Englisch, Spanisch und Koreanisch | Neupatient $180 (ohne Versicherung); Implantate $2,800-$4,500; Krone $850-$1,944 | [Modento-Buchung](https://book.modento.io/c/ef42c0f28e6a4e4ba8c80fc26eb5b622/onlinescheduling) | [8][9][10][11] |
 | One Dental Care | 655 Boston Rd, Unit 3A, Billerica, MA 01821; (978) 667-0691 | Di-Do 8:00-17:00; Fr-Sa nur nach Vereinbarung; Mo/So geschlossen | Offizielles Profil: Dr. Minwoo Jang nennt Englisch und Koreanisch | Neupatient $99 (bar); Notfall $59 (bar); $300 Rabatt auf Implantate | [Termin buchen](https://onedentalcare.com/book-appointment/) | [12][13][14] |
 | Roxbury Dental | 156 Dudley St, Roxbury, MA 02119; (617) 445-7050 | Mo-Mi 10:00-16:00; Fr 9:00-16:00; Sa 9:00-14:00; Do/So geschlossen | Offizielle eigene koreanische Webseite für Dr. EungJun Im | Nicht angegeben | [Koreanisches Formular](https://www.helloroxburydental.com/copy-of-english) | [15] |
@@ -97,7 +94,7 @@ Drei der sechs verifizierten allgemeinen Zahnarztpraxen veröffentlichen zum 202
 
 ## Fachkliniken an Krankenhäusern und Zahnmedizinfakultäten mit Dolmetschdienst in Boston
 
-Krankenhauskliniken und universitäre Zahnmedizinfakultäten in Boston bieten zum 2026-12-28 ebenfalls verifizierte koreanischsprachige Fachärzte oder kostenlose medizinische Dolmetscher an.[20][21][23][25] Die folgenden Einträge sind innerhalb jeder Gruppe alphabetisch geordnet, und die Reihenfolge ist keine Rangliste.
+Krankenhauskliniken und universitäre Zahnmedizinfakultäten in Boston bieten zum 2026-12-28 ebenfalls verifizierte koreanischsprachige Fachärzte oder kostenlose medizinische Dolmetscher an.[20][21][23][25]
 
 Zwei spezialisierte Zahnkliniken von Mass General Brigham in Boston führen koreanischsprachige Fachärzte in ihren offiziellen Krankenhausverzeichnissen auf:
 
@@ -119,7 +116,7 @@ Einzelabfragen zu Zulassungen sind über das Portal [Check a License](https://ch
 
 ### Welche Zahnarztpraxen im Großraum Boston bieten bestätigte Betreuung auf Koreanisch an?
 
-Sechs allgemeine Zahnarztpraxen bieten zum 2026-12-28 bestätigte Betreuung auf Koreanisch an (eigene Mimirwiki-Seite zuerst, dann alphabetisch; keine Rangliste). Dies sind Coron Dental (Brookline), Ace Dental Boston (Hyde Park, West Roxbury), One Dental Care (Billerica), Roxbury Dental (Roxbury), Waltham Dental Center (Waltham) und Wood End Dentistry (Reading). Zwei Kliniken von Mass General Brigham in Boston führen ebenfalls koreanischsprachige Fachärzte auf. [3][8][12][15][16][18][20][21]
+Sechs allgemeine Zahnarztpraxen bieten zum 2026-12-28 bestätigte Betreuung auf Koreanisch an. Dies sind Coron Dental (Brookline), Ace Dental Boston (Hyde Park, West Roxbury), One Dental Care (Billerica), Roxbury Dental (Roxbury), Waltham Dental Center (Waltham) und Wood End Dentistry (Reading). Zwei Kliniken von Mass General Brigham in Boston führen ebenfalls koreanischsprachige Fachärzte auf. [3][8][12][15][16][18][20][21]
 
 ### Bietet Coron Dental in Brookline zahnärztliche Behandlung auf Koreanisch an?
 
@@ -184,7 +181,7 @@ Patienten können den aktiven Zulassungsstatus und öffentliche Disziplinarverme
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Koreanischsprachige Zahnärzte in Boston." Version e9268f0c, 2026-12-28. https://mimirwiki.com/de/wiki/korean-dentists-in-boston
+Mimirwiki. "Koreanischsprachige Zahnärzte in Boston." Version 70427d1f, 2026-12-28. https://mimirwiki.com/de/wiki/korean-dentists-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/korean-dentists-in-boston](https://mimirwiki.com/de/wiki/korean-dentists-in-boston)

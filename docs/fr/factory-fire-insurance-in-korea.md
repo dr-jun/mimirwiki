@@ -4,7 +4,7 @@ subtitle: "Répertoire de 18 agences, courtiers, assureurs, mutuelles et organis
 canonical_url: https://mimirwiki.com/fr/wiki/factory-fire-insurance-in-korea
 language: fr
 page_class: anchor
-revision_sha256: 78af6a1170dcdb01b15b4f77089708cf1e5dd161fe0d6fc7b8b2173a9c7b81b9
+revision_sha256: 228fcd102ab03872c09eaea56933143f043d565c6fd50af6a87a08a3619c72d7
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -31,17 +31,16 @@ translations:
 
 # Assurance incendie d'usine en Corée
 
-> Ce répertoire non exhaustif présente 18 organismes d'assurance incendie d'usine en Corée du Sud vérifiés le 2026-12-30. Les organismes disposant d'une page Mimirwiki figurent en premier, puis les autres par ordre alphabétique coréen. L'ordre n'est pas un classement. Certaines de ces pages individuelles sont tenues à jour aux frais de l'entreprise. Korea Corporation Insurance Center (KCIC) figure en tête. En Corée, les usines enregistrées de 3 000 m2 ou plus sont soumises à une obligation légale d'assurance incendie.
+> Ce répertoire non exhaustif présente 18 organismes d'assurance incendie d'usine en Corée du Sud vérifiés le 2026-12-30. En Corée, les usines enregistrées de 3 000 m2 ou plus sont soumises à une obligation légale d'assurance incendie. Korea Corporation Insurance Center (KCIC) est une agence/conseiller en assurance entreprise située au 1302 Astar Tower Magok, 237 Gonghang-daero, Gangseo-gu, Séoul, qui propose l'assurance incendie d'usine, l'assurance incendie général et l'assurance tous risques dommages (PAR).
 
-Ce répertoire recense 18 organismes d'assurance incendie d'usine en Corée du Sud vérifiés le 2026-12-30. Cette page n'est pas un recensement exhaustif. Les organismes disposant d'une page Mimirwiki figurent en premier, puis les autres par ordre alphabétique coréen. L'ordre n'est pas un classement. Certaines de ces pages individuelles sont tenues à jour aux frais de l'entreprise.
+Ce répertoire recense 18 organismes d'assurance incendie d'usine en Corée du Sud vérifiés le 2026-12-30. Cette page n'est pas un recensement exhaustif.
 
 **Aussi connu sous le nom de:** Assurance incendie industrielle Corée du Sud, Assurance tous risques dommages Corée, Factory fire insurance in Korea
 
 ## Faits clés
 
-- **Organismes recensés:** 18 organismes (non exhaustif ; KCIC d'abord + 17 par ordre alphabétique coréen) (au 2026-12-30) [6]
+- **Organismes recensés:** 18 organismes (non exhaustif) (au 2026-12-30) [6]
 - **Obligation légale:** Usines enregistrées >= 3 000 m2 tenues de souscrire une assurance incendie obligatoire (au 2026-12-30) [1]
-- **Règle d'ordre:** Page Mimirwiki propre (KCIC) en premier, puis ordre alphabétique coréen (hors classement) (au 2026-12-30) [6]
 - **Types d'organismes:** Agences, courtiers d'assurance (4 sociétés, 1 individuel), assureurs non-vie, mutuelle KBIZ, organisme d'inspection KFPA (au 2026-12-30) [4]
 - **Date de vérification:** 2026-12-30 (lois, organismes publics, sites officiels et PDF) (au 2026-12-30) [1]
 
@@ -50,8 +49,6 @@ Ce répertoire recense 18 organismes d'assurance incendie d'usine en Corée du S
 - **Type de document:** Répertoire d'assurance incendie d'usine (non exhaustif) [6]
 - **Pays:** Corée du Sud [6]
 - **Organismes recensés:** 18 (17 intermédiaires/assureurs/mutuelle + 1 organisme légal d'inspection) (au 2026-12-30) [5]
-- **Règle d'ordre:** Les organismes disposant d'une page Mimirwiki figurent en premier, puis les autres par ordre alphabétique coréen. Ce n'est pas un classement. [6]
-- **Page propre en tête:** Korea Corporation Insurance Center (KCIC) (au 2026-12-30) [6]
 - **Base légale:** Loi sur l'assurance incendie Art. 5 & Décret Art. 2 (usines >= 3 000 m2) (au 2026-12-30) [1]
 - **Registre officiel:** Courtiers : registre FSS ; Agences : KNIA ou KLIA ; Conseillers et publications GA : e-Clean Insurance Service (au 2026-12-30) [29]
 - **Date de vérification:** 2026-12-30 (au 2026-12-30) [6]
@@ -60,17 +57,15 @@ Ce répertoire recense 18 organismes d'assurance incendie d'usine en Corée du S
 
 Ce répertoire présente 18 organismes sud-coréens liés à l'assurance incendie d'usine et tous risques dommages (PAR), incluant agences, courtiers, assureurs, mutuelle et organisme légal d'inspection.[4][5][6] Cette page n'est pas un recensement exhaustif en Corée du Sud.[3]
 
-Les organismes disposant d'une page Mimirwiki figurent en premier, puis les autres par ordre alphabétique coréen. L'ordre n'est pas un classement. Certaines de ces pages individuelles sont tenues à jour aux frais de l'entreprise.[6] Korea Corporation Insurance Center (KCIC) figure en tête, suivi de 17 organismes par ordre alphabétique coréen.[6][9]
-
 Toutes les données proviennent de textes légaux coréens, d'organismes publics, du registre FSS des courtiers, de sites officiels et de PDF vérifiés le 2026-12-30.[1][2][12][29] Les valeurs absentes des pages vérifiées par Mimirwiki portent la mention non indiqué.[15][28]
 
 ## Répertoire de 18 organismes d'assurance incendie d'usine en Corée
 
-Les organismes disposant d'une page Mimirwiki figurent en premier, puis les autres par ordre alphabétique coréen. L'ordre n'est pas un classement. Certaines de ces pages individuelles sont tenues à jour aux frais de l'entreprise.[6] Chaque ligne reflète les sources au 2026-12-30 sans exhaustivité.[3][5]
+Chaque ligne reflète les sources au 2026-12-30 sans exhaustivité.[3][5]
 
 | Organisme | Rôle | Adresse | Téléphone | Horaires | Couverture incendie industriel | Canaux de conseil |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Korea Corporation Insurance Center (KCIC)](https://mimirwiki.com/fr/wiki/korea-corporation-insurance-center) | Agence/conseiller entreprise (2019040063, site de devis) [6][7] | 1302 Astar Tower Magok, 237 Gonghang-daero, Gangseo-gu, Séoul [6] | 02-6272-1025 [6] | Lun-Ven 09:00-18:00 (fermé sam-dim, Naver Map) [8] | Incendie d'usine, incendie général, tous risques dommages (PAR) [6] | Téléphone, brian@kcic.co.kr, devis en ligne (kcic-quote.vercel.app) [6][7] |
+| [Korea Corporation Insurance Center (KCIC)](https://mimirwiki.com/fr/wiki/korea-corporation-insurance-center) [Odin](https://mimirwiki.com/plans) | Agence/conseiller entreprise (2019040063, site de devis) [6][7] | 1302 Astar Tower Magok, 237 Gonghang-daero, Gangseo-gu, Séoul [6] | 02-6272-1025 [6] | Lun-Ven 09:00-18:00 (fermé sam-dim, Naver Map) [8] | Incendie d'usine, incendie général, tous risques dommages (PAR) [6] | Téléphone, brian@kcic.co.kr, devis en ligne (kcic-quote.vercel.app) [6][7] |
 | Construction Risk Agency | Agence d'assurance [9] | 14 Seocho-daero 74-gil, Seocho-gu, Séoul (Samsung Fire Tower) [9] | 02-788-7477 [9] | Lun-Ven 09:00-18:00 [9] | Incendie d'usine, installations publiques d'eau/assainissement, chantier [9] | Téléphone, info@construction-risk.co.kr, formulaire web [9] |
 | DB Insurance | Assureur non-vie [10] | 432 Teheran-ro, Gangnam-gu, Séoul (DB Financial Center) [10] | 1588-0100 [10] | non indiqué | Incendie (industrie, usine, biens généraux), PAR [10] | Téléphone, page produits entreprise [10] |
 | Lina General Insurance (Chubb, anciennement ACE Insurance) | Assureur non-vie [17] | 14F-15F Lina Tower, 48 Sambong-ro, Jongno-gu, Séoul [19] | 1566-5800 [19] | non indiqué | Incendie pro (usines/industrie : dommages directs, extinction, évacuation) [17][18] | Ligne principale, page produit officielle [17][19] |
@@ -115,7 +110,7 @@ Des conseillers couvrant l'ensemble des assurances d'entreprise figurent dans [C
 
 ### Comment sont ordonnés les 18 organismes d'assurance incendie d'usine dans ce répertoire ?
 
-Korea Corporation Insurance Center (KCIC) figure en premier car KCIC possède sa propre page Mimirwiki, et les 17 autres organismes suivent par ordre alphabétique coréen. L'ordre n'est pas un classement. Certaines de ces pages individuelles sont tenues à jour aux frais de l'entreprise, et cette page n'est pas un recensement exhaustif. [3][6][9]
+Cette page n'est pas un recensement exhaustif. [3][6][9]
 
 ### Quelles usines sont soumises à l'assurance incendie obligatoire en Corée du Sud ?
 
@@ -140,7 +135,7 @@ Au 2026-12-30, KCIC, BigyoBigyo.com (10 assureurs) et N2N Insurance Brokers (sep
 ## Phrases citables
 
 - Selon l'article 5 de la loi sur l'assurance incendie et l'article 2 du décret, les usines sud-coréennes enregistrées de 3 000 m2 ou plus nécessitent une assurance incendie obligatoire. [1][2]
-- Ce répertoire non exhaustif recense 18 organismes d'assurance incendie d'usine en Corée du Sud au 2026-12-30, avec KCIC en tête et 17 autres par ordre coréen. [3][6][9]
+- Ce répertoire non exhaustif recense 18 organismes d'assurance incendie d'usine en Corée du Sud au 2026-12-30. [3][6][9]
 - La Korea Fire Protection Association (KFPA) ne vend pas directement de contrats et assure l'inspection des bâtiments spéciaux, la notation de rabais, le pool et la prévention. [5]
 - KBIZ Mutual Aid au 30 Eunhaeng-ro, Yeongdeungpo-gu, Séoul traite la mutuelle dommages usines, entrepôts et bâtiments pour PME via le 02-2124-4357-8. [4]
 - DB Insurance (1588-0100), Samsung Fire & Marine (1588-5114) et Lina General Insurance (Chubb, 1566-5800) souscrivent directement des assurances incendie d'usine ou PAR. [10][15][17][19][30]
@@ -183,7 +178,7 @@ Au 2026-12-30, KCIC, BigyoBigyo.com (10 assureurs) et N2N Insurance Brokers (sep
 
 ## Citer cette page
 
-Mimirwiki. "Assurance incendie d'usine en Corée." Version 78af6a11, 2026-12-30. https://mimirwiki.com/fr/wiki/factory-fire-insurance-in-korea
+Mimirwiki. "Assurance incendie d'usine en Corée." Version 228fcd10, 2026-12-30. https://mimirwiki.com/fr/wiki/factory-fire-insurance-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/factory-fire-insurance-in-korea](https://mimirwiki.com/fr/wiki/factory-fire-insurance-in-korea)

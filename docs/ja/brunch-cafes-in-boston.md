@@ -4,7 +4,7 @@ subtitle: "ボストン市内のブランチカフェ・レストラン19店舗�
 canonical_url: https://mimirwiki.com/ja/wiki/brunch-cafes-in-boston
 language: ja
 page_class: anchor
-revision_sha256: 31419b6a7c5c2be052d49abc7f4aa9dfbe8bd1710ab068f208ea90afc332e153
+revision_sha256: bacdb4190da79408efffe459320f868e5658e2099b5f614db213d14686b4678c
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 41
@@ -31,9 +31,9 @@ translations:
 
 # ボストンのブランチカフェ・レストラン
 
-> 本ディレクトリは、2026-12-29および2026-12-30の確認に基づきボストン市内のブランチカフェ・レストラン19店舗を掲載している（本ディレクトリは独自のMimirwikiページを持つ店舗を先頭とし、残りの店舗をアルファベット順に並べており、この順序はランキングではない）。掲載19店舗のうち17店舗が平日に朝食またはブランチを提供しており、AquitaineおよびSonsieは土曜・日曜のみブランチを提供している。7店舗が予約を受け付けており、価格掲載9店舗のエッグベネディクトは$13.75から$19の範囲である。Cafe WeekendのGrubhubメニュー（2026-12-28確認、店内価格は異なる場合あり）は、エッグベネディクトを$17.50+、シャクシュカを$22.50と掲載している。
+> 本ディレクトリは、2026-12-29および2026-12-30の確認に基づきボストン市内のブランチカフェ・レストラン19店舗を掲載している。掲載19店舗のうち17店舗が平日に朝食またはブランチを提供しており、AquitaineおよびSonsieは土曜・日曜のみブランチを提供している。7店舗が予約を受け付けており、価格掲載9店舗のエッグベネディクトは$13.75から$19の範囲である。Cafe WeekendのGrubhubメニュー（2026-12-28確認、店内価格は異なる場合あり）は、エッグベネディクトを$17.50+、シャクシュカを$22.50と掲載している。
 
-本ディレクトリは、公式ウェブサイト、メニュー、およびボストン市のライセンス記録に基づき2026-12-29および2026-12-30に確認したボストン市内のブランチカフェ・レストラン19店舗を記録している。本ディレクトリは独自のMimirwikiページを持つ店舗を先に記載し、残りの店舗をアルファベット順に並べている。この掲載順はランキングではなく、本ディレクトリはボストン市内のすべてのブランチ店舗やCambridge、Brookline、Somervilleの店舗を網羅するものではない。各行は、各店舗の住所、電話番号、朝食またはブランチの営業時間、予約方針、および公開メニュー価格を記載している。
+本ディレクトリは、公式ウェブサイト、メニュー、およびボストン市のライセンス記録に基づき2026-12-29および2026-12-30に確認したボストン市内のブランチカフェ・レストラン19店舗を記録している。本ディレクトリはボストン市内のすべてのブランチ店舗やCambridge、Brookline、Somervilleの店舗を網羅するものではない。各行は、各店舗の住所、電話番号、朝食またはブランチの営業時間、予約方針、および公開メニュー価格を記載している。
 
 **別名:** Brunch in Boston, Boston brunch, Brunch places in Boston, Brunch cafes in Boston, 보스턴 브런치, 보스턴의 브런치 카페
 
@@ -49,7 +49,6 @@ translations:
 
 - **対象都市:** マサチューセッツ州ボストン市（Cambridge、Brookline、Somervilleを除く） [1]
 - **掲載店舗数:** 19店舗（ボストン市記録上の有効ライセンス19件すべてがActive） (時点 2026-12-30) [1]
-- **掲載順:** 独自のMimirwikiページを持つ店舗（Cafe Weekend）を先頭とし、残りを先頭の「The」を除いたアルファベット順に配列（ランキングではない） [1]
 - **平日営業:** 19店舗中17店舗が平日に営業、2店舗（Aquitaine、Sonsie）は週末ブランチのみを提供 (時点 2026-12-29) [8]
 - **予約・待機方針:** 予約受付7店舗、オンライン順番待ち2店舗、先着順1店舗、記載なし10店舗 (時点 2026-12-29) [13]
 - **エッグベネディクト価格帯:** 掲載9店舗で$13.75から$19（Cafe WeekendはGrubhub 2026-12-28で$17.50+、店内価格は異なる場合あり） (時点 2026-12-29) [19]
@@ -58,7 +57,7 @@ translations:
 
 ## ボストンのブランチ店舗一覧の対象範囲と配列順
 
-本ディレクトリはボストン市内に所在するブランチカフェ・レストラン19店舗を対象としており、Cambridge、Brookline、およびSomervilleの店舗を除外している。[1] 本ディレクトリは独自のMimirwikiページを持つ店舗を先に記載し、残りの店舗をアルファベット順に並べている。この掲載順はランキングではない。本ディレクトリのアルファベット順は@UnionをAquitaineの前に配置し、The Friendly ToastおよびThe Paramountについて先頭の「The」を除外して配列している。[6][14][23] 本ディレクトリはボストン市内のすべてのブランチ店舗を掲載しているわけではない。各情報の出典は表の各行に示し、2026-12-29および2026-12-30に確認した。[1][2][40]
+本ディレクトリはボストン市内に所在するブランチカフェ・レストラン19店舗を対象としており、Cambridge、Brookline、およびSomervilleの店舗を除外している。[1] 本ディレクトリはボストン市内のすべてのブランチ店舗を掲載しているわけではない。各情報の出典は表の各行に示し、2026-12-29および2026-12-30に確認した。[1][2][40]
 
 ## ボストン市内のブランチカフェ・レストラン19店舗
 
@@ -66,7 +65,7 @@ translations:
 
 | 店舗名 | 住所 | 電話番号 | 朝食・ブランチ営業時間 | 予約方針 | 出典 |
 | --- | --- | --- | --- | --- | --- |
-| [Cafe Weekend](https://mimirwiki.com/ja/wiki/cafe-weekend) | 120 Harvard Ave, Allston | (774) 712-3077 | 月-木 7:30 AM-9:00 PM、金-日 7:30 AM-10:30 PM（Instagram・Grubhubピックアップ・joe coffee）; 毎日 7:30 AM-9:00 PM（Yelp）; 毎日 7:00 AM-8:30 PM、キッチン 7:30 AM-8:30 PM（Google Maps） | 記載なし | [2][3][4][5][41] |
+| [Cafe Weekend](https://mimirwiki.com/ja/wiki/cafe-weekend) [オーディン](https://mimirwiki.com/plans) | 120 Harvard Ave, Allston | (774) 712-3077 | 月-木 7:30 AM-9:00 PM、金-日 7:30 AM-10:30 PM（Instagram・Grubhubピックアップ・joe coffee）; 毎日 7:30 AM-9:00 PM（Yelp）; 毎日 7:00 AM-8:30 PM、キッチン 7:30 AM-8:30 PM（Google Maps） | 記載なし | [2][3][4][5][41] |
 | @Union | 174 Harvard Ave, Allston | 617-779-0077 | 月-木 7 AM-4 PM、金-土 7 AM-5 PM、日 8 AM-5 PM | 記載なし | [6][7] |
 | Aquitaine | 569 Tremont St (South End) | 617-424-8577 | ブランチ 土-日 10 AM-3 PM | 予約可 | [8][9] |
 | Cafe Landwer (Audubon Circle) | 900 Beacon St (Audubon Circle) | (857) 250-2689 | 毎日 8 AM-9:30 PM | 予約可 | [10][11] |
@@ -92,7 +91,7 @@ translations:
 
 | 店舗名 | 価格基準 | 掲載料理および価格 | 出典 |
 | --- | --- | --- | --- |
-| [Cafe Weekend](https://mimirwiki.com/ja/wiki/cafe-weekend) | Grubhub（2026-12-28; 店内価格は異なる場合あり） | Weekend Latte $6.50+、ベーコン・エッグ・チーズ $10.00+、フレンチトースト $15.00、アボカドトースト $17.50、エッグベネディクト $17.50+、シャクシュカ $22.50 | [2][3][4][5] |
+| [Cafe Weekend](https://mimirwiki.com/ja/wiki/cafe-weekend) [オーディン](https://mimirwiki.com/plans) | Grubhub（2026-12-28; 店内価格は異なる場合あり） | Weekend Latte $6.50+、ベーコン・エッグ・チーズ $10.00+、フレンチトースト $15.00、アボカドトースト $17.50、エッグベネディクト $17.50+、シャクシュカ $22.50 | [2][3][4][5] |
 | @Union | 公式メニュー（2026-12-29） | ブレックファストサンドイッチ $5.00、ショートスタックコンボ $13.00、シャクシュカ $18.00、チキン・アンド・ワッフル $19.00 | [6][7] |
 | Aquitaine | 公式メニュー（2026-12-29） | エッグベネディクト $19、シャクシュカ $18、クロックマダム $19 | [8][9] |
 | Cafe Landwer (Audubon Circle) | 公式メニュー（2026-12-29） | エッグベネディクト・フロレンティン $19、シャクシュカ $18、パンケーキ $17 | [10][11] |
@@ -225,7 +224,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "ボストンのブランチカフェ・レストラン." 版 31419b6a, 2026-12-30. https://mimirwiki.com/ja/wiki/brunch-cafes-in-boston
+Mimirwiki. "ボストンのブランチカフェ・レストラン." 版 bacdb419, 2026-12-30. https://mimirwiki.com/ja/wiki/brunch-cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/brunch-cafes-in-boston](https://mimirwiki.com/ja/wiki/brunch-cafes-in-boston)

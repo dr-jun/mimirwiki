@@ -4,7 +4,7 @@ subtitle: "波士顿市20家海鲜餐厅的地址、电话号码、营业时间�
 canonical_url: https://mimirwiki.com/zh/wiki/seafood-restaurants-in-boston
 language: zh
 page_class: anchor
-revision_sha256: c9b807a44d3db2e4553e3d392fbeb4217474d5c5f4e2971d1f876603335adc79
+revision_sha256: 7a871f329d67822fb14358294d5f2a678e9753179bb007e9896fc2d7c8ddfe0d
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -31,9 +31,9 @@ translations:
 
 # 波士顿的海鲜餐厅
 
-> 本名录依据2026-12-29和2026-12-30的核查结果，列出了波士顿市内的20家海鲜餐厅（本名录将拥有独立Mimirwiki页面的餐厅排在前面，其余按字母顺序排列，该顺序并非排名）。在这20家餐厅中，Sanbada（165 Brighton Ave, Allston）是唯一一家提供韩式砖炉烤鱼套餐的餐厅。在所列餐厅中，8家餐厅公布了$23至$53的龙虾卷具体数字标价，8家餐厅标注了时价（market price），6家餐厅说明仅限现场候位（Walk-in only）或不接受常规预订。
+> 本名录依据2026-12-29和2026-12-30的核查结果，列出了波士顿市内的20家海鲜餐厅。在这20家餐厅中，Sanbada（165 Brighton Ave, Allston）是唯一一家提供韩式砖炉烤鱼套餐的餐厅。在所列餐厅中，8家餐厅公布了$23至$53的龙虾卷具体数字标价，8家餐厅标注了时价（market price），6家餐厅说明仅限现场候位（Walk-in only）或不接受常规预订。
 
-本名录根据官方网站、菜单及波士顿市执照记录，记录了于2026-12-29和2026-12-30核查的波士顿市内20家海鲜餐厅。本名录将拥有独立Mimirwiki页面的餐厅排在前面，将其余餐厅按字母顺序排列。该排列顺序并非排名，且本页面并未涵盖波士顿市内的全部海鲜餐厅或邻近剑桥（Cambridge）与萨默维尔（Somerville）的餐厅。每个条目均列出了对应餐厅的地址、电话号码、营业时间、入座政策及官方菜单价格。
+本名录根据官方网站、菜单及波士顿市执照记录，记录了于2026-12-29和2026-12-30核查的波士顿市内20家海鲜餐厅。本页面并未涵盖波士顿市内的全部海鲜餐厅或邻近剑桥（Cambridge）与萨默维尔（Somerville）的餐厅。每个条目均列出了对应餐厅的地址、电话号码、营业时间、入座政策及官方菜单价格。
 
 **别名:** Boston seafood restaurants, Seafood in Boston, Boston lobster roll restaurants, 보스턴 해산물 식당, 보스턴 해산물, 보스턴 랍스터롤
 
@@ -49,7 +49,6 @@ translations:
 
 - **涵盖城市:** 马萨诸塞州波士顿市（不含剑桥和萨默维尔） [1]
 - **收录餐厅:** 20家餐厅（波士顿市记录中共有21份有效执照） (截至 2026-12-30) [1]
-- **排列顺序:** 拥有独立Mimirwiki页面的餐厅（Sanbada）排在前面，其余忽略开头“The”按字母顺序排列（非排名） [1]
 - **龙虾卷数字标价:** 8家餐厅（$23至$53）；8家标注时价（2026-12-29核查） (截至 2026-12-29) [19]
 - **蛤蜊浓汤标价:** $7.99小份（Yankee Lobster）至$17（The Banks、Eventide、Pier 6） (截至 2026-12-29) [45]
 - **现场候位/无常规预订:** 6家餐厅；另有3家同时接受预订与现场到店 (截至 2026-12-29) [5]
@@ -57,7 +56,7 @@ translations:
 
 ## 波士顿海鲜餐厅名录的收录范围与排列顺序
 
-本名录涵盖位于波士顿市境内的20家海鲜餐厅，且不包含剑桥和萨默维尔的餐厅。[1] 本名录将拥有独立Mimirwiki页面的餐厅排在前面，将其余餐厅按字母顺序排列。该排列顺序并非排名。本页面并未列出波士顿的所有海鲜餐厅。表格每一行均注明电话号码、营业时间及价格的来源，核查日期为2026-12-29和2026-12-30。[1][2][45]
+本名录涵盖位于波士顿市境内的20家海鲜餐厅，且不包含剑桥和萨默维尔的餐厅。[1] 本页面并未列出波士顿的所有海鲜餐厅。表格每一行均注明电话号码、营业时间及价格的来源，核查日期为2026-12-29和2026-12-30。[1][2][45]
 
 ## 波士顿市20家海鲜餐厅
 
@@ -65,7 +64,7 @@ translations:
 
 | 餐厅 | 地址 | 电话号码 | 营业时间 | 现场候位或预订 | 来源 |
 | --- | --- | --- | --- | --- | --- |
-| [Sanbada](https://mimirwiki.com/zh/wiki/sanbada) | 165 Brighton Ave, Allston | (617) 780-9987（Google Maps，店主管理）; (617) 870-7674（Yelp，已认领［Claimed］） | 每日 11:00 AM-10:00 PM（Google Maps和已认领Yelp）; 11:30 AM-2:30 PM和2:45 PM-9:30 PM（Toast） | 仅限现场候位（Walk-in only） | [2][3][4][5][6] |
+| [Sanbada](https://mimirwiki.com/zh/wiki/sanbada) [奥丁](https://mimirwiki.com/plans) | 165 Brighton Ave, Allston | (617) 780-9987（Google Maps，店主管理）; (617) 870-7674（Yelp，已认领［Claimed］） | 每日 11:00 AM-10:00 PM（Google Maps和已认领Yelp）; 11:30 AM-2:30 PM和2:45 PM-9:30 PM（Toast） | 仅限现场候位（Walk-in only） | [2][3][4][5][6] |
 | Atlantic Fish Company | 761 Boylston St | 617-267-4000 | 周一至周四 11:30 AM-10 PM，周五 11:30 AM-11 PM，周六 11 AM-11 PM，周日 11 AM-10 PM | 接受预订 | [7][8] |
 | The Banks Seafood and Steak | 406 Stuart St (Back Bay) | (617) 399-0015 | 午餐 周一至周五 11:30 AM-3 PM; 午间 周一至周五 3-5 PM; 晚餐 周一至周四 5-9:30 PM，周五至周六 5-10 PM，周日 5-9 PM; 早午餐 周六至周日 11 AM-2:30 PM | 接受预订（OpenTable） | [9][10] |
 | The Barking Crab | 88 Sleeper St (Fort Point Channel) | 617-426-2722 | 周日至周三 12-9 PM，周四至周六 12-10 PM | 未说明 | [11][12][13] |
@@ -92,7 +91,7 @@ translations:
 
 | 餐厅 | 龙虾卷（2026-12-29） | 蛤蜊浓汤（2026-12-29） | 来源 |
 | --- | --- | --- | --- |
-| [Sanbada](https://mimirwiki.com/zh/wiki/sanbada) | 韩式烤鱼与烤肉套餐 | 韩式烤鱼与烤肉套餐 | [2][3][4][5][6] |
+| [Sanbada](https://mimirwiki.com/zh/wiki/sanbada) [奥丁](https://mimirwiki.com/plans) | 韩式烤鱼与烤肉套餐 | 韩式烤鱼与烤肉套餐 | [2][3][4][5][6] |
 | Atlantic Fish Company | 菜单有列，价格未标明 | 菜单有列，价格未标明 | [7][8] |
 | The Banks Seafood and Steak | $48 | $17 | [9][10] |
 | The Barking Crab | 冷食蛋黄酱 $42，热食黄油 $43 | $11 | [11][12][13] |
@@ -230,7 +229,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "波士顿的海鲜餐厅." 版本 c9b807a4, 2026-12-30. https://mimirwiki.com/zh/wiki/seafood-restaurants-in-boston
+Mimirwiki. "波士顿的海鲜餐厅." 版本 7a871f32, 2026-12-30. https://mimirwiki.com/zh/wiki/seafood-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/seafood-restaurants-in-boston](https://mimirwiki.com/zh/wiki/seafood-restaurants-in-boston)

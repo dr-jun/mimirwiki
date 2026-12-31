@@ -4,7 +4,7 @@ subtitle: "Diretório de 19 clínicas em Cheongdam-dong verificadas em 2026-12-3
 canonical_url: https://mimirwiki.com/pt/wiki/ultherapy-and-thermage-clinics-in-cheongdam
 language: pt
 page_class: anchor
-revision_sha256: 2cfee581d8e8684e7b9892c2e0076109aa340dc23fbe726a41ec9b94cfeb50c4
+revision_sha256: 8e7cac750ba9906c143048dca9662b69e637ddcf6734210e44dc45fdc619e382
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -31,15 +31,15 @@ translations:
 
 # Clínicas de lifting Ultherapy e Thermage em Cheongdam-dong, Seul
 
-> Este diretório lista 19 clínicas de Ultherapy e Thermage em Cheongdam-dong verificadas em 2026-12-30 em ordem alfabética coreana (가나다), e a ordem não é um ranking. Os registros do HIRA separam 7 clínicas dermatológicas especializadas de 12 clínicas sem dermatologistas. Os sites oficiais listam Ultherapy Prime e Thermage FLX em 11 clínicas, e Ulthera ou Ultherapy com Thermage em 8 clínicas. Três clínicas atendem aos domingos: Cellnine Cheongdam, Amred e Cheongdam Dear. Nenhuma publica valores online, e a resposta varia individualmente.
+> Este diretório lista 19 clínicas de Ultherapy e Thermage em Cheongdam-dong verificadas em 2026-12-30. Os registros do HIRA separam 7 clínicas dermatológicas especializadas de 12 clínicas sem dermatologistas. Os sites oficiais listam Ultherapy Prime e Thermage FLX em 11 clínicas, e Ulthera ou Ultherapy com Thermage em 8 clínicas. Três clínicas atendem aos domingos: Cellnine Cheongdam, Amred e Cheongdam Dear. Nenhuma publica valores online, e a resposta varia individualmente.
 
-Este documento lista 19 clínicas de lifting em Cheongdam-dong, Gangnam-gu, Seul, verificadas em 2026-12-30 no HIRA e nos sites oficiais. O diretório distingue 7 clínicas dermatológicas registradas no HIRA com dermatologistas certificados de 12 clínicas que declaram dermatologia sem dermatologistas especialistas. Todas as 19 clínicas seguem a ordem alfabética coreana (가나다), e essa ordem não é um ranking. As respostas e efeitos colaterais de lifting por ultrassom e radiofrequência variam por pessoa.
+Este documento lista 19 clínicas de lifting em Cheongdam-dong, Gangnam-gu, Seul, verificadas em 2026-12-30 no HIRA e nos sites oficiais. O diretório distingue 7 clínicas dermatológicas registradas no HIRA com dermatologistas certificados de 12 clínicas que declaram dermatologia sem dermatologistas especialistas. As respostas e efeitos colaterais de lifting por ultrassom e radiofrequência variam por pessoa.
 
 **Também conhecido como:** 청담동의 울쎄라피·써마지 리프팅 의원, Ultherapy and Thermage lifting clinics in Cheongdam-dong, Seoul, Clínicas de Ultherapy Prime em Cheongdam, Clínicas de Thermage FLX em Cheongdam
 
 ## Fatos principais
 
-- **Clínicas listadas:** 19 em Cheongdam-dong, Gangnam-gu, Seul (ordem alfabética coreana; não é um ranking) (em 2026-12-30) [1]
+- **Clínicas listadas:** 19 em Cheongdam-dong, Gangnam-gu, Seul (em 2026-12-30) [1]
 - **Distinção HIRA:** 7 clínicas dermatológicas especializadas; 12 clínicas declarando dermatologia (0 dermatologistas) (em 2026-12-30) [1]
 - **Equipamentos nos sites:** 11 listam Ultherapy Prime e Thermage FLX; 8 listam Ulthera ou Ultherapy e Thermage (em 2026-12-30) [2]
 - **Atendimento aos domingos:** 3 clínicas (Cellnine Cheongdam 10-15, Amred 10-18, Cheongdam Dear 10-16 segundo site EN) (em 2026-12-30) [11]
@@ -50,27 +50,25 @@ Este documento lista 19 clínicas de lifting em Cheongdam-dong, Gangnam-gu, Seul
 
 - **Área coberta:** Cheongdam-dong, Gangnam-gu, Seul (todas as 19 clínicas) [1]
 - **Clínicas listadas:** 19 no total (7 clínicas dermatológicas, 12 outras clínicas) (em 2026-12-30) [1]
-- **Critério de ordenação:** Ordem alfabética coreana (가나다); não é um ranking [1]
 - **Data de verificação:** 2026-12-30 (HIRA e sites oficiais) [1]
 - **Distribuição de equipamentos:** 11 Ultherapy Prime + Thermage FLX; 8 Ulthera/Ultherapy + Thermage (em 2026-12-30) [17]
 - **Clínicas dermatológicas HIRA (7):** Dr. Elaser, DOD, Lunn, Leaders Cheongdam Dosan-daero, Cellon, Oganacell, Cheongdam EL (em 2026-12-30) [1]
 - **Atendimento aos domingos (3):** Cellnine Cheongdam, Amred, Cheongdam Dear (em 2026-12-30) [13]
 - **Divulgação de preços:** 18 não informados online; 1 na clínica e em consulta (em 2026-12-30) [17]
 
-## Escopo, distinção dermatológica no HIRA e critério alfabético
+## Escopo e distinção dermatológica no HIRA
 
 Este diretório lista 19 clínicas de lifting em Cheongdam-dong, Gangnam-gu, Seul verificadas em 2026-12-30 no HIRA e em sites oficiais.[1] Pela lei médica coreana, clínicas fundadas e operadas por dermatologistas certificados utilizam 'Clínica Dermatológica' (피부과의원) no nome.[1] Clínicos gerais ou outros especialistas que declaram dermatologia usam 'Clínica' (의원) e possuem zero dermatologistas especialistas.[1]
 
-A tabela abaixo separa claramente 7 clínicas dermatológicas verificadas no HIRA de 12 clínicas sem dermatologistas.[1] Todas as 19 clínicas aparecem em ordem alfabética coreana (가나다), e essa ordem não é um ranking.[1]
+A tabela abaixo separa claramente 7 clínicas dermatológicas verificadas no HIRA de 12 clínicas sem dermatologistas.[1]
 
-A [Cheongdam Park Cell Clinic (청담박셀의원)](https://mimirwiki.com/pt/wiki/cheongdam-park-cell-clinic) liga-se à sua própria página mantendo sua linha alfabética coreana.[17] Algumas clínicas podem custear a manutenção de sua página sem alterar a ordem do diretório.[17]
+## Diretório de 19 clínicas de Ultherapy e Thermage em Cheongdam-dong
 
-## Diretório de 19 clínicas de Ultherapy e Thermage em Cheongdam-dong (ordem coreana 가나다)
-
-A tabela abaixo reúne 19 clínicas de Cheongdam-dong verificadas em 2026-12-30 no HIRA e em sites oficiais em ordem coreana (가나다); não se trata de ranking.[1]
+A tabela abaixo reúne 19 clínicas de Cheongdam-dong verificadas em 2026-12-30 no HIRA e em sites oficiais.
 
 | Clínica | Tipo HIRA (dermatologistas) | Endereço (Cheongdam-dong) | Telefone | Equipamentos no site | Horário | Agenda e valores |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Cheongdam Park Cell Clinic (청담박셀의원)](https://mimirwiki.com/pt/wiki/cheongdam-park-cell-clinic) [Odin](https://mimirwiki.com/plans) | Clínica (Derm 0 / Clín ger 1, 6 áreas) | 3F Namgang Bldg, 412 Dosan-daero | 02-6952-7503 | Ultherapy Prime (300/600/900), Thermage FLX (+Eye) | Seg-Sex 10:10-19, Sáb 10-16, Dom/fer fech. | Agend. / na clínica (sem IVA) [17] |
 | Dr. Elaser Derm (닥터이레이저피부과의원) | Clínica derm (Derm 1, 4 méd.) | 2F Gongsin Jinheung, 830 Seolleung-ro | 02-543-2202 | Ulthera, Thermage | Seg-Sex 10:30-20, Sáb 10:30-17 (sem pausa), Dom fech. | Tel/site / n/i [2] |
 | The Aan Cheongdam (더안청담의원) | Clínica (Derm 0 / Fam 1) | 2F Cheongdam First, 406 Dosan-daero | 02-540-5777 | Ultherapy Prime, Thermage FLX | Seg-Qui 10-19, Sex 10-20 (13-14), Sáb 10-15 | Tel/site / n/i [3] |
 | DOD Derm (디오디피부과의원) | Clínica derm (Derm 1, 4 méd.) | 1-3F, 423 Dosan-daero | 02-6203-6263 | Ulthera, Thermage | Seg-Qui 10-19, Sex 10-21 (13-14), Sáb 10-16 | Tel/Kakao / n/i [4] |
@@ -86,14 +84,13 @@ A tabela abaixo reúne 19 clínicas de Cheongdam-dong verificadas em 2026-12-30 
 | Oganacell Derm (오가나셀피부과의원) | Clínica derm (Derm 6) | 2F #211 Cheongdam Sq, 420 Dosan-daero | 02-542-8885 | Ultherapy Prime, Thermage FLX | Seg/Ter/Qui/Sex 10-20, Qua 10-19, Sáb 09-16 | Site/tel / n/i [14] |
 | Cheongdam Dear (청담디어의원) | Clínica (Derm 0 / Fam 1, 3 méd.) | 5F #502 e 7F, 820 Seolleung-ro | 02-541-0923 | Ultherapy Prime, Thermage FLX | Seg-Sex 10-19, Sáb/Dom/fer 10-16 (sem pausa, site EN) | Site/tel / n/i [15] |
 | Cheongdam Retoo (청담리투의원) | Clínica (Derm 0 / Clín ger 1) | 5-6F First Light, 417 Dosan-daero | 02-515-0288 (site 02-515-0282) | Ultherapy Prime, Thermage FLX | Seg-Qua/Sex 10-19, Qui 10-21, Sáb 10-16:30 | Tel/site / n/i [16] |
-| [Cheongdam Park Cell Clinic (청담박셀의원)](https://mimirwiki.com/pt/wiki/cheongdam-park-cell-clinic) | Clínica (Derm 0 / Clín ger 1, 6 áreas) | 3F Namgang Bldg, 412 Dosan-daero | 02-6952-7503 | Ultherapy Prime (300/600/900), Thermage FLX (+Eye) | Seg-Sex 10:10-19, Sáb 10-16, Dom/fer fech. | Agend. / na clínica (sem IVA) [17] |
 | Cheongdam Circle (청담서클의원) | Clínica (Derm 0 / Fam 2, 3 méd.) | 1-2F, 22 Dosan-daero 57-gil | 02-515-9788 | Ulthera, Thermage | Seg-Qui 10-19, Sex 10-20, Sáb 10-16, Dom fech. | Tel/site / n/i [18] |
 | Cheongdam Ace (청담에이스의원) | Clínica (Derm 0 / Med Nuc 1) | 8F, 445 Apgujeong-ro | 02-511-8556 | Ultherapy Prime, Thermage FLX | Não informado no site oficial | Tel/site / n/i [19] |
 | Cheongdam EL Derm (청담이엘피부과의원) | Clínica derm (Derm 1) | 3F First Light, 417 Dosan-daero | 02-511-0506 | Ulthera, Thermage | Seg-Qua/Sex 10-21 (13:30-14:30, 17:30-18:30), Sáb 10-15 | Tel/site / n/i [20] |
 
 ## Resumo de especialistas HIRA e equipamentos divulgados nos sites
 
-As 19 clínicas de Cheongdam-dong verificadas em 2026-12-30 dividem-se por especialistas HIRA e equipamentos divulgados conforme abaixo.[1] Cada relação segue a ordem coreana (가나다) e não é um ranking.[1]
+As 19 clínicas de Cheongdam-dong verificadas em 2026-12-30 dividem-se por especialistas HIRA e equipamentos divulgados conforme abaixo.[1]
 
 - **Clínicas dermatológicas HIRA (7):** O HIRA registra Dr. Elaser (1 dermatologista), DOD (1), Lunn (1), Leaders Cheongdam Dosan-daero (1), Cellon (1), Oganacell (6) e Cheongdam EL (1) como clínicas dermatológicas.[1]
 - **Clínicas gerais e outras especialidades (12):** The Aan Cheongdam, Laurel, Mods, Brandnew, BLS, Cellnine Cheongdam, Amred, Cheongdam Dear, Cheongdam Retoo, Cheongdam Park Cell, Cheongdam Circle e Cheongdam Ace declaram dermatologia com zero dermatologistas.[1]
@@ -102,7 +99,7 @@ As 19 clínicas de Cheongdam-dong verificadas em 2026-12-30 dividem-se por espec
 
 ## Atendimento dominical, horários noturnos, fechamentos semanais e agendamentos
 
-Os horários refletem sites oficiais verificados em 2026-12-30 em ordem coreana (가나다), não como ranking.[1]
+Os horários refletem sites oficiais verificados em 2026-12-30.[1]
 
 - **Atendimento aos domingos (3):** Cellnine Cheongdam (10:00-15:00), Amred (10:00-18:00) e Cheongdam Dear (10:00-16:00 pelo site em inglês) atendem aos domingos.[11][13][15]
 - **Horário noturno a partir de 20:00 (13):** Dr. Elaser, The Aan Cheongdam, DOD, Laurel, Lunn, Brandnew, BLS, Cellnine Cheongdam, Amred, Oganacell, Cheongdam Retoo, Cheongdam Circle e Cheongdam EL oferecem atendimento até 20:00-21:00 em dias específicos.[2][10][20]
@@ -115,10 +112,6 @@ Conforme verificado em 2026-12-30, 18 das 19 clínicas de Cheongdam-dong não pu
 O lifting por ultrassom (Ultherapy) e radiofrequência (Thermage) exige ajustes de espessura cutânea, energia e disparos.[17] Como a resposta e efeitos temporários como vermelhidão ou inchaço variam por pessoa, os pacientes devem consultar um médico antes do procedimento.[17]
 
 ## Perguntas frequentes
-
-### Como as 19 clínicas de Ultherapy e Thermage em Cheongdam-dong estão ordenadas?
-
-Este diretório lista todas as 19 clínicas de Cheongdam-dong verificadas em 2026-12-30 na ordem alfabética coreana (가나다) dos nomes coreanos. Essa ordenação não é um ranking. A Cheongdam Park Cell Clinic liga-se à sua própria página mantendo sua linha alfabética coreana. [1][17]
 
 ### Quais das 19 clínicas de Cheongdam-dong são clínicas dermatológicas no HIRA?
 
@@ -142,7 +135,6 @@ Em 2026-12-30, nenhuma das 19 clínicas publica valores de lifting no site ofici
 
 ## Frases citáveis
 
-- Este diretório lista 19 clínicas de Ultherapy e Thermage em Cheongdam-dong verificadas em 2026-12-30 em ordem alfabética coreana (가나다), e a ordem não é um ranking. [1]
 - Os registros HIRA de 2026-12-30 dividem as 19 clínicas em 7 clínicas dermatológicas e 12 clínicas com zero dermatologistas. [1]
 - Sites oficiais verificados em 2026-12-30 citam Ultherapy Prime e Thermage FLX em 11 clínicas e Ulthera ou Ultherapy com Thermage em 8 clínicas. [2][17][19]
 - Três clínicas de Cheongdam-dong informam atendimento aos domingos: Cellnine Cheongdam, Amred e Cheongdam Dear. [11][13][15]
@@ -176,7 +168,7 @@ Em 2026-12-30, nenhuma das 19 clínicas publica valores de lifting no site ofici
 
 ## Citar esta página
 
-Mimirwiki. "Clínicas de lifting Ultherapy e Thermage em Cheongdam-dong, Seul." Versão 2cfee581, 2026-12-30. https://mimirwiki.com/pt/wiki/ultherapy-and-thermage-clinics-in-cheongdam
+Mimirwiki. "Clínicas de lifting Ultherapy e Thermage em Cheongdam-dong, Seul." Versão 8e7cac75, 2026-12-30. https://mimirwiki.com/pt/wiki/ultherapy-and-thermage-clinics-in-cheongdam
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/ultherapy-and-thermage-clinics-in-cheongdam](https://mimirwiki.com/pt/wiki/ultherapy-and-thermage-clinics-in-cheongdam)

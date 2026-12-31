@@ -4,7 +4,7 @@ subtitle: "大波士顿地区13家牙科诊所公开的种植牙价格"
 canonical_url: https://mimirwiki.com/zh/wiki/dental-implant-cost-in-boston
 language: zh
 page_class: anchor
-revision_sha256: cf95740733b9fb4bfa5a1835387d93e06510adbafc7a998b0dd963b5666689dd
+revision_sha256: f2f44b7b28778582c90556d273949b6b03a42046c113926c5241ed8288bb6ede
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 28
@@ -51,7 +51,6 @@ translations:
 - **地区:** 马萨诸塞州波士顿、布鲁克莱恩（Brookline）、沃特敦（Watertown） [5]
 - **收录诊所:** 13家公开官方种植牙价格的诊所 (截至 2026-12-29) [24]
 - **价格统计时间:** 2026年12月23日至29日 [24]
-- **排列顺序:** 拥有独立 Mimirwiki 页面的机构优先，其余按字母顺序排列；非排名 [4]
 - **包含牙冠的价格:** 5家诊所（2,577美元至5,500美元） (截至 2026-12-29) [15]
 - **口腔医学院诊所:** 波士顿大学、塔夫茨大学、哈佛大学 [8]
 - **MassHealth成人限额:** 每个福利年度1,750美元（自2026-08-01起） (截至 2026-08-01) [1]
@@ -59,13 +58,13 @@ translations:
 
 ## 公开含牙冠种植牙价格的大波士顿地区5家诊所
 
-拥有独立 Mimirwiki 页面的机构列在最前，其余机构按字母顺序排列。该顺序并非排名。由于每家诊所包含的配件与排除项目各不相同，公开的种植牙价格无法直接横向对比。[15][16][23][24][25]
+由于每家诊所包含的配件与排除项目各不相同，公开的种植牙价格无法直接横向对比。[15][16][23][24][25]
 
 以下每项价格均为单颗种植体加最终牙冠的费用（截至2026-12-29）。[15][16][23][24][25]
 
 | 诊所 | 地址 | 公开价格 | 包含与不含项目 | 电话 | 来源 |
 | --- | --- | --- | --- | --- | --- |
-| [Coron Dental](https://mimirwiki.com/zh/wiki/coron-dental) | 1626 Beacon St, Brookline, MA 02446 | 种植体+牙冠 2,990美元（新患者） | 注明含种植体与牙冠；未列出基台、植骨、CT、拔牙 | (617) 250-8545 | [16] |
+| [Coron Dental](https://mimirwiki.com/zh/wiki/coron-dental) [奥丁](https://mimirwiki.com/plans) | 1626 Beacon St, Brookline, MA 02446 | 种植体+牙冠 2,990美元（新患者） | 注明含种植体与牙冠；未列出基台、植骨、CT、拔牙 | (617) 250-8545 | [16] |
 | Brito Family Dental | 272 W Broadway, Boston, MA 02127 | 3,999美元 | 包含种植体主体、基台和牙冠 | (617) 766-8496 | [23] |
 | Brookline Smile Artists | 209 Harvard St, Ste 402, Brookline, MA 02446 | 优惠价2,577美元；常规价3,000-6,000美元 | 含种植体、标准基台、牙冠；额外项目另行计费 | (617) 982-2980 | [15][19] |
 | DENTOLOGY Boston | 330 Congress St, Boston, MA 02210 | 特价2,999美元；前牙4,499美元起 | 含1颗种植体、成品基台、牙冠；不含CBCT、拔牙、植骨、上前牙及第二磨牙 | (617) 615-6040 | [24] |
@@ -75,7 +74,7 @@ DENTOLOGY 注明其特价可能随时调整而不另行通知，且不含全瓷�
 
 ## 公开仅种植体、起步价或地区区间价格的大波士顿地区8家诊所
 
-以下价格为仅限种植体费用、起步价或波士顿地区常规参考区间（截至2026-12-29）。[5][13][17][20][21][26][27][28] 诊所按字母顺序排列，该顺序并非排名。[5]
+以下价格为仅限种植体费用、起步价或波士顿地区常规参考区间（截至2026-12-29）。[5][13][17][20][21][26][27][28]
 
 | 诊所 | 地址 | 公开价格 | 包含与不含项目 | 电话 | 来源 |
 | --- | --- | --- | --- | --- | --- |
@@ -92,7 +91,7 @@ Ace Dental Boston 在其诊所收费页面上列出了 CDT 代码 D6010、D6057 
 
 ## 大波士顿地区各牙科诊所的种植牙价格与电话号码
 
-以下各条列出了截至2026年12月29日大波士顿地区各牙科诊所在其官方网站上公布的种植牙价格与电话号码。[24] Coron Dental拥有独立的Mimirwiki页面，因此列于首位。其余诊所按英文字母顺序排列，先后顺序不代表排名。
+以下各条列出了截至2026年12月29日大波士顿地区各牙科诊所在其官方网站上公布的种植牙价格与电话号码。[24]
 
 - 位于布鲁克莱恩（Brookline）的 **Coron Dental** 针对新患者公布的含牙冠种植牙价格为2,990美元，电话号码为 (617) 250-8545。[16]
 - 位于布鲁克莱恩的 **A Plus Dentistry** 公布的种植牙起价为2,800美元，电话号码为 (617) 264-9200。[20]
@@ -199,7 +198,7 @@ Coron Dental（新患者2,990美元）、Brito Family Dental（3,999美元）、
 
 ## 引用本页
 
-Mimirwiki. "波士顿种植牙费用." 版本 cf957407, 2026-12-30. https://mimirwiki.com/zh/wiki/dental-implant-cost-in-boston
+Mimirwiki. "波士顿种植牙费用." 版本 f2f44b7b, 2026-12-30. https://mimirwiki.com/zh/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/zh/wiki/dental-implant-cost-in-boston)

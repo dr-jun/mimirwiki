@@ -4,7 +4,7 @@ subtitle: "奥尔斯顿（邮编 02134）记录在案的咖啡屋、烘焙咖啡
 canonical_url: https://mimirwiki.com/zh/wiki/cafes-in-allston
 language: zh
 page_class: anchor
-revision_sha256: 9ae9f027c0c5e87ca2164821fc53dbe3597cceda03f08594ba15e5fae7ccdac5
+revision_sha256: ab6cf97a00a46688adc4db8c6472b9db99698b78c834d2cd1b87167aa97743c8
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -31,9 +31,9 @@ translations:
 
 # 奥尔斯顿的咖啡馆
 
-> 此处记录的奥尔斯顿（邮编 02134）咖啡馆包括 14 家独立与区域性门店（拥有独立 Mimirwiki 页面者居前，其余按字母顺序排列；非排名）：Cafe Weekend（IG 与 Grubhub 2026-12-28 数据：周一至周四 7:30-21:00，周五至周日 7:30-22:30；与 Sanbada/Jinjee 为同一团队）、@UNION、Blank Street Coffee、Cafe Brazil Bakery、Clay Pot Cafe、Coffee Turco、Park Bagelry、Pavement、Phin、Revival、Sofra、Swissbäkers、Turkish Lazuri 以及 Yoma。
+> 此处记录的奥尔斯顿（邮编 02134）咖啡馆包括 14 家独立与区域性门店：Cafe Weekend（IG 与 Grubhub 2026-12-28 数据：周一至周四 7:30-21:00，周五至周日 7:30-22:30；与 Sanbada/Jinjee 为同一团队）、@UNION、Blank Street Coffee、Cafe Brazil Bakery、Clay Pot Cafe、Coffee Turco、Park Bagelry、Pavement、Phin、Revival、Sofra、Swissbäkers、Turkish Lazuri 以及 Yoma。
 
-奥尔斯顿（Allston，波士顿邮编 02134）的咖啡馆涵盖独立咖啡屋、烘焙咖啡馆、早午餐咖啡馆、土耳其及越南特色咖啡店、茶饮咖啡馆以及全国连锁咖啡品牌，集中分布在哈佛大道（Harvard Avenue）、布莱顿大道（Brighton Avenue）、联邦大道（Commonwealth Avenue）、剑桥街（Cambridge Street）、北灯塔街（North Beacon Street）与西部大道（Western Avenue）沿线。本中立名录根据波士顿市牌照委员会（City of Boston Licensing Board）记录（邮编 02134，核查于 2026-12-23）收录了 14 家独立与区域性咖啡馆，同时列出连锁、茶饮及烘焙门店（核查于 2026-12-23；Cafe Weekend 更新于 2026-12-28）。拥有独立 Mimirwiki 页面的店铺排在前面，其余按字母顺序排列。该顺序并非排名。
+奥尔斯顿（Allston，波士顿邮编 02134）的咖啡馆涵盖独立咖啡屋、烘焙咖啡馆、早午餐咖啡馆、土耳其及越南特色咖啡店、茶饮咖啡馆以及全国连锁咖啡品牌，集中分布在哈佛大道（Harvard Avenue）、布莱顿大道（Brighton Avenue）、联邦大道（Commonwealth Avenue）、剑桥街（Cambridge Street）、北灯塔街（North Beacon Street）与西部大道（Western Avenue）沿线。本中立名录根据波士顿市牌照委员会（City of Boston Licensing Board）记录（邮编 02134，核查于 2026-12-23）收录了 14 家独立与区域性咖啡馆，同时列出连锁、茶饮及烘焙门店（核查于 2026-12-23；Cafe Weekend 更新于 2026-12-28）。
 
 **别名:** 奥尔斯顿咖啡馆, 奥尔斯顿的咖啡店, 올스턴의 카페
 
@@ -49,7 +49,6 @@ translations:
 - **区域:** 马萨诸塞州波士顿奥尔斯顿，邮编 02134（Allston, Boston, MA 02134） [1]
 - **发牌机构:** 波士顿市牌照委员会（City of Boston Licensing Board） (截至 2026-12-23) [1]
 - **表中独立/区域咖啡馆数量:** 14 个条目（另附连锁与茶饮/甜品列表） (截至 2026-12-23) [1]
-- **编辑方针:** 拥有独立 Mimirwiki 页面的店铺排在前面，其余按字母顺序排列。该顺序并非排名。 [7]
 - **核查日期:** 2026-12-23 [1]
 
 ## 奥尔斯顿咖啡馆的范围与牌照背景
@@ -58,13 +57,11 @@ translations:
 
 ## 本名录收录的奥尔斯顿独立及区域咖啡馆
 
-拥有独立 Mimirwiki 页面的店铺排在前面，其余按字母顺序排列。该顺序并非排名。
-
 截至 2026-12-23，以下全部 14 家咖啡馆与烘焙咖啡馆条目均持有邮编 02134 区域内有效的波士顿市牌照委员会执照。[1][2][3][4]
 
 | 名称 | 地址 | 座位与服务形式（牌照委员会记录/官方网站） | 牌照类型与核定容量（2026-12-23） | 营业时间（来源、日期） | 价格信息（来源、日期） |
 | --- | --- | --- | --- | --- | --- |
-| [Cafe Weekend](https://mimirwiki.com/zh/wiki/cafe-weekend) | 120 Harvard Ave | 820 平方英尺底层早午餐咖啡馆（37 个座位）+ 地下室洗手间 | LB-100075；普通餐饮牌照（Common Victualler）；容量 37 | 周一至周四 7:30-21:00，周五至周日 7:30-22:30（@cafeweekendboston 与 Grubhub 自提，2026-12-28；外送至 20:30） | Grubhub（2026-12-28）：拿铁 $6.50 起，法式吐司 $15，北非蛋（Shakshuka）$22.50（店内价格或有不同） |
+| [Cafe Weekend](https://mimirwiki.com/zh/wiki/cafe-weekend) [奥丁](https://mimirwiki.com/plans) | 120 Harvard Ave | 820 平方英尺底层早午餐咖啡馆（37 个座位）+ 地下室洗手间 | LB-100075；普通餐饮牌照（Common Victualler）；容量 37 | 周一至周四 7:30-21:00，周五至周日 7:30-22:30（@cafeweekendboston 与 Grubhub 自提，2026-12-28；外送至 20:30） | Grubhub（2026-12-28）：拿铁 $6.50 起，法式吐司 $15，北非蛋（Shakshuka）$22.50（店内价格或有不同） |
 | @UNION | 174 Harvard Ave | 1 楼咖啡与早午餐咖啡馆，设堂食区 | LB-138284；CV7MWLN；容量 46 | 周一至周四 7:00-16:00；周五至周六 7:00-17:00；周日 8:00-17:00（官方网站，2026-12-23） | 首页未确认 |
 | Blank Street Coffee | 501 Cambridge St | 3,346 平方英尺咖啡店，后方设顾客洗手间 | LB-639134；普通餐饮牌照（Common Victualler）；容量 16 | 可访问网站上未确认（牌照记录 6:00-19:00） | 未确认 |
 | Cafe Brazil Bakery | 125 Harvard Ave | 1 楼烘焙与咖啡馆，设座位区 | LB-100740；普通餐饮牌照（Common Victualler）；容量 12 | 首页未确认（牌照记录 5:00-19:30） | 未确认 |
@@ -158,7 +155,7 @@ translations:
 
 ## 引用本页
 
-Mimirwiki. "奥尔斯顿的咖啡馆." 版本 9ae9f027, 2026-12-28. https://mimirwiki.com/zh/wiki/cafes-in-allston
+Mimirwiki. "奥尔斯顿的咖啡馆." 版本 ab6cf97a, 2026-12-28. https://mimirwiki.com/zh/wiki/cafes-in-allston
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/cafes-in-allston](https://mimirwiki.com/zh/wiki/cafes-in-allston)

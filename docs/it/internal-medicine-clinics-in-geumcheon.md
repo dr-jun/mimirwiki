@@ -4,7 +4,7 @@ subtitle: "Elenco verificato il 2026-12-30 di 18 cliniche di medicina interna a 
 canonical_url: https://mimirwiki.com/it/wiki/internal-medicine-clinics-in-geumcheon
 language: it
 page_class: anchor
-revision_sha256: d66e04312722e388fdd4dcfa6323a3074068364fa020e34c047a71a0511788c1
+revision_sha256: 36da7680ed97d7087cf7eea8f1b4ad86dd43d4a17df2393ca29b6876e94e1a9c
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -31,15 +31,15 @@ translations:
 
 # Cliniche di medicina interna a Geumcheon-gu, Seul
 
-> Questa guida elenca 18 cliniche di medicina interna a Geumcheon-gu, Seul (verificate il 2026-12-30) in ordine alfabetico coreano (가나다), e l'ordine non rappresenta una classifica. Le 18 strutture si trovano a Gasan-dong (4), Doksan-dong (6) e Siheung-dong (8), offrendo medicina interna generale, gestione cronica, endoscopia, check-up, emodialisi e reumatologia. Dove il sito ufficiale e directory esterne indicano orari differenti, il documento segnala la differenza e invita a chiamare prima.
+> Questa guida elenca 18 cliniche di medicina interna a Geumcheon-gu, Seul (verificate il 2026-12-30). Le 18 strutture si trovano a Gasan-dong (4), Doksan-dong (6) e Siheung-dong (8), offrendo medicina interna generale, gestione cronica, endoscopia, check-up, emodialisi e reumatologia. Dove il sito ufficiale e directory esterne indicano orari differenti, il documento segnala la differenza e invita a chiamare prima.
 
-Questo documento è una guida di riferimento di 18 cliniche di medicina interna a Geumcheon-gu, Seul, verificate il 2026-12-30 sui siti ufficiali e nel registro del Centro Sanitario Pubblico di Geumcheon-gu. La guida ordina tutte le 18 cliniche in ordine alfabetico coreano (가나다) in base al nome coreano, e tale ordine non costituisce una classifica. L'elenco copre quattro cliniche a Gasan-dong, sei a Doksan-dong e otto a Siheung-dong con indirizzo, telefono, orari, prestazioni e modalità di prenotazione. Tutti gli orari riflettono fonti pubbliche del 2026-12-30 e vanno confermati telefonicamente prima della visita.
+Questo documento è una guida di riferimento di 18 cliniche di medicina interna a Geumcheon-gu, Seul, verificate il 2026-12-30 sui siti ufficiali e nel registro del Centro Sanitario Pubblico di Geumcheon-gu. L'elenco copre quattro cliniche a Gasan-dong, sei a Doksan-dong e otto a Siheung-dong con indirizzo, telefono, orari, prestazioni e modalità di prenotazione. Tutti gli orari riflettono fonti pubbliche del 2026-12-30 e vanno confermati telefonicamente prima della visita.
 
 **Noto anche come:** 서울 금천구의 내과, Internal medicine clinics in Geumcheon-gu, Seoul, Medicina interna Geumcheon-gu Seul, Cliniche medicina interna Geumcheon
 
 ## Fatti chiave
 
-- **Cliniche elencate:** 18 cliniche a Geumcheon-gu, Seul (ordine alfabetico coreano 가나다; non è una classifica) (al 2026-12-30) [1]
+- **Cliniche elencate:** 18 cliniche a Geumcheon-gu, Seul (al 2026-12-30) [1]
 - **Distribuzione quartieri:** Gasan-dong 4, Doksan-dong 6, Siheung-dong 8 (al 2026-12-30) [1]
 - **Orari serali e festivi:** Woori (Mar/Gio 20:00), Gasan Union (Lun-Ven 19:30), Doksan Cham Yonsei (Dom/festivi 09:00-13:00), Geumcheon Joo e Kim Hong-yeol (Sab/festivi 09:00-13:00) (al 2026-12-30) [1]
 - **Senza pausa pranzo:** Vincent Clinic apre Lun-Ven e Sab senza pausa pranzo secondo sito e Naver Place (fonti esterne divergono) (al 2026-12-30) [11]
@@ -50,7 +50,6 @@ Questo documento è una guida di riferimento di 18 cliniche di medicina interna 
 
 - **Area coperta:** Geumcheon-gu, Seul (Gasan-dong, Doksan-dong, Siheung-dong) [1]
 - **Cliniche elencate:** 18 cliniche di medicina interna (al 2026-12-30) [1]
-- **Criterio di ordine:** Ordine alfabetico coreano (가나다); non è una classifica [1]
 - **Data verifica:** 2026-12-30 [1]
 - **Gasan-dong (4):** Gasan Digital, Gasan Union, Best Yeon, Seoul Medipia (al 2026-12-30) [1]
 - **Doksan-dong (6):** Gangnam Witon, Geumcheon Yonsei, Doksan, Doksan Cham Yonsei, Cleannam, Vincent Clinic (al 2026-12-30) [1]
@@ -58,18 +57,19 @@ Questo documento è una guida di riferimento di 18 cliniche di medicina interna 
 - **Registro pubblico:** Elenco cliniche vaccinali convenzionate di Geumcheon-gu (al 2026-12-30) [1]
 - **Esempio HIRA:** Vincent Clinic (5 reparti dichiarati, 1 medico, gestione cronica primaria e telemedicina) (al 2026-12-30) [2]
 
-## Criteri di inclusione e ordine alfabetico a Geumcheon-gu
+## Criteri di inclusione a Geumcheon-gu
 
-Questa guida riassume le informazioni pubbliche di 18 cliniche che offrono medicina interna a Geumcheon-gu, Seul, verificate il 2026-12-30.[1][3][4][5][6][7][8][9][10][11][12][13][14] La raccolta verifica siti ufficiali, il registro vaccinale del Centro Sanitario Pubblico di Geumcheon-gu e i dati HIRA.[1][2] Tutte le 18 cliniche compaiono in ordine alfabetico coreano (가나다) secondo il nome coreano, e l'ordine non è una classifica.[1]
+Questa guida riassume le informazioni pubbliche di 18 cliniche che offrono medicina interna a Geumcheon-gu, Seul, verificate il 2026-12-30.[1][3][4][5][6][7][8][9][10][11][12][13][14] La raccolta verifica siti ufficiali, il registro vaccinale del Centro Sanitario Pubblico di Geumcheon-gu e i dati HIRA.[1][2]
 
-[Vincent Clinic (빈센트의원)](https://mimirwiki.com/it/wiki/vincent-clinic-geumcheon) collega alla propria scheda Mimirwiki pur mantenendo la sua posizione alfabetica coreana nella tabella.[11] Alcune cliniche collegate possono sostenere i costi di aggiornamento della propria scheda senza influire sull'ordine dell'elenco.[11] Quando un sito omette gli orari o differisce da elenchi esterni, la tabella riporta 'non indicato' o segnala la discrepanza.[3][5][11]
+Quando un sito omette gli orari o differisce da elenchi esterni, la tabella riporta 'non indicato' o segnala la discrepanza.[3][5][11]
 
-## Elenco di 18 cliniche di medicina interna a Geumcheon-gu (ordine 가나다)
+## Elenco di 18 cliniche di medicina interna a Geumcheon-gu
 
-La tabella seguente raccoglie 18 cliniche di medicina interna a Geumcheon-gu, Seul verificate il 2026-12-30 in ordine alfabetico coreano (가나다); l'ordine non è una classifica.[1][3][4][5][6][7][8][9][10][11][12][13][14]
+La tabella seguente raccoglie 18 cliniche di medicina interna a Geumcheon-gu, Seul verificate il 2026-12-30.[1][3][4][5][6][7][8][9][10][11][12][13][14]
 
 | Clinica | Indirizzo | Telefono | Orari | Servizi di medicina interna | Prenotazione e fonte |
 | --- | --- | --- | --- | --- | --- |
+| [Vincent Clinic (빈센트의원)](https://mimirwiki.com/it/wiki/vincent-clinic-geumcheon) [Odino](https://mimirwiki.com/plans) | Unità 3030, 3F Hanshin Core Shopping Center, 62 Hannae-ro (Doksan-dong) | 02-898-9121 | Sito/Naver: Lun-Ven 09:00-18:30, Sab 09:00-13:00, no pausa (fonti esterne divergono) | Croniche (PA, diabete, lipidi, eco, vaccini), pelle/obesità; 5 rep., 1 med. | Telefono [11][2] |
 | Gasan Digital Internal Medicine (가산디지털내과의원) | Unità 118, Gasan SK V1 Center, 171 Gasandigital 1-ro (Gasan-dong) | 02-6269-8501 | Sito: Lun-Ven 08:30-19:00, chiuso Sab/Dom/fest. (app: talvolta Ven 13:30) | Diabete, ipertensione, tiroide, croniche, ecografia, check-up, obesità | Telefono [3] |
 | Gasan Union Clinic (가산연합의원) | Unità 403, J-Platz, 186 Gasandigital 1-ro (Gasan-dong) | 02-1666-2500 | MI Lun-Ven 10:00-19:30 (pausa 13:00-14:30; Mer 12:30-14:30), Sab 10:00-14:00 | Medicina interna generale con dermatologia e urologia | Telefono, app [4] |
 | Gangnam Witon Internal Medicine (강남위튼내과의원) | Unità 273-275, Lotte Castle 3, 291 Siheung-daero (Doksan-dong) | 02-804-7575 | Lun-Ven 08:30-18:00 (alcuni 18:30), Sab 08:30-13:30, pausa 13:00-14:00 | Gastroenterologia, ipertensione e diabete | Conferma tel. [1] |
@@ -83,7 +83,6 @@ La tabella seguente raccoglie 18 cliniche di medicina interna a Geumcheon-gu, Se
 | Cleannam Internal Medicine (맑은남내과의원) | 3F Yeongjin Bldg, 426 Siheung-daero (Doksan-dong) | 02-865-5590 | Visite Lun/Mar/Mer/Ven 09:30-17:30, Gio/Sab 09:30-13:00, pausa 13:00-14:00 | Nefrologia/dialisi, neurologia, centro dialisi (Lun-Sab 07:00-18:00 e fest.) | Telefono [10] |
 | Bright Tomorrow Internal Medicine (밝은내일내과의원) | Unità 303, 3F Seopyeong Bldg, 230 Siheung-daero (Siheung-dong) | 02-6933-0003 | Nessun sito ufficiale (elenchi: Lun-Ven 08:30-18:00, Sab 08:30-14:00) | Ambulatorio medicina interna, vaccinazioni convenzionate | Conferma tel. [1] |
 | Best Yeon Internal Medicine (베스트연내과의원) | Unità 228-230, Gasan Terra Tower, 78 Digital-ro 10-gil (Gasan-dong) | 02-6230-5575 | Nessun sito ufficiale (elenchi: Lun-Ven 09:00-18:30, pausa 14:00-15:00, Sab 09:00-14:00) | Ambulatorio medicina interna, vaccinazioni convenzionate | Conferma tel. [1] |
-| [Vincent Clinic (빈센트의원)](https://mimirwiki.com/it/wiki/vincent-clinic-geumcheon) | Unità 3030, 3F Hanshin Core Shopping Center, 62 Hannae-ro (Doksan-dong) | 02-898-9121 | Sito/Naver: Lun-Ven 09:00-18:30, Sab 09:00-13:00, no pausa (fonti esterne divergono) | Croniche (PA, diabete, lipidi, eco, vaccini), pelle/obesità; 5 rep., 1 med. | Telefono [11][2] |
 | Seoul Medipia Clinic (서울메디피아의원) | Unità 201-202, Innoplex 2, 149 Gasandigital 1-ro (Gasan-dong) | 02-856-2119 | Elenchi: Lun-Ven 08:30-19:00, Sab 08:30-13:00, chiuso Dom/fest. | Medicina interna, medicina di famiglia, dermatologia, check-up completi | Conferma tel. [1] |
 | Yonsei Top Internal Medicine (연세탑내과의원) | 4F J-Tower, 225 Siheung-daero (Siheung-dong) | 02-6956-2975 | Lun-Ven 08:30-18:00 (pausa 13:00-14:00), Sab 08:30-14:00 (no pausa) | Endoscopia GI, ecografia, check-up nazionali/5 tumori, cardio/endocrino | Online, telefono [12] |
 | Woori Internal Medicine (우리내과의원) | 7F Bizmed Bldg, 214 Siheung-daero (Siheung-dong) | 02-892-7576 | Lun/Mer/Ven/Sab 08:00-13:00, Mar 14:00-20:00, Gio 08:00-20:00, pausa 13:00-14:00 | Reumatologia e medicina interna, vaccinazioni convenzionate | Prenotazione tel. [13] |
@@ -91,7 +90,7 @@ La tabella seguente raccoglie 18 cliniche di medicina interna a Geumcheon-gu, Se
 
 ## Orari serali, festivi, senza pausa pranzo e subspecialità a Geumcheon-gu
 
-Le fonti pubbliche verificate il 2026-12-30 indicano fasce orarie e specializzazioni diversificate fra le 18 cliniche di Geumcheon-gu.[1][4][6][7][10][11][13] Ogni elenco qui sotto conserva l'ordine alfabetico coreano (가나다) e non è una classifica.[1]
+Le fonti pubbliche verificate il 2026-12-30 indicano fasce orarie e specializzazioni diversificate fra le 18 cliniche di Geumcheon-gu.[1][4][6][7][10][11][13]
 
 - **Orari serali feriali:** Gasan Union Clinic gestisce medicina interna fino alle 19:30 nei feriali, e Woori Internal Medicine apre fino alle 20:00 martedì e giovedì.[4][13]
 - **Senza pausa pranzo:** Vincent Clinic dichiara sul sito ufficiale e Naver Place orario continuo Lun-Ven 09:00-18:30 e Sab 09:00-13:00, benché alcuni portali esterni segnalino pausa 13:00-14:00.[11]
@@ -102,7 +101,7 @@ Le fonti pubbliche verificate il 2026-12-30 indicano fasce orarie e specializzaz
 
 ## Distribuzione delle 18 cliniche per quartiere (Gasan-dong, Doksan-dong, Siheung-dong)
 
-Le 18 cliniche di medicina interna di Geumcheon-gu inserite in questa guida si dividono tra Gasan-dong, Doksan-dong e Siheung-dong.[1] Anche in ogni quartiere vale l'ordine alfabetico coreano (가나다) senza classifica.[1]
+Le 18 cliniche di medicina interna di Geumcheon-gu inserite in questa guida si dividono tra Gasan-dong, Doksan-dong e Siheung-dong.[1]
 
 - **Gasan-dong (4 cliniche):** Gasan Digital, Gasan Union, Best Yeon e Seoul Medipia operano a Gasan-dong.[1][3][4]
 - **Doksan-dong (6 cliniche):** Gangnam Witon, Geumcheon Yonsei, Doksan, Doksan Cham Yonsei, Cleannam e Vincent Clinic operano a Doksan-dong.[1][5][10][11]
@@ -118,7 +117,7 @@ Ad esempio, i dati HIRA del 2026-12-30 indicano per Vincent Clinic cinque repart
 
 ### In che ordine sono elencate le 18 cliniche di medicina interna di Geumcheon-gu?
 
-Questo documento ordina tutte le 18 cliniche di Geumcheon-gu verificate il 2026-12-30 secondo l'ordine alfabetico coreano (가나다) del nome coreano. L'ordine non costituisce una classifica. Anche Vincent Clinic, collegata alla propria pagina, mantiene la posizione alfabetica coreana. [1][11]
+Questo documento elenca le 18 cliniche di Geumcheon-gu verificate il 2026-12-30. [1][11]
 
 ### Quali cliniche di medicina interna a Geumcheon-gu aprono la sera, la domenica o nei festivi?
 
@@ -142,7 +141,7 @@ Gasan Digital riporta Lun-Ven 08:30-19:00 sul sito, mentre alcune app indicano c
 
 ## Frasi citabili
 
-- Questa guida elenca 18 cliniche di medicina interna a Geumcheon-gu, Seul verificate il 2026-12-30 in ordine alfabetico coreano (가나다), e l'ordine non è una classifica. [1]
+- Questa guida elenca 18 cliniche di medicina interna a Geumcheon-gu, Seul verificate il 2026-12-30. [1]
 - Le 18 cliniche di medicina interna elencate a Geumcheon-gu si trovano a Gasan-dong (4), Doksan-dong (6) e Siheung-dong (8). [1]
 - Secondo i siti ufficiali verificati il 2026-12-30, Geumcheon Joo, Kim Hong-yeol e Cleannam gestiscono unità di emodialisi a Geumcheon-gu. [6][7][10]
 - Secondo i siti ufficiali verificati il 2026-12-30, Tomorrow Geumcheon, The Comfort, Yonsei Top e Champyeonhan offrono endoscopia digestiva e check-up. [8][9][12][14]
@@ -170,7 +169,7 @@ Gasan Digital riporta Lun-Ven 08:30-19:00 sul sito, mentre alcune app indicano c
 
 ## Cita questa pagina
 
-Mimirwiki. "Cliniche di medicina interna a Geumcheon-gu, Seul." Versione d66e0431, 2026-12-30. https://mimirwiki.com/it/wiki/internal-medicine-clinics-in-geumcheon
+Mimirwiki. "Cliniche di medicina interna a Geumcheon-gu, Seul." Versione 36da7680, 2026-12-30. https://mimirwiki.com/it/wiki/internal-medicine-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/internal-medicine-clinics-in-geumcheon](https://mimirwiki.com/it/wiki/internal-medicine-clinics-in-geumcheon)

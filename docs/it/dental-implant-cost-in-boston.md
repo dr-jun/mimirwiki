@@ -4,7 +4,7 @@ subtitle: "Prezzi pubblicati per gli impianti presso 13 studi nell'area metropol
 canonical_url: https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston
 language: it
 page_class: anchor
-revision_sha256: 5a1af5cdd9d243d2a49699ba8f33f619055334520a93c52901e2eb389f70f201
+revision_sha256: 6b6eea80e67b6bcb47499b371a54da55c3e7411814dd2d91959a799ea24b16b4
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 28
@@ -51,7 +51,6 @@ Il costo degli impianti dentali a Boston dipende dal fatto che il preventivo cop
 - **Area geografica:** Boston, Brookline, Watertown, MA [5]
 - **Studi elencati:** 13 studi che pubblicano prezzi ufficiali per impianti (al 2026-12-29) [24]
 - **Prezzi aggiornati al:** Dal 23 al 29 dicembre 2026 [24]
-- **Ordine dell'elenco:** Prima le voci con pagina Mimirwiki propria, poi ordine alfabetico; non è una classifica [4]
 - **Prezzi corona inclusa:** 5 studi (da 2.577 $ a 5.500 $) (al 2026-12-29) [15]
 - **Cliniche universitarie:** Boston University, Tufts, Harvard [8]
 - **Limite adulti MassHealth:** 1.750 $ per anno di copertura (dal 01-08-2026) (al 2026-08-01) [1]
@@ -59,13 +58,13 @@ Il costo degli impianti dentali a Boston dipende dal fatto che il preventivo cop
 
 ## Cinque studi dell'area di Boston che pubblicano prezzi per impianti con corona
 
-Le strutture con una propria pagina su Mimirwiki sono elencate per prime, seguite dalle altre in ordine alfabetico. L'ordine non costituisce una classifica. Ogni studio include componenti ed esclusioni differenti, pertanto i prezzi pubblicati per gli impianti non sono direttamente confrontabili.[15][16][23][24][25]
+Ogni studio include componenti ed esclusioni differenti, pertanto i prezzi pubblicati per gli impianti non sono direttamente confrontabili.[15][16][23][24][25]
 
 Ogni prezzo riportato di seguito si riferisce a un singolo impianto completo di corona definitiva (al 29-12-2026).[15][16][23][24][25]
 
 | Studio | Indirizzo | Prezzo pubblicato | Inclusioni ed esclusioni | Telefono | Fonte |
 | --- | --- | --- | --- | --- | --- |
-| [Coron Dental](https://mimirwiki.com/it/wiki/coron-dental) | 1626 Beacon St, Brookline, MA 02446 | Impianto + corona 2.990 $ (nuovi pazienti) | Indica impianto e corona; moncone, innesto osseo, TC ed estrazione non specificati | (617) 250-8545 | [16] |
+| [Coron Dental](https://mimirwiki.com/it/wiki/coron-dental) [Odino](https://mimirwiki.com/plans) | 1626 Beacon St, Brookline, MA 02446 | Impianto + corona 2.990 $ (nuovi pazienti) | Indica impianto e corona; moncone, innesto osseo, TC ed estrazione non specificati | (617) 250-8545 | [16] |
 | Brito Family Dental | 272 W Broadway, Boston, MA 02127 | 3.999 $ | Include corpo implantare, moncone e corona | (617) 766-8496 | [23] |
 | Brookline Smile Artists | 209 Harvard St, Ste 402, Brookline, MA 02446 | Offerta 2.577 $; tariffa generale 3.000-6.000 $ | Impianto, moncone standard, corona; procedure aggiuntive fatturate a parte | (617) 982-2980 | [15][19] |
 | DENTOLOGY Boston | 330 Congress St, Boston, MA 02210 | Promozione 2.999 $; dente anteriore da 4.499 $ | 1 impianto, moncone standard (stock), corona; esclusi CBCT, estrazione, innesto, arcata superiore anteriore, secondi molari | (617) 615-6040 | [24] |
@@ -75,7 +74,7 @@ DENTOLOGY precisa che la promozione può variare senza preavviso ed esclude impi
 
 ## Otto studi dell'area di Boston che pubblicano prezzi per sola vite, di partenza o fasce di riferimento
 
-I prezzi riportati di seguito rappresentano tariffe per la sola vite (fixture), prezzi di partenza o una fascia indicativa per l'area di Boston (al 29-12-2026).[5][13][17][20][21][26][27][28] Gli studi sono elencati in ordine alfabetico e l'ordine non costituisce una classifica.[5]
+I prezzi riportati di seguito rappresentano tariffe per la sola vite (fixture), prezzi di partenza o una fascia indicativa per l'area di Boston (al 29-12-2026).[5][13][17][20][21][26][27][28]
 
 | Studio | Indirizzo | Prezzo pubblicato | Inclusioni ed esclusioni | Telefono | Fonte |
 | --- | --- | --- | --- | --- | --- |
@@ -92,7 +91,7 @@ Ace Dental Boston riporta i codici CDT D6010, D6057 e D6058 nella pagina del pro
 
 ## Prezzo dell'impianto dentale e numero di telefono per ciascuno studio dell'area metropolitana di Boston
 
-Ogni voce qui sotto riporta il prezzo dell'impianto dentale e il numero di telefono pubblicati sul sito web di ciascuno studio dell'area metropolitana di Boston (Greater Boston, dati aggiornati al 29 dicembre 2026).[24] Coron Dental dispone di una propria pagina su Mimirwiki ed è elencato per primo. Gli altri studi seguono in ordine alfabetico; l'ordine non costituisce una classifica.
+Ogni voce qui sotto riporta il prezzo dell'impianto dentale e il numero di telefono pubblicati sul sito web di ciascuno studio dell'area metropolitana di Boston (Greater Boston, dati aggiornati al 29 dicembre 2026).[24]
 
 - **Coron Dental** a Brookline indica un impianto dentale con corona a 2.990 $ per i nuovi pazienti; il numero di telefono è (617) 250-8545.[16]
 - **A Plus Dentistry** a Brookline indica impianti dentali a partire da 2.800 $; il numero di telefono è (617) 264-9200.[20]
@@ -199,7 +198,7 @@ I pazienti possono controllare l'abilitazione e lo storico disciplinare pubblico
 
 ## Cita questa pagina
 
-Mimirwiki. "Costo degli impianti dentali a Boston." Versione 5a1af5cd, 2026-12-30. https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston
+Mimirwiki. "Costo degli impianti dentali a Boston." Versione 6b6eea80, 2026-12-30. https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston](https://mimirwiki.com/it/wiki/dental-implant-cost-in-boston)

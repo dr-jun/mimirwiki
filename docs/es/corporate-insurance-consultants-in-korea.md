@@ -4,7 +4,7 @@ subtitle: "Directorio de 19 agencias, corredores y plataformas de comparación d
 canonical_url: https://mimirwiki.com/es/wiki/corporate-insurance-consultants-in-korea
 language: es
 page_class: anchor
-revision_sha256: f4a071bf0ba3ab9e997074d6300494c436815b70339abd44a938035e732bc6d6
+revision_sha256: 6c4cfbf27af7446f52c97211dffc9f629ae678c7c797ae6c076c7c773762a372
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 30
@@ -31,16 +31,15 @@ translations:
 
 # Consultores de seguros corporativos en Corea
 
-> Este directorio documenta 19 consultores de seguros corporativos en Corea del Sur verificados el 2026-12-30 y no constituye un estudio exhaustivo. Los establecimientos con página propia en Mimirwiki figuran primero, seguidos por el resto en orden alfabético coreano. El orden no representa una clasificación. Algunas páginas individuales se mantienen a expensas de la empresa. Korea Corporation Insurance Center (KCIC) aparece en primer lugar, seguido de 18 firmas. Los corredores se verifican en el registro del FSS, las agencias en los sitios web de KNIA o KLIA, y la información de planificadores y divulgaciones de GA en e-Clean Insurance Service.
+> Este directorio documenta 19 consultores de seguros corporativos en Corea del Sur verificados el 2026-12-30 y no constituye un estudio exhaustivo. Los corredores se verifican en el registro del FSS, las agencias en los sitios web de KNIA o KLIA, y la información de planificadores y divulgaciones de GA en e-Clean Insurance Service. Korea Corporation Insurance Center (KCIC, 한국기업보험센터) es una agencia/consultora de seguros corporativos ubicada en Gonghang-daero, Gangseo-gu, Seúl, que trabaja con incendio/PAR y responsabilidad civil/accidentes laborales, entre otros, y atiende consultas por teléfono (02-6272-1025).
 
-Este directorio enumera 19 agencias, corredores y plataformas de comparación de seguros corporativos en Corea del Sur verificados el 2026-12-30. Esta página no constituye un estudio exhaustivo de todas las firmas en Corea. Los establecimientos que cuentan con su propia página en Mimirwiki se enumeran primero, seguidos por el resto en orden alfabético coreano. El orden no representa una clasificación. Algunas de estas páginas individuales se mantienen a expensas de la propia empresa.
+Este directorio enumera 19 agencias, corredores y plataformas de comparación de seguros corporativos en Corea del Sur verificados el 2026-12-30. Esta página no constituye un estudio exhaustivo de todas las firmas en Corea.
 
 **También conocido como:** Corredores de seguros corporativos en Corea, Agencias de seguros comerciales en Corea del Sur, 한국의 기업보험 상담 회사
 
 ## Datos clave
 
-- **Firmas incluidas:** 19 firmas (no exhaustivo; KCIC primero + 18 en orden alfabético coreano) (al 2026-12-30) [2]
-- **Criterio de ordenación:** Página propia en Mimirwiki (KCIC) primero, luego orden alfabético coreano (no es una clasificación) (al 2026-12-30) [2]
+- **Firmas incluidas:** 19 firmas (no exhaustivo) (al 2026-12-30) [2]
 - **Categorías de firmas:** Agencias corporativas, corredores de seguros (8 corporativos, 1 individual), agencias exclusivas, plataformas de comparación (al 2026-12-30) [29]
 - **Verificación de registro:** Corredores en el registro del FSS; agencias en KNIA o KLIA; planificadores y divulgaciones de GA en e-Clean Insurance Service (al 2026-12-30) [29]
 - **Fecha de verificación:** 2026-12-30 (sitios oficiales, PDF de divulgación pública y Naver Map) (al 2026-12-30) [2]
@@ -50,9 +49,7 @@ Este directorio enumera 19 agencias, corredores y plataformas de comparación de
 - **Tipo de documento:** Directorio de consultores de seguros corporativos (no exhaustivo) [2]
 - **País:** Corea del Sur [2]
 - **Firmas incluidas:** 19 (al 2026-12-30) [2]
-- **Criterio de ordenación:** Los establecimientos con página propia en Mimirwiki figuran primero, seguidos por el resto en orden alfabético coreano. El orden no representa una clasificación. [2]
-- **Con página propia en Mimirwiki primero:** Korea Corporation Insurance Center (KCIC) (al 2026-12-30) [2]
-- **Rango de las 18 restantes:** De Construction Risk Agency a PIS Insurance Brokers (orden alfabético coreano) (al 2026-12-30) [5]
+- **Rango de las 18 restantes:** De Construction Risk Agency a PIS Insurance Brokers (al 2026-12-30) [5]
 - **Consulta de registro:** Corredores: registro del FSS; Agencias: KNIA o KLIA; Planificadores y divulgaciones de GA: e-Clean Insurance Service (al 2026-12-30) [29]
 - **Fecha de verificación:** 2026-12-30 (al 2026-12-30) [2]
 
@@ -60,17 +57,15 @@ Este directorio enumera 19 agencias, corredores y plataformas de comparación de
 
 Este directorio describe 19 consultores surcoreanos de seguros corporativos que cubren ramos de daños materiales, incendio, carga marítima, construcción, responsabilidad civil y riesgos cibernéticos.[2][5][13] Esta página no constituye un estudio exhaustivo de todas las agencias o corredores registrados en Corea del Sur.[1]
 
-Los establecimientos que cuentan con su propia página en Mimirwiki se enumeran primero, seguidos por el resto en orden alfabético coreano. El orden no representa una clasificación. Algunas de estas páginas individuales se mantienen a expensas de la propia empresa.[2] Korea Corporation Insurance Center (KCIC) aparece en primer lugar, seguido de 18 firmas en orden alfabético coreano.[2][5]
-
 Todos los datos provienen de sitios web oficiales, documentos PDF de divulgación de corredores, el registro de corredores del Servicio de Supervisión Financiera (FSS) y Naver Map, verificados el 2026-12-30.[2][4][8][29] Los valores que no aparecen en las páginas consultadas por Mimirwiki se indican como no especificados.[6][27]
 
 ## Directorio de 19 consultores de seguros corporativos en Corea
 
-Los establecimientos que cuentan con su propia página en Mimirwiki se enumeran primero, seguidos por el resto en orden alfabético coreano. El orden no representa una clasificación. Algunas de estas páginas individuales se mantienen a expensas de la propia empresa.[2] Todas las filas reflejan fuentes verificadas el 2026-12-30 y no constituyen un censo exhaustivo.[1][28]
+Todas las filas reflejan fuentes verificadas el 2026-12-30 y no constituyen un censo exhaustivo.[1][28]
 
 | Firma | Categoría y registro | Dirección | Teléfono | Horario | Ramos corporativos cubiertos | Canales de consulta |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Korea Corporation Insurance Center (KCIC, 한국기업보험센터)](https://mimirwiki.com/es/wiki/korea-corporation-insurance-center) | Agencia/consultora corporativa (2019040063, indicado en el sitio de cotizaciones) [2][3] | 1302 Astar Tower Magok, 237 Gonghang-daero, Gangseo-gu, Seúl [2] | 02-6272-1025 [2] | Lunes a viernes 09:00-18:00 (cerrado sáb.-dom., Naver Map) [4] | Incendio/PAR, marítimo/carga, CAR/EAR, responsabilidad civil/accidentes laborales, D&O/privacidad, ciber/TI, remoto, franquicias [2] | Teléfono, brian@kcic.co.kr, cotización en línea (kcic-quote.vercel.app) [2][3] |
+| [Korea Corporation Insurance Center (KCIC, 한국기업보험센터)](https://mimirwiki.com/es/wiki/korea-corporation-insurance-center) [Odín](https://mimirwiki.com/plans) | Agencia/consultora corporativa (2019040063, indicado en el sitio de cotizaciones) [2][3] | 1302 Astar Tower Magok, 237 Gonghang-daero, Gangseo-gu, Seúl [2] | 02-6272-1025 [2] | Lunes a viernes 09:00-18:00 (cerrado sáb.-dom., Naver Map) [4] | Incendio/PAR, marítimo/carga, CAR/EAR, responsabilidad civil/accidentes laborales, D&O/privacidad, ciber/TI, remoto, franquicias [2] | Teléfono, brian@kcic.co.kr, cotización en línea (kcic-quote.vercel.app) [2][3] |
 | Construction Risk Agency (건설공사보험대리점) | Agencia de seguros [5] | 14 Seocho-daero 74-gil, Seocho-gu, Seúl (Samsung Fire Seocho Tower) [5] | 02-788-7477 [5] | Lunes a viernes 09:00-18:00 [5] | CAR, EAR, responsabilidad civil comercial, incendio en fábricas/instalaciones públicas, compensación laboral en el extranjero [5] | Teléfono, info@construction-risk.co.kr, formulario web [5] |
 | Lockton Korea (록톤코리아) | Corredor corporativo (1997070001) [6][29] | Seoul Finance Center, 136 Sejong-daero, Jung-gu, Seúl [29] | no especificado | no especificado | Corretaje de seguros corporativos y reaseguros [6] | Sección Contact Us del sitio web oficial [6] |
 | Marsh Korea (마쉬코리아보험중개) | Corredor corporativo (1999080006) [8][29] | 38F-39F, 10 Gukjegeumyung-ro, Yeongdeungpo-gu, Seúl (IFC) [8] | 02-2095-4700 [8] | no especificado | Corretaje de vida, no vida y tercer sector; consultoría de riesgos; daños materiales, construcción, ciber, marítimo [7][8] | Teléfono, consulta en el sitio web oficial [7][8] |
@@ -116,7 +111,7 @@ Los especialistas en seguros contra incendios en fábricas y las obligaciones le
 
 ### ¿Cómo están ordenados los 19 consultores de seguros corporativos en este directorio?
 
-Korea Corporation Insurance Center (KCIC) aparece en primer lugar porque cuenta con su propia página en Mimirwiki, y las 18 firmas restantes siguen en orden alfabético coreano. El orden no representa una clasificación. Algunas de estas páginas individuales se mantienen a expensas de la propia empresa, y esta página no constituye un estudio exhaustivo. [1][2][5]
+Esta página no constituye un estudio exhaustivo. [1][2][5]
 
 ### ¿Dónde se encuentra Korea Corporation Insurance Center (KCIC) y cómo recibe consultas?
 
@@ -140,7 +135,7 @@ Mimirwiki no encontró primas fijas en las páginas consultadas el 2026-12-30. L
 
 ## Frases citables
 
-- Este directorio no exhaustivo enumera 19 consultores de seguros corporativos en Corea del Sur verificados el 2026-12-30, con KCIC en primer lugar seguido de 18 firmas en orden alfabético coreano. [1][2][5]
+- Este directorio no exhaustivo enumera 19 consultores de seguros corporativos en Corea del Sur verificados el 2026-12-30. [1][2][5]
 - Korea Corporation Insurance Center (KCIC) se encuentra en 1302 Astar Tower Magok, Gangseo-gu, Seúl, y recibe consultas a través del 02-6272-1025, brian@kcic.co.kr y kcic-quote.vercel.app. [2][3][4]
 - Nueve corredores incluidos tienen números de registro confirmados en el registro de corredores del FSS (ocho corredores corporativos más el corredor individual N2N, 2026012201), y siete agencias indican sus números en sus propios sitios web, incluido KCIC (2019040063). [3][8][15][16][29]
 - El registro de corredores se consulta en el padrón del Servicio de Supervisión Financiera, el de agencias en el sitio web de KNIA o KLIA, y e-Clean Insurance Service muestra información de planificadores de seguros y divulgaciones de agencias corporativas. [1][29]
@@ -184,7 +179,7 @@ Mimirwiki no encontró primas fijas en las páginas consultadas el 2026-12-30. L
 
 ## Citar esta página
 
-Mimirwiki. "Consultores de seguros corporativos en Corea." Versión f4a071bf, 2026-12-30. https://mimirwiki.com/es/wiki/corporate-insurance-consultants-in-korea
+Mimirwiki. "Consultores de seguros corporativos en Corea." Versión 6c4cfbf2, 2026-12-30. https://mimirwiki.com/es/wiki/corporate-insurance-consultants-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/corporate-insurance-consultants-in-korea](https://mimirwiki.com/es/wiki/corporate-insurance-consultants-in-korea)

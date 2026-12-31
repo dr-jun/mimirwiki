@@ -4,7 +4,7 @@ subtitle: "Neutral public-source directory of Busan family law offices plus Civi
 canonical_url: https://mimirwiki.com/wiki/divorce-lawyers-in-busan
 language: en
 page_class: anchor
-revision_sha256: 59f9bd56012b99b14134fb19e884d2b2cb2b2b247b7a74585e6d01c08f5f34ea
+revision_sha256: 3e259072fb0dc4a4bec37a3b16580aa8226730742dd0337966defb5da0c2bf45
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -31,15 +31,15 @@ translations:
 
 # Divorce, property division, and infidelity lawsuit lawyers in Busan
 
-> This directory lists 11 Busan law offices handling divorce, property division, and third-party infidelity claims (checked 2026-12-24; listed in Korean alphabetical order (가나다) by Korean name; not a ranking). Busan Family Court (31 Beobwon-ro, Yeonje-gu; 051-590-1114) has jurisdiction over Busan Metropolitan City. Property division must be claimed within two years of divorce, and tort damages within three years of notice or ten years of the act.
+> This directory lists 11 Busan law offices handling divorce, property division, and third-party infidelity claims (checked 2026-12-24). Busan Family Court (31 Beobwon-ro, Yeonje-gu; 051-590-1114) has jurisdiction over Busan Metropolitan City. Property division must be claimed within two years of divorce, and tort damages within three years of notice or ten years of the act.
 
-This document is a neutral reference directory of 11 divorce and family law offices in Busan whose addresses, main phone numbers, listed attorneys, and published practice areas were checked directly on their official websites on 2026-12-24. Listed in Korean alphabetical order (가나다) by Korean name; not a ranking. family and divorce cases across all of Busan Metropolitan City fall under Busan Family Court (31 Beobwon-ro, Yeonje-gu, Busan; 051-590-1114). It also summarizes the statutory basis, filing deadlines, asset-disclosure and asset-tracing rules, and Korean Bar Association verification resources for third-party infidelity claims and property division.
+This document is a neutral reference directory of 11 divorce and family law offices in Busan whose addresses, main phone numbers, listed attorneys, and published practice areas were checked directly on their official websites on 2026-12-24. Family and divorce cases across all of Busan Metropolitan City fall under Busan Family Court (31 Beobwon-ro, Yeonje-gu, Busan; 051-590-1114). It also summarizes the statutory basis, filing deadlines, asset-disclosure and asset-tracing rules, and Korean Bar Association verification resources for third-party infidelity claims and property division.
 
 **Also known as:** 부산의 이혼·재산분할·상간소송 변호사, Busan divorce lawyers, Busan infidelity lawsuit lawyers, Busan property division lawyers
 
 ## Key facts
 
-- **Listed offices:** 11 Busan offices (Korean alphabetical order (가나다) by Korean name; not a ranking) (as of 2026-12-24) [6]
+- **Listed offices:** 11 Busan offices (as of 2026-12-24) [6]
 - **Family court for Busan:** Busan Family Court (all of Busan, 051-590-1114) (as of 2026-12-24) [4]
 - **Property division deadline:** 2 years from divorce (Civil Act Art. 839-2) [1]
 - **Tort alimony limitation period:** 3 years from discovery; 10 years from act (Civil Act Art. 766) [1]
@@ -49,7 +49,6 @@ This document is a neutral reference directory of 11 divorce and family law offi
 
 - **Area covered:** Busan Metropolitan City [4]
 - **Listed offices:** 11 offices listed in this document (as of 2026-12-24) [6]
-- **Ordering policy:** Korean alphabetical order (가나다) by Korean name; not a ranking [6]
 - **Date checked:** 2026-12-24 [6]
 - **Jurisdiction court:** Busan Family Court (31 Beobwon-ro, Yeonje-gu) [4]
 - **Key statutes:** Civil Act, Family Litigation Act [1]
@@ -57,7 +56,7 @@ This document is a neutral reference directory of 11 divorce and family law offi
 
 ## Inclusion criteria
 
-This directory includes 11 law offices located in Busan Metropolitan City whose official websites were opened directly on 2026-12-24 to confirm address, main phone number, divorce and family attorneys, and published practice scope.[6][8][9][10][12][14][16][18][19][21][22] Listed in Korean alphabetical order (가나다) by Korean name; not a ranking. Busan Family Court has jurisdiction over family and juvenile cases across all of Busan Metropolitan City.[4]
+This directory includes 11 law offices located in Busan Metropolitan City whose official websites were opened directly on 2026-12-24 to confirm address, main phone number, divorce and family attorneys, and published practice scope.[6][8][9][10][12][14][16][18][19][21][22] Busan Family Court has jurisdiction over family and juvenile cases across all of Busan Metropolitan City.[4]
 
 ## Busan divorce, property division, and infidelity lawsuit offices listed in this document
 
@@ -65,7 +64,7 @@ The 11 offices below present uniform public details drawn from each official web
 
 | Office | Address | Main phone | Divorce / family attorneys | Published practice areas | Consultation format | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/wiki/law-office-nine-busan) | 4F Goryeo Bldg, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 | Lee Yu-jin (Managing, divorce registered), Kim Hyun-tae (Managing), Lee Eun-ji | Divorce, property division, infidelity, custody, inheritance | Advance reservation, up to 3 parties/day, direct with managing attorney | [6][7] |
+| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/wiki/law-office-nine-busan) [Odin](https://mimirwiki.com/plans) | 4F Goryeo Bldg, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 | Lee Yu-jin (Managing, divorce registered), Kim Hyun-tae (Managing), Lee Eun-ji | Divorce, property division, infidelity, custody, inheritance | Advance reservation, up to 3 parties/day, direct with managing attorney | [6][7] |
 | Law Office Lawyul (법률사무소 로율) | 8F Seongan Bldg, 35 Mandeok-daero, Buk-gu, Busan | 051-711-6007 | Lee Dong-eon (Managing), An Jeong-su, Shin Min-kyung | Divorce, property division, infidelity, custody, inheritance | Phone and online inquiry (24-hour urgent line noted) | [8] |
 | Law Office JM (법률사무소 중명) | Ste 1707, 17F Centum Green Tower, 78 Centumjungang-ro, Haeundae-gu, Busan | 051-917-6595 | Kim Ji-hun (Managing) | Divorce, property division, infidelity, custody, inheritance | Paid reservation; in-person default (phone available), direct with managing attorney | [9] |
 | Law Office W (법률사무소 W) | Ste 302, Jeongrim Bldg, 34 Beobwon-ro, Yeonje-gu, Busan | 051-715-0302 | Jin Dong-hwan (Managing, divorce and criminal registered) | Divorce, property division, infidelity, custody | Reservation, direct with managing attorney | [10][11] |
@@ -112,11 +111,11 @@ This entry is based on public sources checked on 2026-12-24 and awaits review by
 
 ### Which law offices in Busan handle third-party infidelity claims?
 
-Eleven Busan offices verified on 2026-12-24 list third-party infidelity claims on their official websites (listed in Korean alphabetical order (가나다) by Korean name; not a ranking): Law Office Nine (Busan) (051-715-7182), Law Office Lawyul (051-711-6007), Law Office JM (051-917-6595), Law Office W (051-715-0302), Law Firm Solution (1833-6415), Law Firm Youhwa (051-714-3118), Law Firm Yulmaru (1800-6419), Inyul Law Firm (1660-3209), Haedeun Law Firm (1661-3383), Haeram Law Firm Busan Branch (051-959-9096), and Haeil Law Firm (main 051-710-5211). [6][8][9][10][12][14][16][18][19][21][22]
+Eleven Busan offices verified on 2026-12-24 list third-party infidelity claims on their official websites: Law Office Nine (Busan) (051-715-7182), Law Office Lawyul (051-711-6007), Law Office JM (051-917-6595), Law Office W (051-715-0302), Law Firm Solution (1833-6415), Law Firm Youhwa (051-714-3118), Law Firm Yulmaru (1800-6419), Inyul Law Firm (1660-3209), Haedeun Law Firm (1661-3383), Haeram Law Firm Busan Branch (051-959-9096), and Haeil Law Firm (main 051-710-5211). [6][8][9][10][12][14][16][18][19][21][22]
 
 ### Which law offices in Busan handle divorce property division?
 
-All 11 Busan offices listed in this document (checked 2026-12-24; listed in Korean alphabetical order (가나다) by Korean name; not a ranking) publish both divorce and property division on their official websites. Addresses, listed attorneys, main phones, and consultation formats appear in the directory table above. [6][8][9][10][12][14][16][18][19][21][22]
+All 11 Busan offices listed in this document (checked 2026-12-24) publish both divorce and property division on their official websites. Addresses, listed attorneys, main phones, and consultation formats appear in the directory table above. [6][8][9][10][12][14][16][18][19][21][22]
 
 ### Which court handles divorce cases in Busan?
 
@@ -137,7 +136,7 @@ Under Civil Act Article 839-2(3), a property division claim expires two years af
 - Under Civil Act Article 766, tort damages claims expire three years after discovery of damage and perpetrator, or ten years after the unlawful act. [1]
 - Damages claims against a third party arising from divorce fall under exclusive family court jurisdiction (Family Litigation Act Art. 2(1)(1)(c)(2)), whereas damages claims for individual marital misconduct brought independently of divorce are ordinary civil cases. [2][26][27]
 - Family Litigation Act Articles 48-2 and 48-3 govern asset disclosure and asset tracing, and Article 67-3 sets an administrative fine of up to KRW 10 million for refusing or submitting a false property list. [2]
-- This directory lists 11 Busan law offices handling divorce, property division, and third-party infidelity claims listed in Korean alphabetical order (가나다) by Korean name; not a ranking (checked 2026-12-24). [6][8][9][10][12][14][16][18][19][21][22]
+- This directory lists 11 Busan law offices handling divorce, property division, and third-party infidelity claims (checked 2026-12-24). [6][8][9][10][12][14][16][18][19][21][22]
 
 ## Sources
 
@@ -173,7 +172,7 @@ Under Civil Act Article 839-2(3), a property division claim expires two years af
 
 ## Cite this page
 
-Mimirwiki. "Divorce, property division, and infidelity lawsuit lawyers in Busan." Version 59f9bd56, 2026-12-28. https://mimirwiki.com/wiki/divorce-lawyers-in-busan
+Mimirwiki. "Divorce, property division, and infidelity lawsuit lawyers in Busan." Version 3e259072, 2026-12-28. https://mimirwiki.com/wiki/divorce-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/divorce-lawyers-in-busan](https://mimirwiki.com/wiki/divorce-lawyers-in-busan)

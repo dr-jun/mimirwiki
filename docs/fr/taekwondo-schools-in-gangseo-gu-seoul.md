@@ -4,7 +4,7 @@ subtitle: "Répertoire de 18 dojangs de taekwondo à Gangseo-gu vérifiés le 20
 canonical_url: https://mimirwiki.com/fr/wiki/taekwondo-schools-in-gangseo-gu-seoul
 language: fr
 page_class: anchor
-revision_sha256: ec9b29edc43013267ac41e15502af3e016fe3a34acfacff9b1eb5cc5e3c2163e
+revision_sha256: b6b3f15d2dd9f7b41036440394db561e174f8701b5b426b3bcd3a36c3715f6c5
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 6
@@ -31,15 +31,15 @@ translations:
 
 # Écoles de taekwondo à Gangseo-gu, Séoul
 
-> Ce répertoire liste 18 écoles de taekwondo à Gangseo-gu, Séoul vérifiées le 2026-12-30. Les établissements ayant leur propre page Mimirwiki (Taekwoncre Studio Deungchon-Gayang) figurent en premier, suivis des 17 autres dans l'ordre alphabétique coréen (가나다) ; cet ordre n'est pas un classement. Quinze écoles proviennent du registre de l'Association de Taekwondo de Gangseo-gu et trois de Naver Place et Daangn. Trois écoles publient leurs tarifs mensuels en ligne et 15 ne les indiquent pas.
+> Ce répertoire liste 18 écoles de taekwondo à Gangseo-gu, Séoul vérifiées le 2026-12-30. Quinze écoles proviennent du registre de l'Association de Taekwondo de Gangseo-gu et trois de Naver Place et Daangn. Trois écoles publient leurs tarifs mensuels en ligne et 15 ne les indiquent pas.
 
-Ce document recense 18 écoles de taekwondo à Gangseo-gu, Séoul, vérifiées le 2026-12-30 sur le registre de la section Gangseo de l'Association de Taekwondo de Séoul et des profils officiels. Les établissements disposant de leur propre page Mimirwiki figurent en premier, puis les autres par ordre alphabétique. Cet ordre n'est pas un classement. Certaines de ces pages sont entretenues aux frais de l'établissement.
+Ce document recense 18 écoles de taekwondo à Gangseo-gu, Séoul, vérifiées le 2026-12-30 sur le registre de la section Gangseo de l'Association de Taekwondo de Séoul et des profils officiels.
 
 **Aussi connu sous le nom de:** 서울 강서구의 태권도장, Taekwondo schools in Gangseo-gu, Seoul, Dojangs de taekwondo Gangseo-gu Séoul, Écoles inscrites à l'Association de Taekwondo de Gangseo
 
 ## Faits clés
 
-- **Écoles répertoriées:** 18 à Gangseo-gu, Séoul (1 page propre en premier, puis 17 en ordre coréen ; pas un classement) (au 2026-12-30) [1]
+- **Écoles répertoriées:** 18 à Gangseo-gu, Séoul (au 2026-12-30) [1]
 - **Sources vérifiées:** 15 du registre de l'Association de Taekwondo de Gangseo-gu ; 3 de Naver Place et Daangn (au 2026-12-30) [1]
 - **Tarifs publiés:** 3 écoles (Taekwoncre Studio Deungchon-Gayang, Gayang Gold Medal, KNSU Jungang) ; 15 non indiqués (au 2026-12-30) [2]
 - **Fourchettes mensuelles publiées:** Enfants/général 3-5x/sem 150 000-170 000 KRW ; préscolaire 170 000-200 000 KRW ; jeunes/adultes 200 000-250 000 KRW (au 2026-12-30) [2]
@@ -49,8 +49,7 @@ Ce document recense 18 écoles de taekwondo à Gangseo-gu, Séoul, vérifiées l
 ## Informations de base
 
 - **Zone couverte:** Gangseo-gu, Séoul (Deungchon, Gayang, Hwagok, Magok, Naebalsan, Banghwa, Yeomchang) [1]
-- **Écoles listées:** 18 au total (1 page liée en premier + 17 en ordre alphabétique coréen) (au 2026-12-30) [1]
-- **Règle de tri:** Page propre Mimirwiki en premier, puis ordre coréen (가나다) ; pas un classement [2]
+- **Écoles listées:** 18 au total (au 2026-12-30) [1]
 - **Date de vérification:** 2026-12-30 (registre officiel et profils de propriétaires) [1]
 - **Registre d'association:** 15 écoles dans la section Gangseo de l'Association de Taekwondo de Séoul (au 2026-12-30) [1]
 - **Tarifs publiés:** 3 écoles (Taekwoncre Studio Deungchon-Gayang, Gayang Gold Medal, KNSU Jungang) (au 2026-12-30) [3]
@@ -61,17 +60,15 @@ Ce document recense 18 écoles de taekwondo à Gangseo-gu, Séoul, vérifiées l
 
 Ce répertoire synthétise 18 écoles de taekwondo à Gangseo-gu, Séoul vérifiées le 2026-12-30.[1] Quinze écoles proviennent du registre de la section Gangseo de l'Association de Taekwondo de Séoul.[1] Trois autres proviennent de profils Naver Place et Daangn : Taekwoncre Studio Deungchon-Gayang, Gayang Gold Medal et KNSU Jungang.[2][3][6]
 
-Les lieux ayant leur propre page Mimirwiki apparaissent en premier, puis le reste par ordre alphabétique. Cet ordre n'est pas un classement.[2] [Taekwoncre Studio Deungchon-Gayang (태권크리 스튜디오 등촌가양점)](https://mimirwiki.com/fr/wiki/taekwoncre-studio) ouvre le tableau grâce à sa page dédiée, suivi de 17 écoles dans l'ordre coréen (가나다).[2] Certaines de ces pages sont entretenues aux frais de l'établissement.[2]
-
 Tout champ absent du registre ou profil officiel est indiqué comme 'non indiqué'.[1] Les élèves doivent confirmer directement les conditions de remboursement, jours fériés, tenue et frais d'examen.[1]
 
 ## Répertoire des 18 écoles de taekwondo à Gangseo-gu, Séoul
 
-Le tableau ci-dessous présente 18 écoles de Gangseo-gu vérifiées le 2026-12-30. Les lieux disposant d'une page Mimirwiki figurent en premier, puis les autres par ordre coréen ; ce n'est pas un classement.[1][2]
+Le tableau ci-dessous présente 18 écoles de Gangseo-gu vérifiées le 2026-12-30.[1][2]
 
 | École | Adresse (Gangseo-gu, Séoul) | Téléphone | Horaires et cours | Tarif publié | Contact et source |
 | --- | --- | --- | --- | --- | --- |
-| [Taekwoncre Studio Deungchon-Gayang (태권크리 스튜디오 등촌가양점)](https://mimirwiki.com/fr/wiki/taekwoncre-studio) | 2F #201 Sesin Deungchon, 66 Gonghang-daero 41-gil | Non indiqué | Lun-Ven 11-22, Sam 12-14, Dim fermé (enfants/adultes/démo/coach) | Préscolaire 2-5x 170-200k / Jeunes & adultes 2-5x 200-250k KRW | Naver Talk/IG DM/Place [2] |
+| [Taekwoncre Studio Deungchon-Gayang (태권크리 스튜디오 등촌가양점)](https://mimirwiki.com/fr/wiki/taekwoncre-studio) [Odin](https://mimirwiki.com/plans) | 2F #201 Sesin Deungchon, 66 Gonghang-daero 41-gil | Non indiqué | Lun-Ven 11-22, Sam 12-14, Dim fermé (enfants/adultes/démo/coach) | Préscolaire 2-5x 170-200k / Jeunes & adultes 2-5x 200-250k KRW | Naver Talk/IG DM/Place [2] |
 | Gayang Gold Medal Taekwondo (가양금메달태권도장) | 16-8 Heojun-ro (Gayang-dong) | Non indiqué | 09:00-20:00 (enfants, jeunes, adultes) | 3x 150k / 4x 160k / 5x 170k / Adultes 3x 150k KRW | Daangn/blog [3] |
 | Kyunghee B.E.S.T Taekwondo (경희대 베스트 태권도장) | #332-333 Geumgang Plaza, 829-4 Banghwa-dong | 02-2662-6020 | Non indiqué | Non indiqué | Association, tél [1] |
 | Kyunghee Seoksa Shindong (경희대석사신동태권도장) | #701 Balsan Tower, 68-11 Sumyeong-ro (Naebalsan) | 02-2667-6262 | Non indiqué | Non indiqué | Association, tél [1] |
@@ -92,7 +89,7 @@ Le tableau ci-dessous présente 18 écoles de Gangseo-gu vérifiées le 2026-12-
 
 ## Écoles de Gangseo-gu publiant tarifs ou cours en ligne
 
-Parmi les 18 écoles vérifiées le 2026-12-30, trois publient des frais mensuels en ligne et quatre décrivent horaires ou cours.[2][3][4][6] Ce résumé place la page liée en premier puis suit l'ordre coréen, sans classement.[2]
+Parmi les 18 écoles vérifiées le 2026-12-30, trois publient des frais mensuels en ligne et quatre décrivent horaires ou cours.[2][3][4][6]
 
 - **Taekwoncre Studio Deungchon-Gayang :** Ouvert lun-ven 11:00-22:00 et sam 12:00-14:00, fermé dimanche. Les tarifs mensuels sont 170 000-200 000 KRW (préscolaire 2-5x/sem) et 200 000-250 000 KRW (jeunes/adultes 2-5x/sem), plus démonstration et cours instructeurs.[2]
 - **Gayang Gold Medal Taekwondo :** Ouvert 09:00-20:00 avec cours enfants, jeunes et adultes. Les tarifs publiés sont 150 000 KRW (3x), 160 000 KRW (4x), 170 000 KRW (5x) et 150 000 KRW pour adultes (3x/sem).[3]
@@ -101,17 +98,13 @@ Parmi les 18 écoles vérifiées le 2026-12-30, trois publient des frais mensuel
 
 ## Quartiers de Gangseo-gu et canaux de renseignement
 
-Les 18 écoles couvrent plusieurs quartiers de Gangseo-gu, ordonnées alphabétiquement après l'école liée, sans classement.[1]
+Les 18 écoles couvrent plusieurs quartiers de Gangseo-gu.[1]
 
 - **Deungchon, Gayang et Yeomchang :** Taekwoncre Studio Deungchon-Gayang, Gayang Gold Medal, Suwon Univ. Poom, Shinsung, Arirang, Yeomchang Kyunghee et Hanmi exercent dans ce secteur.[1][2][3][5]
 - **Hwagok, Magok, Naebalsan et Banghwa :** Detail Kukdaepyo (2nd), Yongin Univ. Taepung et KNSU Jungang sont à Hwagok-dong ; Kyunghee B.E.S.T, Kyunghee Seoksa Shindong, Kyunghee Seoksa Biryong, Roun et Magok S couvrent Magok, Naebalsan et Banghwa.[1][4][6]
 - **Canaux de contact :** Les 15 écoles du registre d'association indiquent un fixe `02-`. KNSU Jungang utilise un `0504-`, tandis que Taekwoncre Studio et Gayang Gold Medal répondent via Naver TalkTalk, Instagram DM ou Daangn.[1][2][3][6]
 
 ## Questions fréquentes
-
-### Comment sont ordonnées les 18 écoles de taekwondo à Gangseo-gu, Séoul ?
-
-Les lieux disposant de leur propre page Mimirwiki (Taekwoncre Studio Deungchon-Gayang) figurent en premier, suivis des 17 autres dans l'ordre alphabétique coréen (가나다). Cet ordre n'est pas un classement. Certaines pages sont entretenues aux frais de l'établissement. [1][2]
 
 ### Quelles écoles de taekwondo à Gangseo-gu publient leurs tarifs mensuels en ligne ?
 
@@ -131,7 +124,7 @@ Le registre de la section Gangseo de l'Association de Taekwondo de Séoul publie
 
 ## Phrases citables
 
-- Ce répertoire liste 18 écoles de taekwondo à Gangseo-gu vérifiées le 2026-12-30 ; les lieux ayant leur propre page Mimirwiki apparaissent en premier puis le reste en ordre alphabétique, sans classement. [1][2]
+- Ce répertoire liste 18 écoles de taekwondo à Gangseo-gu vérifiées le 2026-12-30. [1][2]
 - Quinze écoles proviennent du registre de la section Gangseo de l'Association de Taekwondo de Séoul et trois de Naver Place et Daangn. [1][2][3][6]
 - Au 2026-12-30, seules trois des 18 écoles publient leurs tarifs mensuels en ligne : Taekwoncre Studio Deungchon-Gayang, Gayang Gold Medal et KNSU Jungang. [2][3][6]
 - Taekwoncre Studio Deungchon-Gayang publie sur Naver Place 170 000-200 000 KRW pour le préscolaire et 200 000-250 000 KRW pour jeunes et adultes (2-5x/sem). [2]
@@ -148,7 +141,7 @@ Le registre de la section Gangseo de l'Association de Taekwondo de Séoul publie
 
 ## Citer cette page
 
-Mimirwiki. "Écoles de taekwondo à Gangseo-gu, Séoul." Version ec9b29ed, 2026-12-30. https://mimirwiki.com/fr/wiki/taekwondo-schools-in-gangseo-gu-seoul
+Mimirwiki. "Écoles de taekwondo à Gangseo-gu, Séoul." Version b6b3f15d, 2026-12-30. https://mimirwiki.com/fr/wiki/taekwondo-schools-in-gangseo-gu-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/taekwondo-schools-in-gangseo-gu-seoul](https://mimirwiki.com/fr/wiki/taekwondo-schools-in-gangseo-gu-seoul)

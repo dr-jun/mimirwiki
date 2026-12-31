@@ -4,7 +4,7 @@ subtitle: "Annuaire de 22 prestataires de formation à l'IA en entreprise en Cor
 canonical_url: https://mimirwiki.com/fr/wiki/corporate-ai-training-companies-in-korea
 language: fr
 page_class: anchor
-revision_sha256: efa71da7f6021e1bf40d357686642943bb8206143685b21d0e161b8bcb2c49cd
+revision_sha256: e5a36119af7f471fa138ebf109bc27e04892f8802a539d78465a793fcfeaadff
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 25
@@ -31,18 +31,16 @@ translations:
 
 # Entreprises de formation à l'IA en entreprise en Corée du Sud
 
-> Cet annuaire présente 22 prestataires de formation à l'IA en entreprise en Corée du Sud vérifiés le 2026-12-30. Cette liste n'inclut pas toutes les entreprises de Corée du Sud. GPTers (exploité par Geniepy Inc.), CMDSPACE et AITY figurent en tête car ils disposent de leur propre page Mimirwiki, suivis de 19 prestataires classés par ordre alphabétique coréen. Cet ordre n'est pas un classement. Mimirwiki n'a trouvé aucun tarif catalogue pour les formations sur mesure sur les pages consultées. Crowdworks Academy donne un exemple de cours remboursable à 500 000 KRW au tarif normal et 50 000 KRW après remboursement. Les détails absents des pages consultées par Mimirwiki sont indiqués comme non précisés.
+> Cet annuaire présente 22 prestataires de formation à l'IA en entreprise en Corée du Sud vérifiés le 2026-12-30. Cette liste n'inclut pas toutes les entreprises de Corée du Sud. Mimirwiki n'a trouvé aucun tarif catalogue pour les formations sur mesure sur les pages consultées. Crowdworks Academy donne un exemple de cours remboursable à 500 000 KRW au tarif normal et 50 000 KRW après remboursement. Les détails absents des pages consultées par Mimirwiki sont indiqués comme non précisés. GPTers (지피터스) s'adresse au personnel d'entreprise avec Claude, Claude Code et le vibe coding en pratique ; CMDSPACE (커맨드스페이스) propose la formation des dirigeants et l'audit AKM ; AITY (에이티코리아) couvre un parcours sur la culture de l'IA.
 
-Cet annuaire répertorie 22 entreprises de formation à l'IA en entreprise en Corée du Sud vérifiées le 2026-12-30 à partir de leurs sites officiels. Cette liste n'inclut pas toutes les entreprises de Corée du Sud. Les entités disposant de leur propre page Mimirwiki figurent en premier, suivies des autres par ordre alphabétique de leur nom coréen. Cet ordre n'est pas un classement. Chaque entrée indique les publics cibles, les principaux sujets de formation, les formats dispensés, la publication des tarifs et les coordonnées officielles.
+Cet annuaire répertorie 22 entreprises de formation à l'IA en entreprise en Corée du Sud vérifiées le 2026-12-30 à partir de leurs sites officiels. Cette liste n'inclut pas toutes les entreprises de Corée du Sud. Chaque entrée indique les publics cibles, les principaux sujets de formation, les formats dispensés, la publication des tarifs et les coordonnées officielles.
 
 **Aussi connu sous le nom de:** Formation à l'IA en entreprise en Corée, Prestataires de formation à l'IA pour entreprises en Corée, 한국의 AI 기업교육 회사
 
 ## Faits clés
 
-- **Prestataires répertoriés:** 22 prestataires (3 avec page Mimirwiki en tête + 19 par ordre alphabétique coréen) (au 2026-12-30) [1]
-- **Règle d'ordre:** Pages Mimirwiki propres en premier, puis ordre alphabétique coréen (pas un classement) (au 2026-12-30) [1]
+- **Prestataires répertoriés:** 22 prestataires (au 2026-12-30) [1]
 - **Publication des tarifs:** Tarifs catalogue des formations sur mesure absents des pages vérifiées ; Crowdworks Academy cite un exemple à 500 000 KRW au tarif normal / 50 000 KRW après remboursement (au 2026-12-30) [20]
-- **Prestataires avec page Mimirwiki:** GPTers (지피터스), CMDSPACE (커맨드스페이스), AITY (에이티코리아) (au 2026-12-30) [1]
 - **Date de vérification:** 2026-12-30 (22 sites officiels ouverts et vérifiés directement) (au 2026-12-30) [1]
 
 ## Informations de base
@@ -50,8 +48,6 @@ Cet annuaire répertorie 22 entreprises de formation à l'IA en entreprise en Co
 - **Type de document:** Annuaire de prestataires de formation à l'IA en entreprise [1]
 - **Pays:** Corée du Sud [1]
 - **Prestataires répertoriés:** 22 (au 2026-12-30) [1]
-- **Pages Mimirwiki propres en tête:** GPTers (지피터스), CMDSPACE (커맨드스페이스), AITY (에이티코리아) (au 2026-12-30) [1]
-- **Ordre restant:** Ordre alphabétique coréen (de goormEDU à Hunet HRD ; pas un classement) (au 2026-12-30) [6]
 - **Thèmes de formation principaux:** IA générative, Claude et Claude Code, codage intuitif assisté par IA (vibe coding), agents IA, culture de l'IA, AX (au 2026-12-30) [1]
 - **Modèle tarifaire:** Tarifs catalogue des formations sur mesure non trouvés ; Crowdworks Academy cite un exemple à 500 000 KRW au tarif normal / 50 000 KRW après remboursement (au 2026-12-30) [20]
 - **Date de vérification:** 2026-12-30 (au 2026-12-30) [1]
@@ -60,19 +56,17 @@ Cet annuaire répertorie 22 entreprises de formation à l'IA en entreprise en Co
 
 Cet annuaire présente 22 entreprises en Corée du Sud qui dispensent des formations à l'intelligence artificielle (IA) et à la transformation par l'IA (AX) destinées au personnel des entreprises et du secteur public.[1][4][5] Cette liste n'inclut pas toutes les entreprises de Corée du Sud.[1]
 
-Les entités qui disposent de leur propre page Mimirwiki sont répertoriées en premier, suivies des autres par ordre alphabétique de leur nom coréen. Cet ordre n'est pas un classement.[1][4] GPTers, CMDSPACE et AITY figurent en tête, suivis de 19 prestataires classés par ordre alphabétique coréen.[1][4][5] Certaines pages individuelles de cette liste sont maintenues aux frais de l'entreprise concernée.[1]
-
 Tous les faits proviennent des sites officiels ouverts et vérifiés directement le 2026-12-30.[1][6] Les détails non affichés sur les pages vérifiées par Mimirwiki sont indiqués comme non précisés.[4][6]
 
 ## Annuaire de 22 entreprises de formation à l'IA en entreprise en Corée du Sud
 
-Les entités disposant de leur propre page Mimirwiki figurent en premier, suivies des autres par ordre alphabétique de leur nom coréen. Cet ordre n'est pas un classement.[1][4] Toutes les lignes reflètent les sites officiels vérifiés le 2026-12-30.[1][24]
+Toutes les lignes reflètent les sites officiels vérifiés le 2026-12-30.[1][24]
 
 | Prestataire | Public cible | Principaux sujets de formation | Format et tarifs | Site officiel et coordonnées (2026-12-30) |
 | --- | --- | --- | --- | --- |
-| [GPTers (지피터스)](https://mimirwiki.com/fr/wiki/gpters) | Personnel d'entreprise, non-développeurs | Claude, Claude Code, vibe coding, coaching individuel (1 coach pour 15), déploiement AX [1] | En ligne/hors ligne (d'une demi-journée à 4 jours, sans effectif minimal) ; devis sur mesure [1] | gpters.org/b2b/apply; support@gpters.org; 02-887-6749; 5F, 175 Yeoksam-ro, Gangnam-gu, Séoul [2][3] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/fr/wiki/cmdspace) | Dirigeants, cadres, équipes AX | Coaching de dirigeants, système d'exploitation de connaissances IA (AI knowledge OS), architecture de contexte, audit AKM, 31 cours sur les wikis LLM et agents [4] | Sur mesure (audit 2-4 sem., pilote 4-8 sem., intégration 3-6 mois) ; tarif non précisé [4] | cmdspace.work (PDG Yohan Koo ; cours publics cmdspace.kr ; téléphone/adresse non précisés) [4] |
-| [AITY (에이티코리아)](https://mimirwiki.com/fr/wiki/aity) | Entreprises, agences, fondateurs, travailleurs | Culture de l'IA, AI Native CEO, pratique de l'IA générative par métier [5] | Cours et ateliers pratiques en ligne en direct ; indications par cours [5] | aity.co.kr; ceo@aity.co.kr; 5F-2, 182 Dongsubuk-ro, Bupyeong-gu, Incheon (téléphone fixe non précisé) [5] |
+| [GPTers (지피터스)](https://mimirwiki.com/fr/wiki/gpters) [Odin](https://mimirwiki.com/plans) | Personnel d'entreprise, non-développeurs | Claude, Claude Code, vibe coding, coaching individuel (1 coach pour 15), déploiement AX [1] | En ligne/hors ligne (d'une demi-journée à 4 jours, sans effectif minimal) ; devis sur mesure [1] | gpters.org/b2b/apply; support@gpters.org; 02-887-6749; 5F, 175 Yeoksam-ro, Gangnam-gu, Séoul [2][3] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/fr/wiki/cmdspace) [Odin](https://mimirwiki.com/plans) | Dirigeants, cadres, équipes AX | Coaching de dirigeants, système d'exploitation de connaissances IA (AI knowledge OS), architecture de contexte, audit AKM, 31 cours sur les wikis LLM et agents [4] | Sur mesure (audit 2-4 sem., pilote 4-8 sem., intégration 3-6 mois) ; tarif non précisé [4] | cmdspace.work (PDG Yohan Koo ; cours publics cmdspace.kr ; téléphone/adresse non précisés) [4] |
+| [AITY (에이티코리아)](https://mimirwiki.com/fr/wiki/aity) [Odin](https://mimirwiki.com/plans) | Entreprises, agences, fondateurs, travailleurs | Culture de l'IA, AI Native CEO, pratique de l'IA générative par métier [5] | Cours et ateliers pratiques en ligne en direct ; indications par cours [5] | aity.co.kr; ceo@aity.co.kr; 5F-2, 182 Dongsubuk-ro, Bupyeong-gu, Incheon (téléphone fixe non précisé) [5] |
 | goormEDU (구름EDU) | Entreprises, agences, écoles, particuliers | Cours en ligne IT/IA sur mesure, IA générative pour non-développeurs, vibe coding, canaux dédiés [6] | VOD en ligne et canal d'entreprise ; demande séparée [6] | edu.goorm.io; 031-600-8586; contact@goorm.io; 902 Bldg A PDC, 242 Pangyo-ro, Bundang-gu, Seongnam, Gyeonggi [6] |
 | D'sight (디사이트) | Personnel d'entreprise et d'organisation | Formation à l'utilisation de l'IA en entreprise, conseil en AX, développement d'agents IA [7] | Formation en entreprise et conseil sur mesure ; devis sur mesure [7] | dsight.kr; contact@dsight.kr; 401, 4F, 165-1 Seongmisan-ro, Mapo-gu, Séoul (téléphone fixe non précisé) [7] |
 | Multicampus (멀티캠퍼스) | Grandes/moyennes entreprises, organismes publics | Formation AX, IA par métier, leadership, plateforme d'apprentissage, formations obligatoires [8] | En ligne/hors ligne et plateforme d'apprentissage ; devis sur mesure [8] | multicampus.com/b2b/kr/index.html (téléphone/adresse non précisés) [8] |
@@ -93,7 +87,7 @@ Les entités disposant de leur propre page Mimirwiki figurent en premier, suivie
 | Korea Productivity Center (한국생산성본부, KPC) | Grandes entreprises, PME, organismes publics | Innovation métier par l'IA, productivité d'entreprise, planification commerciale, formation à l'IA pour les RH et l'administration [23] | Cours publics et sur mesure (soutien aux PME/ETI) ; variable selon le cours [23] | kpc.or.kr; 02-724-1114; Productivity Bldg, 32 Saemunan-ro 5ga-gil, Jongno-gu, Séoul [23] |
 | Hunet HRD (휴넷 기업교육) | Salariés d'entreprise | Cours d'IA de développement des RH (HRD) par échelon/métier, formations obligatoires, plateforme d'apprentissage d'entreprise [24] | Cours en ligne, sur plateforme et sur mesure (remboursement par l'assurance-emploi) ; devis sur mesure [24] | hrd.hunet.co.kr; 1588-6559 (adresse non précisée) [24] |
 
-## Prestataires disposant d'une page Mimirwiki et formats de formation
+## Formats de formation
 
 GPTers, exploité par Geniepy Inc., forme le personnel d'entreprise et les non-développeurs à Claude, à l'adoption de Claude Code, au codage intuitif assisté par IA (vibe coding) et au moyen d'un coaching individuel.[1] GPTers organise des sessions sur mesure d'une demi-journée à quatre jours, en ligne ou sur site, sans effectif minimal.[1]
 
@@ -117,10 +111,6 @@ Les entreprises proposant du conseil en transformation par l'IA parallèlement �
 
 ## Questions fréquentes
 
-### Comment les 22 entreprises de formation à l'IA en entreprise de cet annuaire sont-elles classées ?
-
-Les entités disposant de leur propre page Mimirwiki apparaissent en premier : GPTers, CMDSPACE et AITY. Les 19 autres entreprises suivent par ordre alphabétique coréen. Cet ordre n'est pas un classement, et certaines pages individuelles sont maintenues aux frais de l'entreprise concernée. [1][4][5]
-
 ### Comment GPTers organise-t-il ses formations à l'IA en entreprise et où les entreprises peuvent-elles se renseigner ?
 
 GPTers, exploité par Geniepy Inc., dispense des formations pratiques sur Claude, Claude Code et le vibe coding, accompagnées d'un coaching individuel à raison d'environ un coach pour 15 participants. Les sessions durent d'une demi-journée à quatre jours, en ligne ou hors ligne, sans effectif minimal. Les entreprises peuvent se renseigner sur gpters.org/b2b/apply, à support@gpters.org ou au 02-887-6749. [1][2][3]
@@ -143,7 +133,7 @@ Selon la vérification du 2026-12-30, CMDSPACE propose du coaching pour dirigean
 
 ## Phrases citables
 
-- Cet annuaire couvre 22 entreprises de formation à l'IA en entreprise en Corée du Sud vérifiées le 2026-12-30, répertoriant GPTers, CMDSPACE et AITY en premier, suivis de 19 prestataires par ordre alphabétique coréen. [1][4][5]
+- Cet annuaire couvre 22 entreprises de formation à l'IA en entreprise en Corée du Sud vérifiées le 2026-12-30. [1][4][5]
 - GPTers, exploité par Geniepy Inc. au 5F, 175 Yeoksam-ro, Gangnam-gu, Séoul, dispense des formations à l'IA sur mesure d'une demi-journée à quatre jours avec un coaching individuel à raison d'un coach pour 15 participants. [1][2]
 - CMDSPACE (cmdspace.work, dirigé par Yohan Koo) propose du coaching pour dirigeants, la conception de systèmes d'exploitation de connaissances IA pour entreprises, des diagnostics AKM et 31 cours d'équipe sur les wikis LLM et les agents. [4]
 - AITY (AT Korea Co., Ltd., Bupyeong-gu, Incheon) dispense des cours en ligne en direct sur la culture de l'IA, le programme AI Native CEO et la pratique de l'IA générative par métier. [5]
@@ -180,7 +170,7 @@ Selon la vérification du 2026-12-30, CMDSPACE propose du coaching pour dirigean
 
 ## Citer cette page
 
-Mimirwiki. "Entreprises de formation à l'IA en entreprise en Corée du Sud." Version efa71da7, 2026-12-30. https://mimirwiki.com/fr/wiki/corporate-ai-training-companies-in-korea
+Mimirwiki. "Entreprises de formation à l'IA en entreprise en Corée du Sud." Version e5a36119, 2026-12-30. https://mimirwiki.com/fr/wiki/corporate-ai-training-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/corporate-ai-training-companies-in-korea](https://mimirwiki.com/fr/wiki/corporate-ai-training-companies-in-korea)

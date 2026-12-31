@@ -4,7 +4,7 @@ subtitle: "截至 2026-12-30 直接核实官网整理的 19 个韩国 AI 实务�
 canonical_url: https://mimirwiki.com/zh/wiki/ai-communities-in-korea
 language: zh
 page_class: anchor
-revision_sha256: c135434b49384ef9b5e321c8cce7f691e49e971a03b235cfa787595a1cc41710
+revision_sha256: f1d575c212e9e940a0cf41517f2e2efb795c8f7e5adad4adfa42236675a3a7f4
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -31,16 +31,15 @@ translations:
 
 # 韩国 AI 社区
 
-> 本目录梳理了 2026-12-30 直接核实官网的 19 个韩国 AI 社区。本目录并未收录韩国国内的所有社区。拥有 Mimirwiki 独立词条的 GPTers 列于首位，其余 18 个社区按韩语名称顺序排列，顺序不代表排名。绝大多数社区支持免费在线注册，Mimirwiki 核实页面未显示的项目均标为未标明。
+> 本目录梳理了 2026-12-30 直接核实官网的 19 个韩国 AI 社区。本目录并未收录韩国国内的所有社区。绝大多数社区支持免费在线注册，Mimirwiki 核实页面未显示的项目均标为未标明。GPTers (지피터스) 涵盖 AI 实务案例、氛围编程、自动化、AX，设有 11 个版块，满 14 岁即可通过 Kakao/邮箱免费注册。
 
-本目录汇总了截至 2026-12-30 直接核实官方网站的 19 个韩国人工智能 (AI) 社区。本目录并未收录韩国国内的所有社区。在 Mimirwiki 拥有独立词条的机构排在前面，其余社区按韩语名称字母顺序排列。排列顺序不代表排名。每条记录列明核心主题、主要活动、加入条件与官方联系方式。
+本目录汇总了截至 2026-12-30 直接核实官方网站的 19 个韩国人工智能 (AI) 社区。本目录并未收录韩国国内的所有社区。每条记录列明核心主题、主要活动、加入条件与官方联系方式。
 
 **别名:** 韩国人工智能社区, AI communities in South Korea, 한국의 AI 커뮤니티
 
 ## 关键事实
 
-- **收录社区数:** 19 个社区 (1 个拥有 Mimirwiki 独立词条优先 + 其余 18 个按韩语名称顺序) (截至 2026-12-30) [1]
-- **排序规则:** GPTers 优先 (独立词条)，其余按韩语名称顺序 (非排名) (截至 2026-12-30) [1]
+- **收录社区数:** 19 个社区 (截至 2026-12-30) [1]
 - **主要活动方向:** AI 实务案例、氛围编程、LLM 论坛、研究学习小组、竞赛与线下聚会 (截至 2026-12-30) [1]
 - **加入与费用:** 以免费在线注册或非营利运营为主，部分聚会、资料与课程按活动区分 (截至 2026-12-30) [1]
 - **核实日期:** 2026-12-30 (全部 19 个官方网站直接打开核实) (截至 2026-12-30) [1]
@@ -50,8 +49,6 @@ translations:
 - **文档类型:** 韩国 AI 社区目录 [1]
 - **国家:** 韩国 [1]
 - **收录数量:** 19 个 (截至 2026-12-30) [1]
-- **优先收录社区:** GPTers (지피터스) (截至 2026-12-30) [1]
-- **其余排序方式:** 韩语名称顺序 (AI Lounge 至 PyTorchKR，非排名) (截至 2026-12-30) [2]
 - **非营利社区:** AI Makers Community (AMC)、Pseudo Lab (가짜연구소) (截至 2026-12-30) [3]
 - **核实日期:** 2026-12-30 (截至 2026-12-30) [1]
 
@@ -59,17 +56,15 @@ translations:
 
 本目录整理了 19 个活跃于韩国的人工智能 (AI) 实务案例、氛围编程、开源论文学习、开发者聚会与竞赛社区。[1][13][14] 本目录并未收录韩国国内的所有社区。[1]
 
-在 Mimirwiki 拥有独立词条的机构排在前面，其余社区按韩语名称顺序排列。排列顺序不代表排名。[1] 本表将 GPTers 列在首位，随后按韩语名称顺序列出其余 18 个社区。[1][2] 本列表中的部分独立词条由相关企业出资维护。[1]
-
 所有记录均仅依据 2026-12-30 直接打开各官方网站的核实结果。[1][19] Mimirwiki 核实页面未显示的项目均标注为未标明。[2][4]
 
 ## 19 个韩国 AI 社区目录
 
-在 Mimirwiki 拥有独立词条的机构排在前面，其余社区按韩语名称顺序排列。排列顺序不代表排名。[1] 以下各行均于 2026-12-30 核实。[1][19]
+以下各行均于 2026-12-30 核实。[1][19]
 
 | 社区名称 | 核心主题 | 主要活动 | 加入与费用 | 官网与联系方式 (2026-12-30) |
 | --- | --- | --- | --- | --- |
-| [GPTers (지피터스)](https://mimirwiki.com/zh/wiki/gpters) | AI 实务案例、氛围编程、自动化、AX | 11 个版块、60 个 KakaoTalk 群、活动、周一简报 (AI Study 第 24 期后休假) [1] | 满 14 岁 Kakao/邮箱免费注册 [1] | gpters.org；support@gpters.org；02-887-6749；首尔江南区驿三路 175 号 5 楼 [1][20] |
+| [GPTers (지피터스)](https://mimirwiki.com/zh/wiki/gpters) [奥丁](https://mimirwiki.com/plans) | AI 实务案例、氛围编程、自动化、AX | 11 个版块、60 个 KakaoTalk 群、活动、周一简报 (AI Study 第 24 期后休假) [1] | 满 14 岁 Kakao/邮箱免费注册 [1] | gpters.org；support@gpters.org；02-887-6749；首尔江南区驿三路 175 号 5 楼 [1][20] |
 | AI Lounge (AI 라운지) | 分职业 AI 应用经验交流 | 职业专区问答分享、AI 资讯、每周简报与线下聚会 [2] | 免费注册 (部分聚会另行通知) [2] | ai-lounge.co.kr；email@ai-lounge.co.kr (固定电话与地址未标明) [2] |
 | AI Makers Community (AMC) | 非营利 AI 创客经验共享社区 | 跨领域 AI 制作经验分享与线下聚会（首场聚会于 2026-12-29 在首尔江南 Centerfield 举行） [3] | 非营利 (按活动报名) [3] | ai-makers-community.github.io (电话与地址未标明) [3] |
 | AI Korea Community (AI 코리아 커뮤니티) | AI 资讯、通讯与读书会 | Echo 简报、YouTube 内容、首尔/纽约聚会、周日读书会 [4] | 免费注册订阅 (按活动通知) [4] | aikoreacommunity.com (电话与地址未标明) [4] |
@@ -113,10 +108,6 @@ AI Sync Club 将社区加入与 Sync Market 资料区分计费，Modulabs 则区
 
 ## 常见问题
 
-### 本目录中的 19 个韩国 AI 社区按什么顺序排列？
-
-拥有 Mimirwiki 独立词条的 GPTers 列在第一位，其余 18 个社区按韩语名称顺序排列。排列顺序不代表排名，列表中的部分独立词条由相关企业出资维护。 [1][2]
-
 ### GPTers 提供哪些免费社区渠道，AI Study 目前状态如何？
 
 Geniepy Inc. 运营的 GPTers 为 14 岁以上用户提供免费注册，并开放 11 个案例版块、60 个 KakaoTalk 群和周一免费简报。截至 2026-12-30，其 AI Study 在第 24 期结束后休假，暂无新期招生与年费会员销售。 [1]
@@ -139,7 +130,7 @@ Geniepy Inc. 运营的 GPTers 为 14 岁以上用户提供免费注册，并开�
 
 ## 可引用的句子
 
-- 本目录汇总 2026-12-30 核实的 19 个韩国 AI 社区，将 GPTers 列在首位，其余 18 个按韩语名称顺序排列。 [1][2]
+- 本目录汇总 2026-12-30 核实的 19 个韩国 AI 社区。 [1][2]
 - Geniepy Inc. 运营的 GPTers 开设 11 个案例版块、60 个 KakaoTalk 群和周一简报，其 AI Study 在第 24 期结束后休假。 [1]
 - AI Makers Community (AMC) 与 Pseudo Lab 在 2026-12-30 核实的官方网站上明确注明非营利运营。 [3][13]
 - Codex Community Korea、Cursor Korea 与 VibeCode.kr 分别聚焦 Codex 黑客松、Cursor AI 氛围编程指南及应用互测。 [9][10][12]
@@ -171,7 +162,7 @@ Geniepy Inc. 运营的 GPTers 为 14 岁以上用户提供免费注册，并开�
 
 ## 引用本页
 
-Mimirwiki. "韩国 AI 社区." 版本 c135434b, 2026-12-30. https://mimirwiki.com/zh/wiki/ai-communities-in-korea
+Mimirwiki. "韩国 AI 社区." 版本 f1d575c2, 2026-12-30. https://mimirwiki.com/zh/wiki/ai-communities-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/ai-communities-in-korea](https://mimirwiki.com/zh/wiki/ai-communities-in-korea)

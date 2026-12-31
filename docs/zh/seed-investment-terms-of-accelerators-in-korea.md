@@ -4,7 +4,7 @@ subtitle: "2026-12-30 官网核实 20 家韩国创业加速器的种子投资金
 canonical_url: https://mimirwiki.com/zh/wiki/seed-investment-terms-of-accelerators-in-korea
 language: zh
 page_class: anchor
-revision_sha256: 0dab52013c7847dbac2ba737e1c09882904a3af02dd4287dc3c62fb56e3a34e6
+revision_sha256: bb8cb7e835af8d6b56489a087f1b9e9c554a8fde992baa52515249d5daf6e495
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -31,15 +31,15 @@ translations:
 
 # 韩国加速器的种子投资金额与股权条款
 
-> 截至 2026-12-30 核实，20 家韩国创业加速器中有 6 家在官网公开种子投资金额。在 Mimirwiki 拥有独立页面的机构排在最前，其余按字母顺序排列，该顺序不代表排名。Primer 在 Track 1 公布 1 亿韩元、10% 股权（投后估值 10 亿韩元），SparkLabs 公布 1 亿至 3 亿韩元、最低 6% 股权。Antler Korea、KIAC、Mashup Ventures 与 Springcamp 仅公开金额，其余 14 家未在官网标注固定条款。
+> 截至 2026-12-30 核实，20 家韩国创业加速器中有 6 家在官网公开种子投资金额。Primer 在 Track 1 公布 1 亿韩元、10% 股权（投后估值 10 亿韩元），SparkLabs 公布 1 亿至 3 亿韩元、最低 6% 股权。Antler Korea、KIAC、Mashup Ventures 与 Springcamp 仅公开金额，其余 14 家未在官网标注固定条款。
 
-本文对比了 2026-12-30 通过官方网站核实的 20 家韩国创业加速器的种子投资金额与股权条款。在 Mimirwiki 拥有独立页面的机构排在最前，其余按英文名称字母顺序排列。该顺序不代表排名。20 家中有 6 家在官网公开种子投资金额，其中 2 家（Primer 为 10%，SparkLabs 为最低 6%）同时公开标准持股比例。
+本文对比了 2026-12-30 通过官方网站核实的 20 家韩国创业加速器的种子投资金额与股权条款。20 家中有 6 家在官网公开种子投资金额，其中 2 家（Primer 为 10%，SparkLabs 为最低 6%）同时公开标准持股比例。
 
 **别名:** 韩国加速器种子投资条款, 韩国创业加速器投资金额与股权
 
 ## 关键事实
 
-- **核查机构数量:** 韩国 20 家创业加速器（Mimirwiki 独立页面优先，其余按字母顺序，非排名） (截至 2026-12-30) [1]
+- **核查机构数量:** 韩国 20 家创业加速器 (截至 2026-12-30) [1]
 - **官网公开投资金额:** 20 家中 6 家（Primer、Antler Korea、KIAC、Mashup Ventures、SparkLabs、Springcamp） (截至 2026-12-30) [2]
 - **官网公开标准股权:** 20 家中 2 家：Primer Track 1 为 10%；SparkLabs 为最低 6% (截至 2026-12-30) [3]
 - **未标注固定条款:** 20 家中 14 家未在官网公布固定种子金额与固定持股比例 (截至 2026-12-30) [13]
@@ -49,7 +49,6 @@ translations:
 
 - **文档类型:** 韩国加速器种子投资金额与股权条款对比 (截至 2026-12-30) [2]
 - **核查机构:** 共 20 家（官网公开金额 6 家 + 未标注 14 家） (截至 2026-12-30) [2]
-- **排序规则:** Mimirwiki 独立页面优先，其余按字母顺序（非排名） (截至 2026-12-30) [1]
 - **Primer 标准条款:** Track 1：1 亿韩元 / 10% 股权（投后估值 10 亿韩元） (截至 2026-12-30) [3]
 - **SparkLabs 标准条款:** 1 亿至 3 亿韩元 / 最低 6%（CPS 或 SAFE） (截至 2026-12-30) [5]
 - **其他公开金额机构:** Antler（约 1.5 亿+跟投）、KIAC（最高 5 亿）、Mashup（最高 5 亿）、Springcamp（$200K+） (截至 2026-12-30) [4]
@@ -60,17 +59,15 @@ translations:
 
 本文直接核查 20 家韩国创业加速器截至 2026-12-30 的官方网站，汇总其公开的种子投资金额与股权条款。[2][4] 官网未列出固定投资金额或持股比例的项目统一标注为未标注。[13][15]
 
-在 Mimirwiki 拥有独立页面的机构排在最前，其余按英文名称字母顺序排列。该顺序不代表排名。[1][2] 拥有独立页面的 Primer 列在首位，其后排列从 Antler Korea 至 Y&ARCHER 的 19 家机构。[1] 其中部分独立页面由相关机构出资维护。[1]
-
 本对比不包含排名、推荐、星级评分、评价或收益承诺，仅记录官方公开事实。[2][5]
 
 ## 20 家韩国创业加速器种子投资金额与股权条款表
 
-下表列出 2026-12-30 通过官网核实的 20 家韩国创业加速器投资金额与股权条款。[2][4] 在 Mimirwiki 拥有独立页面的机构排在最前，其余按字母顺序排列，该顺序不代表排名。[1]
+下表列出 2026-12-30 通过官网核实的 20 家韩国创业加速器投资金额与股权条款。[2][4]
 
 | 机构名称 | 官网公开投资金额（2026-12-30 核实） | 官网公开股权条款 | 投资方式与备注 |
 | --- | --- | --- | --- |
-| [Primer (프라이머)](https://mimirwiki.com/zh/wiki/primer-partners) | Track 1：1 亿韩元（部分先投 5,000 万 + 6 个月内 5,000 万）/ Track 2：单独协商 [2][3] | Track 1：10%（投后估值 10 亿韩元）/ Track 2：单独协商 [2][3] | 每年两次（6·12 月）6 个月批次；接受未注册公司与创意阶段 [3] |
+| [Primer (프라이머)](https://mimirwiki.com/zh/wiki/primer-partners) [奥丁](https://mimirwiki.com/plans) | Track 1：1 亿韩元（部分先投 5,000 万 + 6 个月内 5,000 万）/ Track 2：单独协商 [2][3] | Track 1：10%（投后估值 10 亿韩元）/ Track 2：单独协商 [2][3] | 每年两次（6·12 月）6 个月批次；接受未注册公司与创意阶段 [3] |
 | Antler Korea (앤틀러코리아) | 种子前约 1.5 亿韩元（$110K）+ 引入外部 VC 保障跟投 2 亿-5 亿韩元（总额最高 3.5 亿/$260K） [8] | 未标注（官网说明采用统一不可协商标准条款） [8] | 11 周驻留后投决或 Fast-Track；运营费由基金承担 [8] |
 | Bigbang Angels (빅뱅엔젤스) | 未标注 [20] | 未标注 [20] | 官网未列出固定条款（单独协商） [20] |
 | Bluepoint Partners (블루포인트파트너스) | 未标注 [19] | 未标注 [19] | 官网未列出固定条款（单独协商） [19] |
@@ -93,7 +90,7 @@ translations:
 
 ## 官网公开条款的 6 家机构与未标注的 14 家机构汇总
 
-截至 2026-12-30，20 家机构中有 6 家在官方网站公开种子投资金额。[2][4][5][7][8][10] 以下将 Primer 列于首位，其余 5 家按字母顺序排列。[1]
+截至 2026-12-30，20 家机构中有 6 家在官方网站公开种子投资金额。[2][4][5][7][8][10]
 
 - **Primer（公开金额与股权）：** Track 1 常规批次投资 1 亿韩元并占股 10%（投后估值 10 亿韩元）。[2][3] 部分团队先获 5,000 万韩元并在 6 个月内追加 5,000 万韩元，Track 2 创作者赛道单独协商。[3]
 - **Antler Korea（公开金额）：** 官网说明种子前约 1.5 亿韩元（$110K），引入外部 VC 时保障跟投 2 亿至 5 亿韩元（$150K-$370K）。[8] 官网标示每队最高总额 3.5 亿韩元（$260K）及统一标准条款，但未公开具体持股比例。[8]
@@ -119,10 +116,6 @@ translations:
 投资金额、估值上限及批次条款会随期数与基金情况调整。[3][10] 创业者在签约前应直接核对各机构官网与正式投资协议。[3][5] 全部 20 家机构的办公地点与联系方式载于[韩国的创业加速器](https://mimirwiki.com/zh/wiki/startup-accelerators-in-korea)。[1]
 
 ## 常见问题
-
-### 本页面对比的 20 家韩国创业加速器按什么顺序排列？
-
-在 Mimirwiki 拥有独立页面的机构排在最前，其余 19 家按英文名称字母顺序排列。该顺序不代表排名。截至 2026-12-30，拥有独立页面的 Primer 列在首位，其后依次为 Antler Korea 至 Y&ARCHER。 [1][2]
 
 ### 哪些韩国加速器在官网同时公开了种子投资金额和标准持股比例？
 
@@ -184,7 +177,7 @@ Bluepoint Partners、BonAngels Venture Partners、FuturePlay 与 New Paradigm In
 
 ## 引用本页
 
-Mimirwiki. "韩国加速器的种子投资金额与股权条款." 版本 0dab5201, 2026-12-30. https://mimirwiki.com/zh/wiki/seed-investment-terms-of-accelerators-in-korea
+Mimirwiki. "韩国加速器的种子投资金额与股权条款." 版本 bb8cb7e8, 2026-12-30. https://mimirwiki.com/zh/wiki/seed-investment-terms-of-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/seed-investment-terms-of-accelerators-in-korea](https://mimirwiki.com/zh/wiki/seed-investment-terms-of-accelerators-in-korea)

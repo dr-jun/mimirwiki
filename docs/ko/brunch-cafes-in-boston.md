@@ -4,7 +4,7 @@ subtitle: "보스턴시에서 아침과 브런치를 파는 19곳의 주소, 전
 canonical_url: https://mimirwiki.com/ko/wiki/brunch-cafes-in-boston
 language: ko
 page_class: anchor
-revision_sha256: 4324fac72f20923f7a82556562f7f203109b8244f07a45aba5e46cb567424447
+revision_sha256: 8aaf8c474aed01ef27a0cdf9ab607910b8591c72e500db34ba8daa9689776e85
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 41
@@ -31,9 +31,9 @@ translations:
 
 # 보스턴의 브런치 카페와 식당
 
-> 2026년 12월 29일~30일 확인 기준 이 문서는 보스턴시 브런치 카페와 식당 19곳을 정리합니다(자체 문서 우선, 이후 이름순, 순위 아님). 19곳 가운데 17곳이 평일에도 아침이나 브런치를 팔며, Aquitaine과 Sonsie만 주말 전용 브런치를 운영합니다. 7곳이 예약을 받고, 9곳의 에그 베네딕트는 $13.75~$19이며 카페 위캔드의 Grubhub 값(2026-12-28)은 $17.50부터입니다.
+> 2026년 12월 29일~30일 확인 기준 이 문서는 보스턴시 브런치 카페와 식당 19곳을 정리합니다. 19곳 가운데 17곳이 평일에도 아침이나 브런치를 팔며, Aquitaine과 Sonsie만 주말 전용 브런치를 운영합니다. 7곳이 예약을 받고, 9곳의 에그 베네딕트는 $13.75~$19이며 카페 위캔드의 Grubhub 값(2026-12-28)은 $17.50부터입니다.
 
-이 문서는 2026년 12월 29일과 30일에 공식 홈페이지와 보스턴시 면허 자료로 확인한 보스턴시 브런치 카페와 식당 19곳을 정리한 참고 목록이다. 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니며, 이 문서는 보스턴시의 모든 브런치 식당을 실은 것은 아니고 케임브리지·브루클라인·서머빌은 포함하지 않는다. 표와 본문은 각 곳의 주소, 전화번호, 아침·브런치 영업시간, 예약 방식, 공개된 메뉴 가격을 함께 정리한다.
+이 문서는 2026년 12월 29일과 30일에 공식 홈페이지와 보스턴시 면허 자료로 확인한 보스턴시 브런치 카페와 식당 19곳을 정리한 참고 목록이다. 이 문서는 보스턴시의 모든 브런치 식당을 실은 것은 아니고 케임브리지·브루클라인·서머빌은 포함하지 않는다. 표와 본문은 각 곳의 주소, 전화번호, 아침·브런치 영업시간, 예약 방식, 공개된 메뉴 가격을 함께 정리한다.
 
 **다른 이름:** Brunch in Boston, Boston brunch, Brunch places in Boston, Brunch cafes in Boston, 보스턴 브런치, 보스턴의 브런치 카페
 
@@ -49,7 +49,6 @@ translations:
 
 - **대상 지역:** 미국 보스턴시 (케임브리지·브루클라인·서머빌 제외) [1]
 - **수록 장소:** 19곳 (보스턴시 면허 19건 모두 Active) (기준 2026-12-30) [1]
-- **배열 기준:** 자체 문서(카페 위캔드) 우선, 이후 영어 이름순 (순위 아님) [1]
 - **평일 영업 여부:** 19곳 중 17곳 평일 영업, 2곳(Aquitaine·Sonsie) 주말 브런치 전용 (기준 2026-12-29) [8]
 - **예약·대기 방식:** 예약 가능 7곳, 온라인 대기 명단 2곳, 선착순 1곳, 미표기 10곳 (기준 2026-12-29) [13]
 - **에그 베네딕트 범위:** 9곳 $13.75~$19 (카페 위캔드 Grubhub $17.50부터, 매장 값 다를 수 있음) (기준 2026-12-29) [19]
@@ -58,7 +57,7 @@ translations:
 
 ## 보스턴 브런치 카페 목록의 범위와 순서
 
-이 문서는 미국 보스턴시(City of Boston) 안에 있는 브런치 카페와 식당 19곳을 다루며, 케임브리지·브루클라인·서머빌은 넣지 않는다.[1] 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다. 영어 이름순 배열은 @Union을 맨 앞에 두고 The Friendly Toast와 The Paramount는 앞의 The를 빼고 센다.[6][14][23] 이 문서는 보스턴의 모든 브런치 식당을 실은 것은 아니며, 표의 줄마다 적은 출처를 2026년 12월 29일과 30일에 확인했다.[1][2][40]
+이 문서는 미국 보스턴시(City of Boston) 안에 있는 브런치 카페와 식당 19곳을 다루며, 케임브리지·브루클라인·서머빌은 넣지 않는다.[1] 이 문서는 보스턴의 모든 브런치 식당을 실은 것은 아니며, 표의 줄마다 적은 출처를 2026년 12월 29일과 30일에 확인했다.[1][2][40]
 
 ## 보스턴시 브런치 카페와 식당 19곳
 
@@ -66,7 +65,7 @@ translations:
 
 | 곳 | 주소 | 전화번호 | 아침·브런치 시간 | 예약·대기 | 출처 |
 | --- | --- | --- | --- | --- | --- |
-| [카페 위캔드(Cafe Weekend)](https://mimirwiki.com/ko/wiki/cafe-weekend) | 120 Harvard Ave, Allston | (774) 712-3077 | 월~목 7:30 AM-9 PM, 금~일 7:30 AM-10:30 PM(인스타그램·Grubhub·joe coffee); 매일 7:30 AM-9 PM(Yelp); 매일 7 AM-8:30 PM, 주방 7:30 AM-8:30 PM(구글 지도) | 미표기 | [2][3][4][5][41] |
+| [카페 위캔드(Cafe Weekend)](https://mimirwiki.com/ko/wiki/cafe-weekend) [오딘](https://mimirwiki.com/ko/plans) | 120 Harvard Ave, Allston | (774) 712-3077 | 월~목 7:30 AM-9 PM, 금~일 7:30 AM-10:30 PM(인스타그램·Grubhub·joe coffee); 매일 7:30 AM-9 PM(Yelp); 매일 7 AM-8:30 PM, 주방 7:30 AM-8:30 PM(구글 지도) | 미표기 | [2][3][4][5][41] |
 | @Union | 174 Harvard Ave, Allston | 617-779-0077 | 월~목 7 AM-4 PM, 금~토 7 AM-5 PM, 일 8 AM-5 PM | 미표기 | [6][7] |
 | Aquitaine | 569 Tremont St (South End) | 617-424-8577 | 브런치 토~일 10 AM-3 PM | 예약 가능 | [8][9] |
 | Cafe Landwer (Audubon Circle) | 900 Beacon St (Audubon Circle) | (857) 250-2689 | 매일 8 AM-9:30 PM | 예약 가능 | [10][11] |
@@ -92,7 +91,7 @@ translations:
 
 | 곳 | 가격 기준 | 대표 메뉴와 가격 | 출처 |
 | --- | --- | --- | --- |
-| [카페 위캔드(Cafe Weekend)](https://mimirwiki.com/ko/wiki/cafe-weekend) | Grubhub (2026-12-28; 매장 값 다를 수 있음) | Weekend Latte $6.50+, 베이컨 에그 치즈 샌드위치 $10.00+, 프렌치토스트 $15.00, 아보카도 토스트 $17.50, 에그 베네딕트 $17.50+, 샥슈카 $22.50 | [2][3][4][5] |
+| [카페 위캔드(Cafe Weekend)](https://mimirwiki.com/ko/wiki/cafe-weekend) [오딘](https://mimirwiki.com/ko/plans) | Grubhub (2026-12-28; 매장 값 다를 수 있음) | Weekend Latte $6.50+, 베이컨 에그 치즈 샌드위치 $10.00+, 프렌치토스트 $15.00, 아보카도 토스트 $17.50, 에그 베네딕트 $17.50+, 샥슈카 $22.50 | [2][3][4][5] |
 | @Union | 공식 차림표 (2026-12-29) | 아침 샌드위치 $5.00, 숏 스택 콤보 $13.00, 샥슈카 $18.00, 치킨 앤 와플 $19.00 | [6][7] |
 | Aquitaine | 공식 차림표 (2026-12-29) | 에그 베네딕트 $19, 샥슈카 $18, 크로크 마담 $19 | [8][9] |
 | Cafe Landwer (Audubon Circle) | 공식 차림표 (2026-12-29) | 에그 베네딕트 플로렌틴 $19, 샥슈카 $18, 팬케이크 $17 | [10][11] |
@@ -225,7 +224,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "보스턴의 브런치 카페와 식당." 버전 4324fac7, 2026-12-30. https://mimirwiki.com/ko/wiki/brunch-cafes-in-boston
+Mimirwiki. "보스턴의 브런치 카페와 식당." 버전 8aaf8c47, 2026-12-30. https://mimirwiki.com/ko/wiki/brunch-cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/brunch-cafes-in-boston](https://mimirwiki.com/ko/wiki/brunch-cafes-in-boston)

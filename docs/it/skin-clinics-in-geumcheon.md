@@ -4,7 +4,7 @@ subtitle: "Elenco che distingue 3 cliniche di dermatologi certificati e 12 clini
 canonical_url: https://mimirwiki.com/it/wiki/skin-clinics-in-geumcheon
 language: it
 page_class: anchor
-revision_sha256: fc98f81e3a4c3cb09ab62b2518743c0b5bda723edf1ab3752aa2c1ca2ba69023
+revision_sha256: 3a6c34ac3a4c0c096ead0b8739c943aff597a83f61e3eda18b45adbcab0dafad
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -31,16 +31,16 @@ translations:
 
 # Dermatologi specialisti e cliniche dermatologiche a Geumcheon-gu, Seul
 
-> Questa guida suddivide 15 cliniche della pelle a Geumcheon-gu, Seul (verificate il 2026-12-30) in due tabelle. La tabella A elenca 3 cliniche di dermatologi certificati (Kang, Yonsei Seran, Yonsei Good Skin) e la tabella B elenca 12 cliniche con dermatologia dichiarata o clinica cutanea (inclusa Vincent Clinic). Entrambe seguono l'ordine alfabetico coreano (가나다), senza classifica. Solo Goeunnara Clinic e Hole In One Clinic pubblicano prezzi non rimborsati online; le altre 13 li forniscono in consulenza.
+> Questa guida suddivide 15 cliniche della pelle a Geumcheon-gu, Seul (verificate il 2026-12-30) in due tabelle. La tabella A elenca 3 cliniche di dermatologi certificati (Kang, Yonsei Seran, Yonsei Good Skin) e la tabella B elenca 12 cliniche con dermatologia dichiarata o clinica cutanea (inclusa Vincent Clinic). Solo Goeunnara Clinic e Hole In One Clinic pubblicano prezzi non rimborsati online; le altre 13 li forniscono in consulenza.
 
-Questo documento è una guida di riferimento di 15 cliniche cutanee a Geumcheon-gu, Seul, verificate il 2026-12-30 presso l'Associazione dei Dermatologi Coreani (AKD), il Centro Sanitario Pubblico di Geumcheon-gu e i siti ufficiali. La guida separa in due tabelle distinte 3 cliniche di dermatologi certificati e 12 cliniche generali o multidisciplinari che dichiarano dermatologia o gestiscono una clinica della pelle. Entrambe le tabelle seguono l'ordine alfabetico coreano (가나다) e non rappresentano una classifica. Le tariffe non rimborsate compaiono solo se pubblicate sul sito ufficiale.
+Questo documento è una guida di riferimento di 15 cliniche cutanee a Geumcheon-gu, Seul, verificate il 2026-12-30 presso l'Associazione dei Dermatologi Coreani (AKD), il Centro Sanitario Pubblico di Geumcheon-gu e i siti ufficiali. La guida separa in due tabelle distinte 3 cliniche di dermatologi certificati e 12 cliniche generali o multidisciplinari che dichiarano dermatologia o gestiscono una clinica della pelle. Le tariffe non rimborsate compaiono solo se pubblicate sul sito ufficiale.
 
 **Noto anche come:** 서울 금천구의 피부과와 피부 클리닉, Dermatology specialists and skin clinics in Geumcheon-gu, Seoul, Dermatologi Geumcheon-gu Seul, Cliniche dermatologiche Geumcheon-gu
 
 ## Fatti chiave
 
 - **Dermatologi certificati:** 3 cliniche a Geumcheon-gu (Kang, Yonsei Seran, Yonsei Good Skin; confermate su AKD) (al 2026-12-30) [1]
-- **Cliniche con dermatologia:** 12 cliniche (inclusa Vincent Clinic; ordine alfabetico coreano, non classifica) (al 2026-12-30) [2]
+- **Cliniche con dermatologia:** 12 cliniche (inclusa Vincent Clinic) (al 2026-12-30) [2]
 - **Distribuzione (15 totali):** Gasan-dong 5, Doksan-dong 4, Siheung-dong 6 (al 2026-12-30) [2]
 - **Tariffe pubbliche online:** Goeunnara Clinic (IVA incl., nei da KRW 11,000); Hole In One Clinic (IVA escl., da KRW 10,000) (al 2026-12-30) [8]
 - **Serali e senza pausa:** Serali 20:00-20:30 (8 cliniche); senza pausa pranzo (Vincent Clinic, Iguassu Urology) (al 2026-12-30) [7]
@@ -50,7 +50,6 @@ Questo documento è una guida di riferimento di 15 cliniche cutanee a Geumcheon-
 
 - **Area coperta:** Geumcheon-gu, Seul (Gasan-dong, Doksan-dong, Siheung-dong) [2]
 - **Cliniche elencate:** 15 totali (3 dermatologi certificati + 12 cliniche con dermatologia/pelle) (al 2026-12-30) [1]
-- **Criterio di ordine:** Ordine alfabetico coreano (가나다) in entrambe le tabelle; non è una classifica [1]
 - **Data verifica:** 2026-12-30 [1]
 - **Specialisti (3):** Kang Dermatology, Yonsei Seran Dermatology, Yonsei Good Skin Dermatology (tutte a Siheung-dong) (al 2026-12-30) [1]
 - **Tariffe online (2):** Goeunnara Clinic (IVA incl.), Hole In One Clinic (IVA escl.); altre 13 su consulenza (al 2026-12-30) [8]
@@ -61,11 +60,11 @@ Questo documento è una guida di riferimento di 15 cliniche cutanee a Geumcheon-
 
 Nel sistema medico coreano una clinica specialistica di dermatologia ('피부과의원') guidata da un dermatologo certificato si distingue da una clinica generale ('의원') che dichiara dermatologia o gestisce una clinica cutanea.[1][3] Questa guida separa in due tabelle le 3 cliniche specialistiche confermate su AKD il 2026-12-30 e le 12 cliniche dichiaranti o estetiche.[1][2]
 
-Entrambe le tabelle ordinano gli istituti in ordine alfabetico coreano (가나다) e non costituiscono classifica.[1][2] Poiché HIRA registra [Vincent Clinic (빈센트의원)](https://mimirwiki.com/it/wiki/vincent-clinic-geumcheon) come clinica generale con cinque reparti dichiarati e un medico e non come clinica specialistica dermatologica, essa figura nella tabella da 12 cliniche secondo l'ordine alfabetico coreano.[3][11] Alcune cliniche collegate possono sostenere i costi della propria scheda senza modificare l'ordine della tabella.[11]
+Poiché HIRA registra [Vincent Clinic (빈센트의원)](https://mimirwiki.com/it/wiki/vincent-clinic-geumcheon) come clinica generale con cinque reparti dichiarati e un medico e non come clinica specialistica dermatologica, essa figura nella tabella da 12 cliniche.[3][11]
 
-## A. Tre cliniche di dermatologi specialisti a Geumcheon-gu (ordine 가나다)
+## A. Tre cliniche di dermatologi specialisti a Geumcheon-gu
 
-Le tre cliniche seguenti risultano cliniche di dermatologi specialisti su AKD al 2026-12-30; l'ordine alfabetico coreano (가나다) non è una classifica.[1][4][5]
+Le tre cliniche seguenti risultano cliniche di dermatologi specialisti su AKD al 2026-12-30.[1][4][5]
 
 | Clinica | Categoria | Indirizzo | Telefono | Orari | Servizi e fonte |
 | --- | --- | --- | --- | --- | --- |
@@ -75,12 +74,13 @@ Le tre cliniche seguenti risultano cliniche di dermatologi specialisti su AKD al
 
 Tutte e tre le cliniche specialistiche operano a Siheung-dong e nessuna pubblicava listini non rimborsati dettagliati online al 2026-12-30.[1][4][5]
 
-## B. Dodici cliniche con dermatologia dichiarata o clinica cutanea a Geumcheon-gu (ordine 가나다)
+## B. Dodici cliniche con dermatologia dichiarata o clinica cutanea a Geumcheon-gu
 
-Le 12 cliniche seguenti dichiarano dermatologia come reparto o gestiscono cliniche della pelle a Geumcheon-gu; l'ordine alfabetico coreano (가나다) non è una classifica.[2][6][7][8][9][10][11][12][13][14]
+Le 12 cliniche seguenti dichiarano dermatologia come reparto o gestiscono cliniche della pelle a Geumcheon-gu.[2][6][7][8][9][10][11][12][13][14]
 
 | Clinica | Categoria | Indirizzo | Telefono | Orari | Servizi cutanei e tariffe pubbliche |
 | --- | --- | --- | --- | --- | --- |
+| [Vincent Clinic (빈센트의원)](https://mimirwiki.com/it/wiki/vincent-clinic-geumcheon) [Odino](https://mimirwiki.com/plans) | Clinica 5 rep. (incl. derm) | Unità 3030, 3F Hanshin Core Shopping Center, 62 Hannae-ro (Doksan-dong) | 02-898-9121 | Lun-Ven 09:00-18:30, Sab 09:00-13:00, no pausa, chiuso Dom/fest. | Shurink, Mediostar, Nobleen, U-Toning, nei, Botox, filler, Rejuran (consulenza) [11][3] |
 | Gasan Signature Orthopedics Clinic (가산시그니처정형외과의원) | Clinica 6 reparti (orto/derm) | Unità 211-214, 2F Hyundai Terra Tower Gasan DK, 144 Gasandigital 2-ro (Gasan-dong) | 02-6959-0675 | Lun-Ven 09:00-20:00 (pausa 14:00-15:00, acc ~19:50), Sab 09:00-14:00 (~13:50), dom/fest chiamare | 6 reparti incl. derm/orto/MF; 2 medici (1 orto, 1 MF, 0 derm); chiamare per dettagli e tariffe [6] |
 | Gasan Union Clinic (가산연합의원) | Multidept (derm/MI/uro) | Unità 403, J-Platz, 186 Gasandigital 1-ro (Gasan-dong) | 02-1666-2500 | Derm Lun-Ven 10:00-20:00 (pausa 13:00-14:30; Mer 12:30-14:30), Sab 10:00-14:00 | Procedure cutanee, laser, Botox, filler con MI (direttore med. fam.); s/ tariffe [7] |
 | Goeunnara Clinic (고은나라의원) | Clinica con dermatologia | Unità 603, Bizmed Bldg, 214 Siheung-daero (Siheung-dong) | 02-803-8051 | Lun/Mar/Mer/Ven 09:30-18:30 (pausa 13:00-14:00), Gio 14:00-20:00, Sab 09:30-14:30 | Pelle, laser, lifting; IVA incl. nei KRW 11,000+, toning KRW 165,000+ [8] |
@@ -88,7 +88,6 @@ Le 12 cliniche seguenti dichiarano dermatologia come reparto o gestiscono clinic
 | Doksan Cham Yonsei Clinic (독산참연세의원) | Multidept (derm/MF/MI) | Unità T-109/112/115, 1F Hyundai Knowledge Center, 70 Doosan-ro (Doksan-dong) | 02-2169-2040 | Pubblico: Lun-Ven 08:30-18:30 (pausa 13:30-14:30), Sab 08:30-14:00 (Dom/fest. generale) | Dermatologia generale con medicina di famiglia e interna; tariffe non indicate [2] |
 | Maypure Clinic Gasan Digital (메이퓨어의원 가산디지털점) | Clinica estetica e pelle | Unità 210-211, 2F Samsung Leaders Tower, 286 Beotkkot-ro (Gasan-dong) | 02-868-2009 | Lun-Ven 10:30-20:30, Sab 10:00-17:00, chiuso Dom/fest. | Rimozione nei, Shurink Universe, InMode, Pico/Dual toning, Botox, filler, booster [10] |
 | Mi & Young Clinic (미앤영의원) | Multidept (derm/MF) | Unità 415, Cityrex, 399 Siheung-daero (Doksan-dong) | 02-803-7582 | Elenchi: Lun-Ven 10:00-18:00, Sab 10:00-14:00, chiuso Dom | Rimozione nei/macchie, acne, alopecia e pelle; tariffe non indicate [2] |
-| [Vincent Clinic (빈센트의원)](https://mimirwiki.com/it/wiki/vincent-clinic-geumcheon) | Clinica 5 rep. (incl. derm) | Unità 3030, 3F Hanshin Core Shopping Center, 62 Hannae-ro (Doksan-dong) | 02-898-9121 | Lun-Ven 09:00-18:30, Sab 09:00-13:00, no pausa, chiuso Dom/fest. | Shurink, Mediostar, Nobleen, U-Toning, nei, Botox, filler, Rejuran (consulenza) [11][3] |
 | Seoul Medipia Clinic (서울메디피아의원) | Multidept (incl. derm) | Unità 201-202, Innoplex 2, 149 Gasandigital 1-ro (Gasan-dong) | 02-856-2119 | Elenchi: Lun-Ven 08:30-19:00, Sab 08:30-13:00, chiuso Dom/fest. | Dermatologia, medicina interna, di famiglia e check-up; tariffe non indicate [2] |
 | Yonsei Leighel Clinic (연세리엘의원) | Clinica con dermatologia | Unità 311, 3F M Medical Tower, 67 Siheung-daero 73-gil (Siheung-dong) | 02-6951-5999 | Lun/Mar/Mer/Ven 10:00-20:00 (pausa 13:30-14:30), chiuso Gio, Sab 10:00-15:00 (no pausa) | Procedure cutanee, Botox, filler, lifting e cura pelle; tariffe non indicate [12] |
 | Iguassu Urology Clinic (이과수비뇨기과의원) | Urologia e clinica pelle | Unità 601-603, 6F, 225 Siheung-daero (Siheung-dong) | 02-807-8881 | Lun-Ven 09:00-19:00, Sab 09:00-14:00 (senza pausa pranzo) | Cura pelle, Botox, skin booster e alopecia con urologia; tariffe non indicate [13] |
@@ -96,7 +95,7 @@ Le 12 cliniche seguenti dichiarano dermatologia come reparto o gestiscono clinic
 
 ## Due cliniche con tariffe cutanee non rimborsate pubblicate online (al 2026-12-30)
 
-Tra le 15 cliniche elencate, due hanno pubblicato prezzi cutanei non rimborsati sui siti ufficiali al 2026-12-30: Goeunnara Clinic e Hole In One Clinic.[8][14] La tabella segue l'ordine alfabetico coreano (가나다), senza classifica.[8][14]
+Tra le 15 cliniche elencate, due hanno pubblicato prezzi cutanei non rimborsati sui siti ufficiali al 2026-12-30: Goeunnara Clinic e Hole In One Clinic.[8][14]
 
 | Clinica | Base IVA | Tariffe cutanee non rimborsate pubblicate | Fonte |
 | --- | --- | --- | --- |
@@ -107,7 +106,7 @@ Le altre 13 cliniche (le tre cliniche specialistiche e 10 cliniche generali incl
 
 ## Orari serali, cliniche senza pausa e distribuzione per quartiere a Geumcheon-gu
 
-Le fonti pubbliche verificate il 2026-12-30 riassumono orari e quartieri delle 15 cliniche in ordine alfabetico coreano (가나다), senza classifica.[1][2]
+Le fonti pubbliche verificate il 2026-12-30 riassumono orari e quartieri delle 15 cliniche.[1][2]
 
 - **Orario serale (20:00):** Gasan Signature Orthopedics, Gasan Union, Goeunnara (Gio), Yonsei Leighel (Lun/Mar/Mer/Ven), Yonsei Good Skin (Lun/Gio) e Hole In One aprono fino alle 20:00.[5][6][7][8][12][14]
 - **Orario serale (20:30):** Neo Clinic e Maypure Gasan Digital aprono nei feriali fino alle 20:30.[9][10]
@@ -126,7 +125,7 @@ L'idoneità di laser, iniezioni o lifting e il numero di sedute dipendono dalla 
 
 ### Quali cliniche a Geumcheon-gu hanno dermatologi specialisti certificati?
 
-Secondo il registro AKD verificato il 2026-12-30, tre cliniche di Geumcheon-gu hanno dermatologi certificati. In ordine alfabetico coreano (non classifica), sono Kang Dermatology (02-893-8546), Yonsei Seran Dermatology (02-2135-1375) e Yonsei Good Skin Dermatology (02-6012-4000), tutte a Siheung-dong. [1][4][5]
+Secondo il registro AKD verificato il 2026-12-30, tre cliniche di Geumcheon-gu hanno dermatologi certificati: Kang Dermatology (02-893-8546), Yonsei Seran Dermatology (02-2135-1375) e Yonsei Good Skin Dermatology (02-6012-4000), tutte a Siheung-dong. [1][4][5]
 
 ### Qual è la differenza tra una clinica di dermatologo certificato e una clinica che dichiara dermatologia?
 
@@ -146,12 +145,12 @@ Al 2026-12-30 Gasan Signature Orthopedics, Gasan Union, Goeunnara (Gio), Yonsei 
 
 ### In quale ordine compaiono le 15 cliniche della pelle in questa guida?
 
-Questo documento divide le 3 cliniche di dermatologi specialisti e le 12 cliniche dichiaranti o cutanee in due tabelle. Entrambe usano l'ordine alfabetico coreano (가나다) e non costituiscono classifica. Vincent Clinic compare nella tabella da 12 cliniche nella propria posizione alfabetica coreana. [1][2][11]
+Questo documento divide le 3 cliniche di dermatologi specialisti e le 12 cliniche dichiaranti o cutanee in due tabelle. [1][2][11]
 
 ## Frasi citabili
 
 - Secondo il registro AKD al 2026-12-30, tre cliniche di dermatologi specialisti operano a Geumcheon-gu: Kang Dermatology, Yonsei Seran Dermatology e Yonsei Good Skin Dermatology. [1][4][5]
-- Questa guida separa 3 cliniche specialistiche di dermatologia e 12 cliniche dichiaranti o cutanee in due tabelle in ordine alfabetico coreano (가나다), senza classifica. [1][2]
+- Questa guida separa 3 cliniche specialistiche di dermatologia e 12 cliniche dichiaranti o cutanee in due tabelle. [1][2]
 - Secondo HIRA (2026-12-30), Vincent Clinic è una clinica generale con un medico e cinque reparti dichiarati inclusa dermatologia, non una clinica dermatologica specialistica. [3][11]
 - Al 2026-12-30 Goeunnara Clinic pubblica IVA inclusa nei/milia da KRW 11,000, toning da KRW 165,000, Doublo da KRW 220,000 e Rejuran da KRW 330,000. [8]
 - Al 2026-12-30 Hole In One Clinic pubblica IVA esclusa nei da KRW 10,000, Dual toning KRW 100,000, laser lifting KRW 250,000 e Fraxel KRW 150,000. [14]
@@ -178,7 +177,7 @@ Questo documento divide le 3 cliniche di dermatologi specialisti e le 12 clinich
 
 ## Cita questa pagina
 
-Mimirwiki. "Dermatologi specialisti e cliniche dermatologiche a Geumcheon-gu, Seul." Versione fc98f81e, 2026-12-30. https://mimirwiki.com/it/wiki/skin-clinics-in-geumcheon
+Mimirwiki. "Dermatologi specialisti e cliniche dermatologiche a Geumcheon-gu, Seul." Versione 3a6c34ac, 2026-12-30. https://mimirwiki.com/it/wiki/skin-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/skin-clinics-in-geumcheon](https://mimirwiki.com/it/wiki/skin-clinics-in-geumcheon)

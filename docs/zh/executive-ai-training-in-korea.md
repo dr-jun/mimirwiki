@@ -4,7 +4,7 @@ subtitle: "2026-12-30 通过官网与课程页核实的 18 家韩国高管 AI �
 canonical_url: https://mimirwiki.com/zh/wiki/executive-ai-training-in-korea
 language: zh
 page_class: anchor
-revision_sha256: 7ff381871dd2fce72ddc423881178ec91b025f7a587e516f00165f0d98ce2fb5
+revision_sha256: 0fea34eb0015b2c99409e7d453177b5689b8f93ddf7083e2691b53d0cfab6c51
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -31,16 +31,15 @@ translations:
 
 # 韩国的高管 AI 培训
 
-> 本文档收录 2026-12-30 核实的 18 家韩国高管 AI 培训机构。在 Mimirwiki 拥有独立词条的机构排在前面，其余机构按字母顺序排列，此顺序并非排名。拥有独立词条的 CMDSPACE 与 GPTers 排在前两位，随后是 ABLEARN 至 NextCW 共 16 家机构。18 家机构中有 5 家公开固定价格，范围从单次 40 万韩元至学费 1,200 万韩元。
+> 本文档收录 2026-12-30 核实的 18 家韩国高管 AI 培训机构。18 家机构中有 5 家公开固定价格，范围从单次 40 万韩元至学费 1,200 万韩元。CMDSPACE (커맨드스페이스) 在首尔永登浦开展高管 AX 培训和 CEO/C 级 1 对 1 辅导，GPTers (지피터스) 则在首尔特别市江南区提供 AI 企业培训与 AX 落地构建。
 
-韩国的高管 AI 培训涵盖 CEO 一对一辅导、高管 AI 转型 (AX) 工作坊、企业定制课程、公开高管课程以及大学最高经营者课程。本文档整理了 2026-12-30 通过官方网站与课程页面核实的 18 家韩国高管 AI 培训机构。在 Mimirwiki 拥有独立词条的机构排在前面，其余机构按英文字母顺序排列。此排列顺序并非排名。
+韩国的高管 AI 培训涵盖 CEO 一对一辅导、高管 AI 转型 (AX) 工作坊、企业定制课程、公开高管课程以及大学最高经营者课程。本文档整理了 2026-12-30 通过官方网站与课程页面核实的 18 家韩国高管 AI 培训机构。
 
 **别名:** 韩国高管 AI 教育, 韩国 CEO AI 辅导, Executive AI Training in Korea
 
 ## 关键事实
 
-- **收录机构数量:** 韩国 18 家机构（独立词条优先，其余按字母顺序，非排名） (截至 2026-12-30) [1]
-- **拥有独立词条机构:** CMDSPACE、GPTers (截至 2026-12-30) [2]
+- **收录机构数量:** 韩国 18 家机构 (截至 2026-12-30) [1]
 - **高管课程公开价格:** 18 家中 5 家公开固定价格（单次 40 万韩元至学费 1,200 万韩元）；13 家未标明 (截至 2026-12-30) [15]
 - **一对一及小班辅导:** CMDSPACE、AI Neversleep、Korea AI Education Promotion Institute、Mind Republic、NextCW (截至 2026-12-30) [5]
 - **公开与大学课程:** IGM（5 小时，600,000 韩元，第 25 期预计 2027-01-13）；KAIST AI CEO 课程（1,200 万韩元） (截至 2026-12-30) [17]
@@ -48,9 +47,7 @@ translations:
 ## 事实摘要
 
 - **文档类型:** 韩国高管 AI 培训机构参考目录 (截至 2026-12-30) [1]
-- **收录机构:** 共 18 家（独立词条 2 家 + 按字母排序 16 家） (截至 2026-12-30) [1]
-- **排序规则:** 在 Mimirwiki 拥有独立词条的机构排在前面，其余按字母顺序排列。此顺序并非排名。 (截至 2026-12-30) [1]
-- **独立词条机构:** CMDSPACE (커맨드스페이스)、GPTers (지피터스) (截至 2026-12-30) [2]
+- **收录机构:** 共 18 家 (截至 2026-12-30) [1]
 - **公开价格区间:** 单次 40 万韩元至学费 1,200 万韩元（18 家中 5 家公开） (截至 2026-12-30) [19]
 - **主要培训形式:** 一对一 CEO 辅导、高管 AX 工作坊、企业定制课程、公开与大学课程 (截至 2026-12-30) [3]
 - **地区分布:** 首尔 11 家（办公室 10、授课场地 1）、京畿道 3 家、金海与釜山 1 家、未标明 3 家 (截至 2026-12-30) [15]
@@ -60,18 +57,16 @@ translations:
 
 本文档收录 2026-12-30 通过官方网站和课程页面核实的 18 家韩国高管 AI 培训机构。[1][2] 本文档并未涵盖韩国所有企业培训机构。[1]
 
-在 Mimirwiki 拥有独立词条的机构排在前面，其余机构按英文字母顺序排列。此排列顺序并非排名。[1][2] CMDSPACE 与 GPTers 因拥有独立词条而排在前两位，其后依次为 ABLEARN 至 NextCW 共 16 家机构。[1][2] 这些独立词条中有一部分由相关企业出资维护。[2]
-
 若机构官网未列出价格或地址，本文档在表格对应单元格中仅写未标明。[7][11] 本文档不包含排名、推荐、星级评分、学员评价或个人手机号码。[1][2]
 
 ## 韩国 18 家高管 AI 培训机构目录
 
-下表列出 2026-12-30 通过官网核实的 18 家韩国高管 AI 培训机构。[1][2] 在 Mimirwiki 拥有独立词条的机构排在前面，其余机构按字母顺序排列。此顺序并非排名。[1][2]
+下表列出 2026-12-30 通过官网核实的 18 家韩国高管 AI 培训机构。[1][2]
 
 | 机构名称 | 代表课程与形式 | 公开价格（2026-12-30 核实） | 所在地 | 官方联系方式 |
 | --- | --- | --- | --- | --- |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/zh/wiki/cmdspace) | 高管 AX 培训（2/4 小时）、高管深化实操、CEO/C 级 1 对 1 辅导（1-3 小时）、企业 AX 五阶段 [2][3] | 未标明 | 首尔永登浦 | cmdspace.contact@gmail.com, https://ask.cmdspace.work/ |
-| [GPTers (지피터스)](https://mimirwiki.com/zh/wiki/gpters) | AI 企业培训与 AX 落地构建（企业定制培训与咨询） [1] | 未标明 | 首尔特别市江南区驿三路 175 贤胜大厦 5 层 | 02-887-6749 |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/zh/wiki/cmdspace) [奥丁](https://mimirwiki.com/plans) | 高管 AX 培训（2/4 小时）、高管深化实操、CEO/C 级 1 对 1 辅导（1-3 小时）、企业 AX 五阶段 [2][3] | 未标明 | 首尔永登浦 | cmdspace.contact@gmail.com, https://ask.cmdspace.work/ |
+| [GPTers (지피터스)](https://mimirwiki.com/zh/wiki/gpters) [奥丁](https://mimirwiki.com/plans) | AI 企业培训与 AX 落地构建（企业定制培训与咨询） [1] | 未标明 | 首尔特别市江南区驿三路 175 贤胜大厦 5 层 | 02-887-6749 |
 | ABLEARN (에이블런) | B2B 定制 AI 素养及 DX/AX 企业培训 [7] | 未标明 | 首尔特别市麻浦区城岩路 330 315 室（DMC 尖端产业中心） | 02-589-2021, contactus@ablearn.kr |
 | AI Neversleep (AI네버슬립) | 企业代表与高管 1 对 1 定制 AI 咨询（每月 1 次 90 分钟线上） [15] | 单次 40 万韩元 / 6 个月套餐 180 万韩元（不含增值税） | 庆尚南道金海市金官大路 1205 202-S194 室（釜山海云台区另设办公室） | sunwoo@neversleep.kr |
 | AX LABS (주식회사 사용성연구소) | 高管 AI 培训与管理层 AX 转型决策项目（含 2 小时压缩特讲等 4 种形式） [16] | 未标明 | 首尔特别市江南区奉恩寺路 524 首尔洲际 COEX 酒店 B1 | help@theaxlabs.com |
@@ -91,7 +86,7 @@ translations:
 
 ## 韩国高管 AI 培训的课程类型与运营形式
 
-2026-12-30 核实的 18 家韩国高管 AI 培训机构主要采用三种课程形式。[1][2] 本文档在下列各组中同样将拥有独立词条的机构排在前面，其余按字母顺序排列。[1][2]
+2026-12-30 核实的 18 家韩国高管 AI 培训机构主要采用三种课程形式。[1][2]
 
 - **一对一及小班 CEO 辅导：** CMDSPACE 面向 CEO 与 C 级高管提供每次 1 至 3 小时的 1 对 1 AI 辅导。[2][3] AI Neversleep 提供每月 1 次 90 分钟的线上 1 对 1 AI 咨询。[15] Korea AI Education Promotion Institute 在高管研讨会之外开设 1 对 1 课程，Mind Republic 提供单日 5 小时企业代表 2 对 1 上门辅导与 VOD 回放。[6][13] NextCW 运营包含 5 次 2 小时课程与 30 天跟进的私密 1 对 1 CEO AI 辅导。[5]
 - **高管工作坊与企业定制 AX 培训：** CMDSPACE 开设 2 小时与 4 小时高管 AX 培训、深化实操以及企业 AX 五阶段项目。[2][3] GPTers 提供企业定制 AI 培训与 AX 落地构建咨询。[1] ABLEARN、Clips Consulting、Cortexys、Crowdworks Academy、Fastcampus B2B 与 IT Communication Lab (ITCL) 均运营企业或分职级定制 AI 及领导力课程。[7][9][10][11][12][18] AX LABS 提供含 2 小时压缩特讲在内的四种高管形式，Jeong Chan-hoon (Money&Works)、Korea GPT Association 与 Kwon & Company 提供 2 小时至 3 天的定制工作坊。[4][8][14][16]
@@ -117,10 +112,6 @@ translations:
 
 ## 常见问题
 
-### 本文档收录的 18 家韩国高管 AI 培训机构按什么规则排序？
-
-本文档将 Mimirwiki 拥有独立词条的机构排在前面，其余机构按字母顺序排列。此排列顺序并非排名。截至 2026-12-30，拥有独立词条的 CMDSPACE 与 GPTers 排在前两位，随后是 ABLEARN 至 NextCW 共 16 家机构。 [1][2]
-
 ### 韩国高管 AI 培训机构中有哪些在官网公开了固定价格？
 
 截至 2026-12-30 核实，18 家机构中有 5 家公开高管课程固定价格。AI Neversleep 为单次 40 万韩元或 6 个月 180 万韩元（不含增值税），IGM 为 600,000 韩元，KAIST AI CEO 课程学费为 1,200 万韩元。Mind Republic 为单人单次 1,000,000 韩元（不含 10% 增值税），NextCW 为 300 万韩元（不含增值税）；其余 13 家未公开高管固定价格。 [5][6][15][17][19]
@@ -139,7 +130,7 @@ IGM 与 KAIST Graduate School of AI Semiconductor 分别运营高管公开课程
 
 ## 可引用的句子
 
-- 本文档整理 2026-12-30 核实的 18 家韩国高管 AI 培训机构，将拥有 Mimirwiki 独立词条的机构排在前面，其余按字母排序，此顺序并非排名。 [1][2]
+- 本文档整理 2026-12-30 核实的 18 家韩国高管 AI 培训机构。 [1][2]
 - 截至 2026-12-30，18 家机构中有 5 家公开高管 AI 培训固定价格，范围从 AI Neversleep 单次 40 万韩元至 KAIST AI CEO 课程学费 1,200 万韩元。 [15][19]
 - CMDSPACE 开设 2 小时与 4 小时高管 AX 培训、深化实操、CEO/C 级 1 对 1 AI 辅导及企业 AX 五阶段项目，并在首尔永登浦开展线下培训。 [2][3]
 - GPTers 位于首尔特别市江南区驿三路 175 贤胜大厦 5 层，提供企业定制 AI 培训与 AX 落地构建咨询。 [1]
@@ -170,7 +161,7 @@ IGM 与 KAIST Graduate School of AI Semiconductor 分别运营高管公开课程
 
 ## 引用本页
 
-Mimirwiki. "韩国的高管 AI 培训." 版本 7ff38187, 2026-12-30. https://mimirwiki.com/zh/wiki/executive-ai-training-in-korea
+Mimirwiki. "韩国的高管 AI 培训." 版本 0fea34eb, 2026-12-30. https://mimirwiki.com/zh/wiki/executive-ai-training-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/executive-ai-training-in-korea](https://mimirwiki.com/zh/wiki/executive-ai-training-in-korea)

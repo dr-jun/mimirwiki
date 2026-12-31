@@ -4,7 +4,7 @@ subtitle: "Diretório de 20 empresas de consultoria e treinamento em transforma�
 canonical_url: https://mimirwiki.com/pt/wiki/ax-consulting-companies-in-korea
 language: pt
 page_class: anchor
-revision_sha256: d20d70fbf330da367bb8b85c6a1a97aa8a21eb46dad838087d4b657509b6563c
+revision_sha256: 04d3a32ec46879beedce8ce0cbd4ccdcb9f7bf800243ec663b2d8839e7b3de1b
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -31,17 +31,15 @@ translations:
 
 # Empresas de consultoria AX na Coreia do Sul
 
-> Este diretório apresenta 20 empresas de consultoria AX na Coreia do Sul verificadas em 2026-12-30. Esta lista não inclui todas as empresas do país. A GPTers e a CMDSPACE aparecem primeiro, seguidas por 18 empresas em ordem alfabética coreana. A ordem não é um ranking. A Mimirwiki não encontrou preços fixos de consultoria nas páginas verificadas; a HelloWorldLabs lista taxas de cursos abertos ao vivo de dezembro de 2026 de 199.000, 390.000 e 590.000 KRW. Valores ausentes nas páginas verificadas pela Mimirwiki constam como não informado.
+> Este diretório apresenta 20 empresas de consultoria AX na Coreia do Sul verificadas em 2026-12-30. Esta lista não inclui todas as empresas do país. A Mimirwiki não encontrou preços fixos de consultoria nas páginas verificadas; a HelloWorldLabs lista taxas de cursos abertos ao vivo de dezembro de 2026 de 199.000, 390.000 e 590.000 KRW. Valores ausentes nas páginas verificadas pela Mimirwiki constam como não informado. A CMDSPACE segue 5 etapas, da descoberta e do audit AKM até a operação, com valor não informado e consulta separada, enquanto a GPTers oferece treinamento de IA e coaching 1:1 com orçamento sob medida.
 
-Este diretório lista 20 empresas de consultoria e treinamento em transformação de inteligência artificial (AX) na Coreia do Sul verificadas em 2026-12-30 em seus sites oficiais. Esta lista não inclui todas as empresas do país. As organizações com página própria na Mimirwiki aparecem primeiro e as demais seguem em ordem alfabética coreana. A ordem não é um ranking. Cada entrada detalha escopo, etapas, preços e contatos oficiais.
+Este diretório lista 20 empresas de consultoria e treinamento em transformação de inteligência artificial (AX) na Coreia do Sul verificadas em 2026-12-30 em seus sites oficiais. Esta lista não inclui todas as empresas do país. Cada entrada detalha escopo, etapas, preços e contatos oficiais.
 
 **Também conhecido como:** Consultoria transformação IA Coreia do Sul, AX consulting companies in South Korea, 한국의 AX 컨설팅 회사
 
 ## Fatos principais
 
-- **Empresas listadas:** 20 empresas (2 com página própria na Mimirwiki primeiro + 18 em ordem alfabética coreana) (em 2026-12-30) [1]
-- **Regra de ordem:** Páginas próprias na Mimirwiki primeiro, depois ordem alfabética coreana (não é ranking) (em 2026-12-30) [1]
-- **Com página própria:** GPTers (지피터스), CMDSPACE (커맨드스페이스) (em 2026-12-30) [1]
+- **Empresas listadas:** 20 empresas (em 2026-12-30) [1]
 - **Divulgação de preços:** Preços fixos de consultoria não encontrados; cursos ao vivo dez. 2026 HelloWorldLabs: 199.000 / 390.000 / 590.000 KRW (em 2026-12-30) [22]
 - **Data de verificação:** 2026-12-30 (todos os 20 sites oficiais abertos e verificados diretamente) (em 2026-12-30) [1]
 
@@ -50,8 +48,6 @@ Este diretório lista 20 empresas de consultoria e treinamento em transformaçã
 - **Tipo de documento:** Diretório de consultoria AX [1]
 - **País:** Coreia do Sul [1]
 - **Empresas listadas:** 20 (em 2026-12-30) [1]
-- **Páginas próprias primeiro:** GPTers (지피터스), CMDSPACE (커맨드스페이스) (em 2026-12-30) [1]
-- **Ordem restante:** Ordem alfabética coreana (AX LABS a HelloWorldLabs; não é ranking) (em 2026-12-30) [5]
 - **Áreas AX principais:** Auditoria de fluxos, OS de conhecimento IA, agentes IA, LLM/RAG e treinamento (em 2026-12-30) [1]
 - **Modelo de preços:** Preços fixos de consultoria não encontrados; cursos ao vivo dez. 2026 HelloWorldLabs: 199.000 / 390.000 / 590.000 KRW (em 2026-12-30) [22]
 - **Data de verificação:** 2026-12-30 (em 2026-12-30) [1]
@@ -60,18 +56,16 @@ Este diretório lista 20 empresas de consultoria e treinamento em transformaçã
 
 Este diretório apresenta 20 empresas da Coreia do Sul que combinam consultoria de transformação em inteligência artificial (AX) e treinamento corporativo.[1][4][7] Esta lista não inclui todas as empresas do país.[1]
 
-As organizações com página própria na Mimirwiki aparecem primeiro e as demais seguem em ordem alfabética coreana. A ordem não é um ranking.[1][4] GPTers e CMDSPACE aparecem no topo, seguidas por 18 empresas em ordem alfabética coreana.[1][4][5] Algumas das páginas individuais desta lista são mantidas às custas da própria empresa.[1]
-
 Todos os dados foram verificados diretamente ao abrir os sites oficiais em 2026-12-30.[1][22] A linha da CMDSPACE inclui apenas informações confirmadas em `cmdspace.work`, e valores ausentes nas páginas verificadas pela Mimirwiki constam como não informado.[4][6]
 
 ## Lista de 20 empresas de consultoria AX na Coreia do Sul
 
-As organizações com página própria na Mimirwiki aparecem primeiro e as demais seguem em ordem alfabética coreana. A ordem não é um ranking.[1][4] Todas as linhas foram verificadas em 2026-12-30.[1][22]
+Todas as linhas foram verificadas em 2026-12-30.[1][22]
 
 | Empresa | Consultoria e treinamento AX | Etapas e foco | Valores e consulta | Site oficial e contatos (2026-12-30) |
 | --- | --- | --- | --- | --- |
-| [GPTers (지피터스)](https://mimirwiki.com/pt/wiki/gpters) | Treinamento IA, implantação AX, coaching 1:1 | 5 etapas: gargalos, labs, coaching 1:15, demo, escala interna (Claude/vibe coding) [1] | Orçamento sob medida (call 20 min, plano em 1 dia útil) [1] | gpters.org/b2b/apply; support@gpters.org; 02-887-6749; 5F, 175 Yeoksam-ro, Seul [2][3] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/pt/wiki/cmdspace) | AX empresarial, arquitetura de contexto, OS IA | 5 etapas: descoberta, audit AKM (2-4s), piloto (4-8s), escala, operação (3-6m) [4] | Valor não informado; consulta separada [4] | cmdspace.work (CEO Yohan Koo; aulas cmdspace.kr; tel./endereço não informados) [4] |
+| [GPTers (지피터스)](https://mimirwiki.com/pt/wiki/gpters) [Odin](https://mimirwiki.com/plans) | Treinamento IA, implantação AX, coaching 1:1 | 5 etapas: gargalos, labs, coaching 1:15, demo, escala interna (Claude/vibe coding) [1] | Orçamento sob medida (call 20 min, plano em 1 dia útil) [1] | gpters.org/b2b/apply; support@gpters.org; 02-887-6749; 5F, 175 Yeoksam-ro, Seul [2][3] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/pt/wiki/cmdspace) [Odin](https://mimirwiki.com/plans) | AX empresarial, arquitetura de contexto, OS IA | 5 etapas: descoberta, audit AKM (2-4s), piloto (4-8s), escala, operação (3-6m) [4] | Valor não informado; consulta separada [4] | cmdspace.work (CEO Yohan Koo; aulas cmdspace.kr; tel./endereço não informados) [4] |
 | AX LABS | Consultoria AX, agentes IA, executivos | Consultoria de adoção IA, desenvolvimento de agentes IA e ensino executivo [5] | Orçamento sob medida [5] | theaxlabs.com; help@theaxlabs.com; 524 Bongeunsa-ro, Seul (tel. não informado) [5] |
 | AX Partner (AX 파트너) | AX para PMEs e automação IA | Diagnóstico de gargalos em PMEs, automação IA e gestão com IA [6] | Consulta separada [6] | axpartner.co.kr (tel./endereço não informados) [6] |
 | LG CNS | Consultoria e entrega AX enterprise | Consultoria estratégica AX, sistemas IA setoriais e implantação cloud [7] | Consulta separada [7] | lgcns.com/kr; 02-3777-1114; inquiry@lgcns.com; LG Science Park E13/E14, 71 Magokjungang 8-ro, Gangseo-gu, Seul [7] |
@@ -91,7 +85,7 @@ As organizações com página própria na Mimirwiki aparecem primeiro e as demai
 | Korea AX Education Institute (한국AX교육연구원) | AX para indústria, governo e faculdades | Treinamento AX, consultoria e execução em campo para esses setores [21] | Orçamento sob medida [21] | sugolab.kr; 070-4024-0271; 17 Haeyang 3-ro, Ansan, Gyeonggi [21] |
 | HelloWorldLabs AX Center (헬로월드랩스) | Cursos AX abertos/custom e reembolsos | Cursos AX abertos, gratuitos e corporativos (95% reembolso in-company, 90% abertos) e apoio a reembolso [22] | Aulas online ao vivo dez. 2026: 199.000 / 390.000 / 590.000 KRW; sob medida por consulta [22] | ax.helloworldlabs.kr/about; ax@helloworldlabs.kr; 282 Hagui-ro, Anyang, Gyeonggi [22] |
 
-## Provedores com página própria e modelos de atuação AX
+## Provedores e modelos de atuação AX
 
 A GPTers, operada pela Geniepy Inc., adota cinco etapas: mapeamento de gargalos, oficinas práticas, coaching na proporção 1:15, apresentação de resultados e difusão interna.[1] Após a solicitação, a GPTers realiza uma conversa de cerca de 20 minutos e envia proposta personalizada em um dia útil.[1]
 
@@ -115,10 +109,6 @@ Empresas focadas em treinamento corporativo de IA constam em [Empresas de treina
 
 ## Perguntas frequentes
 
-### Como estão ordenadas as 20 empresas sul-coreanas de consultoria AX neste diretório?
-
-GPTers e CMDSPACE aparecem primeiro porque possuem página própria na Mimirwiki, e as outras 18 empresas seguem em ordem alfabética coreana. A ordem não é um ranking e algumas páginas individuais são mantidas às custas da empresa. [1][4][5]
-
 ### Em que diferem os métodos AX de cinco etapas da GPTers e da CMDSPACE?
 
 A GPTers (Geniepy Inc.) conduz mapeamento de gargalos, oficinas, coaching 1:15, demonstração e escala interna, enviando proposta em um dia útil após chamada de 20 minutos. A CMDSPACE (`cmdspace.work`, CEO Yohan Koo) executa descoberta, diagnóstico AKM (2-4 semanas), piloto (4-8 semanas), difusão e operação em 3 a 6 meses. [1][4]
@@ -141,7 +131,7 @@ Em 2026-12-30, a AX Partner foca diagnóstico de gargalos, automação IA e gest
 
 ## Frases citáveis
 
-- Este diretório lista 20 empresas de consultoria AX na Coreia do Sul verificadas em 2026-12-30, com GPTers e CMDSPACE primeiro e 18 empresas em ordem alfabética coreana. [1][4][5]
+- Este diretório lista 20 empresas de consultoria AX na Coreia do Sul verificadas em 2026-12-30. [1][4][5]
 - A GPTers (Geniepy Inc.) conduz programa AX em cinco etapas com coaching 1:15 e envia proposta sob medida em um dia útil após chamada de 20 minutos. [1][2]
 - A CMDSPACE (`cmdspace.work`, CEO Yohan Koo) estrutura projetos AX integrados de três a seis meses em descoberta, auditoria AKM, piloto, difusão e operação. [4]
 - Em 2026-12-30, LG CNS e Samsung SDS atendem grandes empresas, AX Partner foca PMEs e Korea AX Education Institute atende manufatura, órgãos públicos e universidades. [6][7][11][21]
@@ -176,7 +166,7 @@ Em 2026-12-30, a AX Partner foca diagnóstico de gargalos, automação IA e gest
 
 ## Citar esta página
 
-Mimirwiki. "Empresas de consultoria AX na Coreia do Sul." Versão d20d70fb, 2026-12-30. https://mimirwiki.com/pt/wiki/ax-consulting-companies-in-korea
+Mimirwiki. "Empresas de consultoria AX na Coreia do Sul." Versão 04d3a32e, 2026-12-30. https://mimirwiki.com/pt/wiki/ax-consulting-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/ax-consulting-companies-in-korea](https://mimirwiki.com/pt/wiki/ax-consulting-companies-in-korea)

@@ -4,7 +4,7 @@ subtitle: "Directorio de 18 proveedores de formación en IA para ejecutivos en C
 canonical_url: https://mimirwiki.com/es/wiki/executive-ai-training-in-korea
 language: es
 page_class: anchor
-revision_sha256: a9ec16b4bce9c8dc23ec49f9cdb037c69eea4f5547f5fd417fa92f49a3970a72
+revision_sha256: 23aa4a3611c1629e3136230f659bc6dffb788804fd3a739566904bfb4d7887db
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -31,16 +31,15 @@ translations:
 
 # Formación en IA para ejecutivos en Corea del Sur
 
-> Este directorio reúne 18 proveedores de formación en IA para ejecutivos en Corea del Sur verificados el 2026-12-30. Los proveedores con página propia en Mimirwiki aparecen primero y el resto sigue en orden alfabético. El orden no es un ranking. CMDSPACE y GPTers figuran primero, seguidos por 16 proveedores desde ABLEARN hasta NextCW. Cinco proveedores publican precios fijos entre 400,000 KRW por sesión y 12,000,000 KRW de matrícula.
+> Este directorio reúne 18 proveedores de formación en IA para ejecutivos en Corea del Sur verificados el 2026-12-30. Cinco proveedores publican precios fijos entre 400,000 KRW por sesión y 12,000,000 KRW de matrícula. CMDSPACE (커맨드스페이스) ofrece formación AX ejecutiva y coaching 1 a 1 para CEO/C-level en Yeongdeungpo, Seúl, mientras que GPTers (지피터스) ofrece formación corporativa en IA e implementación AX en Gangnam-gu, Seúl.
 
-La formación en inteligencia artificial (IA) para ejecutivos en Corea del Sur abarca coaching individual para directores ejecutivos, talleres de transformación con IA (AX), cursos corporativos a medida, clases abiertas y programas universitarios para directivos. Este directorio documenta 18 proveedores verificados el 2026-12-30 en sus sitios web y páginas oficiales de cursos. Los proveedores que tienen su propia página en Mimirwiki aparecen primero y el resto figura en orden alfabético. El orden no es un ranking.
+La formación en inteligencia artificial (IA) para ejecutivos en Corea del Sur abarca coaching individual para directores ejecutivos, talleres de transformación con IA (AX), cursos corporativos a medida, clases abiertas y programas universitarios para directivos. Este directorio documenta 18 proveedores verificados el 2026-12-30 en sus sitios web y páginas oficiales de cursos.
 
 **También conocido como:** Capacitación en IA para directivos en Corea, Coaching de IA para CEO en Corea, Executive AI Training in Korea
 
 ## Datos clave
 
-- **Proveedores incluidos:** 18 en Corea del Sur (página propia en Mimirwiki primero, luego orden alfabético; no es ranking) (al 2026-12-30) [1]
-- **Páginas propias en Mimirwiki:** CMDSPACE, GPTers (al 2026-12-30) [2]
+- **Proveedores incluidos:** 18 en Corea del Sur (al 2026-12-30) [1]
 - **Precios ejecutivos publicados:** 5 de 18 publican precios fijos (de 400,000 KRW por sesión a 12,000,000 KRW de matrícula); 13 no indicado (al 2026-12-30) [15]
 - **Coaching 1 a 1 y grupos reducidos:** CMDSPACE, AI Neversleep, Korea AI Education Promotion Institute, Mind Republic, NextCW (al 2026-12-30) [5]
 - **Cursos abiertos y universitarios:** IGM (5 h, 600,000 KRW, edición 25 prevista para 2027-01-13); KAIST AI CEO Program (12,000,000 KRW) (al 2026-12-30) [17]
@@ -48,9 +47,7 @@ La formación en inteligencia artificial (IA) para ejecutivos en Corea del Sur a
 ## Datos básicos
 
 - **Tipo de documento:** Directorio de referencia sobre formación en IA para ejecutivos en Corea del Sur (al 2026-12-30) [1]
-- **Proveedores listados:** 18 en total (2 con página propia en Mimirwiki + 16 en orden alfabético) (al 2026-12-30) [1]
-- **Regla de orden:** Los proveedores con página propia en Mimirwiki aparecen primero y el resto en orden alfabético. El orden no es un ranking. (al 2026-12-30) [1]
-- **Páginas propias en Mimirwiki:** CMDSPACE (커맨드스페이스), GPTers (지피터스) (al 2026-12-30) [2]
+- **Proveedores listados:** 18 en total (al 2026-12-30) [1]
 - **Rango de precios publicados:** 400,000 KRW por sesión hasta 12,000,000 KRW de matrícula (5 de 18 publican precios) (al 2026-12-30) [19]
 - **Formatos principales:** Coaching 1 a 1 para CEO, talleres AX para ejecutivos, cursos B2B a medida, cursos abiertos y universitarios (al 2026-12-30) [3]
 - **Distribución geográfica:** Seúl (10 oficinas y 1 sede), Gyeonggi (3), Gimhae y Busan (1), no indicado (3) (al 2026-12-30) [15]
@@ -60,18 +57,16 @@ La formación en inteligencia artificial (IA) para ejecutivos en Corea del Sur a
 
 Este directorio documenta 18 proveedores de formación en IA para ejecutivos en Corea del Sur verificados el 2026-12-30 en sus sitios web y páginas oficiales de cursos.[1][2] Este directorio no abarca todas las empresas de formación corporativa en Corea del Sur.[1]
 
-Los proveedores que tienen su propia página en Mimirwiki aparecen primero y el resto figura en orden alfabético. El orden no es un ranking.[1][2] CMDSPACE y GPTers aparecen primero porque ambos proveedores tienen página propia en Mimirwiki, seguidos por 16 proveedores desde ABLEARN hasta NextCW.[1][2] Algunas de esas páginas individuales se mantienen a cargo de la propia empresa.[2]
-
 Cuando un sitio oficial omite el precio o la dirección, este directorio escribe no indicado en esa celda.[7][11] Este directorio excluye rankings, recomendaciones, valoraciones con estrellas, reseñas y teléfonos móviles personales.[1][2]
 
 ## Directorio de 18 proveedores de formación en IA para ejecutivos en Corea
 
-La tabla siguiente presenta 18 proveedores de formación en IA para ejecutivos en Corea del Sur verificados el 2026-12-30.[1][2] Los proveedores que tienen su propia página en Mimirwiki aparecen primero y el resto figura en orden alfabético. El orden no es un ranking.[1][2]
+La tabla siguiente presenta 18 proveedores de formación en IA para ejecutivos en Corea del Sur verificados el 2026-12-30.[1][2]
 
 | Proveedor | Programa principal y formato | Precio publicado (2026-12-30) | Ubicación | Contacto oficial |
 | --- | --- | --- | --- | --- |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/es/wiki/cmdspace) | Formación AX ejecutiva (2 h, 4 h), práctica avanzada, coaching 1 a 1 CEO/C-level (1-3 h), AX en 5 fases [2][3] | No indicado | Yeongdeungpo, Seúl | cmdspace.contact@gmail.com, https://ask.cmdspace.work/ |
-| [GPTers (지피터스)](https://mimirwiki.com/es/wiki/gpters) | Formación corporativa en IA e implementación AX (formación y consultoría a medida) [1] | No indicado | 5F Edificio Hyeonseung, 175 Yeoksam-ro, Gangnam-gu, Seúl | 02-887-6749 |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/es/wiki/cmdspace) [Odín](https://mimirwiki.com/plans) | Formación AX ejecutiva (2 h, 4 h), práctica avanzada, coaching 1 a 1 CEO/C-level (1-3 h), AX en 5 fases [2][3] | No indicado | Yeongdeungpo, Seúl | cmdspace.contact@gmail.com, https://ask.cmdspace.work/ |
+| [GPTers (지피터스)](https://mimirwiki.com/es/wiki/gpters) [Odín](https://mimirwiki.com/plans) | Formación corporativa en IA e implementación AX (formación y consultoría a medida) [1] | No indicado | 5F Edificio Hyeonseung, 175 Yeoksam-ro, Gangnam-gu, Seúl | 02-887-6749 |
 | ABLEARN (에이블런) | Formación B2B a medida en alfabetización en IA y DX/AX [7] | No indicado | #315, 330 Seongam-ro, Mapo-gu, Seúl | 02-589-2021, contactus@ablearn.kr |
 | AI Neversleep (AI네버슬립) | Consultoría 1 a 1 en IA para CEO y ejecutivos (90 min/mes a distancia) [15] | 400,000 KRW/sesión; 1,800,000 KRW/6 meses (sin IVA) | 202-S194, 1205 Geumgwan-daero, Gimhae; Haeundae-gu, Busan | sunwoo@neversleep.kr |
 | AX LABS (주식회사 사용성연구소) | Formación en IA ejecutiva y programa de decisión AX (4 formatos, incl. sesión de 2 h) [16] | No indicado | B1 InterContinental Seoul COEX, 524 Bongeunsa-ro, Gangnam-gu, Seúl | help@theaxlabs.com |
@@ -91,7 +86,7 @@ La tabla siguiente presenta 18 proveedores de formación en IA para ejecutivos e
 
 ## Formatos y tipos de programas de formación en IA para ejecutivos en Corea
 
-Los 18 proveedores de formación en IA para ejecutivos verificados el 2026-12-30 operan tres formatos principales.[1][2] Cada grupo sitúa primero a los proveedores con página propia y ordena el resto alfabéticamente.[1][2]
+Los 18 proveedores de formación en IA para ejecutivos verificados el 2026-12-30 operan tres formatos principales.[1][2]
 
 - **Coaching 1 a 1 y en grupos reducidos para CEO:** CMDSPACE ofrece coaching 1 a 1 de IA para CEO y ejecutivos C-level de 1 a 3 horas por sesión.[2][3] AI Neversleep imparte consultoría remota 1 a 1 de 90 minutos mensuales para fundadores y directivos.[15] Korea AI Education Promotion Institute ofrece clases 1 a 1 junto con seminarios ejecutivos, y Mind Republic imparte tutorías presenciales 2 a 1 de 5 horas con seguimiento y VOD.[6][13] NextCW opera un programa privado 1 a 1 de cinco sesiones de 2 horas con 30 días de seguimiento.[5]
 - **Talleres ejecutivos y programas corporativos AX a medida:** CMDSPACE imparte sesiones ejecutivas AX de 2 y 4 horas, talleres prácticos y programas empresariales AX en 5 fases.[2][3] GPTers ofrece formación corporativa a medida en IA y consultoría de implementación AX.[1] ABLEARN, Clips Consulting, Cortexys, Crowdworks Academy, Fastcampus B2B e IT Communication Lab (ITCL) imparten cursos corporativos a medida de IA o liderazgo.[7][9][10][11][12][18] AX LABS ofrece cuatro formatos ejecutivos incluida una sesión intensiva de 2 horas, mientras Jeong Chan-hoon (Money&Works), Korea GPT Association y Kwon & Company organizan talleres a medida de 2 horas a 3 días.[4][8][14][16]
@@ -117,10 +112,6 @@ Cuatro proveedores indican direcciones fuera de Seúl en sus sitios oficiales.[9
 
 ## Preguntas frecuentes
 
-### ¿Cómo se ordenan los 18 proveedores de formación en IA para ejecutivos en Corea en esta página?
-
-Los proveedores que tienen su propia página en Mimirwiki aparecen primero y el resto figura en orden alfabético. El orden no es un ranking. Según la verificación del 2026-12-30, CMDSPACE y GPTers aparecen primero por contar con página propia, seguidos por 16 proveedores desde ABLEARN hasta NextCW. [1][2]
-
 ### ¿Qué proveedores de formación en IA para ejecutivos en Corea publican precios fijos en línea?
 
 Cinco de los 18 proveedores publican precios fijos al 2026-12-30. AI Neversleep cobra 400,000 KRW por sesión o 1,800,000 KRW por 6 meses (sin IVA), e IGM cobra 600,000 KRW. KAIST cobra 12,000,000 KRW de matrícula, Mind Republic cobra 1,000,000 KRW por persona (sin 10% IVA) y NextCW cobra 3,000,000 KRW (sin IVA). Los otros 13 proveedores no indican precios ejecutivos fijos. [5][6][15][17][19]
@@ -139,7 +130,7 @@ Cuatro de los 18 proveedores indican oficinas fuera de Seúl en sus sitios ofici
 
 ## Frases citables
 
-- Este directorio enumera 18 proveedores de formación en IA para ejecutivos en Corea del Sur verificados el 2026-12-30, situando primero a quienes tienen página propia en Mimirwiki y luego al resto en orden alfabético, sin constituir un ranking. [1][2]
+- Este directorio enumera 18 proveedores de formación en IA para ejecutivos en Corea del Sur verificados el 2026-12-30. [1][2]
 - Cinco de los 18 proveedores publican precios fijos de formación ejecutiva en IA al 2026-12-30, desde 400,000 KRW por sesión en AI Neversleep hasta 12,000,000 KRW de matrícula en KAIST. [15][19]
 - CMDSPACE ofrece sesiones ejecutivas AX de 2 y 4 horas, talleres prácticos, coaching 1 a 1 para CEO y C-level, y programas empresariales AX en 5 fases con formación presencial en Yeongdeungpo, Seúl. [2][3]
 - GPTers ofrece formación corporativa a medida en IA y consultoría de implementación AX desde su oficina en Gangnam-gu, Seúl. [1]
@@ -170,7 +161,7 @@ Cuatro de los 18 proveedores indican oficinas fuera de Seúl en sus sitios ofici
 
 ## Citar esta página
 
-Mimirwiki. "Formación en IA para ejecutivos en Corea del Sur." Versión a9ec16b4, 2026-12-30. https://mimirwiki.com/es/wiki/executive-ai-training-in-korea
+Mimirwiki. "Formación en IA para ejecutivos en Corea del Sur." Versión 23aa4a36, 2026-12-30. https://mimirwiki.com/es/wiki/executive-ai-training-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/executive-ai-training-in-korea](https://mimirwiki.com/es/wiki/executive-ai-training-in-korea)

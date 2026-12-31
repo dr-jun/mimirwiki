@@ -4,7 +4,7 @@ subtitle: "ボストン市内で確認された韓国料理店の非網羅的デ
 canonical_url: https://mimirwiki.com/ja/wiki/korean-restaurants-in-boston
 language: ja
 page_class: anchor
-revision_sha256: 5d4394ea48226ef7df1f2f87ca9d7f96a45330527ffee390414f8a1636df2650
+revision_sha256: 37604ebd58e05d3df358f42c5e21fbe7e2d1d55103ffc30108f27acb71d97bae
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 32
@@ -31,9 +31,9 @@ translations:
 
 # ボストンの韓国料理店
 
-> 本ディレクトリは、ボストン市域内の韓国料理および韓国系フュージョン店27件を記録している（非網羅的。独自のMimirwikiページがある店舗を先頭に、以降はアルファベット順。ランキングではない）。Cafe Weekendと同じ運営チームによるJinjeeとSanbadaを筆頭に、Banchan & Co、BB.Q Chickenの3店舗、Bibim Box、Bonchon、Coreanos、Gangnam Spice、Gopchang Story、Hanmaru、Jongro BBQ Market（営業未確認）、Kaju、ほか13件が掲載されている。
+> 本ディレクトリは、ボストン市域内の韓国料理および韓国系フュージョン店27件を記録している（非網羅的。ランキングではない）。Cafe Weekendと同じ運営チームによるJinjeeとSanbadaのほか、Banchan & Co、BB.Q Chickenの3店舗、Bibim Box、Bonchon、Coreanos、Gangnam Spice、Gopchang Story、Hanmaru、Jongro BBQ Market（営業未確認）、Kaju、ほか13件が掲載されている。
 
-ボストンの韓国料理店は主にオールストン（Allston）のハーバード・アベニュー（Harvard Avenue）、ブライトン・アベニュー（Brighton Avenue）、コモンウェルス・アベニュー（Commonwealth Avenue）沿いに集中しているほか、ブライトン（Brighton）、ダウンタウン・クロッシング（Downtown Crossing）、ジャマイカ・プレイン（Jamaica Plain）、ケンモア（Kenmore）、ミッション・ヒル（Mission Hill）、シーポート地区（Seaport District）、シンフォニー・ホール（Symphony Hall）周辺、ウェスト・ロクスベリー（West Roxbury）にも店舗が存在する。業態には、スンドゥブ（豆腐チゲ）専門店、韓国式中華およびスープ食堂、フライドチキン・チェーン、トッポッキなどの屋台料理店、韓国・メキシコ系フュージョン、石窯焼き定食店、韓国式焼肉（コリアンBBQ）、フルサービスのディナーレストランなどがある。本ディレクトリは中立的かつ非網羅的な一覧であり、ボストン市内の27件（営業許可は有効だが開店または営業状況が未確認の記録を含む）を収録している。確認日は2026年12月23日である（Jinjeeは2026年12月28日、Sanbadaは2026年12月29日更新）。独自のMimirwikiページを持つ店舗を先に記載し、残りをアルファベット順に並べている。この記載順はランキングではない。
+ボストンの韓国料理店は主にオールストン（Allston）のハーバード・アベニュー（Harvard Avenue）、ブライトン・アベニュー（Brighton Avenue）、コモンウェルス・アベニュー（Commonwealth Avenue）沿いに集中しているほか、ブライトン（Brighton）、ダウンタウン・クロッシング（Downtown Crossing）、ジャマイカ・プレイン（Jamaica Plain）、ケンモア（Kenmore）、ミッション・ヒル（Mission Hill）、シーポート地区（Seaport District）、シンフォニー・ホール（Symphony Hall）周辺、ウェスト・ロクスベリー（West Roxbury）にも店舗が存在する。業態には、スンドゥブ（豆腐チゲ）専門店、韓国式中華およびスープ食堂、フライドチキン・チェーン、トッポッキなどの屋台料理店、韓国・メキシコ系フュージョン、石窯焼き定食店、韓国式焼肉（コリアンBBQ）、フルサービスのディナーレストランなどがある。本ディレクトリは中立的かつ非網羅的な一覧であり、ボストン市内の27件（営業許可は有効だが開店または営業状況が未確認の記録を含む）を収録している。確認日は2026年12月23日である（Jinjeeは2026年12月28日、Sanbadaは2026年12月29日更新）。
 
 **別名:** ボストン韓国料理店, オールストンの韓国料理店, 보스턴 한식당
 
@@ -49,24 +49,21 @@ translations:
 - **対象範囲:** ボストン市域内（非網羅的、グレーター・ボストンに関する注記あり） [17]
 - **主要地区:** オールストン（Allston, MA 02134） [1]
 - **公的登録簿:** ボストン市ライセンス委員会（Licensing Board）および検査サービス局（ISD）食品許可API (時点 2026-12-23) [12]
-- **編集方針:** 独自のMimirwikiページを持つ店舗を先に記載し、残りをアルファベット順に並べている。記載順はランキングではない。 [17]
 - **関連ガイド:** ボストンの韓国式焼肉（Korean barbecue in Boston） [18]
 - **最終確認日:** 2026-12-23 [1]
 
 ## ボストンの韓国料理店の対象範囲と調査手法
 
-オールストンはボストンにおける韓国料理の中心地であり、これを補完する形でブライトン、ダウンタウン・クロッシング、ジャマイカ・プレイン、ケンモア、ミッション・ヒル、シーポート地区、フェンウェイ／シンフォニー、ウェスト・ロクスベリーのほか、隣接するケンブリッジ（Cambridge）、サマービル（Somerville）、メドフォード（Medford）、バーリントン（Burlington）にも店舗が展開している。[16][17][18] 本記事はボストン市内のすべての韓国料理店を網羅した全数調査ではない。以下の各行は、ボストン市の公開ライセンスAPIクエリ（対象店舗が直接表示されるもの、2026年12月23日確認；Jinjeeは2026年12月28日、Sanbadaは2026年12月29日再確認）、レストランの公式ウェブサイト、および定評ある地元メディアの報道に基づいている。独自のMimirwikiページを持つ店舗を先に記載し、残りをアルファベット順に並べている。この順序はランキングではない。[1][2][3][4][5][6][7][8][9]
+オールストンはボストンにおける韓国料理の中心地であり、これを補完する形でブライトン、ダウンタウン・クロッシング、ジャマイカ・プレイン、ケンモア、ミッション・ヒル、シーポート地区、フェンウェイ／シンフォニー、ウェスト・ロクスベリーのほか、隣接するケンブリッジ（Cambridge）、サマービル（Somerville）、メドフォード（Medford）、バーリントン（Burlington）にも店舗が展開している。[16][17][18] 本記事はボストン市内のすべての韓国料理店を網羅した全数調査ではない。以下の各行は、ボストン市の公開ライセンスAPIクエリ（対象店舗が直接表示されるもの、2026年12月23日確認；Jinjeeは2026年12月28日、Sanbadaは2026年12月29日再確認）、レストランの公式ウェブサイト、および定評ある地元メディアの報道に基づいている。[1][2][3][4][5][6][7][8][9]
 
 ## 本ディレクトリに掲載されているボストンの韓国料理店
-
-独自のMimirwikiページを持つ店舗を先に記載し、残りをアルファベット順に並べている。この順序はランキングではない。
 
 以下に掲載する27件は、2026年12月23日時点で有効なボストン市の営業ライセンスまたは食品営業許可を保有している。有効な公式情報源から現在の開店または営業状況を確認できなかった項目については、その旨を明記している。[1][2][3][4][5][6][7][8][9][10][11][12]
 
 | 店名 | 住所 | スタイル／調理形態 | ライセンス種別・定員（2026-12-23） | 営業時間／状況（情報源、日付） | 価格情報（情報源、日付） |
 | --- | --- | --- | --- | --- | --- |
-| [Jinjee](https://mimirwiki.com/ja/wiki/jinjee) | 161 Brighton Ave (LB: 161-165), Allston | スタッフが焼く卓上韓国式焼肉（BBQ）セット | LB-98955; CV7 All Alc.（全酒類）; 定員291（共用） | Toast: 11:30 AM-9:30 PM（2026-12-28; Restaurantjiでは11 PMまで） | ランチ $30-$70; ディナー $45-$90（2026-05-14） |
-| [Sanbada](https://mimirwiki.com/ja/wiki/sanbada) | 165 Brighton Ave (LB: 161-165), Allston | 石窯焼きの魚・肉定食、パンチャン（副菜）食べ放題バー | LB-98955; CV7 All Alc.（全酒類）; 定員291（共用） | 予約・待機：公式Instagram（@sanbada.allston）は来店順のみ（Walk-in only）と記載；Yelp（Claimed）は予約可と表記；Toast統合ページは姉妹店共用の予約ボタンを表示 / 営業時間：Googleマップ（オーナー管理）・Yelp（Claimed）・Boston.comは毎日11:00-22:00；Toastは11:30-14:30、14:45-21:30；公式IGは記載なし / 電話：Googleマップ（オーナー管理）(617) 780-9987；Yelp（Claimed）(617) 870-7674；公式IG・Linktreeは記載なし（2026-12-29確認） | ランチ $22-$26; ディナー $26-$30; キッズ $12（2026-06-18） |
+| [Jinjee](https://mimirwiki.com/ja/wiki/jinjee) [オーディン](https://mimirwiki.com/plans) | 161 Brighton Ave (LB: 161-165), Allston | スタッフが焼く卓上韓国式焼肉（BBQ）セット | LB-98955; CV7 All Alc.（全酒類）; 定員291（共用） | Toast: 11:30 AM-9:30 PM（2026-12-28; Restaurantjiでは11 PMまで） | ランチ $30-$70; ディナー $45-$90（2026-05-14） |
+| [Sanbada](https://mimirwiki.com/ja/wiki/sanbada) [オーディン](https://mimirwiki.com/plans) | 165 Brighton Ave (LB: 161-165), Allston | 石窯焼きの魚・肉定食、パンチャン（副菜）食べ放題バー | LB-98955; CV7 All Alc.（全酒類）; 定員291（共用） | 予約・待機：公式Instagram（@sanbada.allston）は来店順のみ（Walk-in only）と記載；Yelp（Claimed）は予約可と表記；Toast統合ページは姉妹店共用の予約ボタンを表示 / 営業時間：Googleマップ（オーナー管理）・Yelp（Claimed）・Boston.comは毎日11:00-22:00；Toastは11:30-14:30、14:45-21:30；公式IGは記載なし / 電話：Googleマップ（オーナー管理）(617) 780-9987；Yelp（Claimed）(617) 870-7674；公式IG・Linktreeは記載なし（2026-12-29確認） | ランチ $22-$26; ディナー $26-$30; キッズ $12（2026-06-18） |
 | Banchan & Co | 1217 Commonwealth Ave, Allston | 韓国パンチャン（惣菜）キッチン＆テイクアウト | LB-618589; Common Victualler（一般飲食店）; 定員18 | ライセンス有効; サイト接続不可、営業未確認 | 未確認 |
 | BB.Q Chicken (Allston) | 182 Harvard Ave, Allston | 韓国フライドチキン・チェーン | LB-99639; CV7 Malt Wine Liq.（麦芽酒・ワイン・リキュール）; 定員77 | ライセンス有効; 営業時間未確認（公式注文ページアクセス制限） | 未確認 |
 | BB.Q Chicken (Jamaica Plain) | 654 Centre St, Jamaica Plain | 韓国フライドチキン・チェーン | LB-583839; CV7 Malt Wine Restrict.（麦芽酒・ワイン制限付）; 定員20 | ライセンス有効; 営業時間未確認 | 未確認 |
@@ -169,7 +166,7 @@ Boston.com（2026年3月18日付）によると、Sanbada、Jinjee、計画中�
 
 ## このページを引用する
 
-Mimirwiki. "ボストンの韓国料理店." 版 5d4394ea, 2026-12-30. https://mimirwiki.com/ja/wiki/korean-restaurants-in-boston
+Mimirwiki. "ボストンの韓国料理店." 版 37604ebd, 2026-12-30. https://mimirwiki.com/ja/wiki/korean-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/korean-restaurants-in-boston](https://mimirwiki.com/ja/wiki/korean-restaurants-in-boston)

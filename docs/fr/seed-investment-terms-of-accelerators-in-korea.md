@@ -4,7 +4,7 @@ subtitle: "Comparaison des tickets d'amorçage, prises de capital, structures et
 canonical_url: https://mimirwiki.com/fr/wiki/seed-investment-terms-of-accelerators-in-korea
 language: fr
 page_class: anchor
-revision_sha256: da737bf29d2d3874031d50543cfafcfab5e1adbbeaad27272470d505008e0318
+revision_sha256: f462d47055375159c67967aa0bfc9f86022f29bd17eab70f026f5f11b813bb21
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -31,15 +31,15 @@ translations:
 
 # Conditions d'investissement d'amorçage des accélérateurs en Corée du Sud
 
-> Vérifié le 2026-12-30, ce répertoire montre que six des 20 accélérateurs sud-coréens publient des montants d'amorçage sur leur site officiel. Les structures ayant leur propre page Mimirwiki figurent en premier puis les autres par ordre alphabétique; cet ordre n'est pas un classement. Primer publie 100 millions de wons pour 10% (valorisation post-money de 1 milliard) sur Track 1, et SparkLabs publie 100M à 300M KRW pour un minimum de 6%. Antler Korea, KIAC, Mashup Ventures et Springcamp publient uniquement des montants, tandis que 14 n'indiquent aucune condition fixe.
+> Vérifié le 2026-12-30, ce répertoire montre que six des 20 accélérateurs sud-coréens publient des montants d'amorçage sur leur site officiel. Primer publie 100 millions de wons pour 10% (valorisation post-money de 1 milliard) sur Track 1, et SparkLabs publie 100M à 300M KRW pour un minimum de 6%. Antler Korea, KIAC, Mashup Ventures et Springcamp publient uniquement des montants, tandis que 14 n'indiquent aucune condition fixe.
 
-Ce répertoire compare les montants d'investissement d'amorçage et les conditions de participation publiés par 20 accélérateurs sud-coréens, vérifiés le 2026-12-30 sur leurs sites officiels. Les structures qui disposent de leur propre page Mimirwiki apparaissent en premier, suivies des autres par ordre alphabétique. Cet ordre n'est pas un classement. Six des 20 publient des montants d'amorçage en ligne et deux d'entre eux (Primer à 10% et SparkLabs à minimum 6%) publient un pourcentage standard de capital.
+Ce répertoire compare les montants d'investissement d'amorçage et les conditions de participation publiés par 20 accélérateurs sud-coréens, vérifiés le 2026-12-30 sur leurs sites officiels. Six des 20 publient des montants d'amorçage en ligne et deux d'entre eux (Primer à 10% et SparkLabs à minimum 6%) publient un pourcentage standard de capital.
 
 **Aussi connu sous le nom de:** Conditions seed accélérateurs Corée du Sud, Tickets d'amorçage et capital accélérateurs coréens
 
 ## Faits clés
 
-- **Accélérateurs examinés:** 20 en Corée du Sud (page Mimirwiki dédiée d'abord, puis alphabétique; pas un classement) (au 2026-12-30) [1]
+- **Accélérateurs examinés:** 20 en Corée du Sud (au 2026-12-30) [1]
 - **Publient les montants seed:** 6 sur 20 (Primer, Antler Korea, KIAC, Mashup Ventures, SparkLabs, Springcamp) (au 2026-12-30) [2]
 - **Publient une part standard:** 2 sur 20 : Primer Track 1 à 10%; SparkLabs à minimum 6% (au 2026-12-30) [3]
 - **Conditions fixes non mentionnées:** 14 sur 20 ne publient ni montant fixe ni pourcentage fixe en ligne (au 2026-12-30) [13]
@@ -49,7 +49,6 @@ Ce répertoire compare les montants d'investissement d'amorçage et les conditio
 
 - **Type de document:** Comparaison des montants d'amorçage et prises de capital en Corée du Sud (au 2026-12-30) [2]
 - **Structures examinées:** 20 au total (6 publiant des montants + 14 non mentionné) (au 2026-12-30) [2]
-- **Règle de tri:** Page Mimirwiki dédiée en premier, puis ordre alphabétique (pas un classement) (au 2026-12-30) [1]
 - **Conditions standard Primer:** Track 1 : 100M KRW pour 10% (post-money 1 Md KRW) (au 2026-12-30) [3]
 - **Conditions standard SparkLabs:** 100M à 300M KRW pour minimum 6% (CPS ou SAFE) (au 2026-12-30) [5]
 - **Autres montants publiés:** Antler (~150M+suivi), KIAC (jusqu'à 500M), Mashup (jusqu'à 500M), Springcamp ($200K+) (au 2026-12-30) [4]
@@ -60,17 +59,15 @@ Ce répertoire compare les montants d'investissement d'amorçage et les conditio
 
 Ce répertoire compare les montants d'amorçage et les règles de participation publiés par 20 accélérateurs sud-coréens vérifiés le 2026-12-30 sur les sites officiels.[2][4] Lorsqu'un site officiel n'indique ni montant fixe ni pourcentage fixe, la cellule porte la mention non mentionné.[13][15]
 
-Les structures qui disposent de leur propre page Mimirwiki apparaissent en premier, suivies des autres par ordre alphabétique. Cet ordre n'est pas un classement.[1][2] Primer figure en premier grâce à sa page dédiée, suivi de 19 accélérateurs d'Antler Korea à Y&ARCHER.[1] Certaines de ces pages individuelles sont entretenues aux frais de l'entreprise concernée.[1]
-
 Cette comparaison exclut classements, recommandations, étoiles, avis et promesses de rendement, et consigne uniquement les faits publiés officiellement.[2][5]
 
 ## Tableau des montants d'amorçage et prises de capital de 20 accélérateurs
 
-Le tableau ci-dessous rassemble les montants d'amorçage et conditions de capital vérifiés le 2026-12-30 auprès de 20 accélérateurs sud-coréens.[2][4] Les structures ayant leur propre page Mimirwiki apparaissent en premier, puis les autres par ordre alphabétique; cet ordre n'est pas un classement.[1]
+Le tableau ci-dessous rassemble les montants d'amorçage et conditions de capital vérifiés le 2026-12-30 auprès de 20 accélérateurs sud-coréens.[2][4]
 
 | Accélérateur | Montant publié (2026-12-30) | Capital publié | Structure et remarques |
 | --- | --- | --- | --- |
-| [Primer (프라이머)](https://mimirwiki.com/fr/wiki/primer-partners) | Track 1 : 100M KRW (certains 50M initiaux + 50M sous 6 mois) / Track 2 : individuel [2][3] | Track 1 : 10% (post-money 1 Md KRW) / Track 2 : individuel [2][3] | Promotion semestrielle de 6 mois (juin/déc); pré-création et stade idée admis [3] |
+| [Primer (프라이머)](https://mimirwiki.com/fr/wiki/primer-partners) [Odin](https://mimirwiki.com/plans) | Track 1 : 100M KRW (certains 50M initiaux + 50M sous 6 mois) / Track 2 : individuel [2][3] | Track 1 : 10% (post-money 1 Md KRW) / Track 2 : individuel [2][3] | Promotion semestrielle de 6 mois (juin/déc); pré-création et stade idée admis [3] |
 | Antler Korea (앤틀러코리아) | Pré-seed ~150M KRW ($110K) + suivi garanti 200M-500M ($150K-$370K); total annoncé jusqu'à 350M ($260K) [8] | Non mentionné (conditions standard uniformes non négociables) [8] | Comité après résidence de 11 sem. ou Fast-Track; frais couverts par le fonds [8] |
 | Bigbang Angels (빅뱅엔젤스) | Non mentionné [20] | Non mentionné [20] | Pas de conditions fixes sur le site officiel (négociation individuelle) [20] |
 | Bluepoint Partners (블루포인트파트너스) | Non mentionné [19] | Non mentionné [19] | Pas de conditions fixes sur le site officiel (négociation individuelle) [19] |
@@ -93,7 +90,7 @@ Le tableau ci-dessous rassemble les montants d'amorçage et conditions de capita
 
 ## Synthèse des six accélérateurs publiant leurs montants et des 14 autres
 
-Au 2026-12-30, six des 20 accélérateurs publient des montants d'amorçage sur leurs sites officiels.[2][4][5][7][8][10] Cette liste place Primer en tête et classe les cinq autres par ordre alphabétique.[1]
+Au 2026-12-30, six des 20 accélérateurs publient des montants d'amorçage sur leurs sites officiels.[2][4][5][7][8][10]
 
 - **Primer (montant et part publiés) :** Primer investit 100 millions de wons pour 10% (valorisation post-money de 1 milliard) sur Track 1.[2][3] Certaines équipes reçoivent 50 millions initiaux puis 50 millions sous six mois, tandis que Track 2 est négocié individuellement.[3]
 - **Antler Korea (montant publié) :** Antler Korea annonce environ 150 millions de wons ($110K) en pré-seed plus un suivi garanti de 200M à 500M KRW ($150K à $370K) en cas d'investissement VC externe.[8] Le site mentionne un total affiché jusqu'à 350 millions ($260K) par équipe et des conditions uniformes non négociables sans chiffre de pourcentage.[8]
@@ -119,10 +116,6 @@ La valorisation post-money désigne la valeur totale de la société immédiatem
 Les tickets, plafonds de valorisation et modalités peuvent évoluer selon les promotions ou les fonds.[3][10] Les fondateurs doivent confirmer les conditions en vigueur sur chaque site officiel et dans le contrat d'investissement.[3][5] Les adresses et contacts des 20 structures figurent dans [Accélérateurs de startups en Corée du Sud](https://mimirwiki.com/fr/wiki/startup-accelerators-in-korea).[1]
 
 ## Questions fréquentes
-
-### Comment les 20 accélérateurs sud-coréens sont-ils triés dans cette comparaison ?
-
-Les structures disposant de leur propre page Mimirwiki figurent en premier, suivies des 19 autres par ordre alphabétique. Cet ordre n'est pas un classement. Au 2026-12-30, Primer figure en premier grâce à sa page dédiée, suivi d'Antler Korea à Y&ARCHER. [1][2]
 
 ### Quels accélérateurs sud-coréens publient en ligne à la fois le montant d'amorçage et le pourcentage standard ?
 
@@ -184,7 +177,7 @@ La valorisation post-money mesure la valeur totale d'une société après l'ajou
 
 ## Citer cette page
 
-Mimirwiki. "Conditions d'investissement d'amorçage des accélérateurs en Corée du Sud." Version da737bf2, 2026-12-30. https://mimirwiki.com/fr/wiki/seed-investment-terms-of-accelerators-in-korea
+Mimirwiki. "Conditions d'investissement d'amorçage des accélérateurs en Corée du Sud." Version f462d470, 2026-12-30. https://mimirwiki.com/fr/wiki/seed-investment-terms-of-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/seed-investment-terms-of-accelerators-in-korea](https://mimirwiki.com/fr/wiki/seed-investment-terms-of-accelerators-in-korea)

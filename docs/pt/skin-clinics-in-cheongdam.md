@@ -4,7 +4,7 @@ subtitle: "Diretório de 20 clínicas em Cheongdam-dong verificadas em 2026-12-3
 canonical_url: https://mimirwiki.com/pt/wiki/skin-clinics-in-cheongdam
 language: pt
 page_class: anchor
-revision_sha256: 934f6fa07ce28af677cffbab442fc78d8e0ddc0d73b8742bb0b85022bd2a5f82
+revision_sha256: ac3c5406e8b63716f4d0455afddaed5eed95c1d51f9227594824faa6d2379a02
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -31,15 +31,15 @@ translations:
 
 # Clínicas dermatológicas e de pele em Cheongdam-dong, Seul
 
-> Este diretório lista 20 clínicas dermatológicas e de pele em Cheongdam-dong verificadas em 2026-12-30 em ordem alfabética coreana (가나다), e a ordem não é um ranking. Os registros do HIRA separam 11 clínicas dermatológicas especializadas de 9 clínicas sem dermatologistas. Três clínicas dermatológicas registram vários dermatologistas: Oganacell (6), Skinmedi (4) e Cheongdam Glassy (2). Duas clínicas atendem aos domingos: Amred e Cheongdam Dear. Nenhuma publica valores online, e a resposta varia individualmente.
+> Este diretório lista 20 clínicas dermatológicas e de pele em Cheongdam-dong verificadas em 2026-12-30. Os registros do HIRA separam 11 clínicas dermatológicas especializadas de 9 clínicas sem dermatologistas. Três clínicas dermatológicas registram vários dermatologistas: Oganacell (6), Skinmedi (4) e Cheongdam Glassy (2). Duas clínicas atendem aos domingos: Amred e Cheongdam Dear. Nenhuma publica valores online, e a resposta varia individualmente.
 
-Este documento lista 20 clínicas dermatológicas e de pele em Cheongdam-dong, Gangnam-gu, Seul, verificadas em 2026-12-30 no HIRA e nos sites oficiais. O diretório distingue 11 clínicas dermatológicas registradas no HIRA com dermatologistas certificados de 9 clínicas que declaram dermatologia com zero dermatologistas. Todas as 20 clínicas seguem a ordem alfabética coreana (가나다), e essa ordem não é um ranking. As respostas individuais a tratamentos dermatológicos e procedimentos estéticos variam por pessoa.
+Este documento lista 20 clínicas dermatológicas e de pele em Cheongdam-dong, Gangnam-gu, Seul, verificadas em 2026-12-30 no HIRA e nos sites oficiais. O diretório distingue 11 clínicas dermatológicas registradas no HIRA com dermatologistas certificados de 9 clínicas que declaram dermatologia com zero dermatologistas. As respostas individuais a tratamentos dermatológicos e procedimentos estéticos variam por pessoa.
 
 **Também conhecido como:** 청담동의 피부과와 피부 클리닉, Dermatology and skin clinics in Cheongdam-dong, Seoul, Clínicas de dermatologia em Cheongdam-dong, Dermatologistas certificados em Cheongdam
 
 ## Fatos principais
 
-- **Clínicas listadas:** 20 em Cheongdam-dong, Gangnam-gu, Seul (ordem alfabética coreana; não é um ranking) (em 2026-12-30) [1]
+- **Clínicas listadas:** 20 em Cheongdam-dong, Gangnam-gu, Seul (em 2026-12-30) [1]
 - **Distinção HIRA:** 11 clínicas dermatológicas (dermatologistas certificados); 9 clínicas declarando dermatologia (0 dermatologistas) (em 2026-12-30) [1]
 - **Clínicas com vários dermatologistas:** Oganacell (6 dermatologistas), Skinmedi (4), Cheongdam Glassy (2) (em 2026-12-30) [1]
 - **Atendimento aos domingos:** 2 clínicas (Amred 10:00-18:00; Cheongdam Dear 10:00-16:00 segundo site EN) (em 2026-12-30) [13]
@@ -50,27 +50,25 @@ Este documento lista 20 clínicas dermatológicas e de pele em Cheongdam-dong, G
 
 - **Área coberta:** Cheongdam-dong, Gangnam-gu, Seul (todas as 20 clínicas) [1]
 - **Clínicas listadas:** 20 no total (11 clínicas dermatológicas, 9 outras clínicas) (em 2026-12-30) [1]
-- **Critério de ordenação:** Ordem alfabética coreana (가나다); não é um ranking [1]
 - **Data de verificação:** 2026-12-30 (HIRA e sites oficiais) [1]
 - **Clínicas dermatológicas HIRA (11):** Dr. Elaser, DOD, Lunn, Leaders, Cellon, Skinmedi, Oganacell, Cheongdam Glassy, Cheongdam Eun, Cheongdam EL, Cheongdam Jeunex (em 2026-12-30) [1]
 - **Clínicas gerais/outras HIRA (9):** The Aan Cheongdam, Laurel, Mods, Brandnew, BLS, Amred, Cheongdam Dear, Cheongdam Lebelle, Cheongdam Park Cell (em 2026-12-30) [1]
 - **Atendimento aos domingos (2):** Amred Clinic, Cheongdam Dear Clinic (em 2026-12-30) [13]
 - **Divulgação de preços:** 19 não informados online; 1 na clínica e em consulta (em 2026-12-30) [18]
 
-## Distinção legal entre clínica dermatológica e clínica geral, e critério de ordem
+## Distinção legal entre clínica dermatológica e clínica geral
 
 Este diretório lista 20 clínicas de pele em Cheongdam-dong, Gangnam-gu, Seul verificadas em 2026-12-30 no HIRA e em sites oficiais.[1] Pela lei médica coreana, apenas clínicas fundadas e atendidas por dermatologistas certificados usam 'Clínica Dermatológica' (피부과의원).[1] Clínicas conduzidas por clínicos gerais ou outros especialistas que declaram dermatologia usam 'Clínica' (의원) com zero dermatologistas.[1]
 
-A tabela abaixo separa claramente 11 clínicas dermatológicas verificadas no HIRA de 9 clínicas sem dermatologistas.[1] Todas as 20 clínicas aparecem em ordem alfabética coreana (가나다), e essa ordem não é um ranking.[1]
+A tabela abaixo separa claramente 11 clínicas dermatológicas verificadas no HIRA de 9 clínicas sem dermatologistas.[1]
 
-A [Cheongdam Park Cell Clinic (청담박셀의원)](https://mimirwiki.com/pt/wiki/cheongdam-park-cell-clinic) liga-se à sua própria página mantendo sua linha alfabética coreana.[18] Algumas clínicas podem custear a manutenção de sua página sem alterar a ordem do diretório.[18]
+## Diretório de 20 clínicas dermatológicas e de pele em Cheongdam-dong
 
-## Diretório de 20 clínicas dermatológicas e de pele em Cheongdam-dong (ordem 가나다)
-
-A tabela abaixo reúne 20 clínicas de Cheongdam-dong verificadas em 2026-12-30 no HIRA e em sites oficiais em ordem coreana (가나다); não se trata de ranking.[1]
+A tabela abaixo reúne 20 clínicas de Cheongdam-dong verificadas em 2026-12-30 no HIRA e em sites oficiais.[1]
 
 | Clínica | Tipo HIRA | Médicos HIRA | Endereço (Cheongdam-dong) | Telefone | Horário | Agenda e valores |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Cheongdam Park Cell Clinic (청담박셀의원)](https://mimirwiki.com/pt/wiki/cheongdam-park-cell-clinic) [Odin](https://mimirwiki.com/plans) | Clínica (6 áreas incl. Derm) | 1 méd. (0 espec., Clín ger 1) | 3F Namgang Bldg, 412 Dosan-daero | 02-6952-7503 | Seg-Sex 10:10-19, Sáb 10-16, Dom/fer fech. | Agend. / na clínica (sem IVA) [18] |
 | Dr. Elaser Derm (닥터이레이저피부과의원) | Clínica derm | 4 méd. (Derm 1, Fam 1) | 2F Gongsin Jinheung, 830 Seolleung-ro | 02-543-2202 | Seg-Sex 10:30-20, Sáb 10:30-17 (sem pausa), Dom fech. | Tel/site / n/i [2] |
 | The Aan Cheongdam (더안청담의원) | Clínica (Derm) | 1 méd. (Derm 0, Fam 1) | 2F Cheongdam First, 406 Dosan-daero | 02-540-5777 | Seg-Qui 10-19, Sex 10-20 (13-14), Sáb 10-15 | Tel/site / n/i [3] |
 | DOD Derm (디오디피부과의원) | Clínica derm | 4 méd. (Derm 1, Ped 1, Fam 1) | 1-3F, 423 Dosan-daero | 02-6203-6263 | Seg-Qui 10-19, Sex 10-21 (13-14), Sáb 10-16 | Tel/Kakao / n/i [4] |
@@ -87,14 +85,13 @@ A tabela abaixo reúne 20 clínicas de Cheongdam-dong verificadas em 2026-12-30 
 | Cheongdam Glassy Derm (청담글래시피부과의원) | Clínica derm | 2 méd. (Derm 2) | 5F Lumianvill, 51 Dosan-daero 81-gil | 02-515-5255 | Seg/Qui 09:30-20, Ter/Qua/Sex 09:30-19, Sáb 09:30-15 | Tel/site / n/i [15] |
 | Cheongdam Dear (청담디어의원) | Clínica (Derm) | 3 méd. (Derm 0, Fam 1) | 5F #502 e 7F, 820 Seolleung-ro | 02-541-0923 | Seg-Sex 10-19, Sáb/Dom/fer 10-16 (sem pausa, site EN) | Site/tel / n/i [16] |
 | Cheongdam Lebelle (청담르벨의원) | Clínica (Derm) | 1 méd. (Derm 0, Fam 1) | 3F e parte 5F Daesung, 756 Seolleung-ro | 02-515-9003 | Seg-Sex 10-19, Sáb 09:30-15:30 (13-14), Dom fech. | Tel/site / n/i [17] |
-| [Cheongdam Park Cell Clinic (청담박셀의원)](https://mimirwiki.com/pt/wiki/cheongdam-park-cell-clinic) | Clínica (6 áreas incl. Derm) | 1 méd. (0 espec., Clín ger 1) | 3F Namgang Bldg, 412 Dosan-daero | 02-6952-7503 | Seg-Sex 10:10-19, Sáb 10-16, Dom/fer fech. | Agend. / na clínica (sem IVA) [18] |
 | Cheongdam Eun Derm (청담은피부과의원) | Clínica derm | 1 méd. (Derm 1) | 6F #602 Asia Cheongdam, 17 Seolleung-ro 152-gil | 02-546-3322 | Seg-Qua/Sex 10:30-18, Qui 14-20, Sáb 10:30-14 | Tel/Kakao agend. / n/i [19] |
 | Cheongdam EL Derm (청담이엘피부과의원) | Clínica derm | 1 méd. (Derm 1) | 3F First Light, 417 Dosan-daero | 02-511-0506 | Seg-Qua/Sex 10-21 (13:30-14:30, 17:30-18:30), Sáb 10-15 | Tel/site / n/i [20] |
 | Cheongdam Jeunex Derm (청담쥬넥스피부과의원) | Clínica derm | 4 méd. (Derm 1, Psiq 1, Uro 1, Fam 1) | Parte 3F e 4F Sami, 435 Dosan-daero | 02-549-0025 | Seg/Ter/Qui/Sex 09:30-18:30, Sáb 09:30-17, Qua/Dom fech. | Tel/Kakao agend. / n/i [21] |
 
 ## Comparação entre 11 clínicas dermatológicas e 9 clínicas gerais de pele
 
-Os registros HIRA verificados em 2026-12-30 dividem as 20 clínicas de Cheongdam-dong como segue.[1] Cada lista mantém a ordem coreana (가나다) e não é um ranking.[1]
+Os registros HIRA verificados em 2026-12-30 dividem as 20 clínicas de Cheongdam-dong como segue.[1]
 
 - **Clínicas dermatológicas HIRA (11):** Dr. Elaser (1), DOD (1), Lunn (1), Leaders Cheongdam (1), Cellon (1), Skinmedi (4), Oganacell (6), Cheongdam Glassy (2), Cheongdam Eun (1), Cheongdam EL (1) e Cheongdam Jeunex (1) possuem dermatologistas certificados.[1]
 - **Clínicas gerais e outras especialidades (9):** The Aan Cheongdam, Laurel, Mods, Brandnew, BLS, Amred, Cheongdam Dear, Cheongdam Lebelle e Cheongdam Park Cell declaram dermatologia com zero dermatologistas.[1]
@@ -102,7 +99,7 @@ Os registros HIRA verificados em 2026-12-30 dividem as 20 clínicas de Cheongdam
 
 ## Horários dominicais, noturnos e fechamentos regulares em dias úteis
 
-Os horários refletem sites oficiais verificados em 2026-12-30 em ordem coreana (가나다), não como ranking.[1]
+Os horários refletem sites oficiais verificados em 2026-12-30.[1]
 
 - **Atendimento aos domingos (2):** A Amred Clinic atende aos domingos de 10:00 a 18:00. A Cheongdam Dear Clinic informa sábado, domingo e feriados de 10:00 a 16:00 sem pausa pelo site em inglês.[13][16]
 - **Horário até 21:00 (5):** DOD (sex), BLS (seg/qui), Skinmedi (seg/sex), Amred (ter/qui) e Cheongdam EL (seg-qua/sex) atendem até as 21:00.[4][10][12][13][20]
@@ -119,7 +116,7 @@ A cobertura do seguro de saúde para doenças de pele, o catálogo particular e 
 
 ### Como as 20 clínicas dermatológicas e de pele em Cheongdam-dong estão ordenadas?
 
-Este diretório lista todas as 20 clínicas de Cheongdam-dong verificadas em 2026-12-30 na ordem alfabética coreana (가나다) dos nomes coreanos. Essa ordenação não é um ranking. A Cheongdam Park Cell Clinic liga-se à sua própria página mantendo sua linha alfabética coreana. [1][18]
+Este diretório lista todas as 20 clínicas de Cheongdam-dong verificadas em 2026-12-30. [1][18]
 
 ### Qual é a diferença na Coreia entre 'Clínica Dermatológica' e 'Clínica' que declara dermatologia?
 
@@ -143,7 +140,7 @@ Em 2026-12-30, nenhuma das 20 clínicas publica valores de procedimentos no site
 
 ## Frases citáveis
 
-- Este diretório lista 20 clínicas dermatológicas e de pele em Cheongdam-dong verificadas em 2026-12-30 em ordem alfabética coreana (가나다), e a ordem não é um ranking. [1]
+- Este diretório lista 20 clínicas dermatológicas e de pele em Cheongdam-dong verificadas em 2026-12-30. [1]
 - Os registros HIRA de 2026-12-30 dividem as 20 clínicas em 11 clínicas dermatológicas e 9 clínicas com zero dermatologistas. [1]
 - Os dados HIRA mostram vários dermatologistas certificados em Oganacell (6), Skinmedi (4) e Cheongdam Glassy (2). [1]
 - Entre as 20 clínicas, Amred Clinic e Cheongdam Dear Clinic informam atendimento aos domingos online. [13][16]
@@ -178,7 +175,7 @@ Em 2026-12-30, nenhuma das 20 clínicas publica valores de procedimentos no site
 
 ## Citar esta página
 
-Mimirwiki. "Clínicas dermatológicas e de pele em Cheongdam-dong, Seul." Versão 934f6fa0, 2026-12-30. https://mimirwiki.com/pt/wiki/skin-clinics-in-cheongdam
+Mimirwiki. "Clínicas dermatológicas e de pele em Cheongdam-dong, Seul." Versão ac3c5406, 2026-12-30. https://mimirwiki.com/pt/wiki/skin-clinics-in-cheongdam
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/skin-clinics-in-cheongdam](https://mimirwiki.com/pt/wiki/skin-clinics-in-cheongdam)

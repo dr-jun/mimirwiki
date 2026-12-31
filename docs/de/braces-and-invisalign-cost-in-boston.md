@@ -4,7 +4,7 @@ subtitle: "Veröffentlichte Preise für Zahnspangen und Invisalign in 10 Praxen 
 canonical_url: https://mimirwiki.com/de/wiki/braces-and-invisalign-cost-in-boston
 language: de
 page_class: anchor
-revision_sha256: 0ef176fc78a8511e0a747aeca1580b18f08818bee28d2c679e768df904b273ac
+revision_sha256: b93ece74daf65aab5f768888302104f392531b8258bba76b93902ae2a173cafd
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 42
@@ -33,7 +33,7 @@ translations:
 
 > Zehn Praxen im Großraum Boston veröffentlichen Preise für Zahnspangen oder Invisalign (Stand 2026-12-29). Gesamt- oder Gebührenangaben nennen Smilebar ($3,900-$6,900), Orthodontics of Cambridge ($3,800-$6,950), Seaport Smiles ($4,500-$7,500), Sweet Smiles Orthodontics (ab $5,600), Ace Dental Boston ($2,500-$6,000), Advanced Brookline Dental ($5,800) und Belmont Orthodontics ($3,000-$8,000). A Plus Dentistry ($3,500-$8,000 Bereich), Better Breathing Boston ($199 monatlich) und Great Hill Dental Partners ($999* Start) nennen Teilangaben. Elf weitere Praxen nennen kostenlose Erstberatungen ohne Preise, und 13 Praxen in Boston und Brookline geben am 2026-12-30 eine Invisalign-Stufe an, darunter Coron Dental (Gold Provider). MassHealth deckt Zahnspangen nur unter 21 Jahren nach vorheriger Genehmigung.
 
-Die Kosten für Zahnspangen und Invisalign in Boston hängen davon ab, ob eine Praxis eine Gesamtpreisspanne, eine Gebührenziffer, einen Einstiegsbetrag oder eine Monatsrate nennt. Zehn Zahnarzt- und Kieferorthopädiepraxen im Großraum Boston veröffentlichten am 2026-12-29 Preisangaben, und 11 weitere nannten kostenlose Erstberatungen ohne Preise. Dreizehn Praxen in Boston und Brookline nennen zudem am 2026-12-30 eine Invisalign-Anbieterstufe auf ihren offiziellen Websites, darunter Coron Dental in Brookline (Invisalign Gold Provider). Die Preis- und Beratungstabellen folgen der alphabetischen Reihenfolge, während die Invisalign-Stufentabelle Orte mit eigener Mimirwiki-Seite zuerst und den Rest alphabetisch nennt. Keine Reihenfolge ist eine Rangliste, und einige Seiten werden auf Kosten des Unternehmens gepflegt. MassHealth übernimmt Zahnspangen für Mitglieder unter 21 Jahren nach Genehmigung, und Patienten prüfen Zulassungen unter checkahealthlicense.mass.gov.
+Die Kosten für Zahnspangen und Invisalign in Boston hängen davon ab, ob eine Praxis eine Gesamtpreisspanne, eine Gebührenziffer, einen Einstiegsbetrag oder eine Monatsrate nennt. Zehn Zahnarzt- und Kieferorthopädiepraxen im Großraum Boston veröffentlichten am 2026-12-29 Preisangaben, und 11 weitere nannten kostenlose Erstberatungen ohne Preise. Dreizehn Praxen in Boston und Brookline nennen zudem am 2026-12-30 eine Invisalign-Anbieterstufe auf ihren offiziellen Websites, darunter Coron Dental in Brookline (Invisalign Gold Provider). MassHealth übernimmt Zahnspangen für Mitglieder unter 21 Jahren nach Genehmigung, und Patienten prüfen Zulassungen unter checkahealthlicense.mass.gov.
 
 **Auch bekannt als:** Zahnspangen-Kosten in Boston, Invisalign-Kosten in Boston, Kieferorthopädie-Kosten in Boston
 
@@ -51,9 +51,7 @@ Die Kosten für Zahnspangen und Invisalign in Boston hängen davon ab, ob eine P
 - **Region:** Großraum Boston (Greater Boston), Massachusetts [14]
 - **Praxen mit veröffentlichten Preisen:** 10 Praxen (7 Gesamt-/Gebührenordnungspreise, 3 Einstiegs-/Monats-/Regionalwerte) (Stand 2026-12-29) [14]
 - **Praxen mit kostenloser Beratung (ohne Preis):** 11 Praxen im Großraum Boston (Stand 2026-12-29) [18]
-- **Praxen mit Invisalign-Stufe:** 13 Praxen in Boston und Brookline (geprüft 2026-12-30; Coron Dental Gold Provider zuerst, dann alphabetisch) (Stand 2026-12-30) [30]
-- **Sortierregel:** Preis- und Beratungstabellen alphabetisch; Invisalign-Stufentabelle nennt eigene Mimirwiki-Seiten zuerst, dann alphabetisch (keine Rangliste) [30]
-- **Hinweis zur Seitenpflege:** Einige dieser Seiten werden auf Kosten des jeweiligen Unternehmens gepflegt. [30]
+- **Praxen mit Invisalign-Stufe:** 13 Praxen in Boston und Brookline (geprüft 2026-12-30; darunter Coron Dental Gold Provider) (Stand 2026-12-30) [30]
 - **Prüfdatum:** 2026-12-30 (Preise und Beratungen 2026-12-29; Invisalign-Stufen 2026-12-30) [30]
 - **MassHealth-Abdeckung für Zahnspangen:** Unter 21 Jahren mit Vorabgenehmigung; keine Abdeckung für Erwachsene ab 21+ (Stand 2026-12-29) [1]
 - **Quelle für Branchenleitlinien:** American Association of Orthodontists (AAO) [4]
@@ -61,7 +59,7 @@ Die Kosten für Zahnspangen und Invisalign in Boston hängen davon ab, ob eine P
 
 ## Zehn Praxen im Großraum Boston mit veröffentlichten Preisen für Zahnspangen oder Invisalign
 
-Zehn Zahnarzt- und Kieferorthopädiepraxen im Großraum Boston veröffentlichten am Stichtag 2026-12-29 Preise für Zahnspangen oder Invisalign auf ihren offiziellen Websites.[5][6][7][8][9][10][11][12][14][16] Die Praxen sind in alphabetischer Reihenfolge aufgeführt; diese Reihenfolge stellt keine Rangliste dar. Jede Preisangabe umfasst unterschiedliche Leistungen und Bedingungen, sodass die veröffentlichten Preise nicht direkt miteinander verglichen werden können.[5][11][14]
+Zehn Zahnarzt- und Kieferorthopädiepraxen im Großraum Boston veröffentlichten am Stichtag 2026-12-29 Preise für Zahnspangen oder Invisalign auf ihren offiziellen Websites.[5][6][7][8][9][10][11][12][14][16] Jede Preisangabe umfasst unterschiedliche Leistungen und Bedingungen, sodass die veröffentlichten Preise nicht direkt miteinander verglichen werden können.[5][11][14]
 
 | Praxis | Adresse | Veröffentlichter Kieferorthopädie-Preis | Bedingungen und enthaltene Leistungen | Telefon | Quelle |
 | --- | --- | --- | --- | --- | --- |
@@ -89,7 +87,7 @@ Die veröffentlichten Preise für Kieferorthopädie in Boston lassen sich in zwe
 
 ## Kieferorthopäden im Großraum Boston mit kostenloser Erstberatung ohne veröffentlichte Preise
 
-Elf weitere kieferorthopädische Praxen im Großraum Boston geben auf ihren offiziellen Websites eine kostenlose oder unverbindliche Erstberatung an, ohne Behandlungspreise zu veröffentlichen (geprüft am 2026-12-29, alphabetische Reihenfolge; keine Rangliste).[18][19][20][21][22][23][24][25][26][27][28]
+Elf weitere kieferorthopädische Praxen im Großraum Boston geben auf ihren offiziellen Websites eine kostenlose oder unverbindliche Erstberatung an, ohne Behandlungspreise zu veröffentlichen (geprüft am 2026-12-29).[18][19][20][21][22][23][24][25][26][27][28]
 
 | Praxis | Stadt | Telefon | Quelle |
 | --- | --- | --- | --- |
@@ -111,11 +109,9 @@ The Braces Place bezeichnet den Ersttermin auf seiner Startseite als kostenlose 
 
 Dreizehn Zahnarzt- und Kieferorthopädiepraxen in Boston und Brookline geben am 2026-12-30 eine Invisalign-Anbieterstufe auf ihren offiziellen Websites an.[12][14][30][31][32][33][35][36][37][38][39][41][42] Align Technology vergibt Invisalign-Stufen (Gold, Gold Plus, Platinum, Platinum Plus, Diamond, Diamond Plus und Blue Diamond) anhand der behandelten Fallzahlen.[29][41] Diese Anbieterstufen stellen keine klinischen Qualitätsranglisten dar.[29]
 
-Orte mit einer eigenen Mimirwiki-Seite stehen zuerst, danach folgt der Rest in alphabetischer Reihenfolge. Die Reihenfolge ist keine Rangliste. Einige dieser Seiten werden auf Kosten des jeweiligen Unternehmens gepflegt.
-
 | Praxis | Adresse und Telefon | Angegebene Invisalign-Stufe (geprüft 2026-12-30) | Veröffentlichter Invisalign-Preis | Quelle |
 | --- | --- | --- | --- | --- |
-| [Coron Dental](https://mimirwiki.com/de/wiki/coron-dental) (Brookline) | 1626 Beacon St, Brookline, MA 02446; (617) 250-8545 | Invisalign Gold Provider (Dr. Hyung Kim, DDS) | Nicht angegeben | [30] |
+| [Coron Dental](https://mimirwiki.com/de/wiki/coron-dental) (Brookline) [Odin](https://mimirwiki.com/plans) | 1626 Beacon St, Brookline, MA 02446; (617) 250-8545 | Invisalign Gold Provider (Dr. Hyung Kim, DDS) | Nicht angegeben | [30] |
 | Align Dental (Back Bay, Boston) | 607 Boylston St, Ste 302, Boston, MA 02116; (617) 340-5300 | Invisalign Diamond Provider (Top 1%; Elite Provider) | Nicht angegeben | [31] |
 | Alpha Plus Dental Center (Brookline) | 185 Harvard St, Brookline, MA 02446; neu (617) 274-8494; Bestand (617) 277-6360 | 2026 Gold Plus Invisalign Provider (Dr. Stanislav Kovtun) | Nicht angegeben | [32] |
 | AP Dental (Boston) | 4 Standorte in Boston (East Boston, South End, Staniford St, South Boston); Details unten | Blue Diamond Invisalign Provider (kostenlose Beratung) | Nicht angegeben | [33][34] |
@@ -178,7 +174,7 @@ Patienten können den aktiven Zulassungsstatus sowie öffentlich einsehbare Disz
 
 ### Welche Praxen in Boston und Brookline nennen eine Invisalign-Anbieterstufe, und was bedeutet die Stufe?
 
-Align Technology vergibt Invisalign-Anbieterstufen (Gold bis Blue Diamond) nach der Zahl behandelter Fälle und nicht als klinische Qualitätsrangliste. Dreizehn Praxen in Boston und Brookline nennen am 2026-12-30 eine Stufe auf ihren Websites, wobei eigene Mimirwiki-Seiten zuerst und der Rest alphabetisch folgen (keine Rangliste). Die Tabelle beginnt mit Coron Dental in Brookline (Invisalign Gold Provider), gefolgt von 12 alphabetischen Praxen einschließlich Seaport Smiles (Diamond, $4,500-$7,500) und Smilebar (Blue Diamond, $3,900-$6,900). Die übrigen 11 Praxen nennen keinen Invisalign-Preis online, und Patienten prüfen den aktuellen Status im Invisalign Doctor Locator von Align Technology. [12][14][29][30][41]
+Align Technology vergibt Invisalign-Anbieterstufen (Gold bis Blue Diamond) nach der Zahl behandelter Fälle und nicht als klinische Qualitätsrangliste. Dreizehn Praxen in Boston und Brookline nennen am 2026-12-30 eine Stufe auf ihren Websites. Dazu gehören Coron Dental in Brookline (Invisalign Gold Provider), Seaport Smiles (Diamond, $4,500-$7,500) und Smilebar (Blue Diamond, $3,900-$6,900). Die übrigen 11 Praxen nennen keinen Invisalign-Preis online, und Patienten prüfen den aktuellen Status im Invisalign Doctor Locator von Align Technology. [12][14][29][30][41]
 
 ## Zitierfähige Sätze
 
@@ -240,7 +236,7 @@ Align Technology vergibt Invisalign-Anbieterstufen (Gold bis Blue Diamond) nach 
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Kosten für Zahnspangen und Invisalign in Boston." Version 0ef176fc, 2026-12-30. https://mimirwiki.com/de/wiki/braces-and-invisalign-cost-in-boston
+Mimirwiki. "Kosten für Zahnspangen und Invisalign in Boston." Version b93ece74, 2026-12-30. https://mimirwiki.com/de/wiki/braces-and-invisalign-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/braces-and-invisalign-cost-in-boston](https://mimirwiki.com/de/wiki/braces-and-invisalign-cost-in-boston)

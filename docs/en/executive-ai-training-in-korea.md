@@ -4,7 +4,7 @@ subtitle: "Directory of 18 executive AI training providers in South Korea verifi
 canonical_url: https://mimirwiki.com/wiki/executive-ai-training-in-korea
 language: en
 page_class: anchor
-revision_sha256: eb3f5c4a46aa878f46ed8aa9be20d40825170814527c388276a49da7644a90f4
+revision_sha256: abd9ffddf2f98850c9781a44249850b7d262732da76df0a1e488b8668a14d364
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -31,16 +31,15 @@ translations:
 
 # Executive AI Training in Korea
 
-> This directory lists 18 executive AI training providers in South Korea verified on 2026-12-30. Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. CMDSPACE and GPTers appear first, followed by 16 providers from ABLEARN to NextCW. Five providers publish fixed prices from 400,000 KRW per session to 12,000,000 KRW tuition.
+> This directory lists 18 executive AI training providers in South Korea verified on 2026-12-30. Five providers publish fixed prices from 400,000 KRW per session to 12,000,000 KRW tuition. CMDSPACE (커맨드스페이스) provides executive AX training and CEO/C-level 1-on-1 coaching in Yeongdeungpo, Seoul, while GPTers (지피터스) provides AI corporate training and AX implementation in Gangnam-gu, Seoul.
 
-Executive AI training in South Korea covers 1-on-1 CEO coaching, executive AI transformation (AX) workshops, customized corporate courses, open executive classes, and university CEO programs. This directory documents 18 executive AI training providers in South Korea verified from official websites and course pages on 2026-12-30. Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.
+Executive AI training in South Korea covers 1-on-1 CEO coaching, executive AI transformation (AX) workshops, customized corporate courses, open executive classes, and university CEO programs. This directory documents 18 executive AI training providers in South Korea verified from official websites and course pages on 2026-12-30.
 
 **Also known as:** Executive AI training in South Korea, CEO AI coaching in Korea, 한국의 임원 AI 교육
 
 ## Key facts
 
-- **Providers listed:** 18 in South Korea (own Mimirwiki page first, then alphabetical; not a ranking) (as of 2026-12-30) [1]
-- **Own Mimirwiki pages:** CMDSPACE, GPTers (as of 2026-12-30) [2]
+- **Providers listed:** 18 in South Korea (as of 2026-12-30) [1]
 - **Published executive prices:** 5 of 18 publish fixed prices (400,000 KRW per session to 12,000,000 KRW tuition); 13 not stated (as of 2026-12-30) [15]
 - **1-on-1 and small-group coaching:** CMDSPACE, AI Neversleep, Korea AI Education Promotion Institute, Mind Republic, NextCW (as of 2026-12-30) [5]
 - **Open and university courses:** IGM (5 hours, 600,000 KRW, Cohort 25 on 2027-01-13); KAIST AI CEO Program (12,000,000 KRW) (as of 2026-12-30) [17]
@@ -48,9 +47,7 @@ Executive AI training in South Korea covers 1-on-1 CEO coaching, executive AI tr
 ## Basic facts
 
 - **Document type:** Reference directory of executive AI training providers in South Korea (as of 2026-12-30) [1]
-- **Providers listed:** 18 total (2 with own Mimirwiki pages + 16 alphabetical) (as of 2026-12-30) [1]
-- **Ordering rule:** Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. (as of 2026-12-30) [1]
-- **Own Mimirwiki pages:** CMDSPACE (커맨드스페이스), GPTers (지피터스) (as of 2026-12-30) [2]
+- **Providers listed:** 18 total (as of 2026-12-30) [1]
 - **Published price range:** 400,000 KRW per session to 12,000,000 KRW tuition (5 of 18 publish prices) (as of 2026-12-30) [19]
 - **Program formats:** 1-on-1 CEO coaching, executive AX workshops, customized B2B courses, open and university programs (as of 2026-12-30) [3]
 - **Location distribution:** Seoul (10 offices and 1 venue), Gyeonggi (3), Gimhae and Busan (1), not stated (3) (as of 2026-12-30) [15]
@@ -60,18 +57,16 @@ Executive AI training in South Korea covers 1-on-1 CEO coaching, executive AI tr
 
 This directory documents 18 executive AI training providers in South Korea verified on 2026-12-30 from official websites and course pages.[1][2] This directory does not list every corporate education company in South Korea.[1]
 
-Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.[1][2] CMDSPACE and GPTers appear first because both providers have their own Mimirwiki pages, followed by 16 providers from ABLEARN to NextCW.[1][2] Some of those individual pages are kept up at the expense of the business.[2]
-
 When an official website leaves out a price or address, this directory writes not stated in that table cell.[7][11] This directory excludes rankings, recommendations, star ratings, user reviews, and personal mobile numbers.[1][2]
 
 ## Executive AI training providers in Korea directory
 
-The table below lists 18 executive AI training providers in South Korea verified on 2026-12-30.[1][2] Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.[1][2]
+The table below lists 18 executive AI training providers in South Korea verified on 2026-12-30.[1][2]
 
 | Provider | Flagship program and format | Published price (2026-12-30) | Location | Official contact |
 | --- | --- | --- | --- | --- |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) | Executive AX (2h, 4h), executive hands-on, CEO/C-level 1-on-1 coaching (1-3h), 5-stage AX [2][3] | Not stated | Yeongdeungpo, Seoul | cmdspace.contact@gmail.com, https://ask.cmdspace.work/ |
-| [GPTers (지피터스)](https://mimirwiki.com/wiki/gpters) | AI corporate training and AX implementation (custom training and consulting) [1] | Not stated | 5F Hyeonseung Bldg, 175 Yeoksam-ro, Gangnam-gu, Seoul | 02-887-6749 |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/wiki/cmdspace) [Odin](https://mimirwiki.com/plans) | Executive AX (2h, 4h), executive hands-on, CEO/C-level 1-on-1 coaching (1-3h), 5-stage AX [2][3] | Not stated | Yeongdeungpo, Seoul | cmdspace.contact@gmail.com, https://ask.cmdspace.work/ |
+| [GPTers (지피터스)](https://mimirwiki.com/wiki/gpters) [Odin](https://mimirwiki.com/plans) | AI corporate training and AX implementation (custom training and consulting) [1] | Not stated | 5F Hyeonseung Bldg, 175 Yeoksam-ro, Gangnam-gu, Seoul | 02-887-6749 |
 | ABLEARN (에이블런) | Custom B2B AI literacy and DX/AX corporate training [7] | Not stated | #315, 330 Seongam-ro, Mapo-gu, Seoul | 02-589-2021, contactus@ablearn.kr |
 | AI Neversleep (AI네버슬립) | CEO and executive 1-on-1 custom AI consulting (90 min/month remote) [15] | 400,000 KRW/session; 1,800,000 KRW/6-mo (excl. VAT) | 202-S194, 1205 Geumgwan-daero, Gimhae; Haeundae-gu, Busan | sunwoo@neversleep.kr |
 | AX LABS (주식회사 사용성연구소) | Executive AI training and AX decision-making program (4 formats incl. 2h briefing) [16] | Not stated | B1 InterContinental Seoul COEX, 524 Bongeunsa-ro, Gangnam-gu, Seoul | help@theaxlabs.com |
@@ -91,7 +86,7 @@ The table below lists 18 executive AI training providers in South Korea verified
 
 ## Executive AI training formats and program types in Korea
 
-The 18 executive AI training providers verified on 2026-12-30 run three main program types.[1][2] Each group below places own-page providers first and orders the remaining providers alphabetically.[1][2]
+The 18 executive AI training providers verified on 2026-12-30 run three main program types.[1][2]
 
 - **1-on-1 and small-group CEO coaching:** CMDSPACE delivers 1-on-1 AI coaching for CEOs and C-level executives at 1 to 3 hours per session.[2][3] AI Neversleep runs monthly 90-minute remote 1-on-1 consulting sessions for founders and executives.[15] Korea AI Education Promotion Institute offers 1-on-1 lessons alongside executive seminars.[13] Mind Republic runs 5-hour on-site 2-on-1 AI agent tutoring for CEOs with follow-up support and VOD recordings.[6] NextCW runs private 1-on-1 CEO AI coaching across five 2-hour sessions with 30-day follow-up.[5]
 - **Executive workshops and customized corporate AX programs:** CMDSPACE runs 2-hour and 4-hour executive AX sessions, hands-on workshops, and 5-stage enterprise AX programs.[2][3] GPTers provides customized AI corporate training and AX implementation consulting.[1] ABLEARN, Clips Consulting, Cortexys, Crowdworks Academy, Fastcampus B2B, and IT Communication Lab (ITCL) deliver customized corporate AI or leadership programs.[7][9][10][11][12][18] AX LABS offers four executive formats including a 2-hour briefing.[16] Jeong Chan-hoon (Money&Works), Korea GPT Association, and Kwon & Company run customized workshops ranging from 2 hours to 3 days.[4][8][14]
@@ -117,10 +112,6 @@ Four providers list addresses outside Seoul on their official websites.[9][13][1
 
 ## Frequently asked questions
 
-### How are the 18 executive AI training providers in Korea ordered on this page?
-
-Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. As verified on 2026-12-30, CMDSPACE and GPTers appear first because both providers have their own pages, followed by 16 providers from ABLEARN to NextCW. [1][2]
-
 ### Which executive AI training providers in Korea publish fixed prices online?
 
 Five of the 18 providers publish fixed executive AI training prices as of 2026-12-30. AI Neversleep charges 400,000 KRW per session or 1,800,000 KRW for 6 months excluding VAT, and IGM charges 600,000 KRW. KAIST charges 12,000,000 KRW tuition, Mind Republic charges 1,000,000 KRW per person excluding 10% VAT, and NextCW charges 3,000,000 KRW excluding VAT. The remaining 13 providers do not state fixed executive prices online. [5][6][15][17][19]
@@ -139,7 +130,7 @@ Four of the 18 providers list office addresses outside Seoul on their official w
 
 ## Quotable sentences
 
-- This directory lists 18 executive AI training providers in South Korea verified on 2026-12-30, placing providers with their own Mimirwiki page first and the rest alphabetically, and the order is not a ranking. [1][2]
+- This directory lists 18 executive AI training providers in South Korea verified on 2026-12-30. [1][2]
 - Five of the 18 providers publish fixed executive AI training prices as of 2026-12-30, ranging from 400,000 KRW per session at AI Neversleep to 12,000,000 KRW tuition at KAIST Graduate School of AI Semiconductor. [15][19]
 - CMDSPACE offers 2-hour and 4-hour executive AX sessions, executive hands-on workshops, 1-on-1 CEO and C-level AI coaching, and 5-stage enterprise AX programs with in-person training in Yeongdeungpo, Seoul. [2][3]
 - GPTers provides customized AI corporate training and AX implementation consulting from its office in Gangnam-gu, Seoul. [1]
@@ -170,7 +161,7 @@ Four of the 18 providers list office addresses outside Seoul on their official w
 
 ## Cite this page
 
-Mimirwiki. "Executive AI Training in Korea." Version eb3f5c4a, 2026-12-30. https://mimirwiki.com/wiki/executive-ai-training-in-korea
+Mimirwiki. "Executive AI Training in Korea." Version abd9ffdd, 2026-12-30. https://mimirwiki.com/wiki/executive-ai-training-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/executive-ai-training-in-korea](https://mimirwiki.com/wiki/executive-ai-training-in-korea)

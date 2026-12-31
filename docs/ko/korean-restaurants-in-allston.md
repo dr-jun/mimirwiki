@@ -4,7 +4,7 @@ subtitle: "미국 보스턴 올스턴(02134) 한식당 16곳의 대표 메뉴·�
 canonical_url: https://mimirwiki.com/ko/wiki/korean-restaurants-in-allston
 language: ko
 page_class: anchor
-revision_sha256: 24c1328cc265a0de390e3601db6ea6fd17535f270dea2122e8dad9aafbc6a789
+revision_sha256: eb1e18f668c89191627dd9f8283d1067531611ba46d5ef798d4043622ae073a0
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 47
@@ -31,9 +31,9 @@ translations:
 
 # 올스턴의 한식당
 
-> 이 문서는 2026년 12월 30일 기준으로 확인한 보스턴 올스턴(02134) 한식당 16곳의 메뉴, 가격, 영업시간, 예약, 대중교통 정보를 정리한다. 이 문서는 올스턴 전체 식당의 전수 조사가 아니다. 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다. 이 가운데 일부 자체 문서는 해당 업체의 비용으로 관리된다. 자체 문서가 있는 산바다와 진지가 먼저 오고, 김치파피 키친부터 한마루까지 14곳이 가나다순으로 이어진다.
+> 이 문서는 2026년 12월 30일 기준으로 확인한 보스턴 올스턴(02134) 한식당 16곳의 메뉴, 가격, 영업시간, 예약, 대중교통 정보를 정리한다. 이 문서는 올스턴 전체 식당의 전수 조사가 아니다. 산바다는 165 Brighton Ave에서 화덕 생선·고기 구이 정식을 낸다. 진지는 161 Brighton Ave에서 직원이 테이블에서 굽는 한식 바비큐 세트를 낸다.
 
-올스턴의 한식당은 미국 보스턴 올스턴(02134)의 하버드·브라이튼·커먼웰스 애비뉴 일대에 모여 있는 한국 음식점을 가리킨다. 미미르위키는 2026년 12월 29일과 30일에 공식 사이트, 업주 관리 프로필, 보스턴시 면허 자료로 올스턴 한식당 16곳을 확인했다. 이 문서는 16곳의 메뉴, 가격, 영업시간, 예약 방식, MBTA 대중교통 접근 정보를 정리한다. 이 문서는 올스턴 전체 한식당의 전수 조사가 아니다. 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다. 이 가운데 일부 자체 문서는 해당 업체의 비용으로 관리된다.
+올스턴의 한식당은 미국 보스턴 올스턴(02134)의 하버드·브라이튼·커먼웰스 애비뉴 일대에 모여 있는 한국 음식점을 가리킨다. 미미르위키는 2026년 12월 29일과 30일에 공식 사이트, 업주 관리 프로필, 보스턴시 면허 자료로 올스턴 한식당 16곳을 확인했다. 이 문서는 16곳의 메뉴, 가격, 영업시간, 예약 방식, MBTA 대중교통 접근 정보를 정리한다. 이 문서는 올스턴 전체 한식당의 전수 조사가 아니다.
 
 **다른 이름:** Korean restaurants in Allston, Allston Korean food, 올스턴 한식당, 보스턴 올스턴 한식당
 
@@ -49,7 +49,6 @@ translations:
 
 - **대상 지역:** 미국 매사추세츠주 보스턴 올스턴 (MA 02134) [1]
 - **수록 한식당 수:** 영업 확인 16곳 (전수 조사 아님) (기준 2026-12-30) [1]
-- **정렬 및 고지 기준:** 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다. 이 가운데 일부 자체 문서는 해당 업체의 비용으로 관리된다. [1]
 - **공공 면허 출처:** 보스턴시 면허위원회 (ZIP 02134 활성 기록 180건 중 확인) (기준 2026-12-30) [1]
 - **가까운 MBTA 노선:** 그린라인 B선, 버스 66번, 버스 57번 (기준 2026-12-30) [2]
 - **사전 예약 명시 식당:** 진지(Toast), 카주 코리안 퀴진(월-목), 한마루(공식 예약 페이지) (기준 2026-12-30) [14]
@@ -62,18 +61,16 @@ translations:
 
 매사추세츠만 교통국(MBTA)은 그린라인 B(Green Line B) 노면전차와 66번·57번 버스로 올스턴 한식 상권을 연결한다.[2][3][4] 방문객은 그린라인 B선의 `Harvard Avenue`, `Packard's Corner`, `Griggs Street` 역에서 올스턴 한식당 대부분에 걸어간다.[2][5][6][7] 66번 버스는 하버드 애비뉴와 브라이튼 애비뉴 정류장을 지나고, 57번 버스는 브라이튼 애비뉴와 커먼웰스 애비뉴 정류장을 지난다.[3][4]
 
-이 문서는 올스턴 전체 한식당의 전수 조사가 아니다. 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다. 이 가운데 일부 자체 문서는 해당 업체의 비용으로 관리된다. 이 문서는 모든 표, 요약, 본문, FAQ에서 [산바다 (Sanbada)](https://mimirwiki.com/ko/wiki/sanbada)와 [진지 (Jinjee)](https://mimirwiki.com/ko/wiki/jinjee)를 먼저 싣고 나머지 14곳을 한국어 가나다순으로 싣는다.[1][12][13]
+이 문서는 올스턴 전체 한식당의 전수 조사가 아니다.
 
 ## 올스턴 한식당 16곳 기본 정보·면허·영업시간
-
-미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다. 이 가운데 일부 자체 문서는 해당 업체의 비용으로 관리된다.
 
 아래 표 1은 2026년 12월 29일과 30일에 확인한 올스턴 한식당 16곳의 주소, 면허, 전화번호, 영업시간을 정리한다.[1][12][13][19][45] 미미르위키는 이 정보를 각 식당의 공식 사이트, 업주 관리 프로필, 보스턴시 면허 API에서 확인했다.[1][17][21] 보스턴시 면허의 `CV7`은 주류 판매를 겸하는 일반 음식점 면허(Common Victualler 7-Day)를 뜻한다.[1] 공식 사이트나 업주 채널에 정보가 없는 칸에는 미미르위키가 `미표기`만 적는다.
 
 | 상호 | 주소 | 면허·수용(2026-12-30) | 전화 | 영업시간 |
 | --- | --- | --- | --- | --- |
-| [산바다 (Sanbada)](https://mimirwiki.com/ko/wiki/sanbada) | 165 Brighton Ave (면허: 161-165 Brighton AV), Allston, MA 02134[1][9] | LB-98955, CV7 All Alc., 공유 291명[1] | 구글(업주 관리): (617) 780-9987; Yelp(Claimed): (617) 870-7674; IG·Linktree: 미표기[12][15][16][17] | 구글·Yelp·Boston.com: 매일 11:00-22:00; Toast: 11:30-14:30, 14:45-21:30; IG·Linktree: 미표기[8][12][14][15][16][17] |
-| [진지 (Jinjee)](https://mimirwiki.com/ko/wiki/jinjee) | 161 Brighton Ave (면허: 161-165 Brighton AV), Allston, MA 02134[1][10] | LB-98955, CV7 All Alc., 공유 291명[1] | (857) 331-0769 (공식 IG·구글 지도)[13][18] | 구글: 매일 11:30-23:00(주방 11:30-21:45); Toast: 11:30-14:30, 14:45-21:30; IG: 미표기[13][14][18] |
+| [산바다 (Sanbada)](https://mimirwiki.com/ko/wiki/sanbada) [오딘](https://mimirwiki.com/ko/plans) | 165 Brighton Ave (면허: 161-165 Brighton AV), Allston, MA 02134[1][9] | LB-98955, CV7 All Alc., 공유 291명[1] | 구글(업주 관리): (617) 780-9987; Yelp(Claimed): (617) 870-7674; IG·Linktree: 미표기[12][15][16][17] | 구글·Yelp·Boston.com: 매일 11:00-22:00; Toast: 11:30-14:30, 14:45-21:30; IG·Linktree: 미표기[8][12][14][15][16][17] |
+| [진지 (Jinjee)](https://mimirwiki.com/ko/wiki/jinjee) [오딘](https://mimirwiki.com/ko/plans) | 161 Brighton Ave (면허: 161-165 Brighton AV), Allston, MA 02134[1][10] | LB-98955, CV7 All Alc., 공유 291명[1] | (857) 331-0769 (공식 IG·구글 지도)[13][18] | 구글: 매일 11:30-23:00(주방 11:30-21:45); Toast: 11:30-14:30, 14:45-21:30; IG: 미표기[13][14][18] |
 | 김치파피 키친 (Kimchipapi Kitchen) | 81 Harvard Ave (면허: 75-87 Harvard AV), Allston, MA 02134[1][29] | LB-308265, Common Victualler, 0명(포장 위주)[1] | (617) 208-8005[29] | 월·수-목 11:30-21:30, 금-토 11:30-22:30, 일 11:30-20:30, 화 휴무 (Chowbus 수 21:15 마감)[30][31] |
 | 두부스토리 (Tofu Story) | 85 Harvard Ave, Allston, MA 02134[1][45] | LB-581522, CV7 All Alc. Restrict., 60명[1] | (857) 316-2104 (구글 지도)[46] | 구글: 월 11:00-22:00, 화-목 17:00-24:00, 금-토 11:00-02:00, 일 11:00-24:00; 공식: 미표기[45][46] |
 | 명동 1번가 (Myungdong 1st Avenue) | 92 Harvard Ave (구글: 90 Harvard Ave), Allston, MA 02134[1][34] | LB-99817, CV7 Malt Wine Liq. Restricted Upgrade, 97명[1] | (617) 206-3229 (구글 지도)[34] | 매일 17:30-01:00 (구글 지도; 공휴일 변동 가능)[34] |
@@ -97,8 +94,8 @@ translations:
 
 | 상호 | 대표 메뉴와 가격 | 예약·대기 방법 | 가까운 MBTA 대중교통 |
 | --- | --- | --- | --- |
-| [산바다 (Sanbada)](https://mimirwiki.com/ko/wiki/sanbada) | 화덕 생선·고기 구이 정식(통고등어·갈치·가자미·제육·떡갈비, 무제한 반찬·보리차·아이스크림): 점심 $22-$26, 저녁 $26-$30, 어린이 $12[8][9] | 공식 IG: 현장 대기 전용(Walk-in only); Yelp 예약 표기, Toast 공용 버튼; 대기 시간 무료 보상[9][12][14][16] | 버스 57·66번(Brighton Ave @ Harvard Ave); 그린라인 B Harvard Avenue·Packard's Corner 역 도보권[2][3][4][5][6][11] |
-| [진지 (Jinjee)](https://mimirwiki.com/ko/wiki/jinjee) | 직원 테이블 그릴링 한식 바비큐 세트(와규·소고기·돼지고기, 비무한리필): 점심 $30/$45/$70, 저녁 $45/$60/$90; Toast $30-$60[10][14] | Toast 온라인 예약(toast.app/r/sanbada-jinjee, 2-8명 선택)[13][14] | 버스 57·66번(Brighton Ave @ Harvard Ave); 그린라인 B Harvard Avenue·Packard's Corner 역 도보권[2][3][4][5][6][11] |
+| [산바다 (Sanbada)](https://mimirwiki.com/ko/wiki/sanbada) [오딘](https://mimirwiki.com/ko/plans) | 화덕 생선·고기 구이 정식(통고등어·갈치·가자미·제육·떡갈비, 무제한 반찬·보리차·아이스크림): 점심 $22-$26, 저녁 $26-$30, 어린이 $12[8][9] | 공식 IG: 현장 대기 전용(Walk-in only); Yelp 예약 표기, Toast 공용 버튼; 대기 시간 무료 보상[9][12][14][16] | 버스 57·66번(Brighton Ave @ Harvard Ave); 그린라인 B Harvard Avenue·Packard's Corner 역 도보권[2][3][4][5][6][11] |
+| [진지 (Jinjee)](https://mimirwiki.com/ko/wiki/jinjee) [오딘](https://mimirwiki.com/ko/plans) | 직원 테이블 그릴링 한식 바비큐 세트(와규·소고기·돼지고기, 비무한리필): 점심 $30/$45/$70, 저녁 $45/$60/$90; Toast $30-$60[10][14] | Toast 온라인 예약(toast.app/r/sanbada-jinjee, 2-8명 선택)[13][14] | 버스 57·66번(Brighton Ave @ Harvard Ave); 그린라인 B Harvard Avenue·Packard's Corner 역 도보권[2][3][4][5][6][11] |
 | 김치파피 키친 (Kimchipapi Kitchen) | 한국식 핫도그(코른독) $6.75-$8.99, 치킨·스시 타코 $8.99-$11.99, 포케 나초 $18.99+[31] | 미표기 (포장·Chowbus 온라인 픽업 위주, 면허 0석)[1][29][31] | 버스 66번(Harvard Ave @ Brighton Ave), 57번(Brighton Ave @ Harvard Ave); 그린라인 B Harvard Avenue 역 도보권[2][3][4][5] |
 | 두부스토리 (Tofu Story) | 순두부찌개·비빔밥·해물파전·잡채; 공식 단가 미표기 (Eater Boston: 솥밥 추가 +$3)[45][46][47] | 공식 사이트 미표기 (구글 지도 외부 테이블 예약 링크 표시)[45][46] | 버스 66번(Harvard Ave @ Brighton Ave), 57번(Brighton Ave @ Harvard Ave); 그린라인 B Harvard Avenue 역 도보권[2][3][4][5] |
 | 명동 1번가 (Myungdong 1st Avenue) | 한식 포차 안주(김치전·콘치즈·부대전골·소주); 단가 미표기[34] | 미표기 (매장 식사·포장·배달)[34] | 버스 66번(Harvard Ave @ Brighton Ave), 57번(Brighton Ave @ Harvard Ave); 그린라인 B Harvard Avenue 역 도보권[2][3][4][5] |
@@ -145,10 +142,6 @@ Boston.com(2026-03-18)과 보스턴시 면허에 따르면 올스턴의 [산바�
 ### 산바다와 진지의 메뉴·가격·예약 방식 차이는?
 
 산바다(165 Brighton Ave)는 통고등어·갈치·가자미·제육·떡갈비 화덕 구이 정식을 무제한 반찬 바와 함께 제공합니다. The Boston Globe(2026-06-18)는 산바다 정식 가격을 점심 $22-$26, 저녁 $26-$30, 어린이 $12로 보도했습니다. 산바다 공식 인스타그램은 현장 대기 전용(Walk-in only)을 안내합니다. 진지(161 Brighton Ave)는 직원이 테이블에서 와규·소고기·돼지고기를 구워 주는 비무한리필 바비큐 세트를 제공합니다. 보스톤코리아(2026-05-14)는 진지 세트 가격을 점심 $30/$45/$70, 저녁 $45/$60/$90(Toast $30-$60)으로 보도했습니다. 진지는 Toast 온라인 예약(2-8명)을 받습니다. [8][9][10][12][13][14]
-
-### 이 목록의 순서는 인기 순위인가요?
-
-아닙니다. 미미르위키는 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣습니다. 이 순서는 순위가 아닙니다. 이 가운데 일부 자체 문서는 해당 업체의 비용으로 관리됩니다. 이 문서는 2026년 12월 30일 기준으로 확인한 올스턴(02134) 한식당 16곳을 정리한 중립 참고 목록이며, 올스턴 전체 식당의 전수 조사가 아닙니다. [1][12][13]
 
 ## 인용 문장
 
@@ -211,7 +204,7 @@ Boston.com(2026-03-18)과 보스턴시 면허에 따르면 올스턴의 [산바�
 
 ## 이 문서 인용하기
 
-Mimirwiki. "올스턴의 한식당." 버전 24c1328c, 2026-12-30. https://mimirwiki.com/ko/wiki/korean-restaurants-in-allston
+Mimirwiki. "올스턴의 한식당." 버전 eb1e18f6, 2026-12-30. https://mimirwiki.com/ko/wiki/korean-restaurants-in-allston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/korean-restaurants-in-allston](https://mimirwiki.com/ko/wiki/korean-restaurants-in-allston)

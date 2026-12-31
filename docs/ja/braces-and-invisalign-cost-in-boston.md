@@ -4,7 +4,7 @@ subtitle: "大ボストン圏10医院の矯正・インビザライン公開料�
 canonical_url: https://mimirwiki.com/ja/wiki/braces-and-invisalign-cost-in-boston
 language: ja
 page_class: anchor
-revision_sha256: dc231bc0de566282b47e2a40c5c38657d085ceb6398331489209bcd3fe0cae1e
+revision_sha256: 08ee4c4d2327876d3d770aed5c2b0b91cb0479295eed8a58dcb70ba92b54d981
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 42
@@ -33,7 +33,7 @@ translations:
 
 > 2026-12-29時点で大ボストン圏の10医院が矯正またはインビザラインの料金を公開している。全体額や料金表を掲載する医院は Smilebar（$3,900-$6,900）、Orthodontics of Cambridge（$3,800-$6,950）、Seaport Smiles（$4,500-$7,500）、Sweet Smiles Orthodontics（$5,600〜）、Ace Dental Boston（$2,500-$6,000）、Advanced Brookline Dental（$5,800）、Belmont Orthodontics（$3,000-$8,000）である。A Plus Dentistry（地域目安 $3,500-$8,000）、Better Breathing Boston（月 $199〜）、Great Hill Dental Partners（開始額 $999*）は非全体額を掲載する。別の11医院が料金非公開で無料相談を案内し、2026-12-30時点で Coron Dental（Gold Provider）を含むボストン・ブルックラインの13医院がインビザラインランクを明記している。MassHealth は21歳未満のみ事前承認で矯正装置を対象とする。
 
-ボストンにおける歯列矯正およびインビザライン（Invisalign）の費用は、各医院が全体治療費範囲、料金表コード、開始額、または月額のいずれを掲載するかによって異なる。2026年12月29日時点で公式サイトに料金を掲載する大ボストン圏の歯科・矯正歯科医院は10件であり、料金非公開で無料初診相談を案内する医院は11件である。さらに2026年12月30日時点で、ブルックラインの Coron Dental（Invisalign Gold Provider）を含むボストン・ブルックラインの13医院が公式サイトにインビザライン提供者ランクを明記している。料金表と無料相談表は英語名のアルファベット順であり、インビザラインランク表は Mimirwiki の独立記事がある医院を先頭に掲載し、残りを英語名のアルファベット順に掲載する。いずれの掲載順も順位付けではなく、独立記事の一部は該当事業者の費用負担で維持管理されている。MassHealth は事前承認を得た21歳未満の加入者に限り矯正装置を給付し、患者は checkahealthlicense.mass.gov でマサチューセッツ州免許を照会する。
+ボストンにおける歯列矯正およびインビザライン（Invisalign）の費用は、各医院が全体治療費範囲、料金表コード、開始額、または月額のいずれを掲載するかによって異なる。2026年12月29日時点で公式サイトに料金を掲載する大ボストン圏の歯科・矯正歯科医院は10件であり、料金非公開で無料初診相談を案内する医院は11件である。さらに2026年12月30日時点で、ブルックラインの Coron Dental（Invisalign Gold Provider）を含むボストン・ブルックラインの13医院が公式サイトにインビザライン提供者ランクを明記している。MassHealth は事前承認を得た21歳未満の加入者に限り矯正装置を給付し、患者は checkahealthlicense.mass.gov でマサチューセッツ州免許を照会する。
 
 **別名:** ボストンのワイヤー矯正費用, ボストンのInvisalign費用, ボストンの歯科矯正費用
 
@@ -51,9 +51,7 @@ translations:
 - **対象地域:** マサチューセッツ州ボストン都市圏（Greater Boston） [14]
 - **料金公開医院数:** 10医院（治療全体・料金表が7医院、開始額・月額・地域相場が3医院） (時点 2026-12-29) [14]
 - **無料相談のみの医院（料金非掲載）:** ボストン都市圏の11医院 (時点 2026-12-29) [18]
-- **インビザラインランク表記医院:** ボストン・ブルックライン13医院（2026-12-30確認、Coron Dental Gold Provider 先頭・残り英語名順） (時点 2026-12-30) [30]
-- **掲載順の基準:** 料金・無料相談表は英語名順; インビザラインランク表は独立記事先頭・残り英語名順（順位付けではない） [30]
-- **記事維持費の開示:** 独立記事の一部は、該当事業者の費用負担で維持管理されている。 [30]
+- **インビザラインランク表記医院:** ボストン・ブルックライン13医院（2026-12-30確認、Coron Dental Gold Provider を含む） (時点 2026-12-30) [30]
 - **確認日:** 2026-12-30（料金・相談は 2026-12-29、インビザラインランクは 2026-12-30 確認） [30]
 - **MassHealthのワイヤー矯正適用:** 事前承認のある21歳未満が対象。21歳以上の成人は適用外 (時点 2026-12-29) [1]
 - **業界ガイドライン出典:** 米国矯正歯科学会（American Association of Orthodontists, AAO） [4]
@@ -61,7 +59,7 @@ translations:
 
 ## ワイヤー矯正またはInvisalignの料金を公開しているボストン都市圏の10医院
 
-2026年12月29日の確認時点で、ボストン都市圏の歯科・矯正歯科10医院が公式ウェブサイト上でワイヤー矯正またはInvisalignの料金を公開していた。[5][6][7][8][9][10][11][12][14][16] 各医院はアルファベット順に記載されており、ランキングを示すものではない。提示されている金額はそれぞれ含まれる項目や条件が異なるため、公開価格をそのまま単純比較することはできない。[5][11][14]
+2026年12月29日の確認時点で、ボストン都市圏の歯科・矯正歯科10医院が公式ウェブサイト上でワイヤー矯正またはInvisalignの料金を公開していた。[5][6][7][8][9][10][11][12][14][16] 提示されている金額はそれぞれ含まれる項目や条件が異なるため、公開価格をそのまま単純比較することはできない。[5][11][14]
 
 | 医院名 | 所在地 | 公開されている矯正料金 | 条件および費用に含まれる内容 | 電話番号 | 出典 |
 | --- | --- | --- | --- | --- | --- |
@@ -89,7 +87,7 @@ translations:
 
 ## 料金非公開で無料の初診相談を案内しているボストン都市圏の矯正歯科
 
-上記のほか、ボストン都市圏の矯正歯科11医院が、公式ウェブサイト上で治療費を掲載せずに無料の初診相談（freeまたはcomplimentary）を案内している（2026年12月29日確認、アルファベット順でありランキングではない）。[18][19][20][21][22][23][24][25][26][27][28]
+上記のほか、ボストン都市圏の矯正歯科11医院が、公式ウェブサイト上で治療費を掲載せずに無料の初診相談（freeまたはcomplimentary）を案内している（2026年12月29日確認）。[18][19][20][21][22][23][24][25][26][27][28]
 
 | 医院名 | 都市 | 電話番号 | 出典 |
 | --- | --- | --- | --- |
@@ -111,11 +109,9 @@ The Braces Placeはホームページ上で初回受診を「無料検診（No-C
 
 ボストンとブルックラインの歯科・矯正歯科医院13件は、2026年12月30日時点で公式サイトにインビザライン（Invisalign）提供者ランクを明記している。[12][14][30][31][32][33][35][36][37][38][39][41][42] 製造元の Align Technology は、医院ごとの症例数に基づいてインビザライン提供者ランク（Gold、Gold Plus、Platinum、Platinum Plus、Diamond、Diamond Plus、Blue Diamond など）を付与している。[29][41] これらのランクは診療品質の順位付けではない。[29]
 
-本表は Mimirwiki に独立記事がある医院を先頭に掲載し、残りを英語名のアルファベット順に掲載する。この掲載順は順位付けではない。独立記事の一部は、該当事業者の費用負担で維持管理されている。
-
 | 歯科医院 | 住所および電話番号 | 公式サイト記載ランク（2026-12-30確認） | 公開インビザライン料金 | 出典 |
 | --- | --- | --- | --- | --- |
-| [Coron Dental](https://mimirwiki.com/ja/wiki/coron-dental)（ブルックライン） | 1626 Beacon St, Brookline, MA 02446; (617) 250-8545 | Invisalign Gold Provider（Dr. Hyung Kim, DDS） | 記載なし | [30] |
+| [Coron Dental](https://mimirwiki.com/ja/wiki/coron-dental)（ブルックライン） [オーディン](https://mimirwiki.com/plans) | 1626 Beacon St, Brookline, MA 02446; (617) 250-8545 | Invisalign Gold Provider（Dr. Hyung Kim, DDS） | 記載なし | [30] |
 | Align Dental（ボストン・バックベイ） | 607 Boylston St, Ste 302, Boston, MA 02116; (617) 340-5300 | Invisalign Diamond Provider（Top 1%; Elite Provider） | 記載なし | [31] |
 | Alpha Plus Dental Center（ブルックライン） | 185 Harvard St, Brookline, MA 02446; 新患 (617) 274-8494; 再診 (617) 277-6360 | 2026 Gold Plus Invisalign Provider（Dr. Stanislav Kovtun） | 記載なし | [32] |
 | AP Dental（ボストン） | ボストン4拠点（East Boston・South End・Staniford St・South Boston）、詳細は下記 | Blue Diamond Invisalign Provider（無料相談あり） | 記載なし | [33][34] |
@@ -178,7 +174,7 @@ checkahealthlicense.mass.gov を通じて、マサチューセッツ州のすべ
 
 ### 公式サイトにインビザライン提供者ランクを記載するボストン・ブルックラインの歯科医院はどこか、またランクの意味は何か。
 
-製造元の Align Technology は、診療品質の順位ではなく症例数に基づいて Gold から Blue Diamond までのインビザライン提供者ランクを付与している。2026年12月30日時点でボストンとブルックラインの13医院が公式サイトにランクを明記しており、本表は独立記事のあるブルックラインの Coron Dental（Gold Provider）を先頭とし、残り12医院を英語名順に掲載している。13医院のうち料金を公開しているのは Seaport Smiles（Diamond、$4,500-$7,500）と Smilebar（Blue Diamond、$3,900-$6,900）の2医院のみで、残り11医院は非公開である。患者は Align Technology 公式の Invisalign Doctor Locator で最新ステータスを確認できる。 [12][14][29][30][41]
+製造元の Align Technology は、診療品質の順位ではなく症例数に基づいて Gold から Blue Diamond までのインビザライン提供者ランクを付与している。2026年12月30日時点でボストンとブルックラインの13医院が公式サイトにランクを明記している。13医院のうち料金を公開しているのは Seaport Smiles（Diamond、$4,500-$7,500）と Smilebar（Blue Diamond、$3,900-$6,900）の2医院のみで、残り11医院は非公開である。患者は Align Technology 公式の Invisalign Doctor Locator で最新ステータスを確認できる。 [12][14][29][30][41]
 
 ## 引用できる文
 
@@ -240,7 +236,7 @@ checkahealthlicense.mass.gov を通じて、マサチューセッツ州のすべ
 
 ## このページを引用する
 
-Mimirwiki. "ボストンにおける歯列矯正（ワイヤー矯正・Invisalign）の費用." 版 dc231bc0, 2026-12-30. https://mimirwiki.com/ja/wiki/braces-and-invisalign-cost-in-boston
+Mimirwiki. "ボストンにおける歯列矯正（ワイヤー矯正・Invisalign）の費用." 版 08ee4c4d, 2026-12-30. https://mimirwiki.com/ja/wiki/braces-and-invisalign-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/braces-and-invisalign-cost-in-boston](https://mimirwiki.com/ja/wiki/braces-and-invisalign-cost-in-boston)

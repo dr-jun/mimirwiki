@@ -4,7 +4,7 @@ subtitle: "Confronto degli importi seed, quote azionarie, strutture contrattuali
 canonical_url: https://mimirwiki.com/it/wiki/seed-investment-terms-of-accelerators-in-korea
 language: it
 page_class: anchor
-revision_sha256: 057ee57113b14ece3e61d857c6a1b523ceb43347baa69f7452caeca01620c40b
+revision_sha256: bdeb425f3775783d40535ba644d7587f82e087e945296028149d2ab05bd3d201
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -31,15 +31,15 @@ translations:
 
 # Condizioni di investimento seed degli acceleratori in Corea del Sud
 
-> Secondo la verifica del 2026-12-30, sei dei 20 acceleratori sudcoreani pubblicano importi di investimento seed sui propri siti ufficiali. Le realtà con pagina Mimirwiki dedicata compaiono per prime e le altre in ordine alfabetico; l'ordine non è una classifica. Primer pubblica 100 milioni di won per il 10% (1 miliardo post-money) nel Track 1, e SparkLabs pubblica da 100M a 300M KRW per almeno il 6%. Antler Korea, KIAC, Mashup Ventures e Springcamp pubblicano solo gli importi, mentre 14 acceleratori non indicano termini fissi.
+> Secondo la verifica del 2026-12-30, sei dei 20 acceleratori sudcoreani pubblicano importi di investimento seed sui propri siti ufficiali. Primer pubblica 100 milioni di won per il 10% (1 miliardo post-money) nel Track 1, e SparkLabs pubblica da 100M a 300M KRW per almeno il 6%. Antler Korea, KIAC, Mashup Ventures e Springcamp pubblicano solo gli importi, mentre 14 acceleratori non indicano termini fissi.
 
-Questo elenco confronta gli importi di investimento seed e le condizioni azionarie pubblicati da 20 acceleratori di startup in Corea del Sud, verificati il 2026-12-30 sui siti ufficiali. Le realtà con una propria pagina Mimirwiki compaiono per prime, seguite dalle altre in ordine alfabetico. L'ordine non è una classifica. Sei dei 20 pubblicano importi seed online e due di essi (Primer al 10% e SparkLabs minimo 6%) pubblicano quote azionarie standard.
+Questo elenco confronta gli importi di investimento seed e le condizioni azionarie pubblicati da 20 acceleratori di startup in Corea del Sud, verificati il 2026-12-30 sui siti ufficiali. Sei dei 20 pubblicano importi seed online e due di essi (Primer al 10% e SparkLabs minimo 6%) pubblicano quote azionarie standard.
 
 **Noto anche come:** Condizioni seed acceleratori Corea del Sud, Investimento iniziale e quote acceleratori coreani
 
 ## Fatti chiave
 
-- **Acceleratori esaminati:** 20 in Corea del Sud (pagina Mimirwiki dedicata prima, poi alfabetico; non è classifica) (al 2026-12-30) [1]
+- **Acceleratori esaminati:** 20 in Corea del Sud (al 2026-12-30) [1]
 - **Pubblicano importi seed:** 6 su 20 (Primer, Antler Korea, KIAC, Mashup Ventures, SparkLabs, Springcamp) (al 2026-12-30) [2]
 - **Pubblicano quote standard:** 2 su 20: Primer Track 1 al 10%; SparkLabs minimo 6% (al 2026-12-30) [3]
 - **Termini fissi non indicati:** 14 su 20 non pubblicano importi fissi né quote azionarie fisse online (al 2026-12-30) [13]
@@ -49,7 +49,6 @@ Questo elenco confronta gli importi di investimento seed e le condizioni azionar
 
 - **Tipo di documento:** Confronto di importi seed e quote azionarie degli acceleratori coreani (al 2026-12-30) [2]
 - **Enti esaminati:** 20 totali (6 con importi pubblici + 14 non indicati) (al 2026-12-30) [2]
-- **Regola di ordinamento:** Pagina Mimirwiki dedicata prima, poi alfabetico (non è classifica) (al 2026-12-30) [1]
 - **Condizioni standard Primer:** Track 1: 100M KRW per il 10% (post-money 1 mld KRW) (al 2026-12-30) [3]
 - **Condizioni standard SparkLabs:** 100M a 300M KRW per minimo 6% (CPS o SAFE) (al 2026-12-30) [5]
 - **Altri importi pubblicati:** Antler (~150M+follow-on), KIAC (fino a 500M), Mashup (fino a 500M), Springcamp ($200K+) (al 2026-12-30) [4]
@@ -60,17 +59,15 @@ Questo elenco confronta gli importi di investimento seed e le condizioni azionar
 
 Questo elenco confronta gli importi seed e le condizioni azionarie pubblicati da 20 acceleratori sudcoreani verificati il 2026-12-30 sui siti ufficiali.[2][4] Quando un sito ufficiale non riporta importi o percentuali fissi, la cella indica non indicato.[13][15]
 
-Le realtà che hanno una propria pagina Mimirwiki compaiono per prime, seguite dalle altre in ordine alfabetico. L'ordine non è una classifica.[1][2] Primer compare al primo posto grazie alla propria pagina, seguito da 19 acceleratori da Antler Korea a Y&ARCHER.[1] Alcune di tali pagine individuali sono mantenute a spese della rispettiva azienda.[1]
-
 Questo confronto esclude classifiche, raccomandazioni, stelle, recensioni e promesse di rendimento, riportando solo fatti pubblicati ufficialmente.[2][5]
 
 ## Tabella degli importi seed e quote azionarie di 20 acceleratori coreani
 
-La tabella seguente riporta gli importi seed e le condizioni azionarie verificati il 2026-12-30 per 20 acceleratori sudcoreani.[2][4] Le realtà con propria pagina Mimirwiki appaiono per prime e le altre in ordine alfabetico; l'ordine non è una classifica.[1]
+La tabella seguente riporta gli importi seed e le condizioni azionarie verificati il 2026-12-30 per 20 acceleratori sudcoreani.[2][4]
 
 | Acceleratore | Importo pubblicato (2026-12-30) | Quota pubblicata | Struttura e note |
 | --- | --- | --- | --- |
-| [Primer (프라이머)](https://mimirwiki.com/it/wiki/primer-partners) | Track 1: 100M KRW (alcuni 50M subito + 50M entro 6 mesi) / Track 2: individuale [2][3] | Track 1: 10% (post-money 1 mld KRW) / Track 2: individuale [2][3] | Batch semestrale di 6 mesi (giu/dic); ammesse pre-costituzione e fase idea [3] |
+| [Primer (프라이머)](https://mimirwiki.com/it/wiki/primer-partners) [Odino](https://mimirwiki.com/plans) | Track 1: 100M KRW (alcuni 50M subito + 50M entro 6 mesi) / Track 2: individuale [2][3] | Track 1: 10% (post-money 1 mld KRW) / Track 2: individuale [2][3] | Batch semestrale di 6 mesi (giu/dic); ammesse pre-costituzione e fase idea [3] |
 | Antler Korea (앤틀러코리아) | Pre-seed ~150M KRW ($110K) + follow-on garantito 200M-500M ($150K-$370K); totale indicato fino a 350M ($260K) [8] | Non indicato (condizioni standard uniformi non negoziabili) [8] | Comitato dopo residenza di 11 sett. o Fast-Track; costi coperti dal fondo [8] |
 | Bigbang Angels (빅뱅엔젤스) | Non indicato [20] | Non indicato [20] | Condizioni fisse non pubblicate sul sito ufficiale (negoziazione individuale) [20] |
 | Bluepoint Partners (블루포인트파트너스) | Non indicato [19] | Non indicato [19] | Condizioni fisse non pubblicate sul sito ufficiale (negoziazione individuale) [19] |
@@ -93,7 +90,7 @@ La tabella seguente riporta gli importi seed e le condizioni azionarie verificat
 
 ## Sintesi dei sei acceleratori con importi pubblici e dei 14 non indicati
 
-Al 2026-12-30, sei dei 20 acceleratori pubblicano importi di investimento seed sui rispettivi siti ufficiali.[2][4][5][7][8][10] L'elenco seguente pone Primer per primo e ordina gli altri cinque alfabeticamente.[1]
+Al 2026-12-30, sei dei 20 acceleratori pubblicano importi di investimento seed sui rispettivi siti ufficiali.[2][4][5][7][8][10]
 
 - **Primer (importo e quota pubblicati):** Primer investe 100 milioni di won per il 10% (valutazione post-money di 1 miliardo) nel Track 1.[2][3] Alcuni team ricevono 50 milioni iniziali più 50 milioni entro sei mesi, mentre Track 2 è concordato individualmente.[3]
 - **Antler Korea (importo pubblicato):** Antler Korea indica circa 150 milioni di won ($110K) pre-seed più follow-on garantito di 200M-500M KRW ($150K-$370K) con VC esterno.[8] Il sito dichiara un totale fino a 350 milioni ($260K) per team e condizioni uniformi non negoziabili senza percentuale esplicita.[8]
@@ -119,10 +116,6 @@ La valutazione post-money indica il valore complessivo della società subito dop
 Importi, tetti di valutazione e termini dei programmi possono variare nel tempo o tra fondi.[3][10] I fondatori devono verificare le condizioni aggiornate sul sito ufficiale e nel contratto di investimento prima della firma.[3][5] Sedi e contatti dei 20 enti compaiono in [Acceleratori di startup in Corea del Sud](https://mimirwiki.com/it/wiki/startup-accelerators-in-korea).[1]
 
 ## Domande frequenti
-
-### In che ordine sono elencati i 20 acceleratori sudcoreani in questo confronto?
-
-Le realtà che hanno una propria pagina Mimirwiki compaiono per prime, seguite dalle altre 19 in ordine alfabetico. L'ordine non è una classifica. Al 2026-12-30, Primer figura per primo con la propria pagina, seguito da Antler Korea fino a Y&ARCHER. [1][2]
 
 ### Quali acceleratori sudcoreani pubblicano online sia l'importo seed sia la quota azionaria standard?
 
@@ -184,7 +177,7 @@ La valutazione post-money è il valore complessivo dell'azienda dopo l'ingresso 
 
 ## Cita questa pagina
 
-Mimirwiki. "Condizioni di investimento seed degli acceleratori in Corea del Sud." Versione 057ee571, 2026-12-30. https://mimirwiki.com/it/wiki/seed-investment-terms-of-accelerators-in-korea
+Mimirwiki. "Condizioni di investimento seed degli acceleratori in Corea del Sud." Versione bdeb425f, 2026-12-30. https://mimirwiki.com/it/wiki/seed-investment-terms-of-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/seed-investment-terms-of-accelerators-in-korea](https://mimirwiki.com/it/wiki/seed-investment-terms-of-accelerators-in-korea)

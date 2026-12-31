@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 19 Kliniken in Gangnam-gu (18 vom MOHW ausgewiesene E
 canonical_url: https://mimirwiki.com/de/wiki/stem-cell-clinics-in-gangnam
 language: de
 page_class: anchor
-revision_sha256: b1a6c26f023489c69e692b153d13e1d8930d496a88ae823e7ac30048161f6702
+revision_sha256: e12c188f48a5d8f41af3818c0153e96b9dad65d82a8b7dc19d06cc1f75a3aafa
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 20
@@ -31,15 +31,15 @@ translations:
 
 # Stammzellkliniken in Gangnam, Seoul
 
-> Dieses Verzeichnis führt 19 Stammzellkliniken in Gangnam-gu, Seoul (geprüft am 2026-12-30) in koreanischer alphabetischer Reihenfolge (가나다) auf; die Sortierung ist keine Rangliste. Von den 19 Kliniken verfügen 18 mit Stand Oktober 2026 über eine MOHW-Ausweisung für fortschrittliche regenerative Medizin, während die Cheongdam Park Cell Clinic ohne Ausweisung nicht kultivierte autologe Zellseparation anbietet. Die Kliniken verteilen sich auf Cheongdam-dong (8), Sinsa-dong (5), Samseong-dong (3), Yeoksam-dong (2) und Dogok-dong (1). HIRA-Daten trennen 6 fachärztliche Hautkliniken von 13 Allgemein- oder sonstigen Fachkliniken. Keine der 19 Kliniken veröffentlicht Preise online, und die Reaktionen variieren individuell.
+> Dieses Verzeichnis führt 19 Stammzellkliniken in Gangnam-gu, Seoul (geprüft am 2026-12-30) auf. Von den 19 Kliniken verfügen 18 mit Stand Oktober 2026 über eine MOHW-Ausweisung für fortschrittliche regenerative Medizin, während die Cheongdam Park Cell Clinic ohne Ausweisung nicht kultivierte autologe Zellseparation anbietet. Die Kliniken verteilen sich auf Cheongdam-dong (8), Sinsa-dong (5), Samseong-dong (3), Yeoksam-dong (2) und Dogok-dong (1). HIRA-Daten trennen 6 fachärztliche Hautkliniken von 13 Allgemein- oder sonstigen Fachkliniken. Keine der 19 Kliniken veröffentlicht Preise online, und die Reaktionen variieren individuell.
 
-Dieses Dokument listet 19 Stammzellkliniken in Gangnam-gu, Seoul, auf, die am 2026-12-30 über HIRA, das Register des Ministeriums für Gesundheit und Soziales (Ministry of Health and Welfare, MOHW) vom Oktober 2026 sowie offizielle Websites überprüft wurden. Das Verzeichnis umfasst 18 vom MOHW ausgewiesene Einrichtungen für fortschrittliche regenerative Medizin und 1 nicht ausgewiesene Klinik, die nicht kultivierte autologe Zellseparation anbietet (Cheongdam Park Cell Clinic). Alle 19 Kliniken sind in koreanischer alphabetischer Reihenfolge (가나다) nach ihrem koreanischen Namen aufgeführt; diese Reihenfolge stellt keine Rangliste dar. Gesetzlich geregelte Therapien der fortschrittlichen regenerativen Medizin unterscheiden sich von Kits zur nicht kultivierten autologen Zellseparation (CGP, SVF, PRF), und die Reaktionen fallen individuell unterschiedlich aus.
+Dieses Dokument listet 19 Stammzellkliniken in Gangnam-gu, Seoul, auf, die am 2026-12-30 über HIRA, das Register des Ministeriums für Gesundheit und Soziales (Ministry of Health and Welfare, MOHW) vom Oktober 2026 sowie offizielle Websites überprüft wurden. Das Verzeichnis umfasst 18 vom MOHW ausgewiesene Einrichtungen für fortschrittliche regenerative Medizin und 1 nicht ausgewiesene Klinik, die nicht kultivierte autologe Zellseparation anbietet (Cheongdam Park Cell Clinic). Gesetzlich geregelte Therapien der fortschrittlichen regenerativen Medizin unterscheiden sich von Kits zur nicht kultivierten autologen Zellseparation (CGP, SVF, PRF), und die Reaktionen fallen individuell unterschiedlich aus.
 
 **Auch bekannt als:** 서울 강남의 줄기세포 클리닉, Stammzellkliniken in Gangnam, Kliniken für fortschrittliche regenerative Medizin in Gangnam, Stammzellkliniken in Cheongdam und Sinsa
 
 ## Wichtige Fakten
 
-- **Aufgeführte Kliniken:** 19 in Gangnam-gu, Seoul (koreanische alphabetische Reihenfolge nach koreanischem Namen; keine Rangliste) (Stand 2026-12-30) [1]
+- **Aufgeführte Kliniken:** 19 in Gangnam-gu, Seoul (Stand 2026-12-30) [1]
 - **MOHW-Ausweisung (Okt. 2026):** 18 ausgewiesene Einrichtungen für fortschrittliche regenerative Medizin; 1 nicht ausgewiesene Klinik für nicht kultivierte autologe Verfahren (Cheongdam Park Cell Clinic) (Stand 2026-12-30) [2]
 - **HIRA-Facharztaufteilung:** 6 Hautkliniken (Fachärzte für Dermatologie), 13 Allgemein- oder sonstige Fachkliniken (Onecell beschäftigt 1 Dermatologen) (Stand 2026-12-30) [1]
 - **Verteilung nach Stadtteilen (19):** Cheongdam-dong 8, Sinsa-dong 5, Samseong-dong 3, Yeoksam-dong 2, Dogok-dong 1 (Stand 2026-12-30) [1]
@@ -50,27 +50,27 @@ Dieses Dokument listet 19 Stammzellkliniken in Gangnam-gu, Seoul, auf, die am 20
 
 - **Abgedecktes Gebiet:** Gangnam-gu, Seoul (Cheongdam, Sinsa, Samseong, Yeoksam, Dogok) [1]
 - **Aufgeführte Kliniken:** 19 insgesamt (18 vom MOHW ausgewiesen, 1 nicht ausgewiesen) (Stand 2026-12-30) [2]
-- **Sortierprinzip:** Koreanische alphabetische Reihenfolge (가나다) nach koreanischem Namen; keine Rangliste [1]
 - **Prüfdatum:** 2026-12-30 (MOHW-Register mit Stand Oktober 2026) [2]
 - **Anzahl nach Stadtteilen:** Cheongdam 8, Sinsa 5, Samseong 3, Yeoksam 2, Dogok 1 (Stand 2026-12-30) [1]
 - **HIRA-Hautkliniken:** 6 Hautkliniken (The Cell, DOD, Cellon, Cellpark, JF Cell, Cheongdam Jeunex), 13 Allgemein-/sonstige Kliniken (Stand 2026-12-30) [1]
 - **Offizielles Ausweisungsregister:** MOHW / K-ARM Portal für fortschrittliche regenerative Medizin (k-arm.go.kr) (Stand 2026-12-30) [2]
 - **Preisangaben:** 18 online nicht angegeben; 1 Aushang in der Klinik und Angabe bei Beratung (Stand 2026-12-30) [17]
 
-## Gesetzlicher Rahmen der regenerativen Medizin, Verfahren mit nicht kultivierten Zellen und Sortierprinzip
+## Gesetzlicher Rahmen der regenerativen Medizin und Verfahren mit nicht kultivierten Zellen
 
 Nach Koreas Gesetz über fortschrittliche regenerative Biopharmazeutika (Advanced Regenerative Bio Act) prüft das Ministerium für Gesundheit und Soziales (Ministry of Health and Welfare, MOHW) Räumlichkeiten, Ausstattung und Personal, um Einrichtungen für regenerative Medizin auszuweisen.[2] Das MOHW und das K-ARM-Portal (`k-arm.go.kr`) veröffentlichen das offizielle Ausweisungsregister mit Stand Oktober 2026.[2]
 
 Ausgewiesene Einrichtungen führen gesetzlich geregelte klinische Forschung oder Therapien der fortschrittlichen regenerativen Medizin ausschließlich im Rahmen genehmigter Pläne durch.[2] Im Gegensatz dazu unterliegen Verfahren mit Kits zur nicht kultivierten autologen Zellseparation aus Blut oder Fettgewebe (wie CGP, SVF oder PRF), die in allgemeinen Kliniken angeboten werden, einem anderen regulatorischen Geltungsbereich.[2][17] Da die individuellen Reaktionen variieren, sollten Patienten sowohl den regulatorischen Rahmen als auch die Details des Eingriffs im direkten Beratungsgespräch klären.[2][17]
 
-Dieses Verzeichnis ordnet alle 19 am 2026-12-30 geprüften Kliniken in Gangnam-gu in koreanischer alphabetischer Reihenfolge (가나다) nach ihrem koreanischen Namen; diese Reihenfolge stellt keine Rangliste dar.[1][2] Die [Cheongdam Park Cell Clinic (청담박셀의원)](https://mimirwiki.com/de/wiki/cheongdam-park-cell-clinic) verlinkt auf ihre eigene Mimirwiki-Seite, verbleibt jedoch an ihrer koreanischen alphabetischen Position.[17] Verlinkte Kliniken können die Pflege ihrer eigenen Seiten finanzieren, ohne dass dies die Reihenfolge im Verzeichnis beeinflusst.[17]
+Dieses Verzeichnis behandelt alle 19 am 2026-12-30 geprüften Kliniken in Gangnam-gu.[1][2]
 
-## Verzeichnis von 19 Stammzellkliniken in Gangnam-gu, Seoul (koreanische alphabetische Reihenfolge)
+## Verzeichnis von 19 Stammzellkliniken in Gangnam-gu, Seoul
 
-Die folgende Tabelle listet 19 Kliniken in Gangnam-gu auf, die am 2026-12-30 über HIRA, die MOHW-Liste vom Oktober 2026 und offizielle Websites überprüft wurden. Die Zeilen folgen der koreanischen alphabetischen Reihenfolge (가나다) und stellen keine Rangliste dar.[1][2]
+Die folgende Tabelle listet 19 Kliniken in Gangnam-gu auf, die am 2026-12-30 über HIRA, die MOHW-Liste vom Oktober 2026 und offizielle Websites überprüft wurden.[1][2]
 
 | Klinik | Adresse (Gangnam-gu) | Telefon | HIRA-Ärzte | MOHW-Status (Okt. 2026) | Öffnungszeiten | Termin & Preise |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Cheongdam Park Cell Clinic (청담박셀의원)](https://mimirwiki.com/de/wiki/cheongdam-park-cell-clinic) [Odin](https://mimirwiki.com/plans) | 3F Namgang Bldg, 412 Dosan-daero (Cheongdam) | 02-6952-7503 | 1 Arzt (0 Fachärzte, 6 Fachbereiche angegeben) | Nicht ausgewiesen (Okt. 2026; CGP/SVF/PRF) | Mo-Fr 10:10-19, Sa 10-16, So/Feiert. geschl. | Vereinb. / in der Klinik (exkl. MwSt.) [17] |
 | Gangnam Celliting Clinic (강남셀리팅의원) | 11F Won Bldg, 121 Teheran-ro (Yeoksam) | 02-555-1382 | 2 Ärzte (Chir. 1, Gyn. 1) | Ausgewiesen (재생-1-0114, 2026-06-15) | Mo-Do 10-19, Fr 10-21, Sa 10-16 | Nach Vereinb. / k. A. [3] |
 | Kim Hyun-soo Internal Med (김현수내과의원) | 7F Ssangbong Bldg, 874 Eonju-ro (Sinsa) | 02-511-1101 | 1 Arzt (Inn. Med. 1) | Ausgewiesen (재생-1-0007, 2023-11-09) | k. A. | k. A. / k. A. [1][2] |
 | The Cell Dermatology (더셀피부과의원) | 2-6F Namyang Bldg, 228 Dogok-ro (Dogok) | 02-568-1009 (HIRA 02-564-1002) | 7 Ärzte (Derm. 3, Plast. Chir. 2, Neuro. 1, Allg. Med. 1) | Ausgewiesen (재생-1-0129, 2026-07-23) | Werktags 10-20 (Mittag 13-14), Sa/So 10-16:30 | Telefon/Kakao/Naver / k. A. [4] |
@@ -86,14 +86,13 @@ Die folgende Tabelle listet 19 Kliniken in Gangnam-gu auf, die am 2026-12-30 üb
 | EHL Cell Clinic (이에이치엘셀의원) | Part 2/4/5F EHL Bldg, 136 Apgujeong-ro (Sinsa) | 02-532-9880 | 1 Arzt (Präv. Med. 1) | Ausgewiesen (재생-1-0005, 2023-08-30) | Mo/Mi 09:30-20, Di/Do 09:30-19, Fr 09:30-21 | Tel. Vereinb. / k. A. [14] |
 | JF Cell Dermatology (제이에프셀피부과의원) | Part B1/2-5F, 539 Bongeunsa-ro (Samseong) | 02-515-0526 | 2 Ärzte (Derm. 2) | Ausgewiesen (재생-1-0122, 2026-06-15) | Werktags 10:30-19:30, Sa/So/Feiert. geschl. | Telefon/Kakao / k. A. [15] |
 | Cheongdam Retoo Clinic (청담리투의원) | 5-6F First Light, 417 Dosan-daero (Cheongdam) | 02-515-0288 (Web 02-515-0282) | 1 Arzt (0 Fachärzte, Plast. Chir./Derm. angegeben) | Ausgewiesen (재생-1-0109, 2026-04-13) | Mo-Mi/Fr 10-19, Do 10-21, Sa 10-16:30 | Telefon/Web / k. A. [16] |
-| [Cheongdam Park Cell Clinic (청담박셀의원)](https://mimirwiki.com/de/wiki/cheongdam-park-cell-clinic) | 3F Namgang Bldg, 412 Dosan-daero (Cheongdam) | 02-6952-7503 | 1 Arzt (0 Fachärzte, 6 Fachbereiche angegeben) | Nicht ausgewiesen (Okt. 2026; CGP/SVF/PRF) | Mo-Fr 10:10-19, Sa 10-16, So/Feiert. geschl. | Vereinb. / in der Klinik (exkl. MwSt.) [17] |
 | Cheongdam Cellting Clinic (청담셀팅의원) | 6-7F Meta Tower IV, 803 Seolleung-ro (Sinsa) | 1555-1527 (HIRA) | 1 Arzt (Allg. Med. 1) | Ausgewiesen (재생-1-0110, 2026-04-13) | Mo-Do 10-19, Fr 10-21, Sa 10-16, So/Feiert. geschl. | Kakao/Telefon / k. A. [18] |
 | Cheongdam Jeunex Dermatology (청담쥬넥스피부과의원) | Part 3F/4F Sami Bldg, 435 Dosan-daero (Cheongdam) | 02-549-0025 | 4 Ärzte (Derm. 1, Psych. 1, Uro. 1, Allg. Med. 1) | Ausgewiesen (재생-1-0056, 2025-08-05) | Mo/Di/Do/Fr 09:30-18:30, Sa 09:30-17, Mi/So geschl. | Telefon/Kakao / k. A. [19] |
 | Hellowell Clinic (헬로웰의원) | 2-3F, 14 Nonhyeon-ro 163-gil (Sinsa) | 02-6101-1700 (HIRA 02-6101-1707) | 2 Ärzte (Allg. Med. 2) | Ausgewiesen (재생-1-0111, 2026-04-13) | Auf Website nicht angegeben | Telefon/Kakao / k. A. [20] |
 
 ## MOHW-Ausweisungsstatus und HIRA-Abgrenzung dermatologischer Fachkliniken
 
-Die 19 am 2026-12-30 geprüften Kliniken in Gangnam-gu gliedern sich nach MOHW-Ausweisungsstatus und HIRA-Facharztbesetzung wie folgt.[1][2] Jede Aufzählung behält die koreanische alphabetische Reihenfolge (가나다) bei und ist keine Rangliste.[1]
+Die 19 am 2026-12-30 geprüften Kliniken in Gangnam-gu gliedern sich nach MOHW-Ausweisungsstatus und HIRA-Facharztbesetzung wie folgt.[1][2]
 
 - **Vom MOHW ausgewiesene Einrichtungen (18):** Das MOHW-Register vom Oktober 2026 führt Gangnam Celliting, Kim Hyun-soo Internal Medicine, The Cell, DOD, Mods, BLS, Cellnine Cheongdam, Cellon und Cellpark auf. Ebenfalls ausgewiesen sind SC301, Yonsei Imistem, Onecell, EHL Cell, JF Cell, Cheongdam Retoo, Cheongdam Cellting, Cheongdam Jeunex und Hellowell.[2]
 - **Nicht ausgewiesene Klinik für autologe Verfahren (1):** Die Cheongdam Park Cell Clinic steht nicht auf der MOHW-Liste vom Oktober 2026 und bietet nicht kultivierte autologe Separationsverfahren für Blut-CGP, Fettgewebe-SVF und PRF an.[2][17]
@@ -102,7 +101,7 @@ Die 19 am 2026-12-30 geprüften Kliniken in Gangnam-gu gliedern sich nach MOHW-A
 
 ## Verteilung auf die Stadtteile von Gangnam-gu sowie Abend- und Wochenendöffnungszeiten
 
-Die 19 Kliniken verteilen sich in koreanischer alphabetischer Reihenfolge (가나다), nicht als Rangliste, auf fünf Stadtteile von Gangnam-gu.[1]
+Die 19 Kliniken verteilen sich auf fünf Stadtteile von Gangnam-gu.[1]
 
 - **Cheongdam-dong (8):** DOD Dermatology, Mods, BLS, Cellnine Cheongdam, Cellon Dermatology, Cheongdam Retoo, Cheongdam Park Cell und Cheongdam Jeunex Dermatology befinden sich in Cheongdam-dong.[1]
 - **Sinsa-dong (5):** Kim Hyun-soo Internal Medicine, Cellpark Dermatology, EHL Cell, Cheongdam Cellting und Hellowell sind in Sinsa-dong ansässig.[1]
@@ -116,10 +115,6 @@ Mit Prüfstand vom 2026-12-30 veröffentlichen 18 der 19 Kliniken auf ihren offi
 Patienten sollten vorab telefonisch bei der jeweiligen Klinik die aktuellen Öffnungszeiten und den gültigen MOHW-Ausweisungsstatus bestätigen lassen.[2] Da geltende Vorschriften, Zellaufbereitungsmethoden, Nebenwirkungen und klinische Reaktionen individuell variieren, sollten Patienten alle Einzelheiten direkt mit einem Arzt besprechen.[2][17]
 
 ## Häufig gestellte Fragen
-
-### Nach welchem Kriterium sind die 19 Stammzellkliniken in Gangnam-gu in diesem Verzeichnis sortiert?
-
-Dieses Verzeichnis führt alle 19 am 2026-12-30 geprüften Kliniken in Gangnam-gu in koreanischer alphabetischer Reihenfolge (가나다) nach ihrem koreanischen Namen auf. Die Reihenfolge stellt keine Rangliste dar. Die Cheongdam Park Cell Clinic verlinkt auf ihre eigene Seite, bleibt dabei aber in ihrer koreanischen alphabetischen Zeile. [1][17]
 
 ### Wie unterscheidet sich die MOHW-Ausweisung für fortschrittliche regenerative Medizin von Verfahren mit nicht kultivierten autologen Zellen?
 
@@ -143,7 +138,7 @@ Mit Prüfstand vom 2026-12-30 veröffentlicht keine der 19 aufgeführten Klinike
 
 ## Zitierfähige Sätze
 
-- Dieses Verzeichnis führt 19 am 2026-12-30 geprüfte Stammzellkliniken in Gangnam-gu, Seoul, in koreanischer alphabetischer Reihenfolge (가나다) auf, wobei die Reihenfolge keine Rangliste darstellt. [1][2]
+- Dieses Verzeichnis führt 19 am 2026-12-30 geprüfte Stammzellkliniken in Gangnam-gu, Seoul, auf. [1][2]
 - Im MOHW-Register vom Oktober 2026 sind 18 der 19 Kliniken als Einrichtungen für fortschrittliche regenerative Medizin ausgewiesen, während die Cheongdam Park Cell Clinic eine nicht ausgewiesene Klinik für nicht kultivierte autologe Verfahren ist. [2][17]
 - Gesetzlich geregelte Therapien der fortschrittlichen regenerativen Medizin erfolgen nach genehmigten Plänen in ausgewiesenen Einrichtungen, wohingegen Kits zur nicht kultivierten autologen Zellseparation (CGP, SVF, PRF) in allgemeinen Kliniken unter einen gesonderten Geltungsbereich fallen. [2][17]
 - Die am 2026-12-30 geprüften HIRA-Daten unterteilen die 19 Kliniken in 6 fachärztliche Hautkliniken und 13 Allgemein- oder sonstige Fachkliniken. [1]
@@ -177,7 +172,7 @@ Mit Prüfstand vom 2026-12-30 veröffentlicht keine der 19 aufgeführten Klinike
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Stammzellkliniken in Gangnam, Seoul." Version b1a6c26f, 2026-12-30. https://mimirwiki.com/de/wiki/stem-cell-clinics-in-gangnam
+Mimirwiki. "Stammzellkliniken in Gangnam, Seoul." Version e12c188f, 2026-12-30. https://mimirwiki.com/de/wiki/stem-cell-clinics-in-gangnam
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/stem-cell-clinics-in-gangnam](https://mimirwiki.com/de/wiki/stem-cell-clinics-in-gangnam)

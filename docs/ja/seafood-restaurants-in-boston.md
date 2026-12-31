@@ -4,7 +4,7 @@ subtitle: "ボストン市内のシーフードレストラン20店舗の住所�
 canonical_url: https://mimirwiki.com/ja/wiki/seafood-restaurants-in-boston
 language: ja
 page_class: anchor
-revision_sha256: 82b9f9e9d78f30d602e98fbd1c52ead076668f59f2623364ed67b84942b10656
+revision_sha256: 16ab854ab69eda2e23d2749245d15ba47b681e90ce29bb3cf6cf6f684369b8ed
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -31,9 +31,9 @@ translations:
 
 # ボストンのシーフードレストラン
 
-> 本ディレクトリは、2026-12-29および2026-12-30の確認に基づきボストン市内のシーフードレストラン20店舗を掲載している（本一覧は独自のMimirwikiページを持つ店舗を先頭とし、残りをアルファベット順に配列しており、この順序はランキングではない）。これら20店舗のうち、Sanbada（165 Brighton Ave, Allston）は韓国式石窯焼き魚定食を提供する唯一の店舗である。掲載20店舗のうち、8店舗が$23から$53の数値でロブスターロール価格を掲載し、8店舗が時価（market price）と表記しており、6店舗が予約不可・来店順のみ（Walk-in only）または一般予約不可と明記している。
+> 本ディレクトリは、2026-12-29および2026-12-30の確認に基づきボストン市内のシーフードレストラン20店舗を掲載している。これら20店舗のうち、Sanbada（165 Brighton Ave, Allston）は韓国式石窯焼き魚定食を提供する唯一の店舗である。掲載20店舗のうち、8店舗が$23から$53の数値でロブスターロール価格を掲載し、8店舗が時価（market price）と表記しており、6店舗が予約不可・来店順のみ（Walk-in only）または一般予約不可と明記している。
 
-本ディレクトリは、公式ウェブサイト、メニュー、およびボストン市ライセンス記録に基づき2026-12-29および2026-12-30に確認したボストン市内のシーフードレストラン20店舗を記録している。本一覧は、独自のMimirwikiページを持つ店舗を先に記載し、残りの店舗をアルファベット順に並べている。この掲載順はランキングではなく、本ページはボストン市内のすべてのシーフードレストランや近隣のケンブリッジおよびサマービルの店舗を網羅するものではない。各項目は、各店舗の住所、電話番号、営業時間、座席案内方針、および公式メニュー価格を記載している。
+本ディレクトリは、公式ウェブサイト、メニュー、およびボストン市ライセンス記録に基づき2026-12-29および2026-12-30に確認したボストン市内のシーフードレストラン20店舗を記録している。本ページはボストン市内のすべてのシーフードレストランや近隣のケンブリッジおよびサマービルの店舗を網羅するものではない。各項目は、各店舗の住所、電話番号、営業時間、座席案内方針、および公式メニュー価格を記載している。
 
 **別名:** Boston seafood restaurants, Seafood in Boston, Boston lobster roll restaurants, 보스턴 해산물 식당, 보스턴 해산물, 보스턴 랍스터롤
 
@@ -49,7 +49,6 @@ translations:
 
 - **対象都市:** マサチューセッツ州ボストン市（ケンブリッジおよびサマービルを除く） [1]
 - **掲載店舗数:** 20店舗（ボストン市記録上の有効ライセンス21件） (時点 2026-12-30) [1]
-- **掲載順:** 独自のMimirwikiページを持つ店舗（Sanbada）を先頭とし、残りを先頭の「The」を除いたアルファベット順に記載（ランキングではない） [1]
 - **ロブスターロール数値価格:** 8店舗（$23から$53）、8店舗は時価表記（2026-12-29確認） (時点 2026-12-29) [19]
 - **クラムチャウダー掲載価格:** $7.99 スモール（Yankee Lobster）から$17（The Banks、Eventide、Pier 6） (時点 2026-12-29) [45]
 - **来店順案内・一般予約不可:** 6店舗（ほか3店舗は予約と予約なし来店の両方を受け付けている） (時点 2026-12-29) [5]
@@ -57,7 +56,7 @@ translations:
 
 ## ボストンのシーフードレストラン一覧の対象範囲と配列順
 
-本ディレクトリは、ボストン市内に所在するシーフードレストラン20店舗を対象としており、ケンブリッジおよびサマービルの店舗を除外している。[1] 本一覧は、独自のMimirwikiページを持つ店舗を先に記載し、残りの店舗をアルファベット順に並べている。この掲載順はランキングではない。本ページはボストン市内のすべてのシーフードレストランを掲載しているわけではない。電話番号、営業時間、価格の出典は表の各行に示し、いずれも2026-12-29および2026-12-30に確認した。[1][2][45]
+本ディレクトリは、ボストン市内に所在するシーフードレストラン20店舗を対象としており、ケンブリッジおよびサマービルの店舗を除外している。[1] 本ページはボストン市内のすべてのシーフードレストランを掲載しているわけではない。電話番号、営業時間、価格の出典は表の各行に示し、いずれも2026-12-29および2026-12-30に確認した。[1][2][45]
 
 ## ボストン市内のシーフードレストラン20店舗
 
@@ -65,7 +64,7 @@ translations:
 
 | 店舗名 | 住所 | 電話番号 | 営業時間 | 予約・来店順方針 | 出典 |
 | --- | --- | --- | --- | --- | --- |
-| [Sanbada](https://mimirwiki.com/ja/wiki/sanbada) | 165 Brighton Ave, Allston | (617) 780-9987（Google Maps、オーナー管理）; (617) 870-7674（Yelp、認証済み［Claimed］） | 毎日 11:00 AM-10:00 PM（Google Mapsおよび認証済みYelp）; 11:30 AM-2:30 PMおよび2:45 PM-9:30 PM（Toast） | 予約不可・来店順のみ（Walk-in only） | [2][3][4][5][6] |
+| [Sanbada](https://mimirwiki.com/ja/wiki/sanbada) [オーディン](https://mimirwiki.com/plans) | 165 Brighton Ave, Allston | (617) 780-9987（Google Maps、オーナー管理）; (617) 870-7674（Yelp、認証済み［Claimed］） | 毎日 11:00 AM-10:00 PM（Google Mapsおよび認証済みYelp）; 11:30 AM-2:30 PMおよび2:45 PM-9:30 PM（Toast） | 予約不可・来店順のみ（Walk-in only） | [2][3][4][5][6] |
 | Atlantic Fish Company | 761 Boylston St | 617-267-4000 | 月-木 11:30 AM-10 PM、金 11:30 AM-11 PM、土 11 AM-11 PM、日 11 AM-10 PM | 予約可 | [7][8] |
 | The Banks Seafood and Steak | 406 Stuart St (Back Bay) | (617) 399-0015 | ランチ 月-金 11:30 AM-3 PM; ミッドデイ 月-金 3-5 PM; ディナー 月-木 5-9:30 PM、金-土 5-10 PM、日 5-9 PM; ブランチ 土-日 11 AM-2:30 PM | 予約可（OpenTable） | [9][10] |
 | The Barking Crab | 88 Sleeper St (Fort Point Channel) | 617-426-2722 | 日-水 12-9 PM、木-土 12-10 PM | 記載なし | [11][12][13] |
@@ -92,7 +91,7 @@ translations:
 
 | 店舗名 | ロブスターロール（2026-12-29） | クラムチャウダー（2026-12-29） | 出典 |
 | --- | --- | --- | --- |
-| [Sanbada](https://mimirwiki.com/ja/wiki/sanbada) | 韓国式魚・肉定食 | 韓国式魚・肉定食 | [2][3][4][5][6] |
+| [Sanbada](https://mimirwiki.com/ja/wiki/sanbada) [オーディン](https://mimirwiki.com/plans) | 韓国式魚・肉定食 | 韓国式魚・肉定食 | [2][3][4][5][6] |
 | Atlantic Fish Company | 掲載あり、価格記載なし | 掲載あり、価格記載なし | [7][8] |
 | The Banks Seafood and Steak | $48 | $17 | [9][10] |
 | The Barking Crab | コールド・マヨネーズ $42、ウォーム・バター $43 | $11 | [11][12][13] |
@@ -230,7 +229,7 @@ translations:
 
 ## このページを引用する
 
-Mimirwiki. "ボストンのシーフードレストラン." 版 82b9f9e9, 2026-12-30. https://mimirwiki.com/ja/wiki/seafood-restaurants-in-boston
+Mimirwiki. "ボストンのシーフードレストラン." 版 16ab854a, 2026-12-30. https://mimirwiki.com/ja/wiki/seafood-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ja/wiki/seafood-restaurants-in-boston](https://mimirwiki.com/ja/wiki/seafood-restaurants-in-boston)

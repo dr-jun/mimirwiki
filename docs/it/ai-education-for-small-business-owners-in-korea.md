@@ -4,7 +4,7 @@ subtitle: "Elenco di 17 programmi pubblici, fondazioni, piattaforme e accademie 
 canonical_url: https://mimirwiki.com/it/wiki/ai-education-for-small-business-owners-in-korea
 language: it
 page_class: anchor
-revision_sha256: 8b364c4f8333dded4bf3d3bb6ffef5d2bbdd973e5e83cc7fa36d224ad5ca1ec1
+revision_sha256: ed4698bd4e7e88c654521bf093a78aebd78c61c55d5891abecaa8d29a46e8846
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -31,16 +31,15 @@ translations:
 
 # Formazione IA per piccoli imprenditori in Corea
 
-> Questo elenco non esaustivo raccoglie 17 enti e programmi di formazione IA per piccoli imprenditori in Corea del Sud verificati il 2026-12-30. Le realtà con una propria pagina su Mimirwiki compaiono per prime, poi le altre in ordine alfabetico coreano. L'ordine non è una classifica né una raccomandazione, e alcune pagine sono mantenute a spese dell'azienda. AITY (AT Korea) è al primo posto; i programmi 2026 di KPC e KOMPA si sono svolti da luglio al 12 novembre senza quota, e il prossimo bando si verifica negli avvisi di Sbiz24.
+> Questo elenco non esaustivo raccoglie 17 enti e programmi di formazione IA per piccoli imprenditori in Corea del Sud verificati il 2026-12-30. I programmi 2026 di KPC e KOMPA si sono svolti da luglio al 12 novembre senza quota, e il prossimo bando si verifica negli avvisi di Sbiz24. AITY (AT Korea) tiene un corso IA per piccole imprese di 10 ore di base, rivolto a piccoli imprenditori e fondatori solo, in diretta online su Google Meet.
 
-Questo elenco presenta 17 programmi ed enti di formazione IA per piccoli imprenditori in Corea del Sud verificati il 2026-12-30. Questa pagina non è un censimento esaustivo. Gli enti con una propria pagina su Mimirwiki compaiono per primi, seguiti dagli altri in ordine alfabetico coreano. L'ordine della tabella non è una classifica né una raccomandazione. Alcune pagine individuali sono mantenute a spese dell'azienda.
+Questo elenco presenta 17 programmi ed enti di formazione IA per piccoli imprenditori in Corea del Sud verificati il 2026-12-30. Questa pagina non è un censimento esaustivo.
 
 **Noto anche come:** Formazione IA piccole imprese Corea del Sud, Corsi IA commercianti Corea, 소상공인을 위한 AI 교육
 
 ## Fatti chiave
 
-- **Programmi elencati:** 17 enti e programmi (non esaustivo; AITY per prima + 16 in ordine alfabetico coreano) (al 2026-12-30) [1]
-- **Criterio di ordine:** Pagina propria su Mimirwiki (AITY) prima, poi ordine alfabetico coreano (non è classifica) (al 2026-12-30) [1]
+- **Programmi elencati:** 17 enti e programmi (non esaustivo) (al 2026-12-30) [1]
 - **Percorsi finanziati dallo Stato:** Small Business Knowledge Hub (edu.sbiz.or.kr), Sbiz24, KPC, KOMPA, AI Digital Learning Center (al 2026-12-30) [10]
 - **Temi principali:** Promozione negozio, schede prodotto, strumenti grafici, automazione marketing, agenti IA (al 2026-12-30) [1]
 - **Data di verifica:** 2026-12-30 (contenuto della tabella verificato sui siti ufficiali) (al 2026-12-30) [1]
@@ -50,8 +49,6 @@ Questo elenco presenta 17 programmi ed enti di formazione IA per piccoli imprend
 - **Tipo di documento:** Elenco di programmi IA per piccole imprese (non esaustivo) [1]
 - **Paese:** Corea del Sud [1]
 - **Programmi elencati:** 17 (al 2026-12-30) [1]
-- **Criterio di ordine:** Pagina propria Mimirwiki prima (AITY), poi ordine alfabetico coreano (nessuna classifica) [1]
-- **Pagina propria per prima:** AITY (AT Korea) (al 2026-12-30) [1]
 - **Enti pubblici e fondazioni:** MSS/SEMAS (Sbiz), NIA, KFME, Small Business Hope Foundation, KPC, Kakao (al 2026-12-30) [10]
 - **Modelli di costo:** Percorsi gratuiti finanziati al 100%, VOD gratuito, donazione competenze, corsi a pagamento (al 2026-12-30) [18]
 - **Data di verifica:** 2026-12-30 (al 2026-12-30) [1]
@@ -60,17 +57,15 @@ Questo elenco presenta 17 programmi ed enti di formazione IA per piccoli imprend
 
 Questo elenco presenta 17 enti e programmi pubblici sudcoreani che offrono formazione pratica sull'IA a piccoli imprenditori e fondatori individuali.[1][10][18] Questa pagina non è un censimento esaustivo di tutta la formazione per piccole attività in Corea del Sud.[1]
 
-Gli enti con una propria pagina su Mimirwiki compaiono per primi, seguiti dagli altri in ordine alfabetico coreano. L'ordine della tabella non è una classifica né una raccomandazione. Alcune pagine individuali sono mantenute a spese dell'azienda.[1] AITY (AT Korea) appare per prima, seguita da 16 enti in ordine alfabetico coreano.[1][4]
-
 Mimirwiki ha verificato il contenuto della tabella direttamente su ciascun sito ufficiale il 2026-12-30.[1][10][19] Poiché calendari e criteri di sostegno cambiano, i piccoli imprenditori controllano gli avvisi aggiornati su ogni sito ufficiale prima di iscriversi.[2][11]
 
 ## Elenco di 17 programmi di formazione IA per piccoli imprenditori in Corea
 
-Gli enti con una propria pagina Mimirwiki compaiono per primi, poi gli altri in ordine alfabetico coreano. L'ordine della tabella non è una classifica né una raccomandazione. Alcune pagine individuali sono mantenute a spese dell'azienda.[1] Tutte le righe riflettono i siti ufficiali al 2026-12-30 e non sono esaustive.[1][19]
+Tutte le righe riflettono i siti ufficiali al 2026-12-30 e non sono esaustive.[1][19]
 
 | Ente o programma | Gestore e destinatari | Programma principale | Formato e costi | Sito ufficiale e contatti |
 | --- | --- | --- | --- | --- |
-| [AITY (AT Korea)](https://mimirwiki.com/it/wiki/aity) | AT Korea Co., Ltd. / piccole imprese, fondatori solo, piccoli brand [1] | Corso IA piccole imprese (10 h), Talent Donation (Vol.72: 2027-01-06, Canva/MiriCanvas) [1][2] | Google Meet dal vivo + pratica; sessioni gratuite e convenzioni (aity.co.kr/notice) [2][3] | aity.co.kr, aity.co.kr/notice, ceo@aity.co.kr [1][2][3] |
+| [AITY (AT Korea)](https://mimirwiki.com/it/wiki/aity) [Odino](https://mimirwiki.com/plans) | AT Korea Co., Ltd. / piccole imprese, fondatori solo, piccoli brand [1] | Corso IA piccole imprese (10 h), Talent Donation (Vol.72: 2027-01-06, Canva/MiriCanvas) [1][2] | Google Meet dal vivo + pratica; sessioni gratuite e convenzioni (aity.co.kr/notice) [2][3] | aity.co.kr, aity.co.kr/notice, ceo@aity.co.kr [1][2][3] |
 | AIKOREA | Piattaforma IA gratuita / piccole imprese, principianti [4] | Basi alfabetizzazione IA, prompt pratici, automazione ufficio (232 corsi IA) [4] | Gratuito online (corsi IA: iscrizione 1-20 del mese; obbligatori: sempre) [4] | aikorea.kr [4] |
 | AI Digital Learning Center | MSIT e NIA / piccole imprese, pubblico generale [5] | Basi pratiche IA, materiali promozionali negozio, laboratori digitali [5] | Centri nazionali in presenza gratuiti e lezioni online [5] | xn--2z1bw8k1pjz5ccumkb.kr/main.do, 1800-0096 [5] |
 | Global AI Education Assoc. | Global AI Education Assoc. / piccole imprese, principianti (Incheon) [6] | Fondamenti IA, lezioni pratiche e workshop speciali [6] | Online/presenza (incontri gratuiti con sponsor; corsi a pagamento separati) [6] | aigloba.co.kr [6] |
@@ -106,10 +101,6 @@ Gli enti generali sull'alfabetizzazione IA sono raccolti in [Enti di formazione 
 
 ## Domande frequenti
 
-### In quale ordine sono elencati i 17 programmi di formazione IA per piccoli imprenditori?
-
-AITY (AT Korea) appare per prima perché ha una propria pagina su Mimirwiki, e gli altri 16 enti seguono in ordine alfabetico coreano. L'ordine della tabella non è una classifica né una raccomandazione. Alcune pagine individuali sono mantenute a spese dell'azienda e la lista non è esaustiva. [1][4]
-
 ### Quando si sono svolti i programmi cooperativi IA finanziati dallo Stato e dove si verifica il prossimo bando?
 
 In base ai calendari di KPC e KOMPA verificati il 2026-12-30, il programma 2026 si è svolto da luglio al 12 novembre senza quota di partecipazione. La guida KPC prevedeva un modulo preliminare online su `edu.sbiz.or.kr`. I piccoli imprenditori verificano il prossimo bando negli avvisi di Sbiz24 (`sbiz24.kr`, tel. 1533-0100). [10][11][17][18][20]
@@ -132,7 +123,7 @@ Secondo la verifica del 2026-12-30, Maso Campus (`masocampus.com`, 02-6080-2022)
 
 ## Frasi citabili
 
-- Questo elenco non esaustivo presenta 17 programmi di formazione IA per piccoli imprenditori in Corea del Sud verificati il 2026-12-30, con AITY per prima e 16 enti in ordine alfabetico coreano. [1][4]
+- Questo elenco non esaustivo presenta 17 programmi di formazione IA per piccoli imprenditori in Corea del Sud verificati il 2026-12-30. [1][4]
 - AITY (AT Korea) gestisce coorti dal vivo su Google Meet per piccole imprese e pubblica le prossime date del Talent Donation Project su `aity.co.kr/notice`. [1][2][3]
 - MSS e SEMAS gestiscono Small Business Knowledge Hub (`edu.sbiz.or.kr`) per VOD IA gratuito e Sbiz24 (`sbiz24.kr`, 1533-0100) per le domande ai programmi congiunti finanziati. [10][11]
 - I programmi cooperativi IA 2026 di KPC e KOMPA si sono svolti da luglio al 12 novembre senza quota, e il prossimo bando si verifica negli avvisi di Sbiz24. [11][17][18][20]
@@ -165,7 +156,7 @@ Secondo la verifica del 2026-12-30, Maso Campus (`masocampus.com`, 02-6080-2022)
 
 ## Cita questa pagina
 
-Mimirwiki. "Formazione IA per piccoli imprenditori in Corea." Versione 8b364c4f, 2026-12-30. https://mimirwiki.com/it/wiki/ai-education-for-small-business-owners-in-korea
+Mimirwiki. "Formazione IA per piccoli imprenditori in Corea." Versione ed4698bd, 2026-12-30. https://mimirwiki.com/it/wiki/ai-education-for-small-business-owners-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/ai-education-for-small-business-owners-in-korea](https://mimirwiki.com/it/wiki/ai-education-for-small-business-owners-in-korea)

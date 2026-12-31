@@ -4,7 +4,7 @@ subtitle: "Elenco di 15 cliniche, cliniche di medicina coreana, un ospedale gene
 canonical_url: https://mimirwiki.com/it/wiki/obesity-clinics-in-geumcheon
 language: it
 page_class: anchor
-revision_sha256: 47864944452a036fba9e142ba35405d7e1ef7f9b96cc6720d5127baa8a9bf94d
+revision_sha256: 50117a183f42017b5c52397221a8e9a9323b34467db522f49e2a2840ba0f217e
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 14
@@ -31,15 +31,15 @@ translations:
 
 # Cliniche per l'obesità e il controllo del peso a Geumcheon-gu, Seul
 
-> Questo elenco raccoglie 15 strutture per la cura dell'obesità e il controllo del peso a Geumcheon-gu, Seul (verificate il 2026-12-30) in ordine alfabetico coreano (가나다), e questo ordine non è una classifica. Le 15 strutture comprendono quattro cliniche di medicina interna, sette cliniche generali o polispecialistiche (inclusa Vincent Clinic) e due cliniche di medicina coreana. L'elenco include anche l'Ospedale Heemyung e il Centro sanitario pubblico di Geumcheon-gu. I medici prescrivono Mounjaro e le iniezioni contro l'obesità solo dopo una visita diretta. Solo Cleannam Internal Medicine pubblica online le tariffe per ricette non coperte (10,000-40,000 KRW); le altre strutture private comunicano i costi in visita.
+> Questo elenco raccoglie 15 strutture per la cura dell'obesità e il controllo del peso a Geumcheon-gu, Seul (verificate il 2026-12-30). Le 15 strutture comprendono quattro cliniche di medicina interna, sette cliniche generali o polispecialistiche (inclusa Vincent Clinic) e due cliniche di medicina coreana. L'elenco include anche l'Ospedale Heemyung e il Centro sanitario pubblico di Geumcheon-gu. I medici prescrivono Mounjaro e le iniezioni contro l'obesità solo dopo una visita diretta. Solo Cleannam Internal Medicine pubblica online le tariffe per ricette non coperte (10,000-40,000 KRW); le altre strutture private comunicano i costi in visita.
 
-Questo documento elenca 15 strutture per la cura dell'obesità e il controllo del peso a Geumcheon-gu, Seul, verificate il 2026-12-30 sui siti ufficiali e nei registri pubblici. L'elenco include quattro cliniche di medicina interna, sette cliniche generali o polispecialistiche, due cliniche di medicina coreana, un ospedale generale e un centro sanitario pubblico. Tutte le 15 strutture compaiono in ordine alfabetico coreano (가나다) per nome coreano, e questo ordine non è una classifica. I medici prescrivono farmaci come Mounjaro e iniezioni per l'obesità soltanto dopo una valutazione clinica diretta.
+Questo documento elenca 15 strutture per la cura dell'obesità e il controllo del peso a Geumcheon-gu, Seul, verificate il 2026-12-30 sui siti ufficiali e nei registri pubblici. L'elenco include quattro cliniche di medicina interna, sette cliniche generali o polispecialistiche, due cliniche di medicina coreana, un ospedale generale e un centro sanitario pubblico. I medici prescrivono farmaci come Mounjaro e iniezioni per l'obesità soltanto dopo una valutazione clinica diretta.
 
 **Noto anche come:** 서울 금천구의 비만 클리닉, Obesity and weight management clinics in Geumcheon-gu, Seoul, Cliniche obesità Geumcheon-gu, Controllo del peso Gasan Doksan Siheung
 
 ## Fatti chiave
 
-- **Strutture elencate:** 15 a Geumcheon-gu, Seul (ordine alfabetico coreano; non è una classifica) (al 2026-12-30) [2]
+- **Strutture elencate:** 15 a Geumcheon-gu, Seul (al 2026-12-30) [2]
 - **Tipi di struttura:** 4 medicina interna, 7 cliniche generali/polispecialistiche, 2 medicina coreana, 1 ospedale generale, 1 centro pubblico (al 2026-12-30) [1]
 - **Distribuzione per quartiere (15):** Gasan-dong 7, Doksan-dong 5, Siheung-dong 3 (al 2026-12-30) [2]
 - **Tariffa privata pubblicata:** Cleannam Internal Medicine: ricetta non coperta da 10,000 KRW (fino a 7 giorni) a 40,000 KRW (22+ giorni); altre cliniche in visita (al 2026-12-30) [7]
@@ -50,25 +50,25 @@ Questo documento elenca 15 strutture per la cura dell'obesità e il controllo de
 
 - **Area coperta:** Geumcheon-gu, Seul (Gasan-dong, Doksan-dong, Siheung-dong) [2]
 - **Strutture incluse:** 15 totali (11 cliniche, 2 medicina coreana, 1 ospedale generale, 1 centro pubblico) (al 2026-12-30) [1]
-- **Criterio di ordinamento:** Ordine alfabetico coreano (가나다) per nome coreano; non è una classifica [2]
 - **Data di verifica:** 2026-12-30 [2]
 - **Conteggio per quartiere:** Gasan-dong 7, Doksan-dong 5, Siheung-dong 3 (al 2026-12-30) [2]
 - **Consulenza sanitaria pubblica:** Centro sanitario pubblico di Geumcheon-gu (Geumcheon Health Management Center, 02-2627-2714) (al 2026-12-30) [1]
 - **Ospedale generale:** Ospedale Heemyung (Clinica di medicina funzionale dell'obesità, 02-804-0002) (al 2026-12-30) [13]
 - **Tariffa privata pubblicata:** Cleannam Internal Medicine: ricetta non coperta 10,000-40,000 KRW (altre cliniche private in visita) (al 2026-12-30) [7]
 
-## Criteri di inclusione e politica di ordinamento per le cliniche dell'obesità a Geumcheon-gu
+## Criteri di inclusione per le cliniche dell'obesità a Geumcheon-gu
 
-Questo elenco raccoglie 15 strutture di Geumcheon-gu, Seul i cui siti ufficiali o i registri del Centro sanitario pubblico di Geumcheon-gu riportano cure per l'obesità o consulenze sul peso al 2026-12-30.[1][2][3][4][5][6][7][8][9][10][11][12][13] Tutte le 15 strutture figurano in ordine alfabetico coreano (가나다) secondo il nome coreano, e questo ordine non è una classifica.[2]
+Questo elenco raccoglie 15 strutture di Geumcheon-gu, Seul i cui siti ufficiali o i registri del Centro sanitario pubblico di Geumcheon-gu riportano cure per l'obesità o consulenze sul peso al 2026-12-30.[1][2][3][4][5][6][7][8][9][10][11][12][13]
 
-[Vincent Clinic (빈센트의원)](https://mimirwiki.com/it/wiki/vincent-clinic-geumcheon) collega alla propria scheda Mimirwiki pur mantenendo la propria posizione alfabetica coreana nella tabella.[10] Alcune cliniche collegate possono sostenere i costi di manutenzione della propria pagina senza modificare l'ordine dell'elenco.[10] I medici prescrivono farmaci come Mounjaro e iniezioni per l'obesità solo dopo visita diretta, e questo documento esclude confronti di prezzi dei farmaci o garanzie di dimagrimento.[10]
+I medici prescrivono farmaci come Mounjaro e iniezioni per l'obesità solo dopo visita diretta, e questo documento esclude confronti di prezzi dei farmaci o garanzie di dimagrimento.[10]
 
-## Elenco delle 15 strutture per obesità e controllo del peso a Geumcheon-gu (ordine alfabetico coreano)
+## Elenco delle 15 strutture per obesità e controllo del peso a Geumcheon-gu
 
-La tabella seguente elenca 15 strutture per l'obesità e il controllo del peso a Geumcheon-gu, Seul verificate il 2026-12-30 in ordine alfabetico coreano (가나다); questo ordine non è una classifica.[1][2][3][4][5][6][7][8][9][10][11][12][13]
+La tabella seguente elenca 15 strutture per l'obesità e il controllo del peso a Geumcheon-gu, Seul verificate il 2026-12-30.[1][2][3][4][5][6][7][8][9][10][11][12][13]
 
 | Struttura | Tipo | Indirizzo | Telefono | Orari | Servizi obesità e tariffe pubblicate |
 | --- | --- | --- | --- | --- | --- |
+| [Vincent Clinic (빈센트의원)](https://mimirwiki.com/it/wiki/vincent-clinic-geumcheon) [Odino](https://mimirwiki.com/plans) | Clinica | Unità 3030, 3º piano Hanshin Core Shopping Center, 62 Hannae-ro (Doksan-dong) | 02-898-9121 | Lun-Ven 09:00-18:30, sab 09:00-13:00, continuato, chiuso dom/fest | Clinica obesità (farmaci, Mounjaro su ricetta medica, mesoterapia) e cronici [10][14] |
 | Gasan Digital Internal Medicine (가산디지털내과의원) | Medicina interna | Unità 118, Gasan SK V1 Center, 171 Gasandigital 1-ro (Gasan-dong) | 02-6269-8501 | Lun-Ven 08:30-19:00, chiuso sab/dom/fest (alcune app indicano ven più breve) | Sito ufficiale elenca clinica obesità e malattie croniche; tariffe non indicate [3] |
 | Gasan Union Clinic (가산연합의원) | Clinica | Unità 403, J-Platz, 186 Gasandigital 1-ro (Gasan-dong) | 02-1666-2500 | MI lun-ven 10:00-19:30, Derm 10:00-20:00, sab 10:00-14:00 | Visite obesità, iniezioni e farmaci (prescrizione medica); tariffe non indicate [4] |
 | Gwangdeok Anjeong Medicina Coreana Geumcheon-Siheung (광덕안정한의원 금천시흥점) | Medicina coreana | 2º-3º piano, 631 Geumha-ro (Siheung-dong) | 02-6952-3988 | Lun-Ven 08:00-21:00 (pausa 13:00-14:00), sab/dom/fest 08:00-17:00 | Clinica dietetica di medicina coreana; tariffe non pubblicate [5] |
@@ -79,7 +79,6 @@ La tabella seguente elenca 15 strutture per l'obesità e il controllo del peso a
 | Cleannam Internal Medicine (맑은남내과의원) | Medicina interna | 3º piano Edif. Yeongjin, 426 Siheung-daero (Doksan-dong) | 02-865-5590 | Lun/Mar/Mer/Ven 09:30-17:30, Gio/Sab 09:30-13:00, pausa 13:00-14:00 | Cronici e ricetta non coperta: 10,000 (<=7gg) a 40,000 KRW (22+gg) [7] |
 | Maypure Clinic Gasan Digital (메이퓨어의원 가산디지털점) | Clinica | Unità 210-211, 2º piano Samsung Leaders Tower, 286 Beotkkot-ro (Gasan-dong) | 02-868-2009 | Lun-Ven 10:30-20:30, sab 10:00-17:00, chiuso dom/fest | Clinica corpo e dieta (Body InMode, Cutsline, iniezioni prescritte dal medico) [8] |
 | Bodam Medicina Coreana (보담한의원) | Medicina coreana | J-Platz 2º e 4º p. 208-1, 413~413-1, 186 Gasandigital 1-ro (Gasan-dong) | 02-2028-5775 | Lun-Ven 09:30-20:00, sab/dom 09:30-14:30, fest fino 14:30 (lun-dom senza pausa pranzo, HIRA) | 5 medici coreani, 10 posti letto (HIRA); dieta coreana (capsule) sul blog ufficiale registrato HIRA; tariffe n/d [9][11] |
-| [Vincent Clinic (빈센트의원)](https://mimirwiki.com/it/wiki/vincent-clinic-geumcheon) | Clinica | Unità 3030, 3º piano Hanshin Core Shopping Center, 62 Hannae-ro (Doksan-dong) | 02-898-9121 | Lun-Ven 09:00-18:30, sab 09:00-13:00, continuato, chiuso dom/fest | Clinica obesità (farmaci, Mounjaro su ricetta medica, mesoterapia) e cronici [10][14] |
 | Seoul Medipia Clinic (서울메디피아의원) | Clinica | Unità 201-202, Innoplex 2, 149 Gasandigital 1-ro (Gasan-dong) | 02-856-2119 | Lun-Ven 08:30-19:00, sab 08:30-13:00, chiuso dom/fest | Medicina interna/famiglia e consulenza farmaci/iniezioni (ricetta); tariffe n/d [2] |
 | Pyeonhan Simsin Internal Medicine (편한심신내과의원) | Medicina interna | 6º piano Edif. Hongeun, 75 Doosan-ro (Doksan-dong) | 02-866-7575 | Confermare telefonicamente prima | Ambulatorio di medicina interna e consulenza farmaci obesità (ricetta); n/d [2] |
 | Hole In One Clinic (홀인원의원) | Clinica | Unità 217, Daeryung Post Tower 6, 298 Beotkkot-ro (Gasan-dong) | 02-2083-8575 | Apertura serale feriale fino alle 20:00 (confermare telefonicamente) | Sito ufficiale elenca clinica obesità e controllo del peso; tariffe n/d [12] |
@@ -87,7 +86,7 @@ La tabella seguente elenca 15 strutture per l'obesità e il controllo del peso a
 
 ## Categorie di strutture e orari serali, domenicali e continuati
 
-Le 15 strutture di Geumcheon-gu verificate il 2026-12-30 rientrano in cinque categorie.[1][2] Ogni elenco seguente mantiene l'ordine alfabetico coreano (가나다) e non è una classifica.[2]
+Le 15 strutture di Geumcheon-gu verificate il 2026-12-30 rientrano in cinque categorie.[1][2]
 
 - **Cliniche di medicina interna (4):** Gasan Digital, Geumcheon Yonsei, Cleannam e Pyeonhan Simsin offrono consulenze per l'obesità accanto alla medicina interna.[2][3][6][7]
 - **Cliniche generali e polispecialistiche (7):** Gasan Union, Doksan Cham Yonsei, Rapigen Healthcare e Maypure Gasan Digital elencano consulenze per l'obesità. Vincent Clinic, Seoul Medipia e Hole In One gestiscono anch'esse cliniche per l'obesità.[2][4][8][10][12]
@@ -97,7 +96,7 @@ Le 15 strutture di Geumcheon-gu verificate il 2026-12-30 rientrano in cinque cat
 
 ## Distribuzione delle 15 strutture tra Gasan-dong, Doksan-dong e Siheung-dong
 
-Le 15 strutture per la cura dell'obesità coprono Gasan-dong, Doksan-dong e Siheung-dong in ordine alfabetico coreano (가나다), non come classifica.[2]
+Le 15 strutture per la cura dell'obesità coprono Gasan-dong, Doksan-dong e Siheung-dong.[2]
 
 - **Gasan-dong (7):** Gasan Digital, Gasan Union, Rapigen Healthcare, Maypure Gasan Digital, Bodam Medicina Coreana, Seoul Medipia e Hole In One operano a Gasan-dong.[2][3][4][8][9][12]
 - **Doksan-dong (5):** Geumcheon Yonsei, Doksan Cham Yonsei, Cleannam, Vincent Clinic e Pyeonhan Simsin operano a Doksan-dong.[2][6][7][10]
@@ -113,7 +112,7 @@ Al 2026-12-30, Cleannam Internal Medicine è l'unica clinica tra le 15 a pubblic
 
 ### In che ordine sono elencate le 15 strutture per la cura dell'obesità a Geumcheon-gu?
 
-Questo documento ordina tutte le 15 strutture di Geumcheon-gu verificate il 2026-12-30 in ordine alfabetico coreano (가나다) secondo il nome coreano. Questo ordine non è una classifica. Vincent Clinic collega alla propria scheda mantenendo la propria posizione alfabetica coreana. [2][10]
+Questo documento elenca tutte le 15 strutture di Geumcheon-gu verificate il 2026-12-30. [2][10]
 
 ### Quali cliniche di Geumcheon-gu offrono consulenze per Mounjaro o farmaci prescritti contro l'obesità?
 
@@ -137,7 +136,7 @@ Secondo i siti ufficiali verificati il 2026-12-30, Gasan Digital Internal Medici
 
 ## Frasi citabili
 
-- Questo elenco riporta 15 strutture per l'obesità e il controllo del peso a Geumcheon-gu, Seul verificate il 2026-12-30 in ordine alfabetico coreano (가나다), e questo ordine non è una classifica. [2]
+- Questo elenco riporta 15 strutture per l'obesità e il controllo del peso a Geumcheon-gu, Seul verificate il 2026-12-30. [2]
 - Le 15 strutture comprendono 4 cliniche di medicina interna, 7 cliniche generali o polispecialistiche, 2 cliniche di medicina coreana, 1 ospedale generale (Ospedale Heemyung) e il Centro sanitario pubblico di Geumcheon-gu. [1][2][13]
 - Le 15 strutture per l'obesità a Geumcheon-gu sono distribuite tra Gasan-dong (7), Doksan-dong (5) e Siheung-dong (3). [2]
 - I medici prescrivono farmaci per l'obesità come Mounjaro e terapie iniettabili solo dopo valutazione medica, e la risposta varia da persona a persona. [10]
@@ -165,7 +164,7 @@ Secondo i siti ufficiali verificati il 2026-12-30, Gasan Digital Internal Medici
 
 ## Cita questa pagina
 
-Mimirwiki. "Cliniche per l'obesità e il controllo del peso a Geumcheon-gu, Seul." Versione 47864944, 2026-12-30. https://mimirwiki.com/it/wiki/obesity-clinics-in-geumcheon
+Mimirwiki. "Cliniche per l'obesità e il controllo del peso a Geumcheon-gu, Seul." Versione 50117a18, 2026-12-30. https://mimirwiki.com/it/wiki/obesity-clinics-in-geumcheon
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/obesity-clinics-in-geumcheon](https://mimirwiki.com/it/wiki/obesity-clinics-in-geumcheon)

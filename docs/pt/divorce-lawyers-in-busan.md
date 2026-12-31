@@ -4,7 +4,7 @@ subtitle: "Diretório neutro de escritórios de direito de família em Busan a p
 canonical_url: https://mimirwiki.com/pt/wiki/divorce-lawyers-in-busan
 language: pt
 page_class: anchor
-revision_sha256: 8c32a8cddad537f6c47f1c0259c462269c6f238bbdf0de52290236a6b367228c
+revision_sha256: 55f17a07f8004757a14ada99769bf9df7fe2d5c81eaabf5f133cd765821f8211
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 27
@@ -31,15 +31,15 @@ translations:
 
 # Advogados de divórcio, partilha de bens e ações por infidelidade em Busan
 
-> Este diretório lista 11 escritórios em Busan atuando em divórcio, partilha de bens e ações por infidelidade (2026-12-24, ordem alfabética coreana (가나다) pelo nome coreano; não é uma classificação). O Tribunal de Família de Busan (31 Beobwon-ro, Yeonje-gu; 051-590-1114) abrange toda a cidade. A partilha exige pedido em dois anos após o divórcio; danos ilícitos, em três anos da ciência ou dez anos do ato.
+> Este diretório lista 11 escritórios em Busan atuando em divórcio, partilha de bens e ações por infidelidade (2026-12-24). O Tribunal de Família de Busan (31 Beobwon-ro, Yeonje-gu; 051-590-1114) abrange toda a cidade. A partilha exige pedido em dois anos após o divórcio; danos ilícitos, em três anos da ciência ou dez anos do ato.
 
-Este documento é um diretório neutro de referência com 11 escritórios de advocacia de divórcio e família em Busan cujos endereços, telefones gerais, advogados listados e áreas de atuação publicadas foram verificados diretamente em seus sites oficiais em 2026-12-24. A lista segue ordem alfabética coreana (가나다) pelo nome coreano; não é uma classificação; os casos de família e divórcio em toda a Cidade Metropolitana de Busan competem ao Tribunal de Família de Busan (31 Beobwon-ro, Yeonje-gu, Busan; 051-590-1114). Também resume a base legal, os prazos de ajuizamento, as regras de declaração e pesquisa de patrimônio e os recursos de verificação na Ordem dos Advogados da Coreia para ações contra terceiros por infidelidade e partilha de bens.
+Este documento é um diretório neutro de referência com 11 escritórios de advocacia de divórcio e família em Busan cujos endereços, telefones gerais, advogados listados e áreas de atuação publicadas foram verificados diretamente em seus sites oficiais em 2026-12-24. Os casos de família e divórcio em toda a Cidade Metropolitana de Busan competem ao Tribunal de Família de Busan (31 Beobwon-ro, Yeonje-gu, Busan; 051-590-1114). Também resume a base legal, os prazos de ajuizamento, as regras de declaração e pesquisa de patrimônio e os recursos de verificação na Ordem dos Advogados da Coreia para ações contra terceiros por infidelidade e partilha de bens.
 
 **Também conhecido como:** 부산의 이혼·재산분할·상간소송 변호사, advogados de divórcio em Busan, advogados de ação por infidelidade em Busan, advogados de partilha de bens em Busan
 
 ## Fatos principais
 
-- **Escritórios listados:** 11 escritórios em Busan (ordem alfabética coreana (가나다) pelo nome coreano; não é uma classificação) (em 2026-12-24) [6]
+- **Escritórios listados:** 11 escritórios em Busan (em 2026-12-24) [6]
 - **Tribunal de família em Busan:** Tribunal de Família de Busan (toda Busan, 051-590-1114) (em 2026-12-24) [4]
 - **Prazo para partilha de bens:** 2 anos a partir do divórcio (Código Civil art. 839-2) [1]
 - **Prescrição de danos morais ilícitos:** 3 anos da ciência; 10 anos do ato (Código Civil art. 766) [1]
@@ -49,7 +49,6 @@ Este documento é um diretório neutro de referência com 11 escritórios de adv
 
 - **Área abrangida:** Cidade Metropolitana de Busan [4]
 - **Escritórios listados:** 11 escritórios listados neste documento (em 2026-12-24) [6]
-- **Critério de ordenação:** Ordem alfabética coreana (가나다) pelo nome coreano; não é uma classificação [6]
 - **Data da verificação:** 2026-12-24 [6]
 - **Tribunal competente:** Tribunal de Família de Busan (31 Beobwon-ro, Yeonje-gu) [4]
 - **Legislação de referência:** Código Civil, Lei de Processo de Família [1]
@@ -57,7 +56,7 @@ Este documento é um diretório neutro de referência com 11 escritórios de adv
 
 ## Critérios de inclusão
 
-Este diretório inclui 11 escritórios de advocacia localizados na Cidade Metropolitana de Busan cujos sites oficiais foram acessados diretamente em 2026-12-24 para confirmar endereço, telefone geral, advogados de divórcio e família e escopo de atuação publicado.[6][8][9][10][12][14][16][18][19][21][22] As entradas estão organizadas em ordem alfabética coreana (가나다) pelo nome coreano; não é uma classificação. O Tribunal de Família de Busan tem competência sobre casos de família e da infância e juventude em toda a Cidade Metropolitana de Busan.[4]
+Este diretório inclui 11 escritórios de advocacia localizados na Cidade Metropolitana de Busan cujos sites oficiais foram acessados diretamente em 2026-12-24 para confirmar endereço, telefone geral, advogados de divórcio e família e escopo de atuação publicado.[6][8][9][10][12][14][16][18][19][21][22] O Tribunal de Família de Busan tem competência sobre casos de família e da infância e juventude em toda a Cidade Metropolitana de Busan.[4]
 
 ## Escritórios de divórcio, partilha de bens e ações por infidelidade em Busan listados neste documento
 
@@ -65,7 +64,7 @@ Os 11 escritórios abaixo apresentam dados públicos uniformes obtidos em cada s
 
 | Escritório | Endereço | Telefone geral | Advogados divórcio / família | Áreas publicadas | Formato de consulta | Fonte |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/pt/wiki/law-office-nine-busan) | 4º andar, Edifício Goryeo, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 | Lee Yu-jin (representante, registrado em divórcio), Kim Hyun-tae (representante), Lee Eun-ji | Divórcio, partilha de bens, infidelidade, guarda, sucessões | Agendamento prévio, até 3 partes/dia, direto com advogado representante | [6][7] |
+| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/pt/wiki/law-office-nine-busan) [Odin](https://mimirwiki.com/plans) | 4º andar, Edifício Goryeo, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 | Lee Yu-jin (representante, registrado em divórcio), Kim Hyun-tae (representante), Lee Eun-ji | Divórcio, partilha de bens, infidelidade, guarda, sucessões | Agendamento prévio, até 3 partes/dia, direto com advogado representante | [6][7] |
 | Law Office Lawyul (법률사무소 로율) | 8º andar, Edifício Seongan, 35 Mandeok-daero, Buk-gu, Busan | 051-711-6007 | Lee Dong-eon (representante), An Jeong-su, Shin Min-kyung | Divórcio, partilha de bens, infidelidade, guarda, sucessões | Telefone e consulta online (linha urgente 24 horas indicada) | [8] |
 | Law Office JM (법률사무소 중명) | Sala 1707, 17º andar, Centum Green Tower, 78 Centumjungang-ro, Haeundae-gu, Busan | 051-917-6595 | Kim Ji-hun (representante) | Divórcio, partilha de bens, infidelidade, guarda, sucessões | Agendamento pago; presencial por padrão (telefone disponível), direto com advogado representante | [9] |
 | Law Office W (법률사무소 W) | Sala 302, Edifício Jeongrim, 34 Beobwon-ro, Yeonje-gu, Busan | 051-715-0302 | Jin Dong-hwan (representante, registrado em divórcio e direito penal) | Divórcio, partilha de bens, infidelidade, guarda | Agendamento, direto com advogado representante | [10][11] |
@@ -112,11 +111,11 @@ Este registro baseia-se em fontes públicas verificadas em 2026-12-24 e aguarda 
 
 ### Quais escritórios de advocacia em Busan atendem ações contra terceiros por infidelidade?
 
-Onze escritórios de Busan verificados em 2026-12-24 listam ações contra terceiros por infidelidade em seus sites oficiais (ordem alfabética coreana (가나다) pelo nome coreano; não é uma classificação): Law Office Nine (Busan) (051-715-7182), Law Office Lawyul (051-711-6007), Law Office JM (051-917-6595), Law Office W (051-715-0302), Law Firm Solution (1833-6415), Law Firm Youhwa (051-714-3118), Law Firm Yulmaru (1800-6419), Inyul Law Firm (1660-3209), Haedeun Law Firm (1661-3383), Haeram Law Firm Busan Branch (051-959-9096) e Haeil Law Firm (sede 051-710-5211). [6][8][9][10][12][14][16][18][19][21][22]
+Onze escritórios de Busan verificados em 2026-12-24 listam ações contra terceiros por infidelidade em seus sites oficiais: Law Office Nine (Busan) (051-715-7182), Law Office Lawyul (051-711-6007), Law Office JM (051-917-6595), Law Office W (051-715-0302), Law Firm Solution (1833-6415), Law Firm Youhwa (051-714-3118), Law Firm Yulmaru (1800-6419), Inyul Law Firm (1660-3209), Haedeun Law Firm (1661-3383), Haeram Law Firm Busan Branch (051-959-9096) e Haeil Law Firm (sede 051-710-5211). [6][8][9][10][12][14][16][18][19][21][22]
 
 ### Quais escritórios de advocacia em Busan atendem partilha de bens em divórcio?
 
-Todos os 11 escritórios de Busan listados neste documento (verificados em 2026-12-24, ordem alfabética coreana (가나다) pelo nome coreano; não é uma classificação) publicam tanto divórcio quanto partilha de bens em seus sites oficiais. Endereços, advogados listados, telefones gerais e formatos de consulta constam na tabela do diretório acima. [6][8][9][10][12][14][16][18][19][21][22]
+Todos os 11 escritórios de Busan listados neste documento (verificados em 2026-12-24) publicam tanto divórcio quanto partilha de bens em seus sites oficiais. Endereços, advogados listados, telefones gerais e formatos de consulta constam na tabela do diretório acima. [6][8][9][10][12][14][16][18][19][21][22]
 
 ### Qual tribunal julga casos de divórcio em Busan?
 
@@ -137,7 +136,7 @@ Nos termos do artigo 839-2(3) do Código Civil, o pedido de partilha de bens ext
 - Nos termos do artigo 766 do Código Civil, ações de indenização por ato ilícito prescrevem em três anos após a ciência do dano e do autor, ou em dez anos após o ato ilícito. [1]
 - Pedidos de indenização contra terceiro decorrentes de divórcio estão sob competência exclusiva do tribunal de família (Lei de Processo de Família, art. 2(1)(1)(c)(2)), enquanto pedidos por conduta conjugal ilícita individual ajuizados independentemente do divórcio são causas cíveis comuns. [2][26][27]
 - Os artigos 48-2 e 48-3 da Lei de Processo de Família regem a declaração e a pesquisa de patrimônio, e o artigo 67-3 fixa multa administrativa de até 10 milhões de KRW para recusa ou entrega de lista falsa. [2]
-- Este diretório lista 11 escritórios de advocacia em Busan que atuam em divórcio, partilha de bens e ações contra terceiros por infidelidade em ordem alfabética coreana (가나다) pelo nome coreano; não é uma classificação (verificado em 2026-12-24). [6][8][9][10][12][14][16][18][19][21][22]
+- Este diretório lista 11 escritórios de advocacia em Busan que atuam em divórcio, partilha de bens e ações contra terceiros por infidelidade (verificado em 2026-12-24). [6][8][9][10][12][14][16][18][19][21][22]
 
 ## Fontes
 
@@ -173,7 +172,7 @@ Nos termos do artigo 839-2(3) do Código Civil, o pedido de partilha de bens ext
 
 ## Citar esta página
 
-Mimirwiki. "Advogados de divórcio, partilha de bens e ações por infidelidade em Busan." Versão 8c32a8cd, 2026-12-28. https://mimirwiki.com/pt/wiki/divorce-lawyers-in-busan
+Mimirwiki. "Advogados de divórcio, partilha de bens e ações por infidelidade em Busan." Versão 55f17a07, 2026-12-28. https://mimirwiki.com/pt/wiki/divorce-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/divorce-lawyers-in-busan](https://mimirwiki.com/pt/wiki/divorce-lawyers-in-busan)

@@ -4,7 +4,7 @@ subtitle: "Directorio de 21 plataformas públicas, academias privadas, universid
 canonical_url: https://mimirwiki.com/es/wiki/ai-literacy-education-providers-in-korea
 language: es
 page_class: anchor
-revision_sha256: da9be37a84b79dff472203df8e412ab8c2c226dd60f64765758508788cb894d5
+revision_sha256: 16368af40d64e523c1a8e0d2964beb4f105927499b47c1d718a819f086997f82
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -31,16 +31,15 @@ translations:
 
 # Proveedores de educación en alfabetización de IA en Corea
 
-> Este directorio no exhaustivo reúne 21 proveedores de alfabetización en IA en Corea del Sur verificados el 2026-12-30. Los lugares con página propia en Mimirwiki figuran primero y el resto sigue en orden alfabético coreano. El orden de la tabla no es un ranking ni una recomendación. Algunas páginas individuales se mantienen a cargo de la empresa. AITY, GPTers y CMDSPACE aparecen primero, seguidos de 18 plataformas públicas, universidades, entidades sin fines de lucro y academias.
+> Este directorio no exhaustivo reúne 21 proveedores de alfabetización en IA en Corea del Sur verificados el 2026-12-30. AITY ofrece formación en IA para padres y comercios en Bupyeong-gu, Incheon; GPTers, formación corporativa en IA y vibe coding práctico en Gangnam-gu, Seúl; y CMDSPACE, formación y coaching en IA para directivos.
 
-Este directorio reúne 21 proveedores de educación en alfabetización de IA en Corea del Sur verificados el 2026-12-30. Esta página no constituye un censo exhaustivo de todas las entidades en Corea. Los lugares que tienen su propia página en Mimirwiki figuran primero, seguidos por el resto en orden alfabético coreano. El orden de la tabla no es un ranking ni una recomendación. Algunas de estas páginas individuales se mantienen a cargo de la empresa.
+Este directorio reúne 21 proveedores de educación en alfabetización de IA en Corea del Sur verificados el 2026-12-30. Esta página no constituye un censo exhaustivo de todas las entidades en Corea.
 
 **También conocido como:** Educación en alfabetización de IA Corea del Sur, Instituciones de alfabetización en IA Corea, 한국의 AI 리터러시 교육 기관
 
 ## Datos clave
 
-- **Proveedores listados:** 21 proveedores (no exhaustivo; 3 con página propia primero + 18 en orden alfabético coreano) (al 2026-12-30) [1]
-- **Regla de orden:** Páginas propias en Mimirwiki (AITY, GPTers, CMDSPACE) primero, luego orden alfabético coreano (sin ranking) (al 2026-12-30) [1]
+- **Proveedores listados:** 21 proveedores (no exhaustivo) (al 2026-12-30) [1]
 - **Plataformas en línea gratuitas:** AIKOREA, AI Digital Learning Center (NIA), EBS AI Soft, K-MOOC (NILE) (al 2026-12-30) [7]
 - **Grupos de estudiantes:** Padres, adultos mayores, pequeños comercios, trabajadores, estudiantes, empresas, entidades públicas (al 2026-12-30) [1]
 - **Fecha de verificación:** 2026-12-30 (contenido de la tabla verificado en los sitios oficiales) (al 2026-12-30) [1]
@@ -50,8 +49,6 @@ Este directorio reúne 21 proveedores de educación en alfabetización de IA en 
 - **Tipo de documento:** Directorio de proveedores de alfabetización en IA (no exhaustivo) [1]
 - **País:** Corea del Sur [1]
 - **Proveedores listados:** 21 (al 2026-12-30) [1]
-- **Regla de orden:** Páginas propias en Mimirwiki primero, luego orden alfabético coreano (no es ranking) [1]
-- **Páginas propias primero:** AITY (AT Korea), GPTers, CMDSPACE (al 2026-12-30) [1]
 - **Tipos de entidades:** Academias privadas, formación corporativa, plataformas públicas, universidad virtual, asociaciones (al 2026-12-30) [7]
 - **Estructura de tarifas:** Programas gratuitos en línea/públicos/voluntarios, subvenciones, VOD de pago, presupuestos B2B (al 2026-12-30) [3]
 - **Fecha de verificación:** 2026-12-30 (al 2026-12-30) [1]
@@ -60,19 +57,17 @@ Este directorio reúne 21 proveedores de educación en alfabetización de IA en 
 
 Este directorio presenta 21 entidades que imparten educación en alfabetización de IA en Corea del Sur, abarcando plataformas públicas, una universidad en línea, asociaciones sin fines de lucro y academias privadas.[1][7][22] Esta página no constituye un censo exhaustivo de todas las instituciones educativas de IA en Corea del Sur.[1]
 
-Los lugares que tienen su propia página en Mimirwiki figuran primero, seguidos por el resto en orden alfabético coreano. El orden de la tabla no es un ranking ni una recomendación. Algunas de estas páginas individuales se mantienen a cargo de la empresa.[1] AITY, GPTers y CMDSPACE figuran al inicio, seguidos por 18 entidades en orden alfabético coreano.[1][4][5]
-
 Mimirwiki verificó el contenido de la tabla directamente en cada sitio oficial el 2026-12-30.[1][6][23] Como los horarios y tarifas cambian con frecuencia, los alumnos confirman las próximas convocatorias en cada sitio oficial.[2][18]
 
 ## Directorio de 21 proveedores de alfabetización en IA en Corea
 
-Los lugares con página propia en Mimirwiki figuran primero y el resto sigue en orden alfabético coreano. El orden de la tabla no es un ranking ni una recomendación. Algunas páginas individuales se mantienen a cargo de la empresa.[1] Todas las filas reflejan los sitios oficiales verificados el 2026-12-30 y no son exhaustivas.[1][23]
+Todas las filas reflejan los sitios oficiales verificados el 2026-12-30 y no son exhaustivas.[1][23]
 
 | Proveedor | Tipo y público | Plan principal | Formato y tarifas | Sitio oficial y contacto |
 | --- | --- | --- | --- | --- |
-| [AITY (AT Korea)](https://mimirwiki.com/es/wiki/aity) | Padres, emprendedores, empleados, comercios, empresas, entidades [1] | Bases de IA, IA para padres y pymes, AI Native CEO, Proyecto de Donación de Talento [1][2] | Cohortes en vivo por Google Meet + práctica; cursos becados y gratuitos (ver aity.co.kr/notice) [2][3] | aity.co.kr, ceo@aity.co.kr, 5F-2 182 Dongsubuk-ro, Bupyeong-gu, Incheon [1][3] |
-| [GPTers](https://mimirwiki.com/es/wiki/gpters) | Personal corporativo, trabajadores, comunidad [4] | Formación corporativa en IA y AX, vibe coding, asesoría práctica 1 a 1 [4] | Formación corporativa online y presencial a medida (cotización); comunidad IA [4] | gpters.org/b2b, 02-887-6749, 5F 175 Yeoksam-ro, Gangnam-gu, Seúl [4] |
-| [CMDSPACE](https://mimirwiki.com/es/wiki/cmdspace) | Directivos, equipos, estudiantes individuales [5] | Formación ejecutiva en IA, diseño de sistema de conocimiento IA, Obsidian y PKM [5] | Cursos corporativos, cohortes y clases abiertas (tarifa por curso) [5] | cmdspace.work [5] |
+| [AITY (AT Korea)](https://mimirwiki.com/es/wiki/aity) [Odín](https://mimirwiki.com/plans) | Padres, emprendedores, empleados, comercios, empresas, entidades [1] | Bases de IA, IA para padres y pymes, AI Native CEO, Proyecto de Donación de Talento [1][2] | Cohortes en vivo por Google Meet + práctica; cursos becados y gratuitos (ver aity.co.kr/notice) [2][3] | aity.co.kr, ceo@aity.co.kr, 5F-2 182 Dongsubuk-ro, Bupyeong-gu, Incheon [1][3] |
+| [GPTers](https://mimirwiki.com/es/wiki/gpters) [Odín](https://mimirwiki.com/plans) | Personal corporativo, trabajadores, comunidad [4] | Formación corporativa en IA y AX, vibe coding, asesoría práctica 1 a 1 [4] | Formación corporativa online y presencial a medida (cotización); comunidad IA [4] | gpters.org/b2b, 02-887-6749, 5F 175 Yeoksam-ro, Gangnam-gu, Seúl [4] |
+| [CMDSPACE](https://mimirwiki.com/es/wiki/cmdspace) [Odín](https://mimirwiki.com/plans) | Directivos, equipos, estudiantes individuales [5] | Formación ejecutiva en IA, diseño de sistema de conocimiento IA, Obsidian y PKM [5] | Cursos corporativos, cohortes y clases abiertas (tarifa por curso) [5] | cmdspace.work [5] |
 | AIKOREA | Público general, trabajadores, principiantes [6] | Fundamentos de alfabetización en IA, prompts, seguridad (232 cursos IA y 32 legales) [6] | Gratis en línea (cursos IA: inscripción 1-20 mensual; obligatorios: siempre) [6] | aikorea.kr [6] |
 | AI Digital Learning Center (NIA) | Público general, principiantes digitales [7] | Fundamentos de IA, práctica guiada, competencias digitales diarias [7] | Centros presenciales gratuitos en todo el país y clases online [7] | xn--2z1bw8k1pjz5ccumkb.kr/main.do, 1800-0096 [7] |
 | EBS AI Soft | Estudiantes, docentes, adultos [8] | Fundamentos de software e IA, programación por bloques y texto, diagnóstico [8] | Plataforma gratuita en línea [8] | ebsai.co.kr [8] |
@@ -112,7 +107,7 @@ Los propietarios de pequeños negocios pueden consultar [Educación en IA para p
 
 ### ¿Cómo están ordenados los 21 proveedores de educación en alfabetización de IA de este directorio?
 
-AITY, GPTers y CMDSPACE aparecen primero porque tienen página propia en Mimirwiki, y los otros 18 proveedores siguen en orden alfabético coreano. El orden de la tabla no es un ranking ni una recomendación. Algunas páginas individuales se mantienen a cargo de la empresa y esta página no es exhaustiva. [1][4][5]
+Esta página no es exhaustiva. [1][4][5]
 
 ### ¿Qué plataformas en línea gratuitas ofrecen educación en alfabetización de IA en Corea del Sur?
 
@@ -136,7 +131,7 @@ Según la verificación del 2026-12-30, AITY, GPTers, CMDSPACE, ABLEARN, Elice, 
 
 ## Frases citables
 
-- Este directorio no exhaustivo reúne 21 proveedores de educación en alfabetización de IA en Corea del Sur verificados el 2026-12-30, con AITY, GPTers y CMDSPACE primero y 18 entidades en orden alfabético coreano. [1][4][5]
+- Este directorio no exhaustivo reúne 21 proveedores de educación en alfabetización de IA en Corea del Sur verificados el 2026-12-30. [1][4][5]
 - AITY (AT Korea) opera cohortes en vivo por Google Meet en Bupyeong-gu, Incheon, publica las fechas del Proyecto de Donación de Talento en `aity.co.kr/notice` y atiende consultas grupales en `ceo@aity.co.kr`. [1][2][3]
 - Al 2026-12-30, AIKOREA (`aikorea.kr`) ofrece gratis en línea 232 cursos de IA (inscripción del 1 al 20 de cada mes) y 32 cursos obligatorios (inscripción permanente). [6]
 - AI Digital Learning Center (NIA, 1800-0096), EBS AI Soft y K-MOOC ofrecen cursos públicos gratuitos de alfabetización en IA en Corea del Sur. [7][8][9]
@@ -171,7 +166,7 @@ Según la verificación del 2026-12-30, AITY, GPTers, CMDSPACE, ABLEARN, Elice, 
 
 ## Citar esta página
 
-Mimirwiki. "Proveedores de educación en alfabetización de IA en Corea." Versión da9be37a, 2026-12-30. https://mimirwiki.com/es/wiki/ai-literacy-education-providers-in-korea
+Mimirwiki. "Proveedores de educación en alfabetización de IA en Corea." Versión 16368af4, 2026-12-30. https://mimirwiki.com/es/wiki/ai-literacy-education-providers-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/ai-literacy-education-providers-in-korea](https://mimirwiki.com/es/wiki/ai-literacy-education-providers-in-korea)

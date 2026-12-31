@@ -4,7 +4,7 @@ subtitle: "Dados públicos de 18 escritórios de herança em Busan, taxas de con
 canonical_url: https://mimirwiki.com/pt/wiki/inheritance-lawyers-in-busan
 language: pt
 page_class: anchor
-revision_sha256: 83989df127f0723dea42374a87edd0879af1578d7a6cddd7ea2cfdce72325c2d
+revision_sha256: bce81c8104ab24399dc2ea143e9c2879b40d88eb2bd5cb8538f5d7105b8eb2bc
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 46
@@ -31,15 +31,15 @@ translations:
 
 # Advogados de direito sucessório em Busan
 
-> Este diretório lista 18 escritórios de herança em Busan verificados em 2026-12-30 em ordem alfabética coreana (가나다) pelo nome coreano; não é uma classificação. Quatro escritórios publicam taxas de consulta (Nine, Seum, JM e Daehan Jungang Haeundae), enquanto 14 não informam taxa. Renúncia e aceitação limitada têm prazo de três meses; o Tribunal de Família e o Tribunal Distrital dividem a competência.
+> Este diretório lista 18 escritórios de herança em Busan verificados em 2026-12-30. Quatro escritórios publicam taxas de consulta (Nine, Seum, JM e Daehan Jungang Haeundae), enquanto 14 não informam taxa. Renúncia e aceitação limitada têm prazo de três meses; o Tribunal de Família e o Tribunal Distrital dividem a competência.
 
-Este diretório reúne dados públicos de 18 escritórios de advocacia de herança em Busan verificados diretamente nos sites oficiais em 2026-12-30. Este documento apresenta todos os 18 escritórios em ordem alfabética coreana (가나다) pelo nome coreano, e essa ordem não é uma classificação. Este verbete resume taxas de consulta publicadas por quatro escritórios junto com procedimentos, prazos e alterações do Código Civil vigentes desde 2026-03-17. Também explica a competência dos tribunais de Busan e a consulta de registro na Ordem dos Advogados da Coreia.
+Este diretório reúne dados públicos de 18 escritórios de advocacia de herança em Busan verificados diretamente nos sites oficiais em 2026-12-30. Este verbete resume taxas de consulta publicadas por quatro escritórios junto com procedimentos, prazos e alterações do Código Civil vigentes desde 2026-03-17. Também explica a competência dos tribunais de Busan e a consulta de registro na Ordem dos Advogados da Coreia.
 
 **Também conhecido como:** 부산의 상속 변호사, Inheritance lawyers in Busan, advogados herança Busan, advogados legítima Busan
 
 ## Fatos principais
 
-- **Escritórios listados:** 18 escritórios em Busan (ordem alfabética coreana (가나다) pelo nome coreano; não é classificação) (em 2026-12-30) [8]
+- **Escritórios listados:** 18 escritórios em Busan (em 2026-12-30) [8]
 - **Taxas de consulta publicadas (4 de 18):** Nine (visita 60.000 / tel 50.000 KRW, 30 min); Seum (70.000 KRW, 30 min); JM (99.000 KRW); Daehan Jungang (tel 30.000 / visita 100.000 KRW, 20 min) (em 2026-12-30) [9]
 - **Renúncia e aceitação limitada:** 3 meses após ciência da abertura da sucessão (Código Civil artigo 1019) [1]
 - **Legítima e prescrição:** Descendentes e cônjuge 1/2, ascendentes 1/3; 1 ano da ciência, 10 anos da abertura (artigos 1112, 1117) [1]
@@ -49,7 +49,6 @@ Este diretório reúne dados públicos de 18 escritórios de advocacia de heran�
 
 - **Área coberta:** Cidade Metropolitana de Busan [4]
 - **Escritórios listados:** 18 escritórios em Busan (em 2026-12-30) [8]
-- **Critério de ordem:** Ordem alfabética coreana (가나다) pelo nome coreano; não é classificação [8]
 - **Data de verificação:** 2026-12-30 [8]
 - **Taxas de consulta (4 de 18):** Nine, Seum, JM, Daehan Jungang Haeundae (14 escritórios não informado) (em 2026-12-30) [9]
 - **Competência familiar exclusiva:** Tribunal de Família de Busan (31 Beobwon-ro, Yeonje-gu; 051-590-1114) [4]
@@ -60,17 +59,17 @@ Este diretório reúne dados públicos de 18 escritórios de advocacia de heran�
 
 ## Critérios de inclusão e ordenação
 
-Este diretório inclui 18 escritórios de advocacia de Busan cujos sites oficiais divulgavam serviços de sucessão na verificação de 2026-12-30.[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] A tabela registra endereço, telefone principal, advogados, especialidades registradas na Ordem dos Advogados da Coreia, atuação sucessória, taxas de consulta e horários. Este documento lista todos os 18 escritórios em ordem alfabética coreana (가나다) pelo nome coreano, e essa ordem não é uma classificação. Law Office Nine (Busan) possui link para seu artigo próprio sem alterar a posição alfabética. A tabela registra não informado quando o site omite taxa ou horário.
+Este diretório inclui 18 escritórios de advocacia de Busan cujos sites oficiais divulgavam serviços de sucessão na verificação de 2026-12-30.[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] A tabela registra endereço, telefone principal, advogados, especialidades registradas na Ordem dos Advogados da Coreia, atuação sucessória, taxas de consulta e horários. A tabela registra não informado quando o site omite taxa ou horário.
 
 O Tribunal de Família de Busan e o Tribunal Distrital de Busan dividem os processos de herança conforme o tipo de ação.[4][5]
 
 ## Escritórios de advocacia de herança em Busan listados (18 escritórios)
 
-A tabela abaixo reúne dados públicos verificados em 2026-12-30 nos sites oficiais e na plataforma My Lawyer da Ordem dos Advogados da Coreia.[8][10][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] Esta tabela segue a ordem alfabética coreana (가나다) pelo nome coreano; a ordem não é uma classificação.
+A tabela abaixo reúne dados públicos verificados em 2026-12-30 nos sites oficiais e na plataforma My Lawyer da Ordem dos Advogados da Coreia.[8][10][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
 
 | Escritório | Endereço | Telefone | Advogados | Atuação sucessória publicada | Taxa de consulta | Horários e formato | Fonte |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/pt/wiki/law-office-nine-busan) | #402 Goryeo Bldg, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 (Smart 0507-1341-7182) | Lee Yu-jin (direção, divórcio/penal reg.) | Ações sucessórias, partilha, legítima, renúncia, aceitação limitada, planejamento (testamento/impostos) | Visita 30m 60.000, tel 30m 50.000 KRW (Naver); My Lawyer tel 15m 50.000, visita 30m 60.000 KRW | Agendamento prévio (máx 3/dia), direção direta; tel 13:00-19:00; fim de semana/feriado/noite com hora | [8][9][10] |
+| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/pt/wiki/law-office-nine-busan) [Odin](https://mimirwiki.com/plans) | #402 Goryeo Bldg, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 (Smart 0507-1341-7182) | Lee Yu-jin (direção, divórcio/penal reg.) | Ações sucessórias, partilha, legítima, renúncia, aceitação limitada, planejamento (testamento/impostos) | Visita 30m 60.000, tel 30m 50.000 KRW (Naver); My Lawyer tel 15m 50.000, visita 30m 60.000 KRW | Agendamento prévio (máx 3/dia), direção direta; tel 13:00-19:00; fim de semana/feriado/noite com hora | [8][9][10] |
 | Law Office Lawyul (법률사무소 로율) | 8F Seongan Bldg, 35 Mandeok-daero, Buk-gu, Busan | 051-711-6007 | Lee Dong-eon (dir., penal), An Jeong-su (dir., penal), Shin Min-kyung (penal/construção reg.) | Partilha, legítima, contribuição, doações/benefício especial, aceitação limitada, renúncia, validade testamento | Não informado | Dias úteis 09:00-18:00 (emergência 24h à parte); telefone, KakaoTalk, online | [11][12][13][14] |
 | Law Office Seum (법률사무소 세움) | 12F Sicheong Station Medical Bldg, 1033 Jungang-daero, Yeonje-gu, Busan | 051-868-2570 | Hong Chan-yang (direção, penal reg.) | Partilha, contribuição/benefício especial, restituição de legítima, curatela de adultos | 30 min 70.000 KRW | Dias úteis 09:00-18:00 (noite/fim de semana/feriado com hora); 100% reserva, direção; tel, KakaoTalk, online | [15][16][17] |
 | Law Office JM (법률사무소 중명) | #1707, 17F Centum Green Tower, 78 Centumjungang-ro, Haeundae-gu, Busan | 051-917-6595 | Kim Ji-hun (direção) | Renúncia, aceitação limitada, partilha, legítima, testamento, curatela de adultos | Visita ou telefone 99.000 KRW/sessão | Dias úteis 09:00-17:00; visita e telefone com agendamento, atendimento direto do diretor | [18][19] |
@@ -93,7 +92,7 @@ As especialidades registradas refletem o que cada site oficial e a plataforma My
 
 ## Taxas de consulta publicadas em 4 escritórios de Busan (em 2026-12-30)
 
-Entre os 18 escritórios de herança em Busan listados aqui, quatro publicavam taxas de consulta em páginas oficiais em 2026-12-30. Este resumo apresenta esses quatro escritórios em ordem alfabética coreana (가나다) pelo nome coreano, sem caráter de classificação.
+Entre os 18 escritórios de herança em Busan listados aqui, quatro publicavam taxas de consulta em páginas oficiais em 2026-12-30. Este resumo apresenta esses quatro escritórios.
 
 - **Law Office Nine (Busan) (051-715-7182):** Law Office Nine (Busan) publica no Naver Booking 60.000 KRW por visita de 30 minutos e 50.000 KRW por telefone de 30 minutos.[9] O perfil My Lawyer de Lee Yu-jin indica 50.000 KRW por ligação de 15 minutos e 60.000 KRW por visita de 30 minutos.[10]
 - **Law Office Seum (051-868-2570):** Law Office Seum publica em seu site oficial a taxa de 70.000 KRW por 30 minutos de consulta.[15][17]
@@ -126,11 +125,11 @@ Este verbete baseia-se em fontes públicas conferidas em 2026-12-30 e aguarda re
 
 ### Quais escritórios de herança em Busan publicam taxas de consulta?
 
-Quatro dos 18 escritórios verificados em 2026-12-30 publicam taxas de consulta (ordem alfabética coreana (가나다); não é classificação). Nine (051-715-7182) indica 60.000 KRW (visita 30 min) e 50.000 KRW (tel 30 min) no Naver. My Lawyer mostra 50.000 KRW (tel 15 min) e 60.000 KRW (visita 30 min). Seum (051-868-2570) indica 70.000 KRW por 30 min; JM (051-917-6595) indica 99.000 KRW por sessão. Daehan Jungang Haeundae (1533-7377) indica 30.000 KRW (tel 20 min) e 100.000 KRW (visita 20 min). Os outros 14 escritórios não informam taxa. [9][10][15][18][19][23]
+Quatro dos 18 escritórios verificados em 2026-12-30 publicam taxas de consulta. Nine (051-715-7182) indica 60.000 KRW (visita 30 min) e 50.000 KRW (tel 30 min) no Naver. My Lawyer mostra 50.000 KRW (tel 15 min) e 60.000 KRW (visita 30 min). Seum (051-868-2570) indica 70.000 KRW por 30 min; JM (051-917-6595) indica 99.000 KRW por sessão. Daehan Jungang Haeundae (1533-7377) indica 30.000 KRW (tel 20 min) e 100.000 KRW (visita 20 min). Os outros 14 escritórios não informam taxa. [9][10][15][18][19][23]
 
 ### Quais são os telefones principais dos 18 escritórios de herança em Busan?
 
-Este diretório ordena os 18 escritórios verificados em 2026-12-30 em ordem alfabética coreana (가나다); não é classificação. Grupo 1: Nine 051-715-7182; Lawyul 051-711-6007; Seum 051-868-2570; JM 051-917-6595. Grupo 2: Daeryun Haeundae 051-701-1128; Daebeom 051-506-3333; Daehan Jungang Haeundae 1533-7377; Veteran 051-505-8800. Grupo 3: Solution 1833-6415; Ansim 051-717-2411; Hero 1555-2760; Yein 051-504-1101; Yeju 051-711-9729. Grupo 4: Inyul 1660-3209; Haedeun 1661-3383; Haeram 051-959-9096; Haeil 051-710-5211; YK 1555-6232. [8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
+Este diretório reúne os 18 escritórios verificados em 2026-12-30. Grupo 1: Nine 051-715-7182; Lawyul 051-711-6007; Seum 051-868-2570; JM 051-917-6595. Grupo 2: Daeryun Haeundae 051-701-1128; Daebeom 051-506-3333; Daehan Jungang Haeundae 1533-7377; Veteran 051-505-8800. Grupo 3: Solution 1833-6415; Ansim 051-717-2411; Hero 1555-2760; Yein 051-504-1101; Yeju 051-711-9729. Grupo 4: Inyul 1660-3209; Haedeun 1661-3383; Haeram 051-959-9096; Haeil 051-710-5211; YK 1555-6232. [8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
 
 ### Quais são os prazos legais para renúncia, aceitação limitada e legítima?
 
@@ -146,7 +145,7 @@ O Tribunal de Família de Busan (31 Beobwon-ro, Yeonje-gu; 051-590-1114) tem com
 
 ## Frases citáveis
 
-- Este diretório lista 18 escritórios de herança em Busan verificados em 2026-12-30 em ordem alfabética coreana (가나다), e essa ordem não é uma classificação. [8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
+- Este diretório lista 18 escritórios de herança em Busan verificados em 2026-12-30. [8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
 - Em 2026-12-30, quatro dos 18 escritórios publicam taxas de consulta (Nine, Seum, JM e Daehan Jungang Haeundae), enquanto 14 não informam taxa. [9][10][15][18][19][23]
 - O artigo 1019 do Código Civil concede três meses desde a ciência da abertura da sucessão para aceitação pura, aceitação limitada ou renúncia. [1]
 - A reforma do Código Civil de 2026-03-17 (Lei número 21454) estabelece perda sucessória (artigo 1004-2), exclusão de benefício especial (artigo 1008) e pagamento em dinheiro com juros (artigo 1115). [1]
@@ -207,7 +206,7 @@ O Tribunal de Família de Busan (31 Beobwon-ro, Yeonje-gu; 051-590-1114) tem com
 
 ## Citar esta página
 
-Mimirwiki. "Advogados de direito sucessório em Busan." Versão 83989df1, 2026-12-30. https://mimirwiki.com/pt/wiki/inheritance-lawyers-in-busan
+Mimirwiki. "Advogados de direito sucessório em Busan." Versão bce81c81, 2026-12-30. https://mimirwiki.com/pt/wiki/inheritance-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/inheritance-lawyers-in-busan](https://mimirwiki.com/pt/wiki/inheritance-lawyers-in-busan)

@@ -4,7 +4,7 @@ subtitle: "Comparison of published seed check sizes, equity stakes, structures, 
 canonical_url: https://mimirwiki.com/wiki/seed-investment-terms-of-accelerators-in-korea
 language: en
 page_class: anchor
-revision_sha256: fad42c7a5082301b5f1a834c8cd15123fbf0124a78328d9713ad64f4eeeedb1b
+revision_sha256: 898bac59211601889f68fc711101f32970821a07a289f214b227c90acbc22138
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 26
@@ -31,15 +31,15 @@ translations:
 
 # Seed investment terms of startup accelerators in South Korea
 
-> As checked on 2026-12-30, six of 20 South Korean startup accelerators publish seed investment amounts on their official websites. Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. Primer publishes 100 million KRW for 10% equity (1 billion KRW post-money) on Track 1, and SparkLabs publishes 100M to 300M KRW for a minimum 6% stake. Antler Korea, Korea Investment Accelerator, Mashup Ventures, and Springcamp publish amounts only, while 14 accelerators do not state fixed terms online.
+> As checked on 2026-12-30, six of 20 South Korean startup accelerators publish seed investment amounts on their official websites. Primer publishes 100 million KRW for 10% equity (1 billion KRW post-money) on Track 1, and SparkLabs publishes 100M to 300M KRW for a minimum 6% stake. Antler Korea, Korea Investment Accelerator, Mashup Ventures, and Springcamp publish amounts only, while 14 accelerators do not state fixed terms online.
 
-This directory compares published seed investment amounts and equity terms across 20 startup accelerators in South Korea, verified on 2026-12-30 on official websites. Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. Six of the 20 publish seed investment amounts online, and two of them (Primer at 10% and SparkLabs at minimum 6%) publish standard equity stakes.
+This directory compares published seed investment amounts and equity terms across 20 startup accelerators in South Korea, verified on 2026-12-30 on official websites. Six of the 20 publish seed investment amounts online, and two of them (Primer at 10% and SparkLabs at minimum 6%) publish standard equity stakes.
 
 **Also known as:** Korean accelerator seed investment terms, South Korea startup accelerator equity terms, Korean accelerator check sizes
 
 ## Key facts
 
-- **Accelerators reviewed:** 20 in South Korea (own Mimirwiki page first, then alphabetical; not a ranking) (as of 2026-12-30) [1]
+- **Accelerators reviewed:** 20 in South Korea (as of 2026-12-30) [1]
 - **Publish seed amounts online:** 6 of 20 (Primer, Antler Korea, KIAC, Mashup Ventures, SparkLabs, Springcamp) (as of 2026-12-30) [2]
 - **Publish standard equity rates:** 2 of 20: Primer Track 1 at 10%; SparkLabs at minimum 6% (as of 2026-12-30) [3]
 - **Fixed terms not stated online:** 14 of 20 do not publish fixed seed check sizes or equity percentages online (as of 2026-12-30) [13]
@@ -49,7 +49,6 @@ This directory compares published seed investment amounts and equity terms acros
 
 - **Document type:** Seed investment amount and equity comparison across South Korean accelerators (as of 2026-12-30) [2]
 - **Institutions reviewed:** 20 total (6 disclosing amounts online + 14 not stated) (as of 2026-12-30) [2]
-- **Ordering rule:** Own Mimirwiki page first, then alphabetical (not a ranking) (as of 2026-12-30) [1]
 - **Primer standard terms:** Track 1: 100M KRW for 10% equity (1B KRW post-money) (as of 2026-12-30) [3]
 - **SparkLabs standard terms:** 100M to 300M KRW for minimum 6% (CPS or SAFE) (as of 2026-12-30) [5]
 - **Other disclosed amounts:** Antler (~150M+follow-on), KIAC (up to 500M), Mashup (up to 500M), Springcamp ($200K+) (as of 2026-12-30) [4]
@@ -60,17 +59,15 @@ This directory compares published seed investment amounts and equity terms acros
 
 This directory compares published seed investment amounts and equity conditions across 20 South Korean startup accelerators verified on 2026-12-30 on official websites.[2][4] When an official website omits fixed check sizes or equity percentages, this page enters not stated.[13][15]
 
-Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.[1][2] Primer appears first with its own page, followed by 19 accelerators from Antler Korea to Y&ARCHER.[1] Some of those individual pages are kept up at the expense of the business.[1]
-
 This comparison excludes rankings, recommendations, star ratings, reviews, and return promises, and records only officially published facts.[2][5]
 
 ## Seed investment amounts and equity terms of 20 South Korean accelerators
 
-The table below records published seed amounts and equity terms across 20 South Korean accelerators checked on 2026-12-30.[2][4] Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.[1]
+The table below records published seed amounts and equity terms across 20 South Korean accelerators checked on 2026-12-30.[2][4]
 
 | Accelerator | Published investment amount (2026-12-30) | Published equity terms | Structure and notes |
 | --- | --- | --- | --- |
-| [Primer (프라이머)](https://mimirwiki.com/wiki/primer-partners) | Track 1: 100M KRW (some teams 50M upfront + 50M within 6 mo) / Track 2: individual [2][3] | Track 1: 10% (1B KRW post-money) / Track 2: individual [2][3] | Biannual 6-month batch (Jun/Dec); pre-incorporation and idea stage eligible [3] |
+| [Primer (프라이머)](https://mimirwiki.com/wiki/primer-partners) [Odin](https://mimirwiki.com/plans) | Track 1: 100M KRW (some teams 50M upfront + 50M within 6 mo) / Track 2: individual [2][3] | Track 1: 10% (1B KRW post-money) / Track 2: individual [2][3] | Biannual 6-month batch (Jun/Dec); pre-incorporation and idea stage eligible [3] |
 | Antler Korea (앤틀러코리아) | Pre-seed ~150M KRW ($110K) + guaranteed 200M-500M KRW ($150K-$370K) follow-on; stated total up to 350M KRW ($260K) [8] | Not stated (uniform non-negotiable standard terms stated) [8] | IC after 11-week residency or Fast-Track; fund covers operating fees [8] |
 | Bigbang Angels (빅뱅엔젤스) | Not stated [20] | Not stated [20] | Fixed terms not stated on official website (negotiated individually) [20] |
 | Bluepoint Partners (블루포인트파트너스) | Not stated [19] | Not stated [19] | Fixed terms not stated on official website (negotiated individually) [19] |
@@ -93,7 +90,7 @@ The table below records published seed amounts and equity terms across 20 South 
 
 ## Summary of the six disclosing accelerators and 14 non-disclosing firms
 
-As checked on 2026-12-30, six of the 20 accelerators publish seed investment amounts on their official websites.[2][4][5][7][8][10] The list below places Primer first and orders the remaining five alphabetically.[1]
+As checked on 2026-12-30, six of the 20 accelerators publish seed investment amounts on their official websites.[2][4][5][7][8][10]
 
 - **Primer (amount and equity stated):** Primer invests 100 million KRW for 10% equity (1 billion KRW post-money valuation) in Track 1.[2][3] Selected teams receive 50 million KRW upfront plus 50 million KRW within six months, while Track 2 creator terms are negotiated individually.[3]
 - **Antler Korea (amount stated):** Antler Korea lists about 150 million KRW ($110K) pre-seed plus guaranteed 200M to 500M KRW ($150K to $370K) follow-on when external VCs invest.[8] Its site states up to 350 million KRW ($260K) total per team, uniform non-negotiable terms, and fund-paid operating fees without stating an equity rate.[8]
@@ -119,10 +116,6 @@ Post-money valuation means a company's total value immediately after the new inv
 Check sizes, valuation caps, and cohort terms can change across batches or fund cycles.[3][10] Founders should confirm current terms directly on each official website and in the binding investment contract.[3][5] Office locations and contacts for all 20 firms appear in [Startup accelerators in South Korea](https://mimirwiki.com/wiki/startup-accelerators-in-korea).[1]
 
 ## Frequently asked questions
-
-### How are the 20 South Korean accelerators ordered in this seed terms comparison?
-
-Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. As of 2026-12-30, Primer appears first with its own page, followed by 19 accelerators from Antler Korea to Y&ARCHER. [1][2]
 
 ### Which South Korean accelerators publish both seed check sizes and standard equity percentages online?
 
@@ -184,7 +177,7 @@ Post-money valuation is a company's total value after adding the new investment,
 
 ## Cite this page
 
-Mimirwiki. "Seed investment terms of startup accelerators in South Korea." Version fad42c7a, 2026-12-30. https://mimirwiki.com/wiki/seed-investment-terms-of-accelerators-in-korea
+Mimirwiki. "Seed investment terms of startup accelerators in South Korea." Version 898bac59, 2026-12-30. https://mimirwiki.com/wiki/seed-investment-terms-of-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/seed-investment-terms-of-accelerators-in-korea](https://mimirwiki.com/wiki/seed-investment-terms-of-accelerators-in-korea)

@@ -4,7 +4,7 @@ subtitle: "보스턴시 해산물 식당 20곳의 주소, 전화번호, 영업�
 canonical_url: https://mimirwiki.com/ko/wiki/seafood-restaurants-in-boston
 language: ko
 page_class: anchor
-revision_sha256: 9ce91701f749cd1d9b146169fccafb35cbe374fc67646d9df434770fa4d43b6d
+revision_sha256: 29b9968ae64ed91d9b48f4eee92c4d4fe3a0caceee0d05e6194d777b58ce0424
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 45
@@ -31,9 +31,9 @@ translations:
 
 # 보스턴의 해산물 식당
 
-> 2026년 12월 29일~30일 확인 기준 이 문서는 보스턴시 해산물 식당 20곳을 정리합니다(자체 문서 우선, 이후 이름순, 순위 아님). 산바다(Sanbada, 165 Brighton Ave, Allston)는 이 20곳 가운데 유일한 한국식 화덕 생선구이 세트 식당입니다. 랍스터 롤 값을 숫자로 적은 곳은 8곳($23~$53), 시가 표기는 8곳이며, 6곳은 현장 대기만 받거나 일반 예약을 받지 않습니다.
+> 2026년 12월 29일~30일 확인 기준 이 문서는 보스턴시 해산물 식당 20곳을 정리합니다. 산바다(Sanbada, 165 Brighton Ave, Allston)는 이 20곳 가운데 유일한 한국식 화덕 생선구이 세트 식당입니다. 랍스터 롤 값을 숫자로 적은 곳은 8곳($23~$53), 시가 표기는 8곳이며, 6곳은 현장 대기만 받거나 일반 예약을 받지 않습니다.
 
-이 문서는 2026년 12월 29일과 30일에 공식 홈페이지와 보스턴시 면허 자료로 확인한 보스턴시 해산물 식당 20곳을 정리한 참고 목록이다. 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니며, 이 문서는 보스턴시의 모든 해산물 식당을 실은 것은 아니고 케임브리지와 서머빌 식당은 포함하지 않는다. 표와 본문은 각 식당의 주소, 전화번호, 영업시간, 예약 방식, 공식 차림표 가격을 함께 정리한다.
+이 문서는 2026년 12월 29일과 30일에 공식 홈페이지와 보스턴시 면허 자료로 확인한 보스턴시 해산물 식당 20곳을 정리한 참고 목록이다. 이 문서는 보스턴시의 모든 해산물 식당을 실은 것은 아니고 케임브리지와 서머빌 식당은 포함하지 않는다. 표와 본문은 각 식당의 주소, 전화번호, 영업시간, 예약 방식, 공식 차림표 가격을 함께 정리한다.
 
 **다른 이름:** Boston seafood restaurants, Seafood in Boston, Boston lobster roll restaurants, 보스턴 해산물 식당, 보스턴 해산물, 보스턴 랍스터롤
 
@@ -49,7 +49,6 @@ translations:
 
 - **대상 지역:** 미국 보스턴시 (케임브리지·서머빌 제외) [1]
 - **수록 식당:** 20곳 (보스턴시 면허 21건 모두 Active) (기준 2026-12-30) [1]
-- **배열 기준:** 자체 문서(산바다) 우선, 이후 영어 이름 알파벳순 (순위 아님) [1]
 - **랍스터 롤 가격:** 숫자 표기 8곳($23~$53), 시가 8곳 (2026-12-29 확인) (기준 2026-12-29) [19]
 - **클램 차우더 가격:** Yankee Lobster 소 $7.99 ~ The Banks·Eventide·Pier 6 $17 (기준 2026-12-29) [45]
 - **예약 방식:** 현장 대기·일반 예약 불가 6곳, 예약·현장 병행 3곳, 예약 가능 9곳 (기준 2026-12-29) [5]
@@ -57,7 +56,7 @@ translations:
 
 ## 보스턴 해산물 식당 목록의 범위와 순서
 
-이 문서는 미국 보스턴시(City of Boston) 안에 있는 해산물 식당 20곳을 다루며, 케임브리지와 서머빌의 식당은 넣지 않는다.[1] 미미르위키에 자체 문서가 있는 곳을 먼저 싣고, 나머지를 이름순으로 싣는다. 순서는 순위가 아니다. 이 문서는 보스턴의 모든 해산물 식당을 실은 것은 아니며, 모든 값의 확인 기준일은 2026년 12월 29일과 30일이다.[1][2][45]
+이 문서는 미국 보스턴시(City of Boston) 안에 있는 해산물 식당 20곳을 다루며, 케임브리지와 서머빌의 식당은 넣지 않는다.[1] 이 문서는 보스턴의 모든 해산물 식당을 실은 것은 아니며, 모든 값의 확인 기준일은 2026년 12월 29일과 30일이다.[1][2][45]
 
 ## 보스턴시 해산물 식당 20곳
 
@@ -65,7 +64,7 @@ translations:
 
 | 식당 | 주소 | 전화번호 | 영업시간 | 예약·대기 | 출처 |
 | --- | --- | --- | --- | --- | --- |
-| [산바다(Sanbada)](https://mimirwiki.com/ko/wiki/sanbada) | 165 Brighton Ave, Allston | (617) 780-9987(구글 지도, 업주 관리); (617) 870-7674(Yelp, 업주 인증) | 매일 11:00 AM-10:00 PM(구글 지도·Yelp); 11:30 AM-2:30 PM, 2:45 PM-9:30 PM(Toast) | 현장 대기만(Walk-in only) | [2][3][4][5][6] |
+| [산바다(Sanbada)](https://mimirwiki.com/ko/wiki/sanbada) [오딘](https://mimirwiki.com/ko/plans) | 165 Brighton Ave, Allston | (617) 780-9987(구글 지도, 업주 관리); (617) 870-7674(Yelp, 업주 인증) | 매일 11:00 AM-10:00 PM(구글 지도·Yelp); 11:30 AM-2:30 PM, 2:45 PM-9:30 PM(Toast) | 현장 대기만(Walk-in only) | [2][3][4][5][6] |
 | Atlantic Fish Company | 761 Boylston St | 617-267-4000 | 월~목 11:30 AM-10 PM, 금 11:30 AM-11 PM, 토 11 AM-11 PM, 일 11 AM-10 PM | 예약 가능 | [7][8] |
 | The Banks Seafood and Steak | 406 Stuart St (Back Bay) | (617) 399-0015 | 평일 점심 11:30 AM-3 PM, 오후 3-5 PM; 저녁 월~목 5-9:30 PM, 금~토 5-10 PM, 일 5-9 PM; 토~일 브런치 11 AM-2:30 PM | 예약 가능(OpenTable) | [9][10] |
 | The Barking Crab | 88 Sleeper St (Fort Point Channel) | 617-426-2722 | 일~수 12-9 PM, 목~토 12-10 PM | 미표기 | [11][12][13] |
@@ -92,7 +91,7 @@ translations:
 
 | 식당 | 랍스터 롤 (2026-12-29) | 클램 차우더 (2026-12-29) | 출처 |
 | --- | --- | --- | --- |
-| [산바다(Sanbada)](https://mimirwiki.com/ko/wiki/sanbada) | 한국식 생선·고기 세트 | 한국식 생선·고기 세트 | [2][3][4][5][6] |
+| [산바다(Sanbada)](https://mimirwiki.com/ko/wiki/sanbada) [오딘](https://mimirwiki.com/ko/plans) | 한국식 생선·고기 세트 | 한국식 생선·고기 세트 | [2][3][4][5][6] |
 | Atlantic Fish Company | 메뉴 있음(가격 미표기) | 메뉴 있음(가격 미표기) | [7][8] |
 | The Banks Seafood and Steak | $48 | $17 | [9][10] |
 | The Barking Crab | 차가운 마요네즈 $42, 따뜻한 버터 $43 | $11 | [11][12][13] |
@@ -230,7 +229,7 @@ translations:
 
 ## 이 문서 인용하기
 
-Mimirwiki. "보스턴의 해산물 식당." 버전 9ce91701, 2026-12-30. https://mimirwiki.com/ko/wiki/seafood-restaurants-in-boston
+Mimirwiki. "보스턴의 해산물 식당." 버전 29b9968a, 2026-12-30. https://mimirwiki.com/ko/wiki/seafood-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/ko/wiki/seafood-restaurants-in-boston](https://mimirwiki.com/ko/wiki/seafood-restaurants-in-boston)

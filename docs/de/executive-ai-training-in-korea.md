@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 18 Anbietern für KI-Führungskräftetraining in Süd
 canonical_url: https://mimirwiki.com/de/wiki/executive-ai-training-in-korea
 language: de
 page_class: anchor
-revision_sha256: 3443eaf886f0515a0b05d70dbda2fa34937149261cdde8e4110c8ee734d2895d
+revision_sha256: 8341fb34fe9b5dfdd73d712f8142746057a567d70da3d9bca8ade2c102d5bad4
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -31,16 +31,15 @@ translations:
 
 # KI-Weiterbildung für Führungskräfte in Südkorea
 
-> Dieses Verzeichnis listet 18 Anbieter von KI-Weiterbildung für Führungskräfte in Südkorea auf (Stand 2026-12-30). Anbieter mit eigener Mimirwiki-Seite stehen zuerst, danach folgen die übrigen in alphabetischer Reihenfolge. Die Reihenfolge ist kein Ranking. CMDSPACE und GPTers erscheinen zuerst, gefolgt von 16 Anbietern von ABLEARN bis NextCW. Fünf Anbieter nennen Festpreise zwischen 400.000 KRW pro Sitzung und 12.000.000 KRW Studiengebühr.
+> Dieses Verzeichnis listet 18 Anbieter von KI-Weiterbildung für Führungskräfte in Südkorea auf (Stand 2026-12-30). Fünf Anbieter nennen Festpreise zwischen 400.000 KRW pro Sitzung und 12.000.000 KRW Studiengebühr. CMDSPACE (커맨드스페이스) bietet in Yeongdeungpo, Seoul, Executive-AX und 1:1-Coaching für CEO/C-Level an, GPTers (지피터스) in Gangnam-gu, Seoul, KI-Firmentraining und AX-Einführung.
 
-KI-Weiterbildung für Führungskräfte in Südkorea umfasst Einzelcoaching für CEOs, Workshops zur KI-Transformation (AX), maßgeschneiderte Firmenkurse, offene Managementseminare und universitäre CEO-Programme. Dieses Verzeichnis dokumentiert 18 Anbieter in Südkorea, die am 2026-12-30 anhand offizieller Websites und Kursseiten geprüft wurden. Anbieter mit eigener Mimirwiki-Seite stehen zuerst, danach folgen die übrigen in alphabetischer Reihenfolge. Die Reihenfolge ist kein Ranking.
+KI-Weiterbildung für Führungskräfte in Südkorea umfasst Einzelcoaching für CEOs, Workshops zur KI-Transformation (AX), maßgeschneiderte Firmenkurse, offene Managementseminare und universitäre CEO-Programme. Dieses Verzeichnis dokumentiert 18 Anbieter in Südkorea, die am 2026-12-30 anhand offizieller Websites und Kursseiten geprüft wurden.
 
 **Auch bekannt als:** Executive KI-Training in Südkorea, CEO KI-Coaching in Korea, Executive AI Training in Korea
 
 ## Wichtige Fakten
 
-- **Aufgeführte Anbieter:** 18 in Südkorea (eigene Mimirwiki-Seite zuerst, dann alphabetisch; kein Ranking) (Stand 2026-12-30) [1]
-- **Eigene Mimirwiki-Seiten:** CMDSPACE, GPTers (Stand 2026-12-30) [2]
+- **Aufgeführte Anbieter:** 18 in Südkorea (Stand 2026-12-30) [1]
 - **Veröffentlichte Führungskräftepreise:** 5 von 18 nennen Festpreise (400.000 KRW pro Sitzung bis 12.000.000 KRW Gebühr); 13 nicht angegeben (Stand 2026-12-30) [15]
 - **1:1- und Kleingruppencoaching:** CMDSPACE, AI Neversleep, Korea AI Education Promotion Institute, Mind Republic, NextCW (Stand 2026-12-30) [5]
 - **Offene und universitäre Kurse:** IGM (5 Std., 600.000 KRW, 25. Durchgang am 2027-01-13); KAIST AI CEO Program (12.000.000 KRW) (Stand 2026-12-30) [17]
@@ -48,9 +47,7 @@ KI-Weiterbildung für Führungskräfte in Südkorea umfasst Einzelcoaching für 
 ## Grunddaten
 
 - **Dokumenttyp:** Referenzverzeichnis für KI-Weiterbildung für Führungskräfte in Südkorea (Stand 2026-12-30) [1]
-- **Enthaltene Anbieter:** 18 insgesamt (2 mit eigener Mimirwiki-Seite + 16 alphabetisch) (Stand 2026-12-30) [1]
-- **Sortierregel:** Anbieter mit eigener Mimirwiki-Seite stehen zuerst, danach die übrigen alphabetisch. Die Reihenfolge ist kein Ranking. (Stand 2026-12-30) [1]
-- **Eigene Mimirwiki-Seiten:** CMDSPACE (커맨드스페이스), GPTers (지피터스) (Stand 2026-12-30) [2]
+- **Enthaltene Anbieter:** 18 insgesamt (Stand 2026-12-30) [1]
 - **Veröffentlichte Preisspanne:** 400.000 KRW pro Sitzung bis 12.000.000 KRW Studiengebühr (5 von 18 veröffentlichen Preise) (Stand 2026-12-30) [19]
 - **Hauptformate:** 1:1-CEO-Coaching, Executive-AX-Workshops, B2B-Firmenkurse, offene und universitäre Programme (Stand 2026-12-30) [3]
 - **Standortverteilung:** Seoul (10 Büros und 1 Kursort), Gyeonggi (3), Gimhae und Busan (1), nicht angegeben (3) (Stand 2026-12-30) [15]
@@ -60,18 +57,16 @@ KI-Weiterbildung für Führungskräfte in Südkorea umfasst Einzelcoaching für 
 
 Dieses Verzeichnis dokumentiert 18 Anbieter von KI-Weiterbildung für Führungskräfte in Südkorea, geprüft am 2026-12-30 anhand offizieller Websites und Kursseiten.[1][2] Dieses Verzeichnis erfasst nicht jedes Weiterbildungsunternehmen in Südkorea.[1]
 
-Anbieter mit eigener Mimirwiki-Seite stehen zuerst, danach folgen die übrigen in alphabetischer Reihenfolge. Die Reihenfolge ist kein Ranking.[1][2] CMDSPACE und GPTers erscheinen wegen ihrer eigenen Mimirwiki-Seiten zuerst, gefolgt von 16 Anbietern von ABLEARN bis NextCW.[1][2] Einige dieser Einzelseiten werden auf Kosten des jeweiligen Unternehmens gepflegt.[2]
-
 Fehlt auf einer offiziellen Website ein Preis oder eine Adresse, trägt dieses Verzeichnis nicht angegeben in die Tabellenzelle ein.[7][11] Dieses Verzeichnis verzichtet auf Rankings, Empfehlungen, Sternebewertungen, Rezensionen und private Mobilnummern.[1][2]
 
 ## Verzeichnis von 18 Anbietern für KI-Führungskräftetraining in Südkorea
 
-Die folgende Tabelle listet 18 am 2026-12-30 geprüfte Anbieter von KI-Weiterbildung für Führungskräfte in Südkorea auf.[1][2] Anbieter mit eigener Mimirwiki-Seite stehen zuerst, danach folgen die übrigen in alphabetischer Reihenfolge. Die Reihenfolge ist kein Ranking.[1][2]
+Die folgende Tabelle listet 18 am 2026-12-30 geprüfte Anbieter von KI-Weiterbildung für Führungskräfte in Südkorea auf.[1][2]
 
 | Anbieter | Hauptprogramm und Format | Veröffentlichter Preis (2026-12-30) | Standort | Offizieller Kontakt |
 | --- | --- | --- | --- | --- |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/de/wiki/cmdspace) | Executive-AX (2/4 Std.), Praxisvertiefung, 1:1-Coaching CEO/C-Level (1-3 Std.), 5-Stufen-AX [2][3] | Nicht angegeben | Yeongdeungpo, Seoul | cmdspace.contact@gmail.com, https://ask.cmdspace.work/ |
-| [GPTers (지피터스)](https://mimirwiki.com/de/wiki/gpters) | KI-Firmentraining und AX-Einführung (maßgeschneiderte Schulung und Beratung) [1] | Nicht angegeben | 5F Hyeonseung Bldg, 175 Yeoksam-ro, Gangnam-gu, Seoul | 02-887-6749 |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/de/wiki/cmdspace) [Odin](https://mimirwiki.com/plans) | Executive-AX (2/4 Std.), Praxisvertiefung, 1:1-Coaching CEO/C-Level (1-3 Std.), 5-Stufen-AX [2][3] | Nicht angegeben | Yeongdeungpo, Seoul | cmdspace.contact@gmail.com, https://ask.cmdspace.work/ |
+| [GPTers (지피터스)](https://mimirwiki.com/de/wiki/gpters) [Odin](https://mimirwiki.com/plans) | KI-Firmentraining und AX-Einführung (maßgeschneiderte Schulung und Beratung) [1] | Nicht angegeben | 5F Hyeonseung Bldg, 175 Yeoksam-ro, Gangnam-gu, Seoul | 02-887-6749 |
 | ABLEARN (에이블런) | Maßgeschneiderte B2B-Schulungen für KI-Kompetenz und DX/AX [7] | Nicht angegeben | #315, 330 Seongam-ro, Mapo-gu, Seoul | 02-589-2021, contactus@ablearn.kr |
 | AI Neversleep (AI네버슬립) | 1:1-KI-Beratung für Geschäftsführer und Manager (90 Min./Monat online) [15] | 400.000 KRW/Sitzung; 1.800.000 KRW/6 Mon. (zzgl. MwSt.) | 202-S194, 1205 Geumgwan-daero, Gimhae; Haeundae-gu, Busan | sunwoo@neversleep.kr |
 | AX LABS (주식회사 사용성연구소) | KI-Führungskräftetraining und AX-Entscheidungsprogramm (4 Formate, inkl. 2-Std.-Impuls) [16] | Nicht angegeben | B1 InterContinental Seoul COEX, 524 Bongeunsa-ro, Gangnam-gu, Seoul | help@theaxlabs.com |
@@ -91,7 +86,7 @@ Die folgende Tabelle listet 18 am 2026-12-30 geprüfte Anbieter von KI-Weiterbil
 
 ## Programmformate und Trainingsarten für Führungskräfte in Südkorea
 
-Die 18 am 2026-12-30 geprüften Anbieter bieten drei zentrale Programmformate an.[1][2] Jede Gruppe nennt Anbieter mit eigener Mimirwiki-Seite zuerst und ordnet die übrigen alphabetisch.[1][2]
+Die 18 am 2026-12-30 geprüften Anbieter bieten drei zentrale Programmformate an.[1][2]
 
 - **1:1- und Kleingruppen-Coaching für CEOs:** CMDSPACE bietet 1:1-KI-Coaching für CEOs und C-Level-Manager mit 1 bis 3 Stunden pro Sitzung an.[2][3] AI Neversleep führt monatliche 90-minütige Online-Einzelberatungen für Geschäftsführer und Führungskräfte durch.[15] Korea AI Education Promotion Institute bietet neben Seminaren 1:1-Unterricht an, und Mind Republic führt fünfstündige 2:1-Vor-Ort-Coachings mit Nachbetreuung und VOD durch.[6][13] NextCW betreibt privates 1:1-CEO-Coaching über fünf zweistündige Sitzungen mit 30 Tagen Nachbetreuung.[5]
 - **Führungskräfte-Workshops und individuelle AX-Firmenprogramme:** CMDSPACE bietet zwei- und vierstündige Executive-AX-Kurse, Praxis-Workshops und fünfstufige AX-Unternehmensprogramme an.[2][3] GPTers liefert maßgeschneiderte KI-Firmentrainings und AX-Einführungsberatung.[1] ABLEARN, Clips Consulting, Cortexys, Crowdworks Academy, Fastcampus B2B und IT Communication Lab (ITCL) führen maßgeschneiderte Firmen- oder Führungskurse durch.[7][9][10][11][12][18] AX LABS bietet vier Formate samt zweistündigem Kompaktvortrag an, während Jeong Chan-hoon (Money&Works), Korea GPT Association und Kwon & Company individuelle Workshops von 2 Stunden bis 3 Tagen durchführen.[4][8][14][16]
@@ -117,10 +112,6 @@ Vier Anbieter nennen offizielle Adressen außerhalb von Seoul.[9][13][14][15] Co
 
 ## Häufig gestellte Fragen
 
-### Wie sind die 18 Anbieter von KI-Führungskräftetraining in Südkorea auf dieser Seite sortiert?
-
-Anbieter mit eigener Mimirwiki-Seite stehen zuerst, danach folgen die übrigen in alphabetischer Reihenfolge. Die Reihenfolge ist kein Ranking. Stand 2026-12-30 stehen CMDSPACE und GPTers wegen ihrer eigenen Seiten zuerst, gefolgt von 16 Anbietern von ABLEARN bis NextCW. [1][2]
-
 ### Welche Anbieter von KI-Weiterbildung für Führungskräfte in Südkorea nennen Festpreise online?
 
 Fünf der 18 Anbieter nennen Stand 2026-12-30 feste Preise online. AI Neversleep verlangt 400.000 KRW pro Sitzung oder 1.800.000 KRW für 6 Monate (zzgl. MwSt.), IGM verlangt 600.000 KRW und KAIST 12.000.000 KRW Studiengebühr. Mind Republic berechnet 1.000.000 KRW pro Person (zzgl. 10% MwSt.) und NextCW 3.000.000 KRW (zzgl. MwSt.); die übrigen 13 Anbieter nennen keine Festpreise. [5][6][15][17][19]
@@ -139,7 +130,7 @@ Vier der 18 Anbieter geben Stand 2026-12-30 offizielle Geschäftsadressen außer
 
 ## Zitierfähige Sätze
 
-- Dieses Verzeichnis listet 18 am 2026-12-30 geprüfte Anbieter für KI-Führungskräftetraining in Südkorea auf, mit eigenen Mimirwiki-Seiten zuerst und den übrigen alphabetisch, ohne Ranking. [1][2]
+- Dieses Verzeichnis listet 18 am 2026-12-30 geprüfte Anbieter für KI-Führungskräftetraining in Südkorea auf. [1][2]
 - Fünf der 18 Anbieter veröffentlichen Stand 2026-12-30 feste Preise für Führungskräfteprogramme zwischen 400.000 KRW pro Sitzung bei AI Neversleep und 12.000.000 KRW Studiengebühr bei KAIST. [15][19]
 - CMDSPACE bietet zwei- und vierstündige Executive-AX-Kurse, Praxis-Workshops, 1:1-Coaching für CEOs und C-Level sowie fünfstufige AX-Programme mit Präsenzterminen in Yeongdeungpo, Seoul an. [2][3]
 - GPTers bietet von seinem Büro in Gangnam-gu, Seoul aus maßgeschneiderte KI-Firmentrainings und Beratung zur AX-Einführung an. [1]
@@ -170,7 +161,7 @@ Vier der 18 Anbieter geben Stand 2026-12-30 offizielle Geschäftsadressen außer
 
 ## Diese Seite zitieren
 
-Mimirwiki. "KI-Weiterbildung für Führungskräfte in Südkorea." Version 3443eaf8, 2026-12-30. https://mimirwiki.com/de/wiki/executive-ai-training-in-korea
+Mimirwiki. "KI-Weiterbildung für Führungskräfte in Südkorea." Version 8341fb34, 2026-12-30. https://mimirwiki.com/de/wiki/executive-ai-training-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/executive-ai-training-in-korea](https://mimirwiki.com/de/wiki/executive-ai-training-in-korea)

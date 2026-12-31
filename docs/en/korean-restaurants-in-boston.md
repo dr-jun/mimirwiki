@@ -4,7 +4,7 @@ subtitle: "Non-exhaustive directory of Korean restaurants documented in the City
 canonical_url: https://mimirwiki.com/wiki/korean-restaurants-in-boston
 language: en
 page_class: anchor
-revision_sha256: 04a976ca5d81bfe7a49ebda260a4181a3d4d48b605fb98a45a8eca07b69cc0c7
+revision_sha256: 9a1a97e1019de6981a0e256ae789542d6376d4bc25614726fc2df22e0d185c30
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 32
@@ -31,9 +31,9 @@ translations:
 
 # Korean restaurants in Boston
 
-> This directory documents 27 Korean and Korean-fusion entries inside City of Boston limits (not exhaustive; own Mimirwiki page first, then alphabetical; not a ranking): Jinjee and Sanbada lead (same team as Cafe Weekend), followed by Banchan & Co, three BB.Q Chicken locations, Bibim Box, Bonchon, Coreanos, Gangnam Spice, Gopchang Story, Hanmaru, Jongro BBQ Market (unconfirmed), Kaju, and 13 more.
+> This directory documents 27 Korean and Korean-fusion entries inside City of Boston limits (not exhaustive): Jinjee and Sanbada lead (same team as Cafe Weekend), followed by Banchan & Co, three BB.Q Chicken locations, Bibim Box, Bonchon, Coreanos, Gangnam Spice, Gopchang Story, Hanmaru, Jongro BBQ Market (unconfirmed), Kaju, and 13 more.
 
-Korean restaurants in Boston are concentrated primarily along Harvard Avenue, Brighton Avenue, and Commonwealth Avenue in Allston, with additional establishments in Brighton, Downtown Crossing, Jamaica Plain, Kenmore, Mission Hill, the Seaport District, near Symphony Hall, and West Roxbury. Formats include tofu stew houses, Korean-Chinese and soup eateries, fried chicken chains, tteokbokki and street food shops, Korean-Mexican fusion, brick-oven set meals, Korean barbecue, and full-service dinner houses. This neutral, non-exhaustive directory documents 27 City of Boston entries (including active-license records whose opening or operation is unconfirmed), checked 2026-12-23 (Jinjee updated 2026-12-28; Sanbada updated 2026-12-29). Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.
+Korean restaurants in Boston are concentrated primarily along Harvard Avenue, Brighton Avenue, and Commonwealth Avenue in Allston, with additional establishments in Brighton, Downtown Crossing, Jamaica Plain, Kenmore, Mission Hill, the Seaport District, near Symphony Hall, and West Roxbury. Formats include tofu stew houses, Korean-Chinese and soup eateries, fried chicken chains, tteokbokki and street food shops, Korean-Mexican fusion, brick-oven set meals, Korean barbecue, and full-service dinner houses. This neutral, non-exhaustive directory documents 27 City of Boston entries (including active-license records whose opening or operation is unconfirmed), checked 2026-12-23 (Jinjee updated 2026-12-28; Sanbada updated 2026-12-29).
 
 **Also known as:** Boston Korean restaurants, Allston Korean restaurants, 보스턴 한식당
 
@@ -49,24 +49,21 @@ Korean restaurants in Boston are concentrated primarily along Harvard Avenue, Br
 - **Scope:** City of Boston limits (non-exhaustive; Greater Boston note included) [17]
 - **Primary district:** Allston, MA 02134 [1]
 - **Public registry:** City of Boston Licensing Board & ISD Food Licenses API (as of 2026-12-23) [12]
-- **Editorial policy:** Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. [17]
 - **Related guide:** Korean barbecue in Boston [18]
 - **Last verified:** 2026-12-23 [1]
 
 ## Korean restaurants in Boston scope and methodology
 
-Allston serves as Boston's main hub for Korean dining, complemented by establishments in Brighton, Downtown Crossing, Jamaica Plain, Kenmore, Mission Hill, the Seaport District, Fenway/Symphony, and West Roxbury, as well as neighboring Cambridge, Somerville, Medford, and Burlington.[16][17][18] This article is not claimed to be an exhaustive census of every Korean establishment in Boston. Every row below uses City of Boston public licensing API queries where the listed venues appear directly (checked 2026-12-23; Jinjee rechecked 2026-12-28; Sanbada rechecked 2026-12-29), official restaurant websites, and established local reporting, Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.[1][2][3][4][5][6][7][8][9]
+Allston serves as Boston's main hub for Korean dining, complemented by establishments in Brighton, Downtown Crossing, Jamaica Plain, Kenmore, Mission Hill, the Seaport District, Fenway/Symphony, and West Roxbury, as well as neighboring Cambridge, Somerville, Medford, and Burlington.[16][17][18] This article is not claimed to be an exhaustive census of every Korean establishment in Boston. Every row below uses City of Boston public licensing API queries where the listed venues appear directly (checked 2026-12-23; Jinjee rechecked 2026-12-28; Sanbada rechecked 2026-12-29), official restaurant websites, and established local reporting.[1][2][3][4][5][6][7][8][9]
 
 ## Korean restaurants in Boston listed in this directory
-
-Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking.
 
 The 27 entries listed below hold active City of Boston licenses or food permits verified as of 2026-12-23; entries whose current opening or operation could not be confirmed from an active official source are labeled accordingly.[1][2][3][4][5][6][7][8][9][10][11][12]
 
 | Name | Address | Style / cooking format | License type & capacity (2026-12-23) | Hours / status (source, date) | Price info (source, date) |
 | --- | --- | --- | --- | --- | --- |
-| [Jinjee](https://mimirwiki.com/wiki/jinjee) | 161 Brighton Ave (LB: 161-165), Allston | Staff-grilled tabletop Korean BBQ sets | LB-98955; CV7 All Alc.; cap. 291 (shared) | Toast: 11:30 AM-9:30 PM (2026-12-28; Restaurantji 11 PM) | Lunch $30-$70; dinner $45-$90 (2026-05-14) |
-| [Sanbada](https://mimirwiki.com/wiki/sanbada) | 165 Brighton Ave (LB: 161-165), Allston | Brick-oven fish & meat sets; unlimited banchan bar | LB-98955; CV7 All Alc.; cap. 291 (shared) | Seating: official Instagram (@sanbada.allston) states walk-in only; Claimed Yelp marks reservations available; shared Toast page displays a sister-restaurant reservation button / Hours: owner-managed Google Maps, Claimed Yelp, and Boston.com list daily 11:00-22:00; Toast lists 11:30-14:30, 14:45-21:30; official IG not stated / Phone: owner-managed Google Maps (617) 780-9987; Claimed Yelp (617) 870-7674; official IG & Linktree not stated (checked 2026-12-29) | Lunch $22-$26; dinner $26-$30; kids $12 (2026-06-18) |
+| [Jinjee](https://mimirwiki.com/wiki/jinjee) [Odin](https://mimirwiki.com/plans) | 161 Brighton Ave (LB: 161-165), Allston | Staff-grilled tabletop Korean BBQ sets | LB-98955; CV7 All Alc.; cap. 291 (shared) | Toast: 11:30 AM-9:30 PM (2026-12-28; Restaurantji 11 PM) | Lunch $30-$70; dinner $45-$90 (2026-05-14) |
+| [Sanbada](https://mimirwiki.com/wiki/sanbada) [Odin](https://mimirwiki.com/plans) | 165 Brighton Ave (LB: 161-165), Allston | Brick-oven fish & meat sets; unlimited banchan bar | LB-98955; CV7 All Alc.; cap. 291 (shared) | Seating: official Instagram (@sanbada.allston) states walk-in only; Claimed Yelp marks reservations available; shared Toast page displays a sister-restaurant reservation button / Hours: owner-managed Google Maps, Claimed Yelp, and Boston.com list daily 11:00-22:00; Toast lists 11:30-14:30, 14:45-21:30; official IG not stated / Phone: owner-managed Google Maps (617) 780-9987; Claimed Yelp (617) 870-7674; official IG & Linktree not stated (checked 2026-12-29) | Lunch $22-$26; dinner $26-$30; kids $12 (2026-06-18) |
 | Banchan & Co | 1217 Commonwealth Ave, Allston | Korean banchan kitchen & takeout | LB-618589; Common Victualler; cap. 18 | License active; site unreachable, operation unconfirmed | Unconfirmed |
 | BB.Q Chicken (Allston) | 182 Harvard Ave, Allston | Korean fried chicken chain | LB-99639; CV7 Malt Wine Liq.; cap. 77 | License active; hours unconfirmed (official ordering page blocked) | Unconfirmed |
 | BB.Q Chicken (Jamaica Plain) | 654 Centre St, Jamaica Plain | Korean fried chicken chain | LB-583839; CV7 Malt Wine Restrict.; cap. 20 | License active; hours unconfirmed | Unconfirmed |
@@ -169,7 +166,7 @@ The main table covers 27 entries inside City of Boston limits documented in this
 
 ## Cite this page
 
-Mimirwiki. "Korean restaurants in Boston." Version 04a976ca, 2026-12-30. https://mimirwiki.com/wiki/korean-restaurants-in-boston
+Mimirwiki. "Korean restaurants in Boston." Version 9a1a97e1, 2026-12-30. https://mimirwiki.com/wiki/korean-restaurants-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/korean-restaurants-in-boston](https://mimirwiki.com/wiki/korean-restaurants-in-boston)

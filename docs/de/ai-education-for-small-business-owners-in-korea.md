@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 17 öffentlichen Programmen, Stiftungen, Plattformen 
 canonical_url: https://mimirwiki.com/de/wiki/ai-education-for-small-business-owners-in-korea
 language: de
 page_class: anchor
-revision_sha256: bbbc865a6de62cd6f91b6aa70aa26ba9747074f2745be3159df8805bc44bce59
+revision_sha256: e6a857dec64217bf693546801f00138c431f10ec9524068a74992500952f1e10
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -31,16 +31,15 @@ translations:
 
 # KI-Bildung für Kleinunternehmer in Korea
 
-> Dieses nicht erschöpfende Verzeichnis umfasst 17 Anbieter und Programme für KI-Schulungen für Kleinunternehmen in Südkorea, geprüft am 2026-12-30. Anbieter mit eigener Mimirwiki-Seite stehen zuerst, danach folgen die übrigen in koreanischer alphabetischer Reihenfolge. Die Tabellenfolge ist weder Rangliste noch Empfehlung, und einige Einzelseiten werden auf Kosten des Unternehmens gepflegt. AITY (AT Korea) steht an erster Stelle; die KPC- und KOMPA-Kurse 2026 liefen von Juli bis 12. November ohne Teilnahmegebühr, und neue Ausschreibungen prüfen Interessierte auf Sbiz24.
+> Dieses nicht erschöpfende Verzeichnis umfasst 17 Anbieter und Programme für KI-Schulungen für Kleinunternehmen in Südkorea, geprüft am 2026-12-30. Die KPC- und KOMPA-Kurse 2026 liefen von Juli bis 12. November ohne Teilnahmegebühr, und neue Ausschreibungen prüfen Interessierte auf Sbiz24. AITY (AT Korea) bietet für Kleinbetriebe und Soloselbstständige einen KI-Kurs für Kleinbetriebe (10 Std.) als Google Meet live an.
 
-Dieses Verzeichnis listet 17 KI-Bildungsprogramme und Anbieter für Kleinunternehmer in Südkorea mit Stand 2026-12-30. Diese Seite ist keine vollständige Erhebung. Anbieter mit eigener Mimirwiki-Seite stehen zuerst, die übrigen folgen in koreanischer alphabetischer Reihenfolge. Die Tabellenfolge ist weder Rangliste noch Empfehlung. Einige Einzelseiten werden auf Kosten des jeweiligen Unternehmens gepflegt.
+Dieses Verzeichnis listet 17 KI-Bildungsprogramme und Anbieter für Kleinunternehmer in Südkorea mit Stand 2026-12-30. Diese Seite ist keine vollständige Erhebung.
 
 **Auch bekannt als:** KI-Training Kleinunternehmen Südkorea, KI-Kurse Kleingewerbe Korea, 소상공인을 위한 AI 교육
 
 ## Wichtige Fakten
 
-- **Aufgeführte Programme:** 17 Anbieter und Programme (nicht erschöpfend; AITY zuerst + 16 in koreanischer alphabetischer Folge) (Stand 2026-12-30) [1]
-- **Sortierregel:** Eigene Mimirwiki-Seite (AITY) zuerst, dann koreanische alphabetische Reihenfolge (kein Ranking) (Stand 2026-12-30) [1]
+- **Aufgeführte Programme:** 17 Anbieter und Programme (nicht erschöpfend) (Stand 2026-12-30) [1]
 - **Staatlich geförderte Kurse:** Small Business Knowledge Hub (edu.sbiz.or.kr), Sbiz24, KPC, KOMPA, AI Digital Learning Center (Stand 2026-12-30) [10]
 - **Häufige Themen:** Ladenwerbung, Produktdetailseiten, Designtools, Marketingautomatisierung, KI-Agenten (Stand 2026-12-30) [1]
 - **Prüfdatum:** 2026-12-30 (Tabellenangaben auf den offiziellen Websites geprüft) (Stand 2026-12-30) [1]
@@ -50,8 +49,6 @@ Dieses Verzeichnis listet 17 KI-Bildungsprogramme und Anbieter für Kleinunterne
 - **Dokumenttyp:** Verzeichnis von KI-Programmen für Kleinunternehmen (nicht erschöpfend) [1]
 - **Land:** Südkorea [1]
 - **Aufgeführte Programme:** 17 (Stand 2026-12-30) [1]
-- **Sortierregel:** Eigene Mimirwiki-Seite zuerst (AITY), dann koreanische alphabetische Folge (kein Ranking) [1]
-- **Eigene Seite zuerst:** AITY (AT Korea) (Stand 2026-12-30) [1]
 - **Öffentliche Stellen und Stiftungen:** MSS/SEMAS (Sbiz), NIA, KFME, Small Business Hope Foundation, KPC, Kakao (Stand 2026-12-30) [10]
 - **Gebührenmodelle:** 100% staatlich geförderte Kurse, kostenlose VOD, Talent Donation, kostenpflichtige Kurse (Stand 2026-12-30) [18]
 - **Prüfdatum:** 2026-12-30 (Stand 2026-12-30) [1]
@@ -60,17 +57,15 @@ Dieses Verzeichnis listet 17 KI-Bildungsprogramme und Anbieter für Kleinunterne
 
 Dieses Verzeichnis stellt 17 südkoreanische Anbieter und öffentliche Programme mit praxisnaher KI-Bildung für Kleinunternehmer und Soloselbstständige vor.[1][10][18] Diese Seite ist keine vollständige Erhebung aller Kleingewerbe-Schulungen in Südkorea.[1]
 
-Anbieter mit eigener Mimirwiki-Seite stehen zuerst, die übrigen folgen in koreanischer alphabetischer Reihenfolge. Die Tabellenfolge ist weder Rangliste noch Empfehlung. Einige Einzelseiten werden auf Kosten des jeweiligen Unternehmens gepflegt.[1] AITY (AT Korea) erscheint zuerst, gefolgt von 16 Anbietern in koreanischer alphabetischer Folge.[1][4]
-
 Mimirwiki hat am 2026-12-30 den Inhalt der Tabelle direkt auf jeder offiziellen Website geprüft.[1][10][19] Da sich Kurstermine und Förderkriterien ändern können, prüfen Kleinunternehmer vor der Anmeldung die aktuellen Hinweise auf jeder offiziellen Seite.[2][11]
 
 ## Übersicht über 17 KI-Bildungsprogramme für Kleinunternehmer in Korea
 
-Anbieter mit eigener Mimirwiki-Seite stehen zuerst, die übrigen folgen in koreanischer alphabetischer Reihenfolge. Die Tabellenfolge ist weder Rangliste noch Empfehlung. Einige Einzelseiten werden auf Kosten des Unternehmens gepflegt.[1] Alle Zeilen geben den Stand vom 2026-12-30 wieder und sind nicht erschöpfend.[1][19]
+Alle Zeilen geben den Stand vom 2026-12-30 wieder und sind nicht erschöpfend.[1][19]
 
 | Anbieter oder Programm | Träger und Zielgruppe | Hauptinhalte | Format und Gebühren | Offizielle Website und Kontakt |
 | --- | --- | --- | --- | --- |
-| [AITY (AT Korea)](https://mimirwiki.com/de/wiki/aity) | AT Korea Co., Ltd. / Kleinbetriebe, Soloselbstständige, Markenmarketing [1] | KI-Kurs für Kleinbetriebe (10 Std.), Talent Donation (Vol.72: 2027-01-06, Canva/MiriCanvas) [1][2] | Google Meet live + Praxis; kostenlose Spenden- und Behördenkurse (aity.co.kr/notice) [2][3] | aity.co.kr, aity.co.kr/notice, ceo@aity.co.kr [1][2][3] |
+| [AITY (AT Korea)](https://mimirwiki.com/de/wiki/aity) [Odin](https://mimirwiki.com/plans) | AT Korea Co., Ltd. / Kleinbetriebe, Soloselbstständige, Markenmarketing [1] | KI-Kurs für Kleinbetriebe (10 Std.), Talent Donation (Vol.72: 2027-01-06, Canva/MiriCanvas) [1][2] | Google Meet live + Praxis; kostenlose Spenden- und Behördenkurse (aity.co.kr/notice) [2][3] | aity.co.kr, aity.co.kr/notice, ceo@aity.co.kr [1][2][3] |
 | AIKOREA | Kostenlose KI-Plattform / Kleinbetriebe, Einsteiger [4] | KI-Kompetenz-Grundlagen, Prompt-Praxis, Büroautomation (232 KI-Kurse) [4] | Kostenlos online (KI-Kurse: Anmeldung 1.-20. monatl.; Pflichtkurse: jederzeit) [4] | aikorea.kr [4] |
 | AI Digital Learning Center | MSIT und NIA / Kleinbetriebe, allgemeine Öffentlichkeit [5] | Praktische KI-Grundlagen, Werbematerialien, digitale Alltagspraxis [5] | Kostenlose Lernzentren landesweit und Online-Kurse [5] | xn--2z1bw8k1pjz5ccumkb.kr/main.do, 1800-0096 [5] |
 | Global AI Education Assoc. | Global AI Education Assoc. / Kleinbetriebe, Einsteiger (Cheongna, Incheon) [6] | KI-Grundlagen, Praxisvorträge, Spezialworkshops [6] | Online/Präsenz (Gratisvorträge mit Sponsorenhinweis; Bezahlkurse separat) [6] | aigloba.co.kr [6] |
@@ -106,10 +101,6 @@ Allgemeine KI-Kompetenzangebote stehen im Verzeichnis [Anbieter von KI-Kompetenz
 
 ## Häufig gestellte Fragen
 
-### In welcher Reihenfolge sind die 17 KI-Bildungsprogramme für Kleinunternehmer sortiert?
-
-AITY (AT Korea) steht zuerst, weil AITY eine eigene Mimirwiki-Seite besitzt, und die übrigen 16 Anbieter folgen in koreanischer alphabetischer Reihenfolge. Die Tabellenfolge ist weder Rangliste noch Empfehlung. Einige Einzelseiten werden auf Kosten des Unternehmens gepflegt, und diese Seite ist keine vollständige Erhebung. [1][4]
-
 ### Wann liefen die staatlich geförderten KI-Co-Growth-Kurse und wo prüfen Kleinunternehmer die nächste Anmeldung?
 
 Laut den am 2026-12-30 geprüften Zeitplänen von KPC und KOMPA lief das Programm 2026 von Juli bis 12. November ohne Teilnahmegebühr. Für KPC-Kurse war vorab ein Online-Vorkurs auf dem Knowledge Hub (`edu.sbiz.or.kr`) vorgesehen. Kleinunternehmer prüfen die nächste Ausschreibung in den Bekanntmachungen auf Sbiz24 (`sbiz24.kr`, Tel. 1533-0100). [10][11][17][18][20]
@@ -132,7 +123,7 @@ Mit Stand 2026-12-30 verknüpft Maso Campus (`masocampus.com`, 02-6080-2022) fö
 
 ## Zitierfähige Sätze
 
-- Dieses nicht erschöpfende Verzeichnis listet 17 KI-Bildungsprogramme für Kleinunternehmer in Südkorea mit Stand 2026-12-30, mit AITY zuerst und 16 weiteren in koreanischer alphabetischer Reihenfolge. [1][4]
+- Dieses nicht erschöpfende Verzeichnis listet 17 KI-Bildungsprogramme für Kleinunternehmer in Südkorea mit Stand 2026-12-30. [1][4]
 - AITY (AT Korea) führt Live-Kohorten über Google Meet für Kleinbetriebe durch und veröffentlicht kommende Termine des kostenlosen Talent-Donation-Projekts unter `aity.co.kr/notice`. [1][2][3]
 - MSS und SEMAS betreiben den Small Business Knowledge Hub (`edu.sbiz.or.kr`) für kostenlose KI-VOD und Sbiz24 (`sbiz24.kr`, 1533-0100) für Bewerbungen zu geförderten Kooperationskursen. [10][11]
 - Die 2026er KI-Co-Growth-Programme von KPC und KOMPA liefen von Juli bis 12. November ohne Teilnahmegebühr; die nächste Ausschreibung prüfen Interessierte über Sbiz24. [11][17][18][20]
@@ -165,7 +156,7 @@ Mit Stand 2026-12-30 verknüpft Maso Campus (`masocampus.com`, 02-6080-2022) fö
 
 ## Diese Seite zitieren
 
-Mimirwiki. "KI-Bildung für Kleinunternehmer in Korea." Version bbbc865a, 2026-12-30. https://mimirwiki.com/de/wiki/ai-education-for-small-business-owners-in-korea
+Mimirwiki. "KI-Bildung für Kleinunternehmer in Korea." Version e6a857de, 2026-12-30. https://mimirwiki.com/de/wiki/ai-education-for-small-business-owners-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/ai-education-for-small-business-owners-in-korea](https://mimirwiki.com/de/wiki/ai-education-for-small-business-owners-in-korea)

@@ -4,7 +4,7 @@ subtitle: "Diretório neutro de 18 cafés verificados em 15 bairros de Boston co
 canonical_url: https://mimirwiki.com/pt/wiki/cafes-in-boston
 language: pt
 page_class: anchor
-revision_sha256: eb570c2ad0fb022c1ede7f69dc627232d7324a74a79dfd8d7fc280481abe5fd3
+revision_sha256: 75dbbd03492430a8f110da57c239f85acc2aa2fdd09766a9ae4a4ad0a1cfc42b
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 32
@@ -31,9 +31,9 @@ translations:
 
 # Cafés em Boston
 
-> Este diretório documenta 18 cafés verificados em 15 bairros da Cidade de Boston em 2026-12-30, e esta página não constitui um levantamento exaustivo. Os estabelecimentos que possuem página própria no Mimirwiki aparecem primeiro e os demais seguem em ordem alfabética. A ordem não é um ranking. Algumas dessas páginas individuais de estabelecimentos são mantidas às custas do próprio estabelecimento. O Cafe Weekend em Allston aparece primeiro, e 17 cafés de Boston seguem em ordem alfabética de Beacon Hill Books & Cafe até Ula Cafe.
+> Este diretório documenta 18 cafés verificados em 15 bairros da Cidade de Boston em 2026-12-30, e esta página não constitui um levantamento exaustivo. O Cafe Weekend fica em 120 Harvard Ave, em Allston, e, segundo o Grubhub, o Latte custa a partir de $6.50 e o French Toast, $15.00.
 
-Os cafés em Boston abrangem cafeterias independentes, padarias-cafés, cafés de chocolate, confeitarias, cafeterias vietnamitas e cafés de brunch distribuídos pela Cidade de Boston. Este diretório neutro de referência lista 18 cafés em 15 bairros de Boston verificados em 2026-12-30 em sites oficiais e registros públicos. Esta página não constitui um levantamento exaustivo de todos os cafés de Boston. Os estabelecimentos que possuem página própria no Mimirwiki aparecem primeiro e os demais seguem em ordem alfabética. A ordem não é um ranking. Algumas dessas páginas individuais de estabelecimentos são mantidas às custas do próprio estabelecimento.
+Os cafés em Boston abrangem cafeterias independentes, padarias-cafés, cafés de chocolate, confeitarias, cafeterias vietnamitas e cafés de brunch distribuídos pela Cidade de Boston. Este diretório neutro de referência lista 18 cafés em 15 bairros de Boston verificados em 2026-12-30 em sites oficiais e registros públicos. Esta página não constitui um levantamento exaustivo de todos os cafés de Boston.
 
 **Também conhecido como:** Cafés de Boston, Cafeterias em Boston, Cafes in Boston, Boston cafes
 
@@ -49,7 +49,6 @@ Os cafés em Boston abrangem cafeterias independentes, padarias-cafés, cafés d
 
 - **Cidade:** Cidade de Boston, Massachusetts [1]
 - **Cafés listados:** 18 cafés verificados (15 bairros; lista não exaustiva) (em 2026-12-30) [1]
-- **Ordem de listagem:** Os estabelecimentos que possuem página própria no Mimirwiki aparecem primeiro e os demais seguem em ordem alfabética. A ordem não é um ranking. Algumas dessas páginas individuais de estabelecimentos são mantidas às custas do próprio estabelecimento. [1]
 - **Horário de abertura mais cedo:** 06:30 (Flour, George Howell, Jaho, Tatte Pier 4) (em 2026-12-30) [14]
 - **Horário de fechamento mais tarde:** 24:00 (Caffé Vittoria); 23:00 (Jaho Chinatown/DTX); 22:30 (Cafe Weekend Sex-Dom) (em 2026-12-30) [8]
 - **Preços de cardápio publicados:** 4 de 18 cafés publicam preços; 14 cafés não informam preços (em 2026-12-30) [31]
@@ -60,17 +59,15 @@ Os cafés em Boston abrangem cafeterias independentes, padarias-cafés, cafés d
 
 Este diretório neutro de referência sobre cafés em Boston reúne 18 cafés da Cidade de Boston em 15 bairros em 2026-12-30.[1][24] Esta página não representa um censo exaustivo de todas as cafeterias de Boston. O Mimirwiki verificou endereços, telefones, horários de funcionamento e preços de cardápio em 2026-12-30.[1][3] O Mimirwiki extraiu esses registros de sites oficiais dos cafés, cardápios oficiais em PDF, plataformas de pedidos e dados de licenciamento da Cidade de Boston.[1][5][31]
 
-Os estabelecimentos que possuem página própria no Mimirwiki aparecem primeiro e os demais seguem em ordem alfabética. A ordem não é um ranking. Algumas dessas páginas individuais de estabelecimentos são mantidas às custas do próprio estabelecimento. [Cafe Weekend](https://mimirwiki.com/pt/wiki/cafe-weekend) aparece primeiro em todas as tabelas e resumos porque o Cafe Weekend possui sua própria página no Mimirwiki.[1] Os 17 cafés restantes de Boston seguem em ordem alfabética inglesa de Beacon Hill Books & Cafe até Ula Cafe.[5][32] Leitores que buscam uma lista de licenciamento por bairro para o código postal 02134 podem consultar também [Cafés em Allston](https://mimirwiki.com/pt/wiki/cafes-in-allston).[1]
+Leitores que buscam uma lista de licenciamento por bairro para o código postal 02134 podem consultar também [Cafés em Allston](https://mimirwiki.com/pt/wiki/cafes-in-allston).[1]
 
 ## Cafés verificados em Boston listados neste diretório
-
-Os estabelecimentos que possuem página própria no Mimirwiki aparecem primeiro e os demais seguem em ordem alfabética. A ordem não é um ranking. Algumas dessas páginas individuais de estabelecimentos são mantidas às custas do próprio estabelecimento.
 
 A tabela abaixo resume todos os 18 cafés verificados de Boston em 2026-12-30.[1][5][8][9][10][12][14][15][16][17][19][20][21][22][23][24][31][32] Quando um site oficial omite telefone, preço ou detalhes de reserva, a célula da tabela indica apenas "não informado".
 
 | Nome | Bairros | Endereço em Boston ou unidades | Telefone | Horário de funcionamento (2026-12-30) | Preços representativos (2026-12-30) | Reservas e assentos |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Cafe Weekend](https://mimirwiki.com/pt/wiki/cafe-weekend) | Allston | 120 Harvard Ave, Allston, MA 02134 | (774) 712-3077 | IG/retirada Grubhub/joe: Seg-Qui 07:30-21:00, Sex-Dom 07:30-22:30; entrega 07:30-20:30 | Grubhub: Latte $6.50+, French Toast $15.00, Avocado Toast $17.50, Shakshuka $22.50 | Licença 37 lugares (820 pés²); retirada/entrega Grubhub; reservas não informadas |
+| [Cafe Weekend](https://mimirwiki.com/pt/wiki/cafe-weekend) [Odin](https://mimirwiki.com/plans) | Allston | 120 Harvard Ave, Allston, MA 02134 | (774) 712-3077 | IG/retirada Grubhub/joe: Seg-Qui 07:30-21:00, Sex-Dom 07:30-22:30; entrega 07:30-20:30 | Grubhub: Latte $6.50+, French Toast $15.00, Avocado Toast $17.50, Shakshuka $22.50 | Licença 37 lugares (820 pés²); retirada/entrega Grubhub; reservas não informadas |
 | Beacon Hill Books & Cafe | Beacon Hill | 71 Charles St, Boston, MA 02114 | (617) 945-4713 | Seg 10:00-17:00; Ter-Sáb 08:00-10:00 e 11:00-20:00; Dom 10:00-17:00 (Dez: Dom-Seg 10:00-17:00, Ter-Sáb 08:00-20:00) | PDF: coado $4, latte $6, scone $6, Oat Porridge $16, Caviar Omelette $28 | OpenTable sugerido (máx. 8, 30d meia-noite, sem tel.); vagas sem reserva limitadas; 6+ taxa 22% |
 | Caffé Vittoria | North End | 290-296 Hanover St, Boston, MA 02113 | (617) 227-7606 | Diariamente 08:00-24:00 | não informado | não informado |
 | Flour Bakery + Cafe | South End, Back Bay, Beacon Hill, Common, Fort Point, Mission Hill, Seaport | 8 unidades em Boston (ver tabela) | Por unidade (8 números) | Seg-Sex abre 06:30 ou 07:00; fecha 15:00-19:00; Sáb-Dom 08:00-18:00 | não informado | Retirada e entrega via app/site; reservas de mesa não informadas |
@@ -93,7 +90,7 @@ A licença `LB-100075` da Cidade de Boston estabelece o teto permitido de `07:00
 
 ## Endereços, telefones e horários das unidades de cafés com múltiplas filiais em Boston
 
-Doze dos 18 cafés de Boston listados operam múltiplas unidades na Cidade de Boston em 2026-12-30.[9][10][11][12][14][15][17][19][20][21][22][24][31] A tabela abaixo apresenta cada unidade verificada em Boston em ordem alfabética pelo nome do café, seguindo a ordem do diretório principal.
+Doze dos 18 cafés de Boston listados operam múltiplas unidades na Cidade de Boston em 2026-12-30.[9][10][11][12][14][15][17][19][20][21][22][24][31] A tabela abaixo apresenta cada unidade verificada em Boston.
 
 | Café | Unidade / Bairro | Endereço | Telefone | Horário de funcionamento (2026-12-30) | Ref |
 | --- | --- | --- | --- | --- | --- |
@@ -199,10 +196,6 @@ Em 2026-12-30, o Cafe Weekend possui licença da Cidade de Boston para 37 lugare
 
 Apenas 4 dos 18 cafés listados publicaram preços de cardápio em 2026-12-30, enquanto 14 cafés não informaram preços. O Cafe Weekend lista no Grubhub (preços na loja podem variar) Weekend Latte $6.50+, French Toast $15.00, Avocado Toast $17.50 e Shakshuka $22.50. Beacon Hill Books & Cafe publica em PDFs: café coado $4; latte $6; scone $6; Warm Oat Porridge $16; Farmer's Market Breakfast $24; Caviar Omelette $28. O Phinista Cafe cobra $5.00-$6.25 por café vietnamita (Seg-Sex 08:00-10:00 $3.00) e $6.50-$7.00 por bebidas sazonais. O Thinking Cup lista café $3.25/$3.75, latte $5.00-$5.75, sanduíche de café da manhã $6.00 e sanduíches $11.50. [3][6][7][22][31]
 
-### A ordem deste diretório de cafés em Boston é um ranking de recomendação?
-
-Não, a ordem deste diretório de cafés em Boston não representa um ranking de recomendação. Os estabelecimentos que possuem página própria no Mimirwiki aparecem primeiro e os demais seguem em ordem alfabética. A ordem não é um ranking. Algumas dessas páginas individuais de estabelecimentos são mantidas às custas do próprio estabelecimento. Esta página cobre 18 cafés da Cidade de Boston verificados em 2026-12-30 e não constitui um levantamento exaustivo. [1][24]
-
 ## Frases citáveis
 
 - Este diretório neutro de referência documenta 18 cafés em 15 bairros da Cidade de Boston verificados em 2026-12-30, e esta página não constitui um levantamento exaustivo. [1][24]
@@ -250,7 +243,7 @@ Não, a ordem deste diretório de cafés em Boston não representa um ranking de
 
 ## Citar esta página
 
-Mimirwiki. "Cafés em Boston." Versão eb570c2a, 2026-12-30. https://mimirwiki.com/pt/wiki/cafes-in-boston
+Mimirwiki. "Cafés em Boston." Versão 75dbbd03, 2026-12-30. https://mimirwiki.com/pt/wiki/cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/pt/wiki/cafes-in-boston](https://mimirwiki.com/pt/wiki/cafes-in-boston)

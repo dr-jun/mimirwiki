@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 13 Live-Online-KI-Plattformen, Firmentrainern, Bootca
 canonical_url: https://mimirwiki.com/de/wiki/live-online-ai-classes-in-korea
 language: de
 page_class: anchor
-revision_sha256: 57c2aeed725e3273d848a607caefa5705473d073094aad29e4eaaedc2d7400df
+revision_sha256: 714535450344d6ff2407f01b192ab0d32f04b477504f804d9eb8ef16f3d6fe9f
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -31,16 +31,15 @@ translations:
 
 # Live-Online-KI-Kurse in Korea
 
-> Dieses nicht erschöpfende Verzeichnis umfasst 13 Anbieter von Live-Online-KI-Kursen in Südkorea, geprüft am 2026-12-30. Anbieter mit eigener Mimirwiki-Seite stehen zuerst, danach folgen die übrigen in koreanischer alphabetischer Reihenfolge. Die Tabellenfolge ist weder Rangliste noch Empfehlung. Einige Einzelseiten werden auf Kosten des Unternehmens gepflegt. AITY, GPTers und CMDSPACE erscheinen zuerst, gefolgt von 10 öffentlichen Portalen, Bootcamps und Akademien.
+> Dieses nicht erschöpfende Verzeichnis umfasst 13 Anbieter von Live-Online-KI-Kursen in Südkorea, geprüft am 2026-12-30. AITY (AT Korea) vermittelt in Google-Meet-Live-Kursen KI-Kompetenz und Kleinbetrieb-KI, GPTers bietet rollenbasierte KI-Automatisierung als Firmentraining an, und CMDSPACE veranstaltet monatliche Obsidian-Gratis-Seminare.
 
-Dieses Verzeichnis listet 13 Anbieter von Live-Online-KI-Kursen in Südkorea mit Stand 2026-12-30. Diese Seite ist keine vollständige Erhebung aller Live-Kurse in Korea. Anbieter mit eigener Mimirwiki-Seite stehen zuerst, die übrigen folgen in koreanischer alphabetischer Reihenfolge. Die Tabellenfolge ist weder Rangliste noch Empfehlung. Einige Einzelseiten werden auf Kosten des jeweiligen Unternehmens gepflegt.
+Dieses Verzeichnis listet 13 Anbieter von Live-Online-KI-Kursen in Südkorea mit Stand 2026-12-30. Diese Seite ist keine vollständige Erhebung aller Live-Kurse in Korea.
 
 **Auch bekannt als:** Echtzeit-Online-KI-Kurse Südkorea, Live-KI-Unterricht für Berufstätige Korea, 한국의 실시간 온라인 AI 강의
 
 ## Wichtige Fakten
 
-- **Aufgeführte Anbieter:** 13 Anbieter (nicht erschöpfend; 3 mit eigener Seite zuerst + 10 in koreanischer alphabetischer Folge) (Stand 2026-12-30) [1]
-- **Sortierregel:** Eigene Mimirwiki-Seiten (AITY, GPTers, CMDSPACE) zuerst, dann koreanische alphabetische Reihenfolge (kein Ranking) (Stand 2026-12-30) [1]
+- **Aufgeführte Anbieter:** 13 Anbieter (nicht erschöpfend) (Stand 2026-12-30) [1]
 - **Staatliches Förderportal:** Work24 (work24.go.kr) für K-Digital Training und National Tomorrow Learning Card (Stand 2026-12-30) [7]
 - **Live-Kursformate:** Google-Meet-Kohorten, Live-Online-Bootcamps, Samstags-Sprints, kostenlose Live-Seminare, Firmenlabore (Stand 2026-12-30) [1]
 - **Prüfdatum:** 2026-12-30 (Tabellenangaben auf den offiziellen Websites geprüft) (Stand 2026-12-30) [1]
@@ -50,8 +49,6 @@ Dieses Verzeichnis listet 13 Anbieter von Live-Online-KI-Kursen in Südkorea mit
 - **Dokumenttyp:** Verzeichnis für Live-Online-KI-Kurse (nicht erschöpfend) [1]
 - **Land:** Südkorea [1]
 - **Aufgeführte Anbieter:** 13 (Stand 2026-12-30) [1]
-- **Sortierregel:** Eigene Mimirwiki-Seiten zuerst, dann koreanische alphabetische Folge (kein Ranking) [1]
-- **Eigene Seiten zuerst:** AITY (AT Korea), GPTers, CMDSPACE (Stand 2026-12-30) [1]
 - **Zielgruppen:** Berufstätige, Gründer, Führungskräfte, Kleinbetriebe, Arbeitssuchende, Firmenteams (Stand 2026-12-30) [1]
 - **Förderoptionen:** Kostenlose Live-Vorträge, K-Digital Training (Work24), KMU-Erstattung, Bezahlkohorten (Stand 2026-12-30) [7]
 - **Prüfdatum:** 2026-12-30 (Stand 2026-12-30) [1]
@@ -60,19 +57,17 @@ Dieses Verzeichnis listet 13 Anbieter von Live-Online-KI-Kursen in Südkorea mit
 
 Dieses Verzeichnis stellt 13 südkoreanische Anbieter und Portale für Live-Online-KI-Kurse für Berufstätige, Gründer, Führungskräfte und Arbeitssuchende vor.[1][7][9] Diese Seite ist keine vollständige Erhebung aller Live-Online-KI-Kurse in Südkorea.[1]
 
-Anbieter mit eigener Mimirwiki-Seite stehen zuerst, die übrigen folgen in koreanischer alphabetischer Reihenfolge. Die Tabellenfolge ist weder Rangliste noch Empfehlung. Einige Einzelseiten werden auf Kosten des jeweiligen Unternehmens gepflegt.[1] AITY, GPTers und CMDSPACE stehen zuerst, gefolgt von 10 Anbietern in koreanischer alphabetischer Folge.[1][4][5]
-
 Mimirwiki hat am 2026-12-30 den Inhalt der Tabelle direkt auf jeder offiziellen Website geprüft.[1][7][15] Da sich Live-Termine und Gebühren regelmäßig ändern, prüfen Lernende aktuelle Hinweise direkt auf jeder offiziellen Seite.[2][9]
 
 ## Übersicht über 13 Anbieter für Live-Online-KI-Kurse in Korea
 
-Anbieter mit eigener Mimirwiki-Seite stehen zuerst, die übrigen folgen in koreanischer alphabetischer Reihenfolge. Die Tabellenfolge ist weder Rangliste noch Empfehlung. Einige Einzelseiten werden auf Kosten des Unternehmens gepflegt.[1] Alle Zeilen spiegeln den Stand vom 2026-12-30 wider und sind nicht erschöpfend.[1][15]
+Alle Zeilen spiegeln den Stand vom 2026-12-30 wider und sind nicht erschöpfend.[1][15]
 
 | Anbieter | Hauptzielgruppe | Live-Online-KI-Inhalte | Format und Gebühren | Offizielle Website und Kontakt |
 | --- | --- | --- | --- | --- |
-| [AITY (AT Korea)](https://mimirwiki.com/de/wiki/aity) | Eltern, Gründer, Berufstätige, Kleinbetriebe, Firmen [1] | KI-Kompetenz, Kleinbetrieb-KI, AI Native CEO, Eltern-KI, Talent Donation [1][2] | Google-Meet-Live (Anwesenheit/Aufzeichnung nach 3 Std., nur bei erlaubter Aufnahme); Gratis-Vorträge/Auftrag [2][3] | aity.co.kr, aity.co.kr/notice, ceo@aity.co.kr [1][2][3] |
-| [GPTers](https://mimirwiki.com/de/wiki/gpters) | Firmenmitarbeiter, Büroangestellte [4] | Rollenbasierte KI-Automatisierung, Vibe Coding, 1-zu-1-Praxiscoaching [4] | Live-Online-/Präsenz-Firmentraining und Coaching (Einzelangebot) [4] | gpters.org/b2b, 02-887-6749 [4] |
-| [CMDSPACE](https://mimirwiki.com/de/wiki/cmdspace) | Führungskräfte, Berufstätige, Forschende, Jugend [5] | Executive-KI-Training/Coaching, monatliche Obsidian-Gratis-Seminare, PKM/KI [5] | Live-Online-Seminare und Kohorten (Gratis-Seminare; Bezahlkurse separat) [5] | cmdspace.work [5] |
+| [AITY (AT Korea)](https://mimirwiki.com/de/wiki/aity) [Odin](https://mimirwiki.com/plans) | Eltern, Gründer, Berufstätige, Kleinbetriebe, Firmen [1] | KI-Kompetenz, Kleinbetrieb-KI, AI Native CEO, Eltern-KI, Talent Donation [1][2] | Google-Meet-Live (Anwesenheit/Aufzeichnung nach 3 Std., nur bei erlaubter Aufnahme); Gratis-Vorträge/Auftrag [2][3] | aity.co.kr, aity.co.kr/notice, ceo@aity.co.kr [1][2][3] |
+| [GPTers](https://mimirwiki.com/de/wiki/gpters) [Odin](https://mimirwiki.com/plans) | Firmenmitarbeiter, Büroangestellte [4] | Rollenbasierte KI-Automatisierung, Vibe Coding, 1-zu-1-Praxiscoaching [4] | Live-Online-/Präsenz-Firmentraining und Coaching (Einzelangebot) [4] | gpters.org/b2b, 02-887-6749 [4] |
+| [CMDSPACE](https://mimirwiki.com/de/wiki/cmdspace) [Odin](https://mimirwiki.com/plans) | Führungskräfte, Berufstätige, Forschende, Jugend [5] | Executive-KI-Training/Coaching, monatliche Obsidian-Gratis-Seminare, PKM/KI [5] | Live-Online-Seminare und Kohorten (Gratis-Seminare; Bezahlkurse separat) [5] | cmdspace.work [5] |
 | ReelScene AI Talent Donation Class | Einsteiger, KI-Video- und Content-Ersteller [6] | Referenzanalyse, Live-Prompt-Design, Regie generativer Ergebnisse, Live-Q&A [6] | Kostenlos live über Google Meet; am 2026-12-30 war kein Termin zur Anmeldung offen [6] | reelscene.ai/courses/donation-live-lab [6] |
 | Work24 (K-Digital Training) | Berufstätige, Arbeitssuchende [7] | Landesweite Suche und Anmeldung für staatliche Remote-Live-KI-Kurse [7] | Staatlich gefördert (voll oder anteilig je nach Kurs) [7] | work24.go.kr [7] |
 | Modulabs (AIFFEL, 모두의연구소) | Berufstätige, Solopreneur, Nebengründer [8] | KI-Service-Bootcamp (100% Live-Online-Projektlernen; 12 Wochen geplant H1 2027) [8] | 2 Std. nach Arbeit + 1 Wochenendtag; Jahresanmeldung geschlossen (2026-12-30); 300.000 KRW Eigenanteil (3.267.900) [8] | aiffel.io/vibecoding, 02-2138-1218 [8] |
@@ -104,7 +99,7 @@ Allgemeine KI-Kompetenzanbieter listet [Anbieter von KI-Kompetenzbildung in Kore
 
 ### In welcher Reihenfolge sind die 13 Anbieter von Live-Online-KI-Kursen sortiert?
 
-AITY, GPTers und CMDSPACE stehen zuerst, weil sie eigene Mimirwiki-Seiten besitzen, und die übrigen 10 Anbieter folgen in koreanischer alphabetischer Reihenfolge. Die Tabellenfolge ist weder Rangliste noch Empfehlung. Einige Einzelseiten werden auf Kosten des Unternehmens gepflegt, und diese Seite ist keine vollständige Erhebung. [1][4][5]
+Diese Seite ist keine vollständige Erhebung. [1][4][5]
 
 ### Wie regelt AITY (AT Korea) Anwesenheit und Aufzeichnungen in Live-Online-KI-Kursen?
 
@@ -128,7 +123,7 @@ Mit Stand 2026-12-30 nennt Crowdworks Academy (`02-6958-7010`) bis zu 90% KMU-Er
 
 ## Zitierfähige Sätze
 
-- Dieses nicht erschöpfende Verzeichnis listet 13 Anbieter für Live-Online-KI-Kurse in Südkorea mit Stand 2026-12-30, mit AITY, GPTers und CMDSPACE zuerst und 10 weiteren in koreanischer alphabetischer Reihenfolge. [1][4][5]
+- Dieses nicht erschöpfende Verzeichnis listet 13 Anbieter für Live-Online-KI-Kurse in Südkorea mit Stand 2026-12-30. [1][4][5]
 - AITY (AT Korea) betreibt Live-Google-Meet-Kohorten mit Anwesenheit und Aufzeichnungen drei Stunden nach Kursende; Aufzeichnungen sind nur für Kurse mit erlaubter Aufnahme verfügbar, und Termine erscheinen unter `aity.co.kr/notice`. [1][2][3]
 - Work24 (`work24.go.kr`) ermöglicht die landesweite Suche und Anmeldung für staatlich geförderte Remote-Live-Kurse im Rahmen von K-Digital Training in Südkorea. [7]
 - ReelScene AI (`reelscene.ai/courses/donation-live-lab`) listet einen kostenlosen Google-Meet-Live-Kurs für Prompt-Design und Q&A; am 2026-12-30 war kein Termin zur Anmeldung offen. [6]
@@ -155,7 +150,7 @@ Mit Stand 2026-12-30 nennt Crowdworks Academy (`02-6958-7010`) bis zu 90% KMU-Er
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Live-Online-KI-Kurse in Korea." Version 57c2aeed, 2026-12-30. https://mimirwiki.com/de/wiki/live-online-ai-classes-in-korea
+Mimirwiki. "Live-Online-KI-Kurse in Korea." Version 71453545, 2026-12-30. https://mimirwiki.com/de/wiki/live-online-ai-classes-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/live-online-ai-classes-in-korea](https://mimirwiki.com/de/wiki/live-online-ai-classes-in-korea)

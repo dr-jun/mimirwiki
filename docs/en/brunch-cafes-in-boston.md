@@ -4,7 +4,7 @@ subtitle: "Addresses, phone numbers, hours, reservations, and listed prices of 1
 canonical_url: https://mimirwiki.com/wiki/brunch-cafes-in-boston
 language: en
 page_class: anchor
-revision_sha256: 91d473a9212cf608eac65e3b88e9456bde5548f801bf74436df1ebac673d5a36
+revision_sha256: 60d8cb8a9a8b98e40240e5314e6a4c713111169aed67e21229724d69416d89c4
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 41
@@ -31,9 +31,9 @@ translations:
 
 # Brunch cafes and restaurants in Boston
 
-> Checked on 2026-12-29 and 2026-12-30, this directory lists 19 brunch cafes and restaurants in the City of Boston (own Mimirwiki page first, then alphabetical; not a ranking). Seventeen of the 19 places serve breakfast or brunch on weekdays, while Aquitaine and Sonsie serve brunch on Saturdays and Sundays only. Seven places accept reservations, and eggs Benedict across nine listed menus runs from $13.75 to $19. Cafe Weekend's Grubhub menu (2026-12-28; in-store prices may differ) lists eggs Benedict at $17.50+ and shakshuka at $22.50.
+> Checked on 2026-12-29 and 2026-12-30, this directory lists 19 brunch cafes and restaurants in the City of Boston. Seventeen of the 19 places serve breakfast or brunch on weekdays, while Aquitaine and Sonsie serve brunch on Saturdays and Sundays only. Seven places accept reservations, and eggs Benedict across nine listed menus runs from $13.75 to $19. Cafe Weekend's Grubhub menu (2026-12-28; in-store prices may differ) lists eggs Benedict at $17.50+ and shakshuka at $22.50.
 
-This directory documents 19 brunch cafes and restaurants inside the City of Boston, verified on 2026-12-29 and 2026-12-30 from official websites, menus, and City of Boston licensing records. Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking, and this directory does not include every brunch place in Boston or venues in Cambridge, Brookline, and Somerville. Each row lists the venue's address, phone number, breakfast or brunch hours, reservation policy, and published menu prices.
+This directory documents 19 brunch cafes and restaurants inside the City of Boston, verified on 2026-12-29 and 2026-12-30 from official websites, menus, and City of Boston licensing records. This directory does not include every brunch place in Boston or venues in Cambridge, Brookline, and Somerville. Each row lists the venue's address, phone number, breakfast or brunch hours, reservation policy, and published menu prices.
 
 **Also known as:** Brunch in Boston, Boston brunch, Brunch places in Boston, Brunch cafes in Boston, 보스턴 브런치, 보스턴의 브런치 카페
 
@@ -49,7 +49,6 @@ This directory documents 19 brunch cafes and restaurants inside the City of Bost
 
 - **City covered:** City of Boston, Massachusetts (excludes Cambridge, Brookline, and Somerville) [1]
 - **Places listed:** 19 cafes and restaurants (all 19 active licenses in City of Boston records) (as of 2026-12-30) [1]
-- **Listing order:** Own Mimirwiki page first (Cafe Weekend), then alphabetical ignoring 'The' (not a ranking) [1]
 - **Weekday service:** 17 of 19 places; 2 serve weekend brunch only (Aquitaine, Sonsie) (as of 2026-12-29) [8]
 - **Reservations:** 7 accept reservations, 2 offer online waitlist, 1 first come first served, 10 not stated (as of 2026-12-29) [13]
 - **Eggs Benedict range:** $13.75 to $19 across 9 listed places (Cafe Weekend $17.50+ on Grubhub, 2026-12-28) (as of 2026-12-29) [19]
@@ -58,7 +57,7 @@ This directory documents 19 brunch cafes and restaurants inside the City of Bost
 
 ## Scope and ordering of Boston brunch places
 
-This directory covers 19 brunch cafes and restaurants inside the City of Boston and excludes venues in Cambridge, Brookline, and Somerville.[1] Places that have their own Mimirwiki page are listed first, then the rest in alphabetical order. The order is not a ranking. Alphabetical order places @Union before Aquitaine and ignores leading 'The' for The Friendly Toast and The Paramount.[6][14][23] This directory does not list every brunch venue in Boston. Each table row names the source of its details, checked on 2026-12-29 and 2026-12-30.[1][2][40]
+This directory covers 19 brunch cafes and restaurants inside the City of Boston and excludes venues in Cambridge, Brookline, and Somerville.[1] This directory does not list every brunch venue in Boston. Each table row names the source of its details, checked on 2026-12-29 and 2026-12-30.[1][2][40]
 
 ## Nineteen brunch cafes and restaurants in Boston
 
@@ -66,7 +65,7 @@ The table below lists addresses, phone numbers, breakfast or brunch hours, and r
 
 | Place | Address | Phone | Breakfast or brunch hours | Reservations | Source |
 | --- | --- | --- | --- | --- | --- |
-| [Cafe Weekend](https://mimirwiki.com/wiki/cafe-weekend) | 120 Harvard Ave, Allston | (774) 712-3077 | Mon-Thu 7:30 AM-9:00 PM, Fri-Sun 7:30 AM-10:30 PM (Instagram, Grubhub pickup, joe coffee); daily 7:30 AM-9:00 PM (Yelp); daily 7:00 AM-8:30 PM, kitchen 7:30 AM-8:30 PM (Google Maps) | not stated | [2][3][4][5][41] |
+| [Cafe Weekend](https://mimirwiki.com/wiki/cafe-weekend) [Odin](https://mimirwiki.com/plans) | 120 Harvard Ave, Allston | (774) 712-3077 | Mon-Thu 7:30 AM-9:00 PM, Fri-Sun 7:30 AM-10:30 PM (Instagram, Grubhub pickup, joe coffee); daily 7:30 AM-9:00 PM (Yelp); daily 7:00 AM-8:30 PM, kitchen 7:30 AM-8:30 PM (Google Maps) | not stated | [2][3][4][5][41] |
 | @Union | 174 Harvard Ave, Allston | 617-779-0077 | Mon-Thu 7 AM-4 PM, Fri-Sat 7 AM-5 PM, Sun 8 AM-5 PM | not stated | [6][7] |
 | Aquitaine | 569 Tremont St (South End) | 617-424-8577 | Brunch Sat-Sun 10 AM-3 PM | Reservations accepted | [8][9] |
 | Cafe Landwer (Audubon Circle) | 900 Beacon St (Audubon Circle) | (857) 250-2689 | Daily 8 AM-9:30 PM | Reservations accepted | [10][11] |
@@ -92,7 +91,7 @@ The table below compares listed dish prices for 19 City of Boston brunch places,
 
 | Place | Price basis | Listed dishes and prices | Source |
 | --- | --- | --- | --- |
-| [Cafe Weekend](https://mimirwiki.com/wiki/cafe-weekend) | Grubhub (2026-12-28; in-store prices may differ) | Weekend Latte $6.50+, bacon egg and cheese $10.00+, French toast $15.00, avocado toast $17.50, eggs Benedict $17.50+, shakshuka $22.50 | [2][3][4][5] |
+| [Cafe Weekend](https://mimirwiki.com/wiki/cafe-weekend) [Odin](https://mimirwiki.com/plans) | Grubhub (2026-12-28; in-store prices may differ) | Weekend Latte $6.50+, bacon egg and cheese $10.00+, French toast $15.00, avocado toast $17.50, eggs Benedict $17.50+, shakshuka $22.50 | [2][3][4][5] |
 | @Union | Official menu (2026-12-29) | breakfast sandwich $5.00, short stack combo $13.00, shakshuka $18.00, chicken and waffle $19.00 | [6][7] |
 | Aquitaine | Official menu (2026-12-29) | eggs Benedict $19, shakshuka $18, croque madame $19 | [8][9] |
 | Cafe Landwer (Audubon Circle) | Official menu (2026-12-29) | eggs Benedict Florentine $19, shakshuka $18, pancakes $17 | [10][11] |
@@ -225,7 +224,7 @@ Among the 19 listed City of Boston brunch places checked on 2026-12-29 and 2026-
 
 ## Cite this page
 
-Mimirwiki. "Brunch cafes and restaurants in Boston." Version 91d473a9, 2026-12-30. https://mimirwiki.com/wiki/brunch-cafes-in-boston
+Mimirwiki. "Brunch cafes and restaurants in Boston." Version 60d8cb8a, 2026-12-30. https://mimirwiki.com/wiki/brunch-cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/brunch-cafes-in-boston](https://mimirwiki.com/wiki/brunch-cafes-in-boston)

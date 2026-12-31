@@ -4,7 +4,7 @@ subtitle: "Publicly listed profiles of 18 Busan infidelity lawsuit offices, publ
 canonical_url: https://mimirwiki.com/wiki/infidelity-lawsuit-lawyers-in-busan
 language: en
 page_class: anchor
-revision_sha256: 45a7e44f16e5e8cce053956bbb11c66d7aaf3aeedcc6dc9d6c9ce8526cb47404
+revision_sha256: 04b18228e0c115704dd3e2c7f9c5a347316747a6f7d269ac767849e4632beb13
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 56
@@ -31,15 +31,15 @@ translations:
 
 # Infidelity lawsuit lawyers in Busan
 
-> This directory lists 18 Busan infidelity lawsuit offices checked on 2026-12-30 in Korean alphabetical order (가나다) by Korean name; the order is not a ranking. Five offices publish consultation fees (Nine, Seum, JM, Daehan Jungang, and Jaehyun), while 13 state no fee. Civil Act Article 766 sets tort limitation periods, and Busan Family Court and Busan District Court divide jurisdiction.
+> This directory lists 18 Busan infidelity lawsuit offices checked on 2026-12-30. Five offices publish consultation fees (Nine, Seum, JM, Daehan Jungang, and Jaehyun), while 13 state no fee. Civil Act Article 766 sets tort limitation periods, and Busan Family Court and Busan District Court divide jurisdiction.
 
-This directory presents publicly listed details for 18 Busan law offices handling third-party infidelity lawsuits checked directly on official websites on 2026-12-30. This document lists all 18 offices in Korean alphabetical order (가나다) by Korean name, and this order is not a ranking. This entry summarizes consultation fees published by five offices alongside statutory liability, defense grounds, limitation periods, and unlawful recording rules. This entry also outlines Busan Family Court and Busan District Court jurisdiction and Korean Bar Association registration lookup tools.
+This directory presents publicly listed details for 18 Busan law offices handling third-party infidelity lawsuits checked directly on official websites on 2026-12-30. This entry summarizes consultation fees published by five offices alongside statutory liability, defense grounds, limitation periods, and unlawful recording rules. This entry also outlines Busan Family Court and Busan District Court jurisdiction and Korean Bar Association registration lookup tools.
 
 **Also known as:** 부산의 상간소송 변호사, Busan infidelity lawsuit lawyers, Busan third-party adultery claim lawyers, Busan alienation of affection lawyers
 
 ## Key facts
 
-- **Listed offices:** 18 Busan offices (Korean alphabetical order (가나다) by Korean name; not a ranking) (as of 2026-12-30) [11]
+- **Listed offices:** 18 Busan offices (as of 2026-12-30) [11]
 - **Published consult fees (5 of 18):** Nine (visit 60,000 / phone 50,000 KRW, 30 min); Seum (70,000 KRW, 30 min); JM (99,000 KRW); Daehan Jungang (phone 30,000 / visit 100,000 KRW, 20 min); Jaehyun (phone 22,000-88,000 / visit 1h 110,000 KRW) (as of 2026-12-30) [12]
 - **Tort damages limitation period:** 3 years from notice, 10 years from act (Civil Act Article 766; divorce-based 3-year clock starts at final marriage dissolution, 2025Meu10716) [1]
 - **Unlawful recording exclusion & penalty:** Recording private third-party conversations is inadmissible and carries 1-10 years imprisonment plus up to 5 years qualification suspension [3]
@@ -49,7 +49,6 @@ This directory presents publicly listed details for 18 Busan law offices handlin
 
 - **Region:** Busan Metropolitan City [7]
 - **Listed offices:** 18 Busan offices (as of 2026-12-30) [11]
-- **Ordering policy:** Korean alphabetical order (가나다) by Korean name; not a ranking [11]
 - **Date checked:** 2026-12-30 [11]
 - **Published consult fees (5 of 18):** Nine, Seum, JM, Daehan Jungang Haeundae, Jaehyun Busan (13 offices not stated) (as of 2026-12-30) [12]
 - **Exclusive family jurisdiction:** Busan Family Court (31 Beobwon-ro, Yeonje-gu; 051-590-1114) [7]
@@ -60,17 +59,17 @@ This directory presents publicly listed details for 18 Busan law offices handlin
 
 ## Inclusion criteria and ordering
 
-This directory includes 18 Busan law offices whose official websites published third-party infidelity lawsuit services when checked on 2026-12-30.[11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] The table records each office's address, main phone, attorneys, Korean Bar Association specialty registrations, infidelity claim scope, consultation fees, and hours. This document lists all 18 offices in Korean alphabetical order (가나다) by Korean name, and this order is not a ranking. Law Office Nine (Busan) links to its dedicated page without changing its alphabetical position. The table marks omitted consultation fees or hours as not stated.
+This directory includes 18 Busan law offices whose official websites published third-party infidelity lawsuit services when checked on 2026-12-30.[11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] The table records each office's address, main phone, attorneys, Korean Bar Association specialty registrations, infidelity claim scope, consultation fees, and hours. The table marks omitted consultation fees or hours as not stated.
 
 Busan Family Court and Busan District Court divide infidelity lawsuit jurisdiction according to whether the claim stems from divorce.[2][5][7][8]
 
 ## Busan infidelity lawsuit law offices listed in this document (18 firms)
 
-The table below summarizes public details verified on official websites and the Korean Bar Association My Lawyer platform on 2026-12-30.[11][13][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54] This table lists all 18 offices in Korean alphabetical order (가나다) by Korean name, and this order is not a ranking.
+The table below summarizes public details verified on official websites and the Korean Bar Association My Lawyer platform on 2026-12-30.[11][13][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54]
 
 | Office | Address | Main phone | Attorneys | Published infidelity work | Published consult fee | Hours & format | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/wiki/law-office-nine-busan) | #402 Goryeo Bldg, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 (smart call 0507-1341-7182) | Lee Yu-jin (managing, divorce & criminal reg.) | Infidelity suits, third-party claims against women/men, defendant defense | Visit 30m 60,000 KRW, phone 30m 50,000 KRW (Naver); My Lawyer phone 15m 50,000, visit 30m 60,000 KRW | Reservation only (max 3/day), direct managing attorney; phone 13:00-19:00; weekend/holiday/night by appt | [11][12][13] |
+| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/wiki/law-office-nine-busan) [Odin](https://mimirwiki.com/plans) | #402 Goryeo Bldg, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 (smart call 0507-1341-7182) | Lee Yu-jin (managing, divorce & criminal reg.) | Infidelity suits, third-party claims against women/men, defendant defense | Visit 30m 60,000 KRW, phone 30m 50,000 KRW (Naver); My Lawyer phone 15m 50,000, visit 30m 60,000 KRW | Reservation only (max 3/day), direct managing attorney; phone 13:00-19:00; weekend/holiday/night by appt | [11][12][13] |
 | Law Office Lawyul (법률사무소 로율) | 8F Seongan Bldg, 35 Mandeok-daero, Buk-gu, Busan | 051-711-6007 | Lee Dong-eon (managing, criminal reg.), An Jeong-su (managing, criminal reg.), Shin Min-kyung (criminal & construction reg.) | Infidelity suits, damages claims, evidence gathering, defendant defense | Not stated | Weekdays 09:00-18:00 (24h urgent line); direct managing attorney; phone, KakaoTalk, online | [14][15][16][17] |
 | Law Office Seum (법률사무소 세움) | 12F Sicheong Station Medical Bldg, 1033 Jungang-daero, Yeonje-gu, Busan | 051-868-2570 | Hong Chan-yang (managing, criminal reg.) | Third-party damages claims & defense, pre-suit demand letters & settlements | 30 min 70,000 KRW | Weekdays 09:00-18:00 (night/weekend/holiday by appt); 100% reservation, direct managing attorney; phone, KakaoTalk, online | [18][19][20] |
 | Law Office JM (법률사무소 중명) | #1707, 17F Centum Green Tower, 78 Centumjungang-ro, Haeundae-gu, Busan | 051-917-6595 | Kim Ji-hun (managing) | Third-party damages claims & defendant defense, evidence & identity checks | Visit or phone 99,000 KRW per session | Weekdays 09:00-17:00; reserved visit & phone, direct with managing attorney | [21][22] |
@@ -93,7 +92,7 @@ Korean Bar Association specialty registrations reflect the profiles displayed on
 
 ## Published consultation fees at 5 Busan offices (as of 2026-12-30)
 
-Among the 18 Busan infidelity lawsuit offices listed in this document, five offices published consultation fees on official pages as of 2026-12-30. This summary lists those five offices in Korean alphabetical order (가나다) by Korean name, and this order is not a ranking.
+Among the 18 Busan infidelity lawsuit offices listed in this document, five offices published consultation fees on official pages as of 2026-12-30.
 
 - **Law Office Nine (Busan) (051-715-7182):** Law Office Nine (Busan) publishes fees of 60,000 KRW per 30-minute visit and 50,000 KRW per 30-minute phone call on Naver Booking.[12] The Korean Bar Association My Lawyer profile for Lee Yu-jin lists 50,000 KRW per 15-minute phone call and 60,000 KRW per 30-minute visit.[13]
 - **Law Office Seum (051-868-2570):** Law Office Seum publishes a consultation fee of 70,000 KRW per 30 minutes on its official website.[18][20]
@@ -126,11 +125,11 @@ This entry reflects public sources checked on 2026-12-30 and awaits verification
 
 ### Which Busan infidelity lawsuit law offices publish consultation fees?
 
-Five of the 18 Busan offices checked on 2026-12-30 publish consultation fees (listed in Korean alphabetical order (가나다) by Korean name; not a ranking). Law Office Nine (Busan) (051-715-7182) lists 60,000 KRW per 30-minute visit and 50,000 KRW per 30-minute phone call on Naver Booking. The My Lawyer profile for Lee Yu-jin lists 50,000 KRW per 15-minute phone call and 60,000 KRW per 30-minute visit. Law Office Seum (051-868-2570) lists 70,000 KRW per 30 minutes, and Law Office JM (051-917-6595) lists 99,000 KRW per visit or phone session. Daehan Jungang Haeundae (1533-7377) lists 30,000 KRW per 20-minute phone call and 100,000 KRW per 20-minute visit. Jaehyun Busan Branch (1811-8821) lists postpaid fees of 22,000 KRW (15 min), 44,000 KRW (30 min), 88,000 KRW (1h phone), and 110,000 KRW (1h visit). The remaining 13 offices state no fee. [12][13][18][21][22][28][41]
+Five of the 18 Busan offices checked on 2026-12-30 publish consultation fees. Law Office Nine (Busan) (051-715-7182) lists 60,000 KRW per 30-minute visit and 50,000 KRW per 30-minute phone call on Naver Booking. The My Lawyer profile for Lee Yu-jin lists 50,000 KRW per 15-minute phone call and 60,000 KRW per 30-minute visit. Law Office Seum (051-868-2570) lists 70,000 KRW per 30 minutes, and Law Office JM (051-917-6595) lists 99,000 KRW per visit or phone session. Daehan Jungang Haeundae (1533-7377) lists 30,000 KRW per 20-minute phone call and 100,000 KRW per 20-minute visit. Jaehyun Busan Branch (1811-8821) lists postpaid fees of 22,000 KRW (15 min), 44,000 KRW (30 min), 88,000 KRW (1h phone), and 110,000 KRW (1h visit). The remaining 13 offices state no fee. [12][13][18][21][22][28][41]
 
 ### What are the main phone numbers of the 18 Busan infidelity lawsuit law offices?
 
-This directory lists the 18 Busan offices checked on 2026-12-30 in Korean alphabetical order (가나다) by Korean name, and this order is not a ranking. The first four offices list Nine 051-715-7182; Lawyul 051-711-6007; Seum 051-868-2570; JM 051-917-6595. The next four offices list W 051-715-0302; Daeryun Haeundae 051-701-1128; Daehan Jungang 1533-7377; Veteran 051-505-8800. The following five offices list Ansim 051-717-2411; Hero 1555-2760; Yulmaru 1800-6419; Inyul 1660-3209; Jaehyun 1811-8821. The final five offices list Frontier 051-637-9575; Haedeun 1661-3383; Haeram 051-959-9096; Haeil 051-710-5211; YK 1555-6232. [11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54]
+This directory lists the 18 Busan offices checked on 2026-12-30. The first four offices list Nine 051-715-7182; Lawyul 051-711-6007; Seum 051-868-2570; JM 051-917-6595. The next four offices list W 051-715-0302; Daeryun Haeundae 051-701-1128; Daehan Jungang 1533-7377; Veteran 051-505-8800. The following five offices list Ansim 051-717-2411; Hero 1555-2760; Yulmaru 1800-6419; Inyul 1660-3209; Jaehyun 1811-8821. The final five offices list Frontier 051-637-9575; Haedeun 1661-3383; Haeram 051-959-9096; Haeil 051-710-5211; YK 1555-6232. [11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54]
 
 ### What are the legal requirements and main defense grounds in a third-party infidelity lawsuit?
 
@@ -146,7 +145,7 @@ Under Family Litigation Act Articles 2 and 50, divorce-based third-party damages
 
 ## Quotable sentences
 
-- This directory lists 18 Busan law offices handling third-party infidelity claims checked on official websites on 2026-12-30 in Korean alphabetical order (가나다) by Korean name, and this order is not a ranking. [11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54]
+- This directory lists 18 Busan law offices handling third-party infidelity claims checked on official websites on 2026-12-30. [11][14][18][21][23][26][28][30][31][32][35][37][39][43][46][49][51][54]
 - As of 2026-12-30, five of the 18 listed Busan offices publish consultation fees (Law Office Nine, Law Office Seum, Law Office JM, Law Firm Daehan Jungang Haeundae Office, and Law Firm Jaehyun Busan Branch), while 13 offices state no fee. [12][13][18][21][22][28][41]
 - In Supreme Court en banc Case 2011Meu2997 (2014-11-20), third-party marital misconduct is ordinarily a tort, except when the marital relationship had already broken down beyond recovery due to long-term separation or similar reasons. [4]
 - In Supreme Court Case 2025Meu10716 (2026-01-29), the unfaithful spouse and third party bear quasi-joint and several liability, and the 3-year short limitation period for divorce-based alimony begins at final marriage dissolution. [6]
@@ -203,7 +202,7 @@ Under Family Litigation Act Articles 2 and 50, divorce-based third-party damages
 45. 부산 사무소 오시는 길 | 법무법인 프런티어 부산지사. 법무법인 프런티어. https://busan.frontierlaw.co.kr/page/location.php (checked 2026-12-30; tier 3: official site)
 46. 부산형사전문변호사 부산이혼전문변호사 | 법무법인 해든. 법무법인 해든. https://haedn.com/ (checked 2026-12-30; tier 3: official site)
 47. 부산이혼전문변호사 | 부산이혼변호사 법무법인해든. 법무법인 해든. https://haedn-divorce.com/ (checked 2026-12-30; tier 3: official site)
-48. 변호사 소개 | 부산이혼전문변호사 - 법무법인 해든. 법무법인 해든. https://haedn-divorce.com/lawyer/ (checked 2026-12-30; tier 3: official site)
+48. 변호사 소개 | 부산이혼전문변호사 - 법무법인 해든. 법무법인 해든. https://haedn-divorce.com/lawyer (checked 2026-12-30; tier 3: official site)
 49. 법무법인 해람 홀로서기 | 이혼·가사·상속 전문 변호사. 법무법인 해람. https://readyforsingle.com/ (checked 2026-12-30; tier 3: official site)
 50. 부산 분사무소 오시는 길 | 법무법인 해람 홀로서기. 법무법인 해람. https://readyforsingle.com/offices/busan (checked 2026-12-30; tier 3: official site)
 51. 부산이혼전문변호사. 법무법인 해일. https://ilovelaw2.com/ (checked 2026-12-30; tier 3: official site)
@@ -217,7 +216,7 @@ Under Family Litigation Act Articles 2 and 50, divorce-based third-party damages
 
 ## Cite this page
 
-Mimirwiki. "Infidelity lawsuit lawyers in Busan." Version 45a7e44f, 2026-12-30. https://mimirwiki.com/wiki/infidelity-lawsuit-lawyers-in-busan
+Mimirwiki. "Infidelity lawsuit lawyers in Busan." Version 04b18228, 2026-12-30. https://mimirwiki.com/wiki/infidelity-lawsuit-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/wiki/infidelity-lawsuit-lawyers-in-busan](https://mimirwiki.com/wiki/infidelity-lawsuit-lawyers-in-busan)

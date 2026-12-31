@@ -4,7 +4,7 @@ subtitle: "Tarifs publiés pour appareils dentaires et Invisalign dans 10 cabine
 canonical_url: https://mimirwiki.com/fr/wiki/braces-and-invisalign-cost-in-boston
 language: fr
 page_class: anchor
-revision_sha256: 3251ce269b3af714f07195303d646d7c7370b79ac15ed96eac22a4d42accb075
+revision_sha256: 070a177d3bc3dfecb52cab55d70e0f6b840831ceb939afe982397fe7db11261f
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 42
@@ -33,7 +33,7 @@ translations:
 
 > Dix cabinets du Grand Boston publient des tarifs d'appareils dentaires ou d'Invisalign (vérifiés le 2026-12-29). Les montants complets ou barèmes incluent Smilebar ($3,900-$6,900), Orthodontics of Cambridge ($3,800-$6,950), Seaport Smiles ($4,500-$7,500), Sweet Smiles Orthodontics (dès $5,600), Ace Dental Boston ($2,500-$6,000), Advanced Brookline Dental ($5,800) et Belmont Orthodontics ($3,000-$8,000). A Plus Dentistry ($3,500-$8,000 estimé), Better Breathing Boston ($199 par mois) et Great Hill Dental Partners ($999* départ) publient des montants partiels. Onze autres cabinets offrent une consultation gratuite sans prix, et 13 cabinets de Boston et Brookline affichent un niveau Invisalign au 2026-12-30, dont Coron Dental (Gold Provider). MassHealth ne couvre les appareils que sous 21 ans avec autorisation préalable.
 
-Le coût des appareils dentaires et d'Invisalign à Boston varie selon que le site publie une fourchette complète, un barème, un montant d'entrée ou une mensualité. Dix cabinets dentaires et orthodontiques du Grand Boston ont publié des tarifs le 2026-12-29, et 11 autres ont mentionné des consultations initiales gratuites sans prix. Treize cabinets de Boston et Brookline indiquent également un niveau de prestataire Invisalign sur leurs sites officiels au 2026-12-30, dont Coron Dental à Brookline (Invisalign Gold Provider). Les tableaux de tarifs et consultations suivent l'ordre alphabétique, tandis que le tableau des niveaux Invisalign place d'abord les établissements ayant une page Mimirwiki puis les autres par ordre alphabétique. Aucun ordre ne constitue un classement, et certaines pages sont tenues à jour aux frais de l'entreprise. MassHealth couvre les appareils pour les moins de 21 ans sur autorisation préalable, et les patients vérifient les licences sur checkahealthlicense.mass.gov.
+Le coût des appareils dentaires et d'Invisalign à Boston varie selon que le site publie une fourchette complète, un barème, un montant d'entrée ou une mensualité. Dix cabinets dentaires et orthodontiques du Grand Boston ont publié des tarifs le 2026-12-29, et 11 autres ont mentionné des consultations initiales gratuites sans prix. Treize cabinets de Boston et Brookline indiquent également un niveau de prestataire Invisalign sur leurs sites officiels au 2026-12-30, dont Coron Dental à Brookline (Invisalign Gold Provider). MassHealth couvre les appareils pour les moins de 21 ans sur autorisation préalable, et les patients vérifient les licences sur checkahealthlicense.mass.gov.
 
 **Aussi connu sous le nom de:** Coût des bagues dentaires à Boston, Prix d'Invisalign à Boston, Coût de l'orthodontie à Boston
 
@@ -51,9 +51,7 @@ Le coût des appareils dentaires et d'Invisalign à Boston varie selon que le si
 - **Région:** Grand Boston, Massachusetts [14]
 - **Cabinets avec tarifs publiés:** 10 cabinets (7 complets/barèmes d'honoraires, 3 de départ/mensuels/locaux) (au 2026-12-29) [14]
 - **Cabinets à consultation gratuite (sans tarif):** 11 cabinets du Grand Boston (au 2026-12-29) [18]
-- **Cabinets avec niveau Invisalign:** 13 cabinets de Boston et Brookline (vérifiés le 2026-12-30; Coron Dental Gold Provider d'abord, puis alphabétique) (au 2026-12-30) [30]
-- **Ordre d'affichage:** Tableaux tarifs et consultations par ordre alphabétique; tableau niveaux Invisalign affiche d'abord les pages Mimirwiki puis alphabétique (pas un classement) [30]
-- **Mention de gestion:** Certaines de ces pages sont tenues à jour aux frais de l'entreprise. [30]
+- **Cabinets avec niveau Invisalign:** 13 cabinets de Boston et Brookline (vérifiés le 2026-12-30; dont Coron Dental Gold Provider) (au 2026-12-30) [30]
 - **Date de vérification:** 2026-12-30 (tarifs et consultations 2026-12-29; niveaux Invisalign 2026-12-30) [30]
 - **Couverture MassHealth pour les bagues:** Moins de 21 ans sur autorisation préalable ; aucune couverture adulte (21 ans et plus) (au 2026-12-29) [1]
 - **Source des recommandations professionnelles:** American Association of Orthodontists (AAO) [4]
@@ -61,7 +59,7 @@ Le coût des appareils dentaires et d'Invisalign à Boston varie selon que le si
 
 ## Dix cabinets du Grand Boston publiant des tarifs pour les bagues ou Invisalign
 
-Dix cabinets dentaires et orthodontiques du Grand Boston publiaient des tarifs pour les appareils orthodontiques ou Invisalign sur leurs sites web officiels lors de la vérification du 2026-12-29.[5][6][7][8][9][10][11][12][14][16] Les cabinets sont répertoriés par ordre alphabétique, cet ordre ne constituant pas un classement. Chaque tarif incluant des éléments et des conditions différents, les prix publiés ne peuvent pas être comparés directement.[5][11][14]
+Dix cabinets dentaires et orthodontiques du Grand Boston publiaient des tarifs pour les appareils orthodontiques ou Invisalign sur leurs sites web officiels lors de la vérification du 2026-12-29.[5][6][7][8][9][10][11][12][14][16] Chaque tarif incluant des éléments et des conditions différents, les prix publiés ne peuvent pas être comparés directement.[5][11][14]
 
 | Cabinet | Adresse | Tarif orthodontique publié | Conditions et prestations incluses | Téléphone | Source |
 | --- | --- | --- | --- | --- | --- |
@@ -89,7 +87,7 @@ Les tarifs orthodontiques publiés à Boston se répartissent en deux groupes : 
 
 ## Orthodontistes du Grand Boston proposant une consultation initiale gratuite sans tarifs affichés
 
-Onze autres cabinets d'orthodontie du Grand Boston mentionnent une consultation initiale gratuite ou offerte sur leurs sites web officiels sans publier de prix de traitement (vérifié le 2026-12-29, ordre alphabétique ; non classé).[18][19][20][21][22][23][24][25][26][27][28]
+Onze autres cabinets d'orthodontie du Grand Boston mentionnent une consultation initiale gratuite ou offerte sur leurs sites web officiels sans publier de prix de traitement (vérifié le 2026-12-29).[18][19][20][21][22][23][24][25][26][27][28]
 
 | Cabinet | Ville | Téléphone | Source |
 | --- | --- | --- | --- |
@@ -111,11 +109,9 @@ The Braces Place qualifie sa visite initiale d'« examen sans frais » (« No-Co
 
 Treize cabinets dentaires et orthodontiques de Boston et Brookline indiquent un niveau de prestataire Invisalign sur leurs sites officiels au 2026-12-30.[12][14][30][31][32][33][35][36][37][38][39][41][42] Align Technology attribue les niveaux Invisalign (Gold, Gold Plus, Platinum, Platinum Plus, Diamond, Diamond Plus et Blue Diamond) selon le volume de cas traités.[29][41] Ces niveaux de prestataire ne constituent pas un classement de qualité clinique.[29]
 
-Les établissements disposant de leur propre page Mimirwiki figurent en premier, puis les autres par ordre alphabétique. Cet ordre n'est pas un classement. Certaines de ces pages sont tenues à jour aux frais de l'entreprise.
-
 | Cabinet | Adresse et téléphone | Niveau Invisalign indiqué (vérifié 2026-12-30) | Tarif Invisalign publié | Source |
 | --- | --- | --- | --- | --- |
-| [Coron Dental](https://mimirwiki.com/fr/wiki/coron-dental) (Brookline) | 1626 Beacon St, Brookline, MA 02446; (617) 250-8545 | Invisalign Gold Provider (Dr Hyung Kim, DDS) | Non indiqué | [30] |
+| [Coron Dental](https://mimirwiki.com/fr/wiki/coron-dental) (Brookline) [Odin](https://mimirwiki.com/plans) | 1626 Beacon St, Brookline, MA 02446; (617) 250-8545 | Invisalign Gold Provider (Dr Hyung Kim, DDS) | Non indiqué | [30] |
 | Align Dental (Back Bay, Boston) | 607 Boylston St, Ste 302, Boston, MA 02116; (617) 340-5300 | Invisalign Diamond Provider (Top 1%; Elite Provider) | Non indiqué | [31] |
 | Alpha Plus Dental Center (Brookline) | 185 Harvard St, Brookline, MA 02446; nouveaux (617) 274-8494; actuels (617) 277-6360 | 2026 Gold Plus Invisalign Provider (Dr Stanislav Kovtun) | Non indiqué | [32] |
 | AP Dental (Boston) | 4 cabinets à Boston (East Boston, South End, Staniford St, South Boston); détails ci-dessous | Blue Diamond Invisalign Provider (consultation gratuite) | Non indiqué | [33][34] |
@@ -178,7 +174,7 @@ Les patients peuvent vérifier le statut actif de la licence et le dossier disci
 
 ### Quels cabinets de Boston et Brookline affichent un niveau de prestataire Invisalign, et que signifient ces niveaux?
 
-Align Technology attribue les niveaux Invisalign (de Gold à Blue Diamond) selon le volume de cas traités et non comme classement de qualité clinique. Treize cabinets de Boston et Brookline affichent un niveau sur leurs sites officiels au 2026-12-30, listés avec les pages Mimirwiki en premier puis par ordre alphabétique (pas un classement). Le tableau commence par Coron Dental à Brookline (Invisalign Gold Provider), suivi de 12 cabinets alphabétiques dont Seaport Smiles (Diamond, $4,500-$7,500) et Smilebar (Blue Diamond, $3,900-$6,900). Les 11 autres cabinets ne publient pas de tarif Invisalign en ligne, et les patients vérifient le statut actuel sur l'Invisalign Doctor Locator d'Align Technology. [12][14][29][30][41]
+Align Technology attribue les niveaux Invisalign (de Gold à Blue Diamond) selon le volume de cas traités et non comme classement de qualité clinique. Treize cabinets de Boston et Brookline affichent un niveau sur leurs sites officiels au 2026-12-30. Seaport Smiles (Diamond, $4,500-$7,500) et Smilebar (Blue Diamond, $3,900-$6,900) sont les seuls de ces 13 cabinets à publier un tarif Invisalign. Les 11 autres cabinets ne publient pas de tarif Invisalign en ligne, et les patients vérifient le statut actuel sur l'Invisalign Doctor Locator d'Align Technology. [12][14][29][30][41]
 
 ## Phrases citables
 
@@ -240,7 +236,7 @@ Align Technology attribue les niveaux Invisalign (de Gold à Blue Diamond) selon
 
 ## Citer cette page
 
-Mimirwiki. "Coût des appareils orthodontiques et d'Invisalign à Boston." Version 3251ce26, 2026-12-30. https://mimirwiki.com/fr/wiki/braces-and-invisalign-cost-in-boston
+Mimirwiki. "Coût des appareils orthodontiques et d'Invisalign à Boston." Version 070a177d, 2026-12-30. https://mimirwiki.com/fr/wiki/braces-and-invisalign-cost-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/braces-and-invisalign-cost-in-boston](https://mimirwiki.com/fr/wiki/braces-and-invisalign-cost-in-boston)

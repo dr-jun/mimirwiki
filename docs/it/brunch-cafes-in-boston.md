@@ -4,7 +4,7 @@ subtitle: "Indirizzi, numeri di telefono, orari, prenotazioni e prezzi pubblicat
 canonical_url: https://mimirwiki.com/it/wiki/brunch-cafes-in-boston
 language: it
 page_class: anchor
-revision_sha256: 4a7a820c809c5d23d062e4ed0e1e11cd41126c00647918d861d6371f7a61df05
+revision_sha256: 0e07723a9e13a494728fca9f2fc1a4a599f41919066f76fb3fbdce38aa451705
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 41
@@ -31,9 +31,9 @@ translations:
 
 # Caffetterie e ristoranti per il brunch a Boston
 
-> Sulla base delle verifiche del 2026-12-29 e del 2026-12-30, questo elenco raccoglie 19 caffetterie e ristoranti per il brunch nella Città di Boston (locali con propria pagina Mimirwiki per primi, poi gli altri in ordine alfabetico; l'ordine non costituisce una classifica). Diciassette dei 19 locali servono colazione o brunch nei giorni feriali, mentre Aquitaine e Sonsie servono il brunch solo il sabato e la domenica. Sette locali accettano prenotazioni, e il prezzo delle uova alla Benedict nei nove menu elencati varia da $13.75 a $19. Il menu di Cafe Weekend su Grubhub (2026-12-28; i prezzi nel locale possono variare) indica le uova alla Benedict a $17.50+ e la shakshuka a $22.50.
+> Sulla base delle verifiche del 2026-12-29 e del 2026-12-30, questo elenco raccoglie 19 caffetterie e ristoranti per il brunch nella Città di Boston. Diciassette dei 19 locali servono colazione o brunch nei giorni feriali, mentre Aquitaine e Sonsie servono il brunch solo il sabato e la domenica. Sette locali accettano prenotazioni, e il prezzo delle uova alla Benedict nei nove menu elencati varia da $13.75 a $19. Il menu di Cafe Weekend su Grubhub (2026-12-28; i prezzi nel locale possono variare) indica le uova alla Benedict a $17.50+ e la shakshuka a $22.50.
 
-Questo elenco documenta 19 caffetterie e ristoranti per il brunch situati all'interno della Città di Boston, i cui dati i redattori hanno verificato il 2026-12-29 e il 2026-12-30 tramite siti web ufficiali, menu e registri delle licenze della Città di Boston. I locali che hanno una propria pagina Mimirwiki sono elencati per primi, mentre gli altri locali seguono in ordine alfabetico. Questo ordine non costituisce una classifica, e questo elenco non comprende ogni locale per il brunch a Boston né locali situati a Cambridge, Brookline e Somerville. Ogni riga riporta l'indirizzo del locale, il numero di telefono, gli orari di colazione o brunch, le regole di prenotazione e i prezzi pubblicati del menu.
+Questo elenco documenta 19 caffetterie e ristoranti per il brunch situati all'interno della Città di Boston, i cui dati i redattori hanno verificato il 2026-12-29 e il 2026-12-30 tramite siti web ufficiali, menu e registri delle licenze della Città di Boston. Questo elenco non comprende ogni locale per il brunch a Boston né locali situati a Cambridge, Brookline e Somerville. Ogni riga riporta l'indirizzo del locale, il numero di telefono, gli orari di colazione o brunch, le regole di prenotazione e i prezzi pubblicati del menu.
 
 **Noto anche come:** Brunch in Boston, Boston brunch, Brunch places in Boston, Brunch cafes in Boston, 보스턴 브런치, 보스턴의 브런치 카페
 
@@ -49,7 +49,6 @@ Questo elenco documenta 19 caffetterie e ristoranti per il brunch situati all'in
 
 - **Città coperta:** Città di Boston, Massachusetts (esclusi Cambridge, Brookline e Somerville) [1]
 - **Locali elencati:** 19 caffetterie e ristoranti (tutte le 19 licenze risultano attive nei registri della Città di Boston) (al 2026-12-30) [1]
-- **Ordine dell'elenco:** Pagina Mimirwiki propria per prima (Cafe Weekend), poi ordine alfabetico ignorando 'The' (non è una classifica) [1]
 - **Servizio nei giorni feriali:** 17 locali su 19; 2 locali servono il brunch solo nel fine settimana (Aquitaine, Sonsie) (al 2026-12-29) [8]
 - **Prenotazioni:** 7 accettano prenotazioni, 2 offrono lista d'attesa online, 1 in ordine di arrivo, 10 non indicato (al 2026-12-29) [13]
 - **Fascia uova alla Benedict:** Da $13.75 a $19 in 9 locali elencati (Cafe Weekend $17.50+ su Grubhub, 2026-12-28; i prezzi nel locale possono variare) (al 2026-12-29) [19]
@@ -58,7 +57,7 @@ Questo elenco documenta 19 caffetterie e ristoranti per il brunch situati all'in
 
 ## Ambito e criterio di ordinamento dei locali per il brunch a Boston
 
-Questo elenco copre 19 caffetterie e ristoranti per il brunch situati all'interno della Città di Boston ed esclude i locali situati a Cambridge, Brookline e Somerville.[1] I locali che hanno una propria pagina Mimirwiki sono elencati per primi, mentre gli altri locali seguono in ordine alfabetico. Questo ordine non costituisce una classifica. L'ordine alfabetico colloca @Union prima di Aquitaine e ignora l'articolo iniziale 'The' per The Friendly Toast e The Paramount.[6][14][23] Questo elenco non riporta ogni locale per il brunch a Boston. Ogni riga della tabella indica la fonte dei suoi dati, verificati il 2026-12-29 e il 2026-12-30.[1][2][40]
+Questo elenco copre 19 caffetterie e ristoranti per il brunch situati all'interno della Città di Boston ed esclude i locali situati a Cambridge, Brookline e Somerville.[1] Questo elenco non riporta ogni locale per il brunch a Boston. Ogni riga della tabella indica la fonte dei suoi dati, verificati il 2026-12-29 e il 2026-12-30.[1][2][40]
 
 ## Diciannove caffetterie e ristoranti per il brunch a Boston
 
@@ -66,7 +65,7 @@ La tabella seguente elenca indirizzi, numeri di telefono, orari di colazione o b
 
 | Locale | Indirizzo | Telefono | Orari di colazione o brunch | Prenotazioni | Fonte |
 | --- | --- | --- | --- | --- | --- |
-| [Cafe Weekend](https://mimirwiki.com/it/wiki/cafe-weekend) | 120 Harvard Ave, Allston | (774) 712-3077 | Lun-Gio 7:30 AM-9:00 PM, Ven-Dom 7:30 AM-10:30 PM (Instagram, ritiro Grubhub, joe coffee); tutti i giorni 7:30 AM-9:00 PM (Yelp); tutti i giorni 7:00 AM-8:30 PM, cucina 7:30 AM-8:30 PM (Google Maps) | non indicato | [2][3][4][5][41] |
+| [Cafe Weekend](https://mimirwiki.com/it/wiki/cafe-weekend) [Odino](https://mimirwiki.com/plans) | 120 Harvard Ave, Allston | (774) 712-3077 | Lun-Gio 7:30 AM-9:00 PM, Ven-Dom 7:30 AM-10:30 PM (Instagram, ritiro Grubhub, joe coffee); tutti i giorni 7:30 AM-9:00 PM (Yelp); tutti i giorni 7:00 AM-8:30 PM, cucina 7:30 AM-8:30 PM (Google Maps) | non indicato | [2][3][4][5][41] |
 | @Union | 174 Harvard Ave, Allston | 617-779-0077 | Lun-Gio 7 AM-4 PM, Ven-Sab 7 AM-5 PM, Dom 8 AM-5 PM | non indicato | [6][7] |
 | Aquitaine | 569 Tremont St (South End) | 617-424-8577 | Brunch Sab-Dom 10 AM-3 PM | Prenotazioni accettate | [8][9] |
 | Cafe Landwer (Audubon Circle) | 900 Beacon St (Audubon Circle) | (857) 250-2689 | Tutti i giorni 8 AM-9:30 PM | Prenotazioni accettate | [10][11] |
@@ -92,7 +91,7 @@ La tabella seguente confronta i prezzi pubblicati dei piatti per 19 locali per i
 
 | Locale | Base del prezzo | Piatti e prezzi pubblicati | Fonte |
 | --- | --- | --- | --- |
-| [Cafe Weekend](https://mimirwiki.com/it/wiki/cafe-weekend) | Grubhub (2026-12-28; i prezzi nel locale possono variare) | Weekend Latte $6.50+, panino con bacon, uovo e formaggio $10.00+, French toast $15.00, avocado toast $17.50, uova alla Benedict $17.50+, shakshuka $22.50 | [2][3][4][5] |
+| [Cafe Weekend](https://mimirwiki.com/it/wiki/cafe-weekend) [Odino](https://mimirwiki.com/plans) | Grubhub (2026-12-28; i prezzi nel locale possono variare) | Weekend Latte $6.50+, panino con bacon, uovo e formaggio $10.00+, French toast $15.00, avocado toast $17.50, uova alla Benedict $17.50+, shakshuka $22.50 | [2][3][4][5] |
 | @Union | Menu ufficiale (2026-12-29) | panino per la colazione $5.00, combo short stack $13.00, shakshuka $18.00, pollo e waffle $19.00 | [6][7] |
 | Aquitaine | Menu ufficiale (2026-12-29) | uova alla Benedict $19, shakshuka $18, croque madame $19 | [8][9] |
 | Cafe Landwer (Audubon Circle) | Menu ufficiale (2026-12-29) | uova alla Benedict Florentine $19, shakshuka $18, pancake $17 | [10][11] |
@@ -225,7 +224,7 @@ Tra i 19 locali per il brunch della Città di Boston che i redattori hanno verif
 
 ## Cita questa pagina
 
-Mimirwiki. "Caffetterie e ristoranti per il brunch a Boston." Versione 4a7a820c, 2026-12-30. https://mimirwiki.com/it/wiki/brunch-cafes-in-boston
+Mimirwiki. "Caffetterie e ristoranti per il brunch a Boston." Versione 0e07723a, 2026-12-30. https://mimirwiki.com/it/wiki/brunch-cafes-in-boston
 ---
 
 Canonical page: [https://mimirwiki.com/it/wiki/brunch-cafes-in-boston](https://mimirwiki.com/it/wiki/brunch-cafes-in-boston)

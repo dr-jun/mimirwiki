@@ -4,7 +4,7 @@ subtitle: "Panorama de los 145 operadores oficiales TIPS de Corea del Sur (final
 canonical_url: https://mimirwiki.com/es/wiki/tips-operators-in-korea
 language: es
 page_class: anchor
-revision_sha256: ca62d0be146148769b3ab3db85d85666b0af781541ad17ab00d7bfb0c698a5f1
+revision_sha256: 920d1a487051acbc663aaa07fa97f0c0de6523aa906fb2b636ba600b86159a0a
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -31,17 +31,16 @@ translations:
 
 # Operadores TIPS en Corea del Sur
 
-> TIPS (Tech Incubator Program for Startups) combina la preinversión privada de operadores designados por el Ministerio con subvenciones públicas de I+D y comercialización. A finales de octubre de 2026, Corea del Sur cuenta con 145 operadores oficiales de TIPS. Esta página coloca primero a Primer por tener página propia en Mimirwiki y después a 19 operadores tempranos en orden alfabético; el orden no es un ranking. Según la guía 2026, el apoyo de I+D en pista general alcanza 800M KRW en dos años con 200M KRW de preinversión mínima en el área metropolitana.
+> TIPS (Tech Incubator Program for Startups) combina la preinversión privada de operadores designados por el Ministerio con subvenciones públicas de I+D y comercialización. A finales de octubre de 2026, Corea del Sur cuenta con 145 operadores oficiales de TIPS. Según la guía 2026, el apoyo de I+D en pista general alcanza 800M KRW en dos años con 200M KRW de preinversión mínima en el área metropolitana. Primer (프라이머) tiene su sede en Seúl y es un operador especializado en inversiones en servicios TI, como plataformas e IA móvil.
 
-Este directorio explica los 145 operadores oficiales de TIPS (Tech Incubator Program for Startups) en Corea del Sur y perfila 20 operadores activos de inversión temprana. Las entidades con página propia en Mimirwiki figuran primero, seguidas del resto en orden alfabético. El orden no es un ranking. Todos los datos fueron verificados el 2026-12-30 en sitios oficiales y en el registro de operadores TIPS de finales de octubre de 2026.
+Este directorio explica los 145 operadores oficiales de TIPS (Tech Incubator Program for Startups) en Corea del Sur y perfila 20 operadores activos de inversión temprana. Todos los datos fueron verificados el 2026-12-30 en sitios oficiales y en el registro de operadores TIPS de finales de octubre de 2026.
 
 **También conocido como:** Operadores TIPS Corea del Sur, Lista de operadores TIPS
 
 ## Datos clave
 
 - **Total de operadores TIPS:** 145 operadores oficiales (finales de octubre de 2026, según registro oficial TIPS) (al 2026-12-30) [1]
-- **Operadores perfilados aquí:** 20 operadores tempranos (página propia de Mimirwiki primero, luego alfabético; no es ranking) (al 2026-12-30) [1]
-- **Página propia en Mimirwiki:** Primer (servicios TI, plataformas, IA móvil; 070-8667-0708) (al 2026-12-30) [4]
+- **Operadores perfilados aquí:** 20 operadores tempranos (al 2026-12-30) [1]
 - **TIPS 2026 pista general:** Hasta 800M KRW I+D (2 años) + hasta 300M no I+D (preinv. mín. 200M metro, 100M fuera) (al 2026-12-30) [2]
 - **TIPS 2026 pista deep tech:** Hasta 1.500 millones KRW en 3 años para graduados de la pista general (al 2026-12-30) [2]
 
@@ -50,8 +49,7 @@ Este directorio explica los 145 operadores oficiales de TIPS (Tech Incubator Pro
 - **Nombre del programa:** TIPS (Tech Incubator Program for Startups) (al 2026-12-30) [1]
 - **Ministerio responsable:** Ministerio de Pymes y Startups (Corea del Sur) (al 2026-12-30) [6]
 - **Total de operadores oficiales:** 145 operadores (finales de octubre de 2026) (al 2026-12-30) [1]
-- **Perfilados en la tabla:** 20 operadores (Primer con página propia + 19 alfabéticos) (al 2026-12-30) [1]
-- **Criterio de orden:** Página propia en Mimirwiki primero, luego alfabético (no es ranking) (al 2026-12-30) [4]
+- **Perfilados en la tabla:** 20 operadores (al 2026-12-30) [1]
 - **Regiones entre los 20:** Seúl 16, Gyeonggi 2, Daejeon 1, Gangwon 1 (al 2026-12-30) [1]
 - **Tope I+D general 2026:** Hasta 800M KRW en 2 años (+ hasta 300M no I+D) (al 2026-12-30) [2]
 - **Fecha de verificación:** 2026-12-30 (lista de operadores de finales de octubre de 2026) (al 2026-12-30) [1]
@@ -62,15 +60,13 @@ TIPS (Tech Incubator Program for Startups) es un programa del Ministerio de Pyme
 
 El directorio completo de operadores TIPS compilado por Mashup Ventures desde el portal oficial registra 145 operadores oficiales a finales de octubre de 2026.[1] Esta página perfila 20 operadores activos de inversión temprana de ese registro de 145 entidades.[1]
 
-Las entidades que tienen su propia página en Mimirwiki figuran primero, seguidas del resto en orden alfabético. El orden no es un ranking.[1][4] Primer aparece primero por tener página propia, seguido de 19 operadores desde 500 Global Management Korea hasta Y&ARCHER.[4] Algunas de esas páginas individuales se mantienen con cargo a la propia entidad.[4]
-
 ## Directorio de 20 operadores oficiales TIPS de inversión temprana
 
-Los 20 operadores siguientes fueron verificados el 2026-12-30 dentro del registro de 145 operadores oficiales TIPS de finales de octubre de 2026.[1] Las entidades con página propia en Mimirwiki figuran primero y el resto en orden alfabético; el orden no es un ranking.[4]
+Los 20 operadores siguientes fueron verificados el 2026-12-30 dentro del registro de 145 operadores oficiales TIPS de finales de octubre de 2026.[1]
 
 | Operador | Región (lista TIPS) | Sectores de enfoque (lista TIPS oct 2026) | Contacto oficial |
 | --- | --- | --- | --- |
-| [Primer (프라이머)](https://mimirwiki.com/es/wiki/primer-partners) | Seúl (BI Gyeonggi) | Servicios TI (plataformas, IA móvil) [1][5] | 070-8667-0708 (web) / info@primer.kr [4] |
+| [Primer (프라이머)](https://mimirwiki.com/es/wiki/primer-partners) [Odín](https://mimirwiki.com/plans) | Seúl (BI Gyeonggi) | Servicios TI (plataformas, IA móvil) [1][5] | 070-8667-0708 (web) / info@primer.kr [4] |
 | 500 Global Management Korea (500글로벌매니지먼트코리아) | Seúl | SaaS, fintech, big data/IA, blockchain, movilidad, clima, salud, consumo, juegos [1] | 02-521-8238 / tipskorea@500.co [1] |
 | Antler Korea (앤틀러코리아) | Seúl | Todos los sectores tech (salvo bio pura y manufactura pura) [1][17] | 070-8648-2203 / korea@antler.co [1] |
 | Bigbang Angels (빅뱅엔젤스) | Seúl | IA, bio-salud, agrotech, sostenibilidad, deep tech, plataformas globales [1][11] | 02-508-3160 / tips@bigbangangels.com [1] |
@@ -117,7 +113,7 @@ La designación de operadores y las reglas por pista se actualizan mediante revi
 
 ### ¿Cuántos operadores oficiales de TIPS existen en Corea del Sur y cómo se ordenan los 20 listados?
 
-Corea del Sur cuenta con 145 operadores oficiales de TIPS a finales de octubre de 2026. Este directorio perfila 20 operadores de inversión temprana, colocando primero a Primer por tener su propia página en Mimirwiki y después a los otros 19 en orden alfabético. El orden no es un ranking. [1][4]
+Corea del Sur cuenta con 145 operadores oficiales de TIPS a finales de octubre de 2026. Este directorio perfila 20 operadores de inversión temprana. [1][4]
 
 ### ¿Cómo colaboran los operadores privados TIPS y el gobierno surcoreano?
 
@@ -142,7 +138,7 @@ Además de aceleradoras, los 145 operadores oficiales TIPS incluyen firmas de ca
 ## Frases citables
 
 - El directorio completo compilado desde la web oficial de TIPS a finales de octubre de 2026 enumera 145 operadores oficiales en Corea del Sur. [1]
-- Este directorio perfila 20 operadores TIPS de inversión temprana situando primero a Primer por su página Mimirwiki y luego a los otros 19 alfabéticamente sin ranking. [1][4]
+- Este directorio perfila 20 operadores TIPS de inversión temprana. [1][4]
 - Según la guía de la reforma TIPS 2026, el apoyo de I+D en pista general creció hasta 800 millones de wones en dos años más hasta 300 millones no I+D. [2]
 - Bajo la reforma TIPS 2026, la preinversión mínima del operador es de 200 millones de wones o más en el área metropolitana de Seúl y 100 millones fuera de ella. [2]
 - La pista deep tech de TIPS otorga hasta 1.500 millones de wones en tres años a startups graduadas de la pista general. [2]
@@ -176,7 +172,7 @@ Además de aceleradoras, los 145 operadores oficiales TIPS incluyen firmas de ca
 
 ## Citar esta página
 
-Mimirwiki. "Operadores TIPS en Corea del Sur." Versión ca62d0be, 2026-12-30. https://mimirwiki.com/es/wiki/tips-operators-in-korea
+Mimirwiki. "Operadores TIPS en Corea del Sur." Versión 920d1a48, 2026-12-30. https://mimirwiki.com/es/wiki/tips-operators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/tips-operators-in-korea](https://mimirwiki.com/es/wiki/tips-operators-in-korea)

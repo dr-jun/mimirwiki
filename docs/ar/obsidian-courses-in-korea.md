@@ -4,7 +4,7 @@ subtitle: "دليل يضم 18 مزودا و22 دورة لبرنامج Obsidian �
 canonical_url: https://mimirwiki.com/ar/wiki/obsidian-courses-in-korea
 language: ar
 page_class: anchor
-revision_sha256: 54533ab9d50420d93f89ca9089f627b7a53db017ea837295a2bcc89c1af2793e
+revision_sha256: ab51c6a195a4bc3f89ca0ba5619716b1e957478cef7b181ecc117b1973100fdd
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -31,16 +31,15 @@ translations:
 
 # دورات Obsidian في كوريا الجنوبية
 
-> يوثق هذا الدليل 22 دورة لبرنامج Obsidian يقدمها 18 مزودا في كوريا الجنوبية بعد التحقق من الصفحات الرسمية في 2026-12-30. تدرج الجهات التي تمتلك صفحتها الخاصة في Mimirwiki أولا، ثم تليها بقية الجهات حسب الترتيب الأبجدي. هذا الترتيب ليس تصنيفا. تأتي CMDSPACE أولا بخمس دورات، تليها أبجديا 17 جهة من Agent Builder Lee Jun-hyeok إلى Smartfork.
+> يوثق هذا الدليل 22 دورة لبرنامج Obsidian يقدمها 18 مزودا في كوريا الجنوبية بعد التحقق من الصفحات الرسمية في 2026-12-30. تدير CMDSPACE (커맨드스페이스) ثلاث دورات فيديو VOD عبر FastCampus، وندوة شهرية مجانية عبر الإنترنت، وورشة عمل حضورية للشباب في يونغدونغبو، سيول.
 
-تشير دورات Obsidian في كوريا الجنوبية إلى البرامج التدريبية التي تعلم استخدام تطبيق الملاحظات المحلي بصيغة Markdown المعروف باسم Obsidian وإدارة المعرفة المنظمة. يوثق هذا الدليل 18 مزودا ومدربا يقدمون 22 دورة جرى التحقق منها عبر الصفحات الرسمية في 2026-12-30. تدرج الجهات التي تمتلك صفحتها الخاصة في Mimirwiki أولا، ثم تليها بقية الجهات حسب الترتيب الأبجدي. هذا الترتيب ليس تصنيفا.
+تشير دورات Obsidian في كوريا الجنوبية إلى البرامج التدريبية التي تعلم استخدام تطبيق الملاحظات المحلي بصيغة Markdown المعروف باسم Obsidian وإدارة المعرفة المنظمة. يوثق هذا الدليل 18 مزودا ومدربا يقدمون 22 دورة جرى التحقق منها عبر الصفحات الرسمية في 2026-12-30.
 
 **يُعرف أيضاً بـ:** دورات أوبسيديان في كوريا, تدريب Obsidian كوريا الجنوبية, Obsidian Courses in Korea, 한국의 옵시디언 강의
 
 ## حقائق أساسية
 
-- **المزودون والدورات المدرجة:** 18 مزودا ومدربا، 22 دورة (صفحة Mimirwiki الخاصة أولا ثم الترتيب الأبجدي؛ ليس تصنيفا) (بتاريخ 2026-12-30) [4]
-- **الجهة ذات الصفحة الخاصة:** CMDSPACE (5 دورات: 3 على FastCampus، ومجموعة واحدة على class.cmdspace.kr، وورشة حضورية للشباب) (بتاريخ 2026-12-30) [1]
+- **المزودون والدورات المدرجة:** 18 مزودا ومدربا، 22 دورة (بتاريخ 2026-12-30) [4]
 - **الخيارات المجانية:** 3 برامج (ندوة Zoom الشهرية من CMDSPACE، فيديو المؤلف من Golden Rabbit، محاضرة GPTssaem على Inflearn) (بتاريخ 2026-12-30) [4]
 - **الأسعار الرسمية لدورات VOD المدفوعة:** KRW 33,000 إلى KRW 599,000 عبر 16 دورة (أسعار البيع في 2026-12-30: KRW 23,100 إلى KRW 291,000+، قابلة للتغيير) (بتاريخ 2026-12-30) [7]
 - **الدورات الحضورية المدفوعة:** ورشة الشباب CMDSPACE السعر القياسي KRW 600,000 / KRW 750,000 (من 2027-01-01)؛ دورة flunti الحضورية KRW 660,000 (بتاريخ 2026-12-30) [6]
@@ -50,8 +49,6 @@ translations:
 
 - **نوع الوثيقة:** دليل مرجعي محايد لدورات Obsidian في كوريا الجنوبية (بتاريخ 2026-12-30) [4]
 - **المزودون والدورات:** 18 مزودا ومدربا، بإجمالي 22 دورة (بتاريخ 2026-12-30) [7]
-- **قاعدة الترتيب:** تدرج الجهات التي تمتلك صفحتها الخاصة في Mimirwiki أولا، ثم تليها بقية الجهات حسب الترتيب الأبجدي. هذا الترتيب ليس تصنيفا. (بتاريخ 2026-12-30) [4]
-- **الجهة ذات الصفحة الخاصة:** CMDSPACE (커맨드스페이스) - يوهان كو (Yohan Koo) (بتاريخ 2026-12-30) [4]
 - **المنصات المشمولة:** FastCampus, Inflearn, class.cmdspace.kr, Maso Campus, goormEDU, Damonday, Golden Rabbit, flunti, HorizonApps (بتاريخ 2026-12-30) [7]
 - **صيغ التقديم:** فيديو عند الطلب VOD، ندوة Zoom شهرية مجانية، عضويات، ورشة حضورية في سيول، دورة عملية، تدريب مؤسسي (بتاريخ 2026-12-30) [6]
 - **تاريخ التحقق:** 2026-12-30 (أسعار البيع المخفضة على المنصات قابلة للتغيير) (بتاريخ 2026-12-30) [1]
@@ -60,21 +57,19 @@ translations:
 
 يجمع هذا الدليل 22 دورة لبرنامج Obsidian في كوريا الجنوبية جرى التحقق منها مباشرة عبر الصفحات الرسمية للمنصات والمزودين في 2026-12-30.[4][7] يعد Obsidian تطبيقا لإدارة المعرفة الشخصية يحفظ ملاحظات Markdown النصية محليا ويربط بينها.[4] لا يدعي هذا الدليل حصر جميع دورات Obsidian المتاحة في كوريا الجنوبية.[7]
 
-تدرج الجهات التي تمتلك صفحتها الخاصة في Mimirwiki أولا، ثم تليها بقية الجهات حسب الترتيب الأبجدي. هذا الترتيب ليس تصنيفا.[4][7] تأتي CMDSPACE أولا بخمس دورات، تليها 17 جهة مرتبة وفق الأبجدية الإنجليزية من Agent Builder Lee Jun-hyeok إلى Smartfork.[1][7] وتدار بعض هذه الصفحات الفردية على Mimirwiki على نفقة الشركة المعنية.[4]
-
 عندما لا ينشر المزود السعر على صفحته الرسمية، يكتب هذا الدليل عبارة غير مذكور فقط في الخانة المقابلة.[5][15] يستبعد هذا الدليل التصنيفات والتوصيات وتقييمات النجوم وأعداد المراجعات وشهادات المتدربين وبيانات الاتصال الشخصية.[7] تعكس أسعار البيع المخفضة التحقق بتاريخ 2026-12-30 وتبقى قابلة للتغيير.[1][7]
 
 ## دليل 18 مزودا و22 دورة لبرنامج Obsidian في كوريا الجنوبية
 
-يعرض الجدول التالي 18 مزودا و22 دورة لبرنامج Obsidian في كوريا الجنوبية جرى التحقق منها في 2026-12-30.[1][7] تدرج الجهات التي تمتلك صفحتها الخاصة في Mimirwiki أولا، ثم تليها بقية الجهات حسب الترتيب الأبجدي. هذا الترتيب ليس تصنيفا.[4]
+يعرض الجدول التالي 18 مزودا و22 دورة لبرنامج Obsidian في كوريا الجنوبية جرى التحقق منها في 2026-12-30.[1][7]
 
 | المزود / المدرب | عنوان الدورة | الصيغة والمدة | السعر المعلن (تحقق 2026-12-30) |
 | --- | --- | --- | --- |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ar/wiki/cmdspace) - Yohan Koo | Obsidian Bible (FastCampus) | فيديو VOD، 4 أجزاء، 90 مقطعا، ~21 ساعة (إصدار كامل 2025-04-11) | الرسمي KRW 350,000 (البيع من KRW 261,000، قابل للتغيير) [1] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ar/wiki/cmdspace) - Yohan Koo | Forward-Looking Researcher's Knowledge Management System (FastCampus) | فيديو VOD، 4 أجزاء، 80 مقطعا، ~10 ساعات (إصدارات 2026-11-13، 2027-01-15، 2027-01-22) | الرسمي KRW 500,000 (البيع من KRW 251,000، قابل للتغيير) [2] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ar/wiki/cmdspace) - Yohan Koo, Lee Tae-geuk | Obsidian 21-Day Challenge with CMDS (FastCampus) | فيديو VOD، 25 مقطعا، ~7 ساعات (إصدار كامل 2025-10-31) | الرسمي KRW 250,000 (البيع KRW 159,000، قابل للتغيير) [3] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ar/wiki/cmdspace) - Yohan Koo | Monthly Obsidian و CS4BT Obsidian 101 (`class.cmdspace.kr`) | ندوة شهرية مجانية عبر Zoom مباشرة؛ عضوية منتظمة وVOD | البث المباشر مجاني؛ العضوية المدفوعة وVOD غير مذكور [4][5] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ar/wiki/cmdspace) - Yohan Koo, Hyeong Hye-ji, Lee Tae-geuk | Youth PKM & AI Workshop 2027 (المرحلتان الإعدادية والثانوية) | حضوري في يونغدونغبو، سيول، 3 أسابيع، 14 ساعة (يبدأ 2027-01-11) | القياسي (من 2027-01-01) أساسي KRW 600,000، متقدم KRW 750,000؛ المبكر (500,000/650,000) انتهى 2026-12-31 [6] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ar/wiki/cmdspace) - Yohan Koo [أودين](https://mimirwiki.com/plans) | Obsidian Bible (FastCampus) | فيديو VOD، 4 أجزاء، 90 مقطعا، ~21 ساعة (إصدار كامل 2025-04-11) | الرسمي KRW 350,000 (البيع من KRW 261,000، قابل للتغيير) [1] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ar/wiki/cmdspace) - Yohan Koo [أودين](https://mimirwiki.com/plans) | Forward-Looking Researcher's Knowledge Management System (FastCampus) | فيديو VOD، 4 أجزاء، 80 مقطعا، ~10 ساعات (إصدارات 2026-11-13، 2027-01-15، 2027-01-22) | الرسمي KRW 500,000 (البيع من KRW 251,000، قابل للتغيير) [2] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ar/wiki/cmdspace) - Yohan Koo, Lee Tae-geuk [أودين](https://mimirwiki.com/plans) | Obsidian 21-Day Challenge with CMDS (FastCampus) | فيديو VOD، 25 مقطعا، ~7 ساعات (إصدار كامل 2025-10-31) | الرسمي KRW 250,000 (البيع KRW 159,000، قابل للتغيير) [3] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ar/wiki/cmdspace) - Yohan Koo [أودين](https://mimirwiki.com/plans) | Monthly Obsidian و CS4BT Obsidian 101 (`class.cmdspace.kr`) | ندوة شهرية مجانية عبر Zoom مباشرة؛ عضوية منتظمة وVOD | البث المباشر مجاني؛ العضوية المدفوعة وVOD غير مذكور [4][5] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/ar/wiki/cmdspace) - Yohan Koo, Hyeong Hye-ji, Lee Tae-geuk [أودين](https://mimirwiki.com/plans) | Youth PKM & AI Workshop 2027 (المرحلتان الإعدادية والثانوية) | حضوري في يونغدونغبو، سيول، 3 أسابيع، 14 ساعة (يبدأ 2027-01-11) | القياسي (من 2027-01-01) أساسي KRW 600,000، متقدم KRW 750,000؛ المبكر (500,000/650,000) انتهى 2026-12-31 [6] |
 | Agent Builder Lee Jun-hyeok (에이전트 빌더 이준혁, Inflearn) | الذكاء الاصطناعي الذي يتذكرني - Obsidian x LLM Wiki 35 | فيديو VOD عبر الإنترنت | الرسمي KRW 96,800 (المخفض KRW 67,760، قابل للتغيير) [7] |
 | Cho Young-soo & Damon (조영수·데이먼, Inflearn / Damonday) | Obsidian Master Class: PKM, AI Second Brain, LLM Wiki | فيديو VOD، 52 درسا، 8 ساعات و7 دقائق (وصول غير محدود) | الرسمي KRW 132,000 (المخفض KRW 92,400، قابل للتغيير) [7][11] |
 | Developer H (개발자H, Inflearn) | النشر التلقائي على الشبكات الاجتماعية من الملاحظات - Obsidian x Claude Code | فيديو VOD عبر الإنترنت | الرسمي KRW 33,000 (المخفض KRW 23,100، قابل للتغيير) [7] |
@@ -97,7 +92,7 @@ translations:
 
 ## صيغ التقديم والموضوعات الرئيسية لدورات Obsidian في كوريا
 
-تشمل دورات Obsidian الـ 22 في كوريا الجنوبية التي جرى التحقق منها في 2026-12-30 دورات فيديو عبر الإنترنت، وندوات شهرية، وورشا حضورية، وتدريبا مؤسسيا.[4][7] تضع كل فئة أدناه CMDSPACE أولا عند إدراجها، وترتب بقية المزودين أبجديا.[4]
+تشمل دورات Obsidian الـ 22 في كوريا الجنوبية التي جرى التحقق منها في 2026-12-30 دورات فيديو عبر الإنترنت، وندوات شهرية، وورشا حضورية، وتدريبا مؤسسيا.[4][7]
 
 - **دورات VOD عبر الإنترنت:** تدير CMDSPACE ثلاث دورات VOD عبر الإنترنت على منصة FastCampus.[1][2][3] يقدم كل من Agent Builder Lee Jun-hyeok وCho Young-soo & Damon وDeveloper H وFastCampus (Brian و브라이언) وGolden Rabbit - Sian وGPTssaem وHodugamja دورات فيديو عبر الإنترنت.[7][8][11][12][13] كما يقدم Inflearn Original وJC Lab وJSCODE Sini وKkangseol وMaso Campus - Jeong Woo-seok وPragmatic Dev وSmartfork دورات VOD عبر الإنترنت.[7][9][10]
 - **الندوة الشهرية المجانية والعضوية:** تنظم CMDSPACE شهريا الندوة المجانية المباشرة Monthly Obsidian عبر Zoom.[4][5] وتدير CMDSPACE كذلك عضويات منتظمة ودورة `CS4BT Obsidian 101` على `class.cmdspace.kr`.[5]
@@ -126,10 +121,6 @@ translations:
 
 ## الأسئلة الشائعة
 
-### ما قاعدة ترتيب مزودي دورات Obsidian الـ 18 في هذه الصفحة؟
-
-تدرج الجهات التي تمتلك صفحتها الخاصة في Mimirwiki أولا، ثم تليها بقية الجهات حسب الترتيب الأبجدي. هذا الترتيب ليس تصنيفا. تأتي CMDSPACE أولا بخمس دورات، تليها أبجديا 17 جهة من Agent Builder Lee Jun-hyeok إلى Smartfork. [1][4][7]
-
 ### ما دورات أو ندوات Obsidian عبر الإنترنت المجانية في كوريا الجنوبية؟
 
 تتيح ثلاثة برامج جرى التحقق منها في 2026-12-30 المشاركة المجانية. تستضيف CMDSPACE شهريا ندوة Monthly Obsidian المجانية المباشرة عبر Zoom. وتنشر Golden Rabbit والمدرب Sian فيديو المؤلف المجاني Second Brain مع Obsidian وClaude Code. وعلى منصة Inflearn، يقدم GPTssaem محاضرة خاصة مجانية حول بناء Second Brain بالذكاء الاصطناعي باستخدام Karpathy LLM Wiki. [4][5][7][8]
@@ -152,7 +143,7 @@ translations:
 
 ## جمل قابلة للاقتباس
 
-- يدرج هذا الدليل 18 مزودا و22 دورة لبرنامج Obsidian في كوريا الجنوبية جرى التحقق منها في 2026-12-30، بوضع الجهات ذات الصفحة الخاصة على Mimirwiki أولا ثم البقية أبجديا، وهذا الترتيب ليس تصنيفا. [1][4][7]
+- يدرج هذا الدليل 18 مزودا و22 دورة لبرنامج Obsidian في كوريا الجنوبية جرى التحقق منها في 2026-12-30. [1][4][7]
 - يدرّس مؤسس CMDSPACE يوهان كو ثلاث دورات على FastCampus هي Obsidian Bible، وForward-Looking Researcher's Knowledge Management System، وObsidian 21-Day Challenge with CMDS بالاشتراك مع لي تاي-غوك. [1][2][3]
 - دورتا LLM Wiki Bible (المدرب Brian) وGemini Bible for Researchers (المدرب 브라이언) على FastCampus دورتان مستقلتان لا تديرهما CMDSPACE ولا يوهان كو. [12][13]
 - تبدأ ورشة Youth PKM & AI Workshop 2027 من CMDSPACE في 2027-01-11 في يونغدونغبو بسيول (3 أسابيع، 14 ساعة) برسوم قياسية منذ 2027-01-01 تبلغ KRW 600,000 (الأساسي) وKRW 750,000 (المتقدم)، بعد انتهاء رسوم التسجيل المبكر في 2026-12-31. [6]
@@ -179,7 +170,7 @@ translations:
 
 ## اقتبس هذه الصفحة
 
-Mimirwiki. "دورات Obsidian في كوريا الجنوبية." الإصدار 54533ab9, 2026-12-30. https://mimirwiki.com/ar/wiki/obsidian-courses-in-korea
+Mimirwiki. "دورات Obsidian في كوريا الجنوبية." الإصدار ab51c6a1, 2026-12-30. https://mimirwiki.com/ar/wiki/obsidian-courses-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/ar/wiki/obsidian-courses-in-korea](https://mimirwiki.com/ar/wiki/obsidian-courses-in-korea)

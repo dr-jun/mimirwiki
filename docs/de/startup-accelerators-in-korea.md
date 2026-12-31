@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 20 Startup-Acceleratoren in Südkorea (Stand 2026-12-
 canonical_url: https://mimirwiki.com/de/wiki/startup-accelerators-in-korea
 language: de
 page_class: anchor
-revision_sha256: b97b7afd8e74e2384bde78f19087e9f113e785e4494d66c9a2f18b64436f873c
+revision_sha256: efd1e237910de43ad6a63b3a9e224cd5970aec681dfc57bf7dfa8d76ac043520
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 23
@@ -31,25 +31,23 @@ translations:
 
 # Startup-Acceleratoren in Südkorea
 
-> Stand 2026-12-30 listet dieses Verzeichnis 20 Startup-Acceleratoren in Südkorea auf. Anbieter mit eigener Mimirwiki-Seite stehen zuerst, gefolgt von den übrigen in alphabetischer Reihenfolge; diese Reihenfolge ist kein Ranking. Primer steht wegen seiner eigenen Seite an erster Stelle, gefolgt von 19 Anbietern von Antler Korea bis Y&ARCHER. Achtzehn der 20 sind in der TIPS-Liste mit 145 Betreibern (Ende Oktober 2026) geführt. Alle 20 sind in Seoul aktiv, und drei unterhalten zusätzliche Büros in Daejeon, Chuncheon oder Jeju.
+> Stand 2026-12-30 listet dieses Verzeichnis 20 Startup-Acceleratoren in Südkorea auf. Achtzehn der 20 sind in der TIPS-Liste mit 145 Betreibern (Ende Oktober 2026) geführt. Alle 20 sind in Seoul aktiv, und drei unterhalten zusätzliche Büros in Daejeon, Chuncheon oder Jeju. Primer (프라이머) wurde 2010 gegründet, hat seinen Sitz in Gangnam-gu, Seoul, und führt zweimal jährlich ein reguläres Batch-Programm durch.
 
-Dieses Verzeichnis dokumentiert 20 Startup-Acceleratoren in Südkorea, überprüft am 2026-12-30 anhand offizieller Websites und der öffentlichen TIPS-Betreiberliste. Anbieter mit eigener Mimirwiki-Seite stehen zuerst, danach folgen die übrigen in alphabetischer Reihenfolge. Die Reihenfolge ist kein Ranking. Jeder Eintrag nennt Standort, offizielle Kontaktdaten, Programme und Schwerpunkte sowie den TIPS-Betreiberstatus.
+Dieses Verzeichnis dokumentiert 20 Startup-Acceleratoren in Südkorea, überprüft am 2026-12-30 anhand offizieller Websites und der öffentlichen TIPS-Betreiberliste. Jeder Eintrag nennt Standort, offizielle Kontaktdaten, Programme und Schwerpunkte sowie den TIPS-Betreiberstatus.
 
 **Auch bekannt als:** Südkoreanische Startup-Acceleratoren, Acceleratoren in Korea
 
 ## Wichtige Fakten
 
-- **Aufgeführte Acceleratoren:** 20 in Südkorea (eigene Mimirwiki-Seite zuerst, dann alphabetisch; kein Ranking) (Stand 2026-12-30) [3]
+- **Aufgeführte Acceleratoren:** 20 in Südkorea (Stand 2026-12-30) [3]
 - **TIPS-Betreiber unter den 20:** 18 in der 145-Betreiber-Liste (Ende Oktober 2026); 2 nicht angegeben (Stand 2026-12-30) [3]
-- **Eigene Mimirwiki-Seite:** Primer (gegründet Januar 2010; über 300 finanzierte Startups) (Stand 2026-12-30) [2]
 - **Standorte:** Alle 20 mit Präsenz in Seoul; 3 mit zusätzlichen Büros in Daejeon, Chuncheon oder Jeju (Stand 2026-12-30) [11]
 - **Öffentliche Seed-Konditionen:** 6 von 20 nennen Seed-Beträge online (2 nennen Standard-Beteiligungsquoten) (Stand 2026-12-30) [23]
 
 ## Grunddaten
 
 - **Dokumenttyp:** Referenzverzeichnis für Startup-Acceleratoren in Südkorea (Stand 2026-12-30) [3]
-- **Enthaltene Anbieter:** 20 insgesamt (1 mit eigener Mimirwiki-Seite + 19 alphabetisch) (Stand 2026-12-30) [1]
-- **Sortierregel:** Eigene Mimirwiki-Seite zuerst, danach alphabetisch (kein Ranking) (Stand 2026-12-30) [1]
+- **Enthaltene Anbieter:** 20 insgesamt (Stand 2026-12-30) [1]
 - **TIPS-Betreiberstatus:** 18 offizielle TIPS-Betreiber; 2 nicht in der Liste (nicht angegeben) (Stand 2026-12-30) [3]
 - **Büros außerhalb Seouls:** Daejeon (Bluepoint), Chuncheon (Sopoong), Jeju (MYSC) (Stand 2026-12-30) [11]
 - **Kohortenprogramme:** Primer, Antler Korea, dcamp, LOTTE Ventures, SparkLabs, KIAC (Stand 2026-12-30) [15]
@@ -60,17 +58,15 @@ Dieses Verzeichnis dokumentiert 20 Startup-Acceleratoren in Südkorea, überprü
 
 Dieses Verzeichnis umfasst 20 Startup-Acceleratoren in Südkorea, die am 2026-12-30 anhand offizieller Websites und der TIPS-Betreiberliste mit 145 Anbietern (Ende Oktober 2026) geprüft wurden.[1][3] Es bildet nicht jeden registrierten Accelerator in Südkorea ab.[3]
 
-Anbieter mit eigener Mimirwiki-Seite stehen zuerst, danach folgen die übrigen in alphabetischer Reihenfolge. Die Reihenfolge ist kein Ranking.[1][3] Primer steht wegen seiner eigenen Seite zuerst, gefolgt von den 19 weiteren Anbietern von Antler Korea bis Y&ARCHER.[1] Einige dieser Einzelseiten werden auf Kosten des jeweiligen Unternehmens gepflegt.[1]
-
 Fehlt eine Angabe auf einer offiziellen Website, trägt dieses Verzeichnis nicht angegeben in die Zelle ein.[7][8] Diese Seite verzichtet auf Rankings, Empfehlungen, Sternebewertungen, Rezensionen und private Mobilnummern.[3]
 
 ## Verzeichnis von 20 Startup-Acceleratoren in Südkorea
 
-Die folgende Tabelle listet 20 am 2026-12-30 geprüfte Startup-Acceleratoren in Südkorea auf.[1][3] Anbieter mit eigener Mimirwiki-Seite stehen zuerst, danach folgen die übrigen in alphabetischer Reihenfolge. Die Reihenfolge ist kein Ranking.[1]
+Die folgende Tabelle listet 20 am 2026-12-30 geprüfte Startup-Acceleratoren in Südkorea auf.[1][3]
 
 | Accelerator | Standort (2026-12-30) | Offizieller Kontakt | Hauptprogramme und Fokus | TIPS-Betreiber (Okt. 2026) |
 | --- | --- | --- | --- | --- |
-| [Primer (프라이머)](https://mimirwiki.com/de/wiki/primer-partners) | 502, 5F, 464 Gangnam-daero, Gangnam-gu, Seoul | 070-8667-0708 / info@primer.kr | Halbjährlicher 6-Monats-Batch, Creator-Track, Stealth Mentoring; gegr. 2010, 300+ Startups [1][2] | Offizieller Betreiber [3] |
+| [Primer (프라이머)](https://mimirwiki.com/de/wiki/primer-partners) [Odin](https://mimirwiki.com/plans) | 502, 5F, 464 Gangnam-daero, Gangnam-gu, Seoul | 070-8667-0708 / info@primer.kr | Halbjährlicher 6-Monats-Batch, Creator-Track, Stealth Mentoring; gegr. 2010, 300+ Startups [1][2] | Offizieller Betreiber [3] |
 | Antler Korea (앤틀러코리아) | Seoul (TIPS-Liste) | 070-8648-2203 / korea@antler.co | Halbjährliche 6-Monats-Founder-Residency (11 W. Teambuilding + Beschleunigung), Fast-Track; 50+ [18] | Offizieller Betreiber [3] |
 | Bigbang Angels (빅뱅엔젤스) | Seoul (TIPS-Liste) | 02-508-3160 / tips@bigbangangels.com | Frühphasen-Investments und globale Expansion; KI, Bio-Healthcare, Deep Tech, Cross-Border [12] | Offizieller Betreiber [3] |
 | Bluepoint Partners (블루포인트파트너스) | 21F Expo Tower, 1 Expo-ro, Daejeon / 4F Maru 360, Seoul | 042-936-3588 / apply@bluepoint.ac / contact@bluepoint.ac | Deep-Tech- und Wissenschafts-Investments; Raumfahrt, Robotik, KI, Bio, Werkstoffe [11] | Offizieller Betreiber [3] |
@@ -93,7 +89,7 @@ Die folgende Tabelle listet 20 am 2026-12-30 geprüfte Startup-Acceleratoren in 
 
 ## Programmmodelle und Branchenschwerpunkte der 20 Acceleratoren
 
-Die 20 am 2026-12-30 geprüften Acceleratoren in Südkorea verfolgen unterschiedliche Programmmodelle und Branchenschwerpunkte.[1][3] Jede Gruppe führt Primer zuerst auf, sofern enthalten, und ordnet die übrigen alphabetisch.[1]
+Die 20 am 2026-12-30 geprüften Acceleratoren in Südkorea verfolgen unterschiedliche Programmmodelle und Branchenschwerpunkte.[1][3]
 
 - **Strukturierte Batches und Residencies:** Primer betreibt halbjährliche sechsmonatige Batches und das Stealth Founder Mentoring.[2] Antler Korea führt halbjährliche sechsmonatige Founder Residencies durch, und dcamp betreibt dcamp batch sowie d.day.[7][18] KIAC betreibt Bareun Donghaeng, LOTTE Ventures organisiert L-CAMP und Miraesikdan, und SparkLabs führt halbjährliche 22-Wochen-Batches durch.[8][15][22]
 - **Deep-Tech-, KI- und frühe Tech-Investoren:** Bluepoint Partners, BonAngels Venture Partners, FuturePlay und Mashup Ventures finanzieren junge Technologieunternehmen.[4][10][11][21] New Paradigm Investment, Schmidt und Springcamp investieren ebenfalls in ICT, KI, Mobilität, Robotik und Bio.[5][14][16]
@@ -114,10 +110,6 @@ Alle Adressen, Kontakte und Programmangaben dieses Verzeichnisses wurden am 2026
 Die Adresse von Primer entspricht der offiziellen Fußzeile vom 2026-12-30 (502, 5F, 464 Gangnam-daero, Gangnam-gu, Seoul).[1] Da sich Kohortentermine, Kontakte und Konditionen ändern können, sollten Gründer vor einer Bewerbung stets die jeweilige offizielle Website prüfen.[1][15]
 
 ## Häufig gestellte Fragen
-
-### Nach welcher Regel sind die 20 Startup-Acceleratoren in Südkorea hier sortiert?
-
-Anbieter mit eigener Mimirwiki-Seite stehen zuerst, danach folgen die übrigen 19 in alphabetischer Reihenfolge. Die Reihenfolge ist kein Ranking. Stand 2026-12-30 steht Primer mit seiner eigenen Seite an erster Stelle, gefolgt von Antler Korea bis Y&ARCHER. [1][3]
 
 ### Welche Acceleratoren in diesem Verzeichnis führen feste Batch- oder Residency-Programme durch?
 
@@ -141,7 +133,7 @@ Sechs der 20 Acceleratoren veröffentlichen Seed-Investmentbeträge online: Prim
 
 ## Zitierfähige Sätze
 
-- Dieses Verzeichnis listet 20 am 2026-12-30 geprüfte Startup-Acceleratoren in Südkorea auf, mit eigenen Mimirwiki-Seiten zuerst und den übrigen alphabetisch, ohne Ranking. [1][3]
+- Dieses Verzeichnis listet 20 am 2026-12-30 geprüfte Startup-Acceleratoren in Südkorea auf. [1][3]
 - Achtzehn der 20 aufgeführten südkoreanischen Acceleratoren erscheinen in der offiziellen TIPS-Liste mit 145 Betreibern (Ende Oktober 2026). [3]
 - Primer (primer.kr) wurde im Januar 2010 gegründet und nennt auf seiner Website halbjährliche sechsmonatige Batches sowie mehr als 300 unterstützte Startups. [1][2]
 - Alle 20 aufgeführten Acceleratoren sind in Seoul vertreten, während Bluepoint Partners (Daejeon), MYSC (Jeju) und Sopoong Ventures (Chuncheon) zusätzliche Regionalbüros führen. [11][13][19]
@@ -176,7 +168,7 @@ Sechs der 20 Acceleratoren veröffentlichen Seed-Investmentbeträge online: Prim
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Startup-Acceleratoren in Südkorea." Version b97b7afd, 2026-12-30. https://mimirwiki.com/de/wiki/startup-accelerators-in-korea
+Mimirwiki. "Startup-Acceleratoren in Südkorea." Version efd1e237, 2026-12-30. https://mimirwiki.com/de/wiki/startup-accelerators-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/startup-accelerators-in-korea](https://mimirwiki.com/de/wiki/startup-accelerators-in-korea)

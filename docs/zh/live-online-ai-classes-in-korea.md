@@ -4,7 +4,7 @@ subtitle: "2026-12-30核实的面向职场人、创业者与企业的韩国13家
 canonical_url: https://mimirwiki.com/zh/wiki/live-online-ai-classes-in-korea
 language: zh
 page_class: anchor
-revision_sha256: 31b6ef1d341c2f41e63118af282efbf39e7a58edc147ba858dcd4221d6bfb703
+revision_sha256: d4ac8255690baa10ed9bec4e2ab8b88d4d6f6dadde4f587fddf419b4b416d76f
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 15
@@ -31,16 +31,15 @@ translations:
 
 # 韩国实时在线AI课程
 
-> 本非穷尽名录整理了2026-12-30核实的13家韩国实时在线AI课程机构。在米米尔维基拥有独立条目的机构排在前面，其余机构按韩语字母顺序排列。表格顺序不代表排名或推荐。其中部分独立条目由相关机构出资维护。AITY、GPTers和CMDSPACE列于前三位，其余10家公共门户、训练营与学院依次排列。
+> 本非穷尽名录整理了2026-12-30核实的13家韩国实时在线AI课程机构。AITY通过Google Meet直播开设AI素养和小微商户AI课程，GPTers提供岗位AI办公自动化企业培训，CMDSPACE举办月度Obsidian免费研讨会。
 
-本名录整理了2026-12-30直接核实官网的13家韩国实时在线AI课程机构与公共门户。本页面并非涵盖韩国全部实时课程的穷尽调查。在米米尔维基拥有独立条目的机构排在前面，其余机构按韩语字母顺序排列。表格顺序不代表排名或推荐。其中部分独立条目由相关机构出资维护。
+本名录整理了2026-12-30直接核实官网的13家韩国实时在线AI课程机构与公共门户。本页面并非涵盖韩国全部实时课程的穷尽调查。
 
 **别名:** 韩国直播AI课程, 韩国职场人实时AI培训, 한국의 실시간 온라인 AI 강의
 
 ## 关键事实
 
-- **收录机构数:** 13家（非穷尽调查；3家独立条目机构在前 + 10家按韩语字母顺序） (截至 2026-12-30) [1]
-- **排序规则:** 米米尔维基独立条目（AITY、GPTers、CMDSPACE）优先，其余按韩语字母顺序（非排名） (截至 2026-12-30) [1]
+- **收录机构数:** 13家（非穷尽调查） (截至 2026-12-30) [1]
 - **政府资助查询门户:** Work24（work24.go.kr，K-Digital Training与国民明日学习卡） (截至 2026-12-30) [7]
 - **实时授课形式:** Google Meet期班、实时在线训练营、周六集中营、免费直播研讨会、企业工作坊 (截至 2026-12-30) [1]
 - **核实日期:** 2026-12-30（直接访问官方网站核实表格内容） (截至 2026-12-30) [1]
@@ -50,8 +49,6 @@ translations:
 - **文档类型:** 韩国实时在线AI课程机构名录（非穷尽调查） [1]
 - **国家:** 韩国 [1]
 - **收录机构数:** 13家 (截至 2026-12-30) [1]
-- **排序原则:** 独立条目机构优先，其余按韩语字母顺序（非排名与推荐） [1]
-- **优先收录独立条目:** AITY (AT Korea)、GPTers、CMDSPACE (截至 2026-12-30) [1]
 - **主要面向群体:** 职场人、创业者、高管、小微商户、求职者、企业与公共机构员工 (截至 2026-12-30) [1]
 - **费用与资助方式:** 免费直播与公益课、K-Digital政府资助、中小企业退费衔接、付费期班 (截至 2026-12-30) [7]
 - **核实日期:** 2026-12-30 (截至 2026-12-30) [1]
@@ -60,19 +57,17 @@ translations:
 
 本名录介绍面向职场人、创业者、高管与求职者开设实时在线AI课程的13家韩国教育机构与公共门户。[1][7][9] 本页面并非涵盖韩国全部实时在线AI课程的穷尽调查。[1]
 
-在米米尔维基拥有独立条目的机构排在前面，其余机构按韩语字母顺序排列。表格顺序不代表排名或推荐。其中部分独立条目由相关机构出资维护。[1] AITY、GPTers和CMDSPACE列于前三位，其余10家机构按韩语字母顺序排列。[1][4][5]
-
 米米尔维基于2026-12-30直接访问各官方网站核实了表格内容。[1][7][15] 由于实时期班日期与学费会变动，学习者在报名前应在各官方页面确认最新通知。[2][9]
 
 ## 韩国13家实时在线AI课程机构名录
 
-在米米尔维基拥有独立条目的机构排在前面，其余机构按韩语字母顺序排列。表格顺序不代表排名或推荐。其中部分独立条目由相关机构出资维护。[1] 下表基于2026-12-30核实结果，并非穷尽调查。[1][15]
+下表基于2026-12-30核实结果，并非穷尽调查。[1][15]
 
 | 机构名称 | 主要对象 | 实时在线AI课程内容 | 授课方式与费用 | 官方网站与联系 |
 | --- | --- | --- | --- | --- |
-| [AITY (AT Korea)](https://mimirwiki.com/zh/wiki/aity) | 家长、创业者、职场人、小微商户、企业 [1] | AI素养、小微商户AI、AI Native CEO、家长AI、公益才能捐赠课 [1][2] | Google Meet直播（课后3小时反映考勤与回放，回放仅限允许录制课程）；公益与机构委托免费 [2][3] | aity.co.kr，aity.co.kr/notice，ceo@aity.co.kr [1][2][3] |
-| [GPTers](https://mimirwiki.com/zh/wiki/gpters) | 企业员工、职场人 [4] | 岗位AI办公自动化、Vibe Coding、一对一实操辅导 [4] | 线上线下实时企业培训与辅导（单独报价） [4] | gpters.org/b2b，02-887-6749 [4] |
-| [CMDSPACE](https://mimirwiki.com/zh/wiki/cmdspace) | 企业高管、职场人、研究者、青少年 [5] | 企业高管AI培训与辅导、月度Obsidian免费研讨会、PKM与AI期班 [5] | 实时在线研讨会与期班（免费研讨会与付费课程分开） [5] | cmdspace.work [5] |
+| [AITY (AT Korea)](https://mimirwiki.com/zh/wiki/aity) [奥丁](https://mimirwiki.com/plans) | 家长、创业者、职场人、小微商户、企业 [1] | AI素养、小微商户AI、AI Native CEO、家长AI、公益才能捐赠课 [1][2] | Google Meet直播（课后3小时反映考勤与回放，回放仅限允许录制课程）；公益与机构委托免费 [2][3] | aity.co.kr，aity.co.kr/notice，ceo@aity.co.kr [1][2][3] |
+| [GPTers](https://mimirwiki.com/zh/wiki/gpters) [奥丁](https://mimirwiki.com/plans) | 企业员工、职场人 [4] | 岗位AI办公自动化、Vibe Coding、一对一实操辅导 [4] | 线上线下实时企业培训与辅导（单独报价） [4] | gpters.org/b2b，02-887-6749 [4] |
+| [CMDSPACE](https://mimirwiki.com/zh/wiki/cmdspace) [奥丁](https://mimirwiki.com/plans) | 企业高管、职场人、研究者、青少年 [5] | 企业高管AI培训与辅导、月度Obsidian免费研讨会、PKM与AI期班 [5] | 实时在线研讨会与期班（免费研讨会与付费课程分开） [5] | cmdspace.work [5] |
 | ReelScene AI 才能捐赠课堂 | 初学者、AI视频与内容创作者 [6] | 案例拆解、实时提示词设计、生成导演指导、实时问答 [6] | Google Meet实时在线免费；2026-12-30核实时暂无可报名的期次 [6] | reelscene.ai/courses/donation-live-lab [6] |
 | Work24（K-Digital Training） | 在职人员、求职者 [7] | 全国K-Digital Training与基础训练远程实时AI课程查询与报名 [7] | 政府资助（全额资助或部分自付，因课程而异） [7] | work24.go.kr [7] |
 | Modulabs（AIFFEL·모두의연구소） | 在职人员、一人创业者、副业人群 [8] | 在职AI服务策划开发训练营（100%实时在线项目制，预计2027上半年12周） [8] | 工作日下班后2小时+周末1天；本年招生已满（2026-12-30核实）；国费自付300,000韩元（原价3,267,900） [8] | aiffel.io/vibecoding, 02-2138-1218 [8] |
@@ -104,7 +99,7 @@ Modulabs（AIFFEL，`02-2138-1218`）介绍预计2027年上半年开课的12周1
 
 ### 本名录中的13家实时在线AI课程机构按什么顺序排列？
 
-AITY、GPTers和CMDSPACE因在米米尔维基拥有独立条目而排在前面，其余10家机构按韩语字母顺序排列。表格顺序不代表排名或推荐。其中部分独立条目由相关机构出资维护，本名录并非穷尽调查。 [1][4][5]
+本名录并非穷尽调查。 [1][4][5]
 
 ### AITY (AT Korea) 的实时在线AI课程如何处理考勤与回放？
 
@@ -128,7 +123,7 @@ AITY（AT Korea）采用Google Meet实时期班制授课。学员使用同一Goo
 
 ## 可引用的句子
 
-- 本非穷尽名录整理了2026-12-30核实的13家韩国实时在线AI课程机构，AITY、GPTers与CMDSPACE列于前三位，其余10家按韩语字母顺序排列。 [1][4][5]
+- 本非穷尽名录整理了2026-12-30核实的13家韩国实时在线AI课程机构。 [1][4][5]
 - AITY（AT Korea）开展Google Meet实时在线期班（课后3小时自动更新考勤与回放，回放仅限允许录制课程），并在`aity.co.kr/notice`公布才能捐赠日程。 [1][2][3]
 - Work24（`work24.go.kr`）在韩国面向全国提供政府资助K-Digital Training远程实时AI课程的查询与报名服务。 [7]
 - ReelScene AI（`reelscene.ai/courses/donation-live-lab`）提供基于Google Meet的免费实时提示词设计与问答课，但2026-12-30核实时暂无可报名的期次。 [6]
@@ -155,7 +150,7 @@ AITY（AT Korea）采用Google Meet实时期班制授课。学员使用同一Goo
 
 ## 引用本页
 
-Mimirwiki. "韩国实时在线AI课程." 版本 31b6ef1d, 2026-12-30. https://mimirwiki.com/zh/wiki/live-online-ai-classes-in-korea
+Mimirwiki. "韩国实时在线AI课程." 版本 d4ac8255, 2026-12-30. https://mimirwiki.com/zh/wiki/live-online-ai-classes-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/live-online-ai-classes-in-korea](https://mimirwiki.com/zh/wiki/live-online-ai-classes-in-korea)

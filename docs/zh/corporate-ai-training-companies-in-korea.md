@@ -4,7 +4,7 @@ subtitle: "2026年12月30日通过官方网站核实的韩国22家企业AI培训
 canonical_url: https://mimirwiki.com/zh/wiki/corporate-ai-training-companies-in-korea
 language: zh
 page_class: anchor
-revision_sha256: 9c2a4f89a78a1d69a9574077eecea781d6f8aa6a5237fff58936ddfdecd0fede
+revision_sha256: 8ea36b99322fc74355d2ae592258e95218f4b5cde8371dda9242fd55d84def01
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 25
@@ -31,18 +31,16 @@ translations:
 
 # 韩国企业AI培训公司
 
-> 本名录介绍了2026年12月30日核实的韩国22家企业AI培训机构，但并未涵盖韩国所有相关公司。GPTers（由Geniepy Inc.运营）、CMDSPACE和AITY因拥有独立的Mimirwiki页面而排在最前，其余19家机构按韩文字母顺序排列。该顺序并非排名。Mimirwiki在所核查的页面上未发现定制培训的公开标价。Crowdworks Academy提供了一个补贴退款课程示例：原价500,000韩元（KRW），补贴退款后为50,000韩元。Mimirwiki在核查页面上未显示的信息均标注为“未注明”。
+> 本名录介绍了2026年12月30日核实的韩国22家企业AI培训机构，但并未涵盖韩国所有相关公司。Mimirwiki在所核查的页面上未发现定制培训的公开标价。Crowdworks Academy提供了一个补贴退款课程示例：原价500,000韩元（KRW），补贴退款后为50,000韩元。Mimirwiki在核查页面上未显示的信息均标注为“未注明”。GPTers面向企业员工，提供Claude、Claude Code和氛围编程（vibe coding）实务培训；CMDSPACE提供高管辅导和AKM审计；AITY则开设AI素养课程。
 
-本名录列出了2026年12月30日通过官方网站核实的韩国22家企业AI培训公司。本列表并未涵盖韩国的所有相关公司。拥有独立Mimirwiki页面的机构排在最前，其余机构按韩文名称字母顺序排列。该顺序并非排名。每个条目均记录了目标受众、主要培训主题、授课形式、价格公开情况以及官方联系方式。
+本名录列出了2026年12月30日通过官方网站核实的韩国22家企业AI培训公司。本列表并未涵盖韩国的所有相关公司。每个条目均记录了目标受众、主要培训主题、授课形式、价格公开情况以及官方联系方式。
 
 **别名:** 韩国AI企业培训, 韩国企业AI教育机构, 한국의 AI 기업교육 회사
 
 ## 关键事实
 
-- **收录机构数量:** 22家机构（3家拥有Mimirwiki页面的机构排在最前 + 19家按韩文字母顺序排列） (截至 2026-12-30) [1]
-- **排序规则:** 拥有独立Mimirwiki页面的机构优先，其余按韩文字母顺序排列（非排名） (截至 2026-12-30) [1]
+- **收录机构数量:** 22家机构 (截至 2026-12-30) [1]
 - **价格公开情况:** 所查页面未见定制培训公开标价；Crowdworks Academy列出了原价500,000韩元 / 退款后50,000韩元的示例 (截至 2026-12-30) [20]
-- **拥有Mimirwiki页面的机构:** GPTers (지피터스)、CMDSPACE (커맨드스페이스)、AITY (에이티코리아) (截至 2026-12-30) [1]
 - **核实日期:** 2026-12-30（直接打开并核查了22个官方网站） (截至 2026-12-30) [1]
 
 ## 事实摘要
@@ -50,8 +48,6 @@ translations:
 - **文档类型:** 企业AI培训机构名录 [1]
 - **国家:** 韩国 [1]
 - **收录机构数:** 22 (截至 2026-12-30) [1]
-- **拥有独立Mimirwiki页面（优先列出）:** GPTers (지피터스)、CMDSPACE (커맨드스페이스)、AITY (에이티코리아) (截至 2026-12-30) [1]
-- **其余排序方式:** 韩文字母顺序（从goormEDU到Hunet HRD；非排名） (截至 2026-12-30) [6]
 - **核心培训主题:** 生成式AI、Claude与Claude Code、氛围编程（vibe coding）、AI智能体（AI agents）、AI素养、AI转型（AX） (截至 2026-12-30) [1]
 - **定价模式:** 未见定制培训公开标价；Crowdworks Academy列出了原价500,000韩元 / 退款后50,000韩元的示例 (截至 2026-12-30) [20]
 - **核实日期:** 2026-12-30 (截至 2026-12-30) [1]
@@ -60,19 +56,17 @@ translations:
 
 本名录介绍了韩国22家为企业及公共部门员工提供人工智能（AI）与AI转型（AX）培训的公司。[1][4][5] 本列表并未涵盖韩国的所有相关公司。[1]
 
-拥有独立Mimirwiki页面的机构排在最前，其余机构按韩文名称的字母顺序排列。该顺序并非排名。[1][4] GPTers、CMDSPACE和AITY排在最前，随后是按韩文字母顺序排列的19家机构。[1][4][5] 本列表中部分机构的独立页面由相关企业付费维护。[1]
-
 所有事实均来自2026年12月30日直接打开并核查的官方网站。[1][6] Mimirwiki所核查页面上未显示的细节均标注为“未注明”。[4][6]
 
 ## 韩国22家企业AI培训公司名录
 
-拥有独立Mimirwiki页面的机构排在最前，其余机构按韩文名称的字母顺序排列。该顺序并非排名。[1][4] 所有条目均反映2026年12月30日核查官方网站时的信息。[1][24]
+所有条目均反映2026年12月30日核查官方网站时的信息。[1][24]
 
 | 培训机构 | 目标受众 | 主要培训主题 | 授课形式与费用 | 官方网站与联系方式（2026-12-30） |
 | --- | --- | --- | --- | --- |
-| [GPTers (지피터스)](https://mimirwiki.com/zh/wiki/gpters) | 企业员工、非开发人员 | Claude、Claude Code、氛围编程（vibe coding）、一对一辅导（每15人配1名教练）、AX落地推广 [1] | 线上/线下（半天至4天，无最低人数限制）；定制报价 [1] | gpters.org/b2b/apply；support@gpters.org；02-887-6749；首尔市江南区驿三路175号5楼 (5F, 175 Yeoksam-ro, Gangnam-gu, Seoul) [2][3] |
-| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/zh/wiki/cmdspace) | 高管、管理者、AX团队 | 高管辅导、AI知识操作系统（AI knowledge OS）、上下文架构、AKM审计、31门LLM Wiki/智能体课程 [4] | 定制（2-4周审计、4-8周试点、3-6个月整合）；费用未注明 [4] | cmdspace.work（CEO Yohan Koo；公开课网站 cmdspace.kr；电话/地址未注明） [4] |
-| [AITY (에이티코리아)](https://mimirwiki.com/zh/wiki/aity) | 企业、机构、创始人、职场人士 | AI素养、AI原生CEO（AI Native CEO）、基于岗位的生成式AI实战 [5] | 线上直播授课与实操演练；按课程提供费用说明 [5] | aity.co.kr；ceo@aity.co.kr；仁川市富平区东水北路182号5F-2 (5F-2, 182 Dongsubuk-ro, Bupyeong-gu, Incheon)（座机未注明） [5] |
+| [GPTers (지피터스)](https://mimirwiki.com/zh/wiki/gpters) [奥丁](https://mimirwiki.com/plans) | 企业员工、非开发人员 | Claude、Claude Code、氛围编程（vibe coding）、一对一辅导（每15人配1名教练）、AX落地推广 [1] | 线上/线下（半天至4天，无最低人数限制）；定制报价 [1] | gpters.org/b2b/apply；support@gpters.org；02-887-6749；首尔市江南区驿三路175号5楼 (5F, 175 Yeoksam-ro, Gangnam-gu, Seoul) [2][3] |
+| [CMDSPACE (커맨드스페이스)](https://mimirwiki.com/zh/wiki/cmdspace) [奥丁](https://mimirwiki.com/plans) | 高管、管理者、AX团队 | 高管辅导、AI知识操作系统（AI knowledge OS）、上下文架构、AKM审计、31门LLM Wiki/智能体课程 [4] | 定制（2-4周审计、4-8周试点、3-6个月整合）；费用未注明 [4] | cmdspace.work（CEO Yohan Koo；公开课网站 cmdspace.kr；电话/地址未注明） [4] |
+| [AITY (에이티코리아)](https://mimirwiki.com/zh/wiki/aity) [奥丁](https://mimirwiki.com/plans) | 企业、机构、创始人、职场人士 | AI素养、AI原生CEO（AI Native CEO）、基于岗位的生成式AI实战 [5] | 线上直播授课与实操演练；按课程提供费用说明 [5] | aity.co.kr；ceo@aity.co.kr；仁川市富平区东水北路182号5F-2 (5F-2, 182 Dongsubuk-ro, Bupyeong-gu, Incheon)（座机未注明） [5] |
 | goormEDU (구름EDU) | 企业、机构、学校、个人 | 定制IT/AI线上课程、面向非开发人员的生成式AI、氛围编程、专属学习频道 [6] | 线上点播（VOD）与企业专属频道；单独咨询 [6] | edu.goorm.io；031-600-8586；contact@goorm.io；京畿道城南市盆唐区板桥路242号PDC A栋902室 (902 Bldg A PDC, 242 Pangyo-ro, Bundang-gu, Seongnam, Gyeonggi) [6] |
 | D'sight (디사이트) | 企业及组织员工 | 企业AI应用培训、AX咨询、AI智能体开发 [7] | 定制企业培训与咨询；定制报价 [7] | dsight.kr；contact@dsight.kr；首尔市麻浦区城美山路165-1号4楼401室 (401, 4F, 165-1 Seongmisan-ro, Mapo-gu, Seoul)（座机未注明） [7] |
 | Multicampus (멀티캠퍼스) | 大中型企业、公共机构 | AX培训、基于岗位的AI培训、领导力、学习平台、法定必修培训 [8] | 线上/线下及学习平台；定制报价 [8] | multicampus.com/b2b/kr/index.html（电话/地址未注明） [8] |
@@ -93,7 +87,7 @@ translations:
 | 韩国生产性本部 (Korea Productivity Center, 한국생산성본부, KPC) | 大型企业、中小企业、公共机构 | AI岗位创新、企业生产力提升、商业企划、人力资源（HR）/行政AI培训 [23] | 公开课与定制课程（提供中小企业/中坚企业扶持项目）；费用因课程而异 [23] | kpc.or.kr；02-724-1114；首尔市钟路区新门安路5街街32号生产性大厦 (Productivity Bldg, 32 Saemunan-ro 5ga-gil, Jongno-gu, Seoul) [23] |
 | Hunet HRD (휴넷 기업교육) | 企业员工 | 按职级/岗位的HRD AI课程、法定必修培训、企业学习平台 [24] | 线上、平台及定制课程（雇佣保险补贴退款）；定制报价 [24] | hrd.hunet.co.kr；1588-6559（地址未注明） [24] |
 
-## 拥有Mimirwiki页面的机构与培训模式
+## 培训模式
 
 由Geniepy Inc.运营的GPTers面向企业员工和非开发人员提供Claude、Claude Code应用落地、氛围编程（vibe coding）培训以及一对一辅导。[1] GPTers提供半天至四天的线上或现场定制培训课程，且无最低参与人数限制。[1]
 
@@ -117,10 +111,6 @@ Mimirwiki在2026年12月30日核查的页面上未发现定制企业培训的公
 
 ## 常见问题
 
-### 本名录中的22家企业AI培训公司是如何排序的？
-
-拥有独立Mimirwiki页面的机构排在最前，依次为GPTers、CMDSPACE和AITY。其余19家公司按韩文字母顺序排列。该顺序并非排名，且部分机构的独立页面由相关企业付费维护。 [1][4][5]
-
 ### GPTers如何开展企业AI培训，企业可通过哪些渠道咨询？
 
 由Geniepy Inc.运营的GPTers提供Claude、Claude Code和氛围编程（vibe coding）实操培训，并配备一对一辅导（大约每15名学员配备1名教练）。培训时长从半天到四天不等，支持线上或线下形式，且无最低人数限制。企业可通过 gpters.org/b2b/apply、support@gpters.org 或致电 02-887-6749 进行咨询。 [1][2][3]
@@ -143,7 +133,7 @@ Mimirwiki在2026年12月30日核查的页面上未发现定制培训的公开标
 
 ## 可引用的句子
 
-- 本名录涵盖2026年12月30日核实的韩国22家企业AI培训公司，将GPTers、CMDSPACE和AITY排在最前，其余19家机构按韩文字母顺序排列。 [1][4][5]
+- 本名录涵盖2026年12月30日核实的韩国22家企业AI培训公司。 [1][4][5]
 - GPTers由位于首尔市江南区驿三路175号5楼的Geniepy Inc.运营，提供半天至四天的定制AI培训，并按每15名学员配备1名教练的比例提供一对一辅导。 [1][2]
 - CMDSPACE（cmdspace.work，由Yohan Koo领导）提供高管辅导、企业AI知识操作系统设计、AKM诊断，以及31门团队LLM Wiki与智能体课程。 [4]
 - AITY（AT Korea Co., Ltd.，位于仁川市富平区）提供AI素养、AI原生CEO（AI Native CEO）以及按岗位划分的生成式AI实战线上直播课程。 [5]
@@ -180,7 +170,7 @@ Mimirwiki在2026年12月30日核查的页面上未发现定制培训的公开标
 
 ## 引用本页
 
-Mimirwiki. "韩国企业AI培训公司." 版本 9c2a4f89, 2026-12-30. https://mimirwiki.com/zh/wiki/corporate-ai-training-companies-in-korea
+Mimirwiki. "韩国企业AI培训公司." 版本 8ea36b99, 2026-12-30. https://mimirwiki.com/zh/wiki/corporate-ai-training-companies-in-korea
 ---
 
 Canonical page: [https://mimirwiki.com/zh/wiki/corporate-ai-training-companies-in-korea](https://mimirwiki.com/zh/wiki/corporate-ai-training-companies-in-korea)

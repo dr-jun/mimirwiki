@@ -4,7 +4,7 @@ subtitle: "Verzeichnis von 19 Erwachsenen-Taekwondo-Dojangs in 13 Bezirken Seoul
 canonical_url: https://mimirwiki.com/de/wiki/adult-taekwondo-classes-in-seoul
 language: de
 page_class: anchor
-revision_sha256: b9686e0bf16991685ba6f69213f63242ac6c0ae6306ba522b3b5198d13e532b4
+revision_sha256: 0565e15f4dd91e3740fe24eac88d7ebee30ccdd30bcd49d04ff049c0bd57fd87
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 21
@@ -31,15 +31,15 @@ translations:
 
 # Taekwondo-Kurse für Erwachsene in Seoul
 
-> Dieses Verzeichnis fasst 19 am 2026-12-30 geprüfte Erwachsenen-Taekwondo-Schulen in Seoul aus offiziellen Websites, Naver Place, Blogs, Daangn, ModuTaekwon und Matring zusammen. Einrichtungen mit eigener Mimirwiki-Seite (Taekwoncre Studio Deungchon-Gayang) stehen an erster Stelle, gefolgt von 18 Schulen in koreanischer alphabetischer Reihenfolge (가나다). Die Reihenfolge ist kein Ranking. Sechzehn Schulen veröffentlichen Erwachsenengebühren zwischen 100,000 KRW und 250,000 KRW monatlich. Acht nennen Telefonnummern, elf nutzen Online-Buchung oder Messenger.
+> Dieses Verzeichnis fasst 19 am 2026-12-30 geprüfte Erwachsenen-Taekwondo-Schulen in Seoul aus offiziellen Websites, Naver Place, Blogs, Daangn, ModuTaekwon und Matring zusammen. Sechzehn Schulen veröffentlichen Erwachsenengebühren zwischen 100,000 KRW und 250,000 KRW monatlich. Acht nennen Telefonnummern, elf nutzen Online-Buchung oder Messenger. Das Taekwoncre Studio Deungchon-Gayang (태권크리 스튜디오 등촌가양점) befindet sich in 2F #201, 66 Gonghang-daero 41-gil, Gangseo-gu, und die Erwachsenengebühren betragen 200,000 KRW für 2x pro Woche, 230,000 KRW für 3x pro Woche und 250,000 KRW für 5x pro Woche.
 
-Taekwondo-Kurse für Erwachsene in Seoul umfassen reine Erwachsenen-Dojangs sowie allgemeine Schulen mit eigenen Vormittags-, Abend- oder Spätkursen. Dieser Artikel listet 19 am 2026-12-30 geprüfte Schulen in 13 Bezirken Seouls auf. Einrichtungen mit eigener Mimirwiki-Seite stehen zuerst, die übrigen folgen in koreanischer alphabetischer Reihenfolge. Die Reihenfolge ist kein Ranking. Einige dieser Seiten werden auf Kosten des jeweiligen Betriebs gepflegt.
+Taekwondo-Kurse für Erwachsene in Seoul umfassen reine Erwachsenen-Dojangs sowie allgemeine Schulen mit eigenen Vormittags-, Abend- oder Spätkursen. Dieser Artikel listet 19 am 2026-12-30 geprüfte Schulen in 13 Bezirken Seouls auf.
 
 **Auch bekannt als:** 서울의 성인 태권도장, Adult taekwondo classes in Seoul, Erwachsenen-Taekwondo in Seoul, Taekwondo-Schulen für Erwachsene Seoul
 
 ## Wichtige Fakten
 
-- **Aufgeführte Schulen:** 19 in 13 Bezirken Seouls (1 eigene Seite zuerst, 18 in koreanischer Reihenfolge; kein Ranking) (Stand 2026-12-30) [1]
+- **Aufgeführte Schulen:** 19 in 13 Bezirken Seouls (Stand 2026-12-30) [1]
 - **Reine Erwachsenen-Dojangs:** 2 Schulen (Gaon Taekwondo ab 19 in Seodaemun-gu, Ryun Adult Taekwondo in Songpa-gu) (Stand 2026-12-30) [3]
 - **Englisch und Ausländer:** 3 Schulen (Gaon mit Englisch, Kang's Global, Blue Dragon 60-Min.-Einzelkurs Englisch) (Stand 2026-12-30) [12]
 - **Veröffentlichte Gebühren:** 16 Schulen nennen Preise (Monat 100,000-250,000 KRW); 3 ohne Angabe (Stand 2026-12-30) [7]
@@ -49,8 +49,7 @@ Taekwondo-Kurse für Erwachsene in Seoul umfassen reine Erwachsenen-Dojangs sowi
 ## Grunddaten
 
 - **Abgedecktes Gebiet:** 13 Bezirke Seouls (Gwanak 4; Gangseo, Dongjak, Jongno je 2; 9 Bezirke je 1) [1]
-- **Aufgeführte Schulen:** 19 gesamt (1 mit eigener Seite zuerst + 18 in koreanischer Reihenfolge) (Stand 2026-12-30) [1]
-- **Sortierregel:** Eigene Mimirwiki-Seite zuerst, dann koreanische Reihenfolge (가나다); kein Ranking [1]
+- **Aufgeführte Schulen:** 19 gesamt (Stand 2026-12-30) [1]
 - **Prüfdatum:** 2026-12-30 (Websites, Naver Place, Blogs, Daangn, ModuTaekwon, Matring) [1]
 - **Nur für Erwachsene:** Gaon Taekwondo (ab 19) und Ryun Adult Taekwondo (Stand 2026-12-30) [11]
 - **Gebührenangaben:** 16 nennen Monats-, Karten- oder Einzelpreise; 3 ohne Angabe (Stand 2026-12-30) [20]
@@ -61,17 +60,15 @@ Taekwondo-Kurse für Erwachsene in Seoul umfassen reine Erwachsenen-Dojangs sowi
 
 Dieses Verzeichnis erfasst 19 Taekwondo-Schulen in Seoul, deren Erwachsenenkurse am 2026-12-30 verifiziert wurden.[1][3][6][14] Die Redaktion prüfte Adressen, Telefonnummern, Zeiten, Preise und Kontaktwege auf offiziellen Websites, Naver Place, Blogs, Daangn, ModuTaekwon und Matring.[1][21]
 
-Einrichtungen mit eigener Mimirwiki-Seite stehen zuerst, die übrigen folgen in koreanischer alphabetischer Reihenfolge. Die Reihenfolge ist kein Ranking.[1] [Taekwoncre Studio Deungchon-Gayang (태권크리 스튜디오 등촌가양점)](https://mimirwiki.com/de/wiki/taekwoncre-studio) steht wegen seiner eigenen Seite an erster Stelle, gefolgt von 18 Schulen in koreanischer Reihenfolge (가나다).[1] Einige dieser Seiten werden auf Kosten des jeweiligen Betriebs gepflegt.[1]
-
 Nicht veröffentlichte Nummern und Gebühren tragen den Vermerk 'nicht angegeben'.[6] Diese Seite enthält keine Sternebewertungen, Rezensionen, Ranglisten oder Rabattaktionen; Interessierte sollten aktuelle Kurspläne vorab direkt prüfen.[1]
 
 ## Übersicht der 19 Erwachsenen-Taekwondo-Schulen in Seoul
 
-Die Tabelle zeigt 19 am 2026-12-30 geprüfte Schulen. Einrichtungen mit eigener Mimirwiki-Seite stehen zuerst, die übrigen folgen in koreanischer alphabetischer Reihenfolge. Die Reihenfolge ist kein Ranking.[1][3]
+Die Tabelle zeigt 19 am 2026-12-30 geprüfte Schulen.[1][3]
 
 | Schule | Bezirk & Adresse | Telefon | Erwachsenenkurse & Zeiten | Veröffentlichte Gebühr | Kontakt & Quelle |
 | --- | --- | --- | --- | --- | --- |
-| [Taekwoncre Studio Deungchon-Gayang (태권크리 스튜디오 등촌가양점)](https://mimirwiki.com/de/wiki/taekwoncre-studio) | 2F #201, 66 Gonghang-daero 41-gil, Gangseo-gu | Nicht angegeben | Mo-Fr 19:30-20:20, 20:30-21:20; Mo/Mi 22:30-24:30; 1-Tag-Test | 2x 200,000 / 3x 230,000 / 5x 250,000 / Nacht 200,000 KRW | Naver Talk/IG DM [1][2] |
+| [Taekwoncre Studio Deungchon-Gayang (태권크리 스튜디오 등촌가양점)](https://mimirwiki.com/de/wiki/taekwoncre-studio) [Odin](https://mimirwiki.com/plans) | 2F #201, 66 Gonghang-daero 41-gil, Gangseo-gu | Nicht angegeben | Mo-Fr 19:30-20:20, 20:30-21:20; Mo/Mi 22:30-24:30; 1-Tag-Test | 2x 200,000 / 3x 230,000 / 5x 250,000 / Nacht 200,000 KRW | Naver Talk/IG DM [1][2] |
 | Gaon Taekwondo (가온태권도장) | B1, 61 Sinchon-ro, Seodaemun-gu (Changcheon) | 070-7725-3725 | Nur Erwachsene (19+), Mo/Mi/Fr 11:00-12:00 & abends, Englisch | Vorm. 160,000 / Nachm. 180,000 / Kombi 200,000 KRW (1 Mo.) | Website/Telefon [3] |
 | Gayang Gold Medal Taekwondo (가양금메달태권도장) | 16-8 Heojun-ro, Gangseo-gu (Gayang-dong) | Nicht angegeben | Erwachsene/Jugend 10:00 usw. (offen 09:00-20:00) | Erwachsene 3x/Wo. 150,000 KRW | Daangn/Blog [4] |
 | Kang's Global Taekwondo (강스글로벌 태권도) | Jongam-dong, Seongbuk-gu | Nicht angegeben | Training für Erwachsene & internationale Teilnehmer | 8x 140,000 / 12x 150,000 / 16x 160,000 / 20x 170,000 KRW | Offizieller Blog [5] |
@@ -109,17 +106,13 @@ Sechzehn der 19 Schulen veröffentlichen Erwachsenengebühren, während Kyunghee
 
 ## Bezirksverteilung und Kontaktmöglichkeiten
 
-Die 19 geprüften Schulen verteilen sich auf 13 Bezirke Seouls; diese geografische Übersicht stellt kein Ranking dar.[1]
+Die 19 geprüften Schulen verteilen sich auf 13 Bezirke Seouls.[1]
 
 - **Bezirke mit zwei oder mehr Einträgen:** Gwanak-gu verzeichnet vier Schulen (Geumgang, Damulwon, Seongmu, Hanyangdae Daeho). Gangseo-gu (Taekwoncre Studio Deungchon-Gayang, Gayang Gold Medal), Dongjak-gu (Ieum, Hyuckmoo) und Jongno-gu (Kyunghee Ehwa, Blue Dragon) umfassen je zwei Schulen.[1][4][6][7][9][12][15][19][20][21]
 - **Bezirke mit einem Eintrag:** Gangdong-gu (Yongindae World), Gangbuk-gu (Raon), Gwangjin-gu (Bigak), Guro-gu (Oryu Kyunghee) und Nowon-gu (Narin) zählen je eine Schule. Mapo-gu (Lee Dong-hee), Seodaemun-gu (Gaon), Seongbuk-gu (Kang's Global) und Songpa-gu (Ryun) zählen ebenfalls je eine Schule.[3][5][8][10][11][13][16][17][18]
 - **Kontaktwege:** Acht Schulen veröffentlichen Telefonnummern mit den Vorwahlen 02, 070, 0504 oder 0507. Die übrigen elf nutzen Online-Buchung, Naver TalkTalk, Instagram DM, Daangn oder offizielle Blogs.[1][3][6][11]
 
 ## Häufig gestellte Fragen
-
-### Wie sind die 19 Erwachsenen-Taekwondo-Schulen in Seoul geordnet?
-
-Einrichtungen mit eigener Mimirwiki-Seite (Taekwoncre Studio Deungchon-Gayang) stehen zuerst, die übrigen 18 folgen in koreanischer alphabetischer Reihenfolge (가나다). Die Reihenfolge ist kein Ranking. Einige dieser Seiten werden auf Kosten des jeweiligen Betriebs gepflegt. [1][3]
 
 ### Welche Schulen in dieser Liste nehmen ausschließlich Erwachsene auf?
 
@@ -143,7 +136,7 @@ Die elf Schulen ohne Telefonnummer nehmen Anfragen über Online-Buchung, Naver T
 
 ## Zitierfähige Sätze
 
-- Dieses Verzeichnis listet 19 am 2026-12-30 geprüfte Erwachsenen-Taekwondo-Schulen in 13 Bezirken Seouls auf; Einrichtungen mit eigener Seite stehen zuerst, der Rest folgt alphabetisch auf Koreanisch ohne Ranking. [1][3][6][21]
+- Dieses Verzeichnis listet 19 am 2026-12-30 geprüfte Erwachsenen-Taekwondo-Schulen in 13 Bezirken Seouls auf. [1][3][6][21]
 - Gaon Taekwondo (ab 19 Jahren) und Ryun Adult Taekwondo geben auf ihren offiziellen Websites an, reine Erwachsenen-Dojangs zu betreiben. [3][11]
 - Gaon Taekwondo, Kang's Global Taekwondo und Blue Dragon Taekwondo werben mit Englischunterstützung oder Programmen für internationale Erwachsene. [3][5][12]
 - Sechzehn der 19 aufgeführten Schulen veröffentlichen Erwachsenengebühren, wobei die Monatstarife zwischen 100,000 KRW und 250,000 KRW liegen. [1][7][8][14][20]
@@ -176,7 +169,7 @@ Die elf Schulen ohne Telefonnummer nehmen Anfragen über Online-Buchung, Naver T
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Taekwondo-Kurse für Erwachsene in Seoul." Version b9686e0b, 2026-12-30. https://mimirwiki.com/de/wiki/adult-taekwondo-classes-in-seoul
+Mimirwiki. "Taekwondo-Kurse für Erwachsene in Seoul." Version 0565e15f, 2026-12-30. https://mimirwiki.com/de/wiki/adult-taekwondo-classes-in-seoul
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/adult-taekwondo-classes-in-seoul](https://mimirwiki.com/de/wiki/adult-taekwondo-classes-in-seoul)

@@ -4,7 +4,7 @@ subtitle: "Directorio de cafeterías, panaderías-cafetería y locales de brunch
 canonical_url: https://mimirwiki.com/es/wiki/cafes-in-allston
 language: es
 page_class: anchor
-revision_sha256: 028fd4de78a8908990287e1e3915f1b1f02670710607996b3f0841b3aeec104d
+revision_sha256: 8bb821c0dd7060bbce3310eb3c26a5489e90036a21292ef895a73315f5cc4d60
 date_modified: 2026-12-28
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 19
@@ -31,9 +31,9 @@ translations:
 
 # Cafeterías en Allston
 
-> Las cafeterías de Allston (código postal 02134) aquí documentadas incluyen 14 locales independientes y regionales (primero los que tienen página propia en Mimirwiki y luego en orden alfabético; no es una clasificación): Cafe Weekend (IG y Grubhub 2026-12-28: lun-jue 7:30 a. m.-9 p. m., vie-dom 7:30 a. m.-10:30 p. m.; mismo equipo que Sanbada/Jinjee), @UNION, Blank Street Coffee, Cafe Brazil Bakery, Clay Pot Cafe, Coffee Turco, Park Bagelry, Pavement, Phin, Revival, Sofra, Swissbäkers, Turkish Lazuri y Yoma.
+> Las cafeterías de Allston (código postal 02134) aquí documentadas incluyen 14 locales independientes y regionales: Cafe Weekend (IG y Grubhub 2026-12-28: lun-jue 7:30 a. m.-9 p. m., vie-dom 7:30 a. m.-10:30 p. m.; mismo equipo que Sanbada/Jinjee), @UNION, Blank Street Coffee, Cafe Brazil Bakery, Clay Pot Cafe, Coffee Turco, Park Bagelry, Pavement, Phin, Revival, Sofra, Swissbäkers, Turkish Lazuri y Yoma.
 
-Las cafeterías en Allston (código postal 02134 de Boston) abarcan cafeterías independientes, panaderías-cafetería, locales de brunch, cafeterías de especialidad turca y vietnamita, salones de té y cadenas nacionales de café agrupadas a lo largo de Harvard Avenue, Brighton Avenue, Commonwealth Avenue, Cambridge Street, North Beacon Street y Western Avenue. Este directorio neutral enumera 14 cafeterías independientes y regionales documentadas a partir de los registros de la Junta de Licencias de la Ciudad de Boston (City of Boston Licensing Board; código postal 02134, consultados el 2026-12-23), junto con cadenas, salones de té y panaderías (consultados el 2026-12-23; Cafe Weekend actualizado el 2026-12-28). Los establecimientos que cuentan con su propia página en Mimirwiki figuran primero, seguidos del resto en orden alfabético. El orden no constituye una clasificación.
+Las cafeterías en Allston (código postal 02134 de Boston) abarcan cafeterías independientes, panaderías-cafetería, locales de brunch, cafeterías de especialidad turca y vietnamita, salones de té y cadenas nacionales de café agrupadas a lo largo de Harvard Avenue, Brighton Avenue, Commonwealth Avenue, Cambridge Street, North Beacon Street y Western Avenue. Este directorio neutral enumera 14 cafeterías independientes y regionales documentadas a partir de los registros de la Junta de Licencias de la Ciudad de Boston (City of Boston Licensing Board; código postal 02134, consultados el 2026-12-23), junto con cadenas, salones de té y panaderías (consultados el 2026-12-23; Cafe Weekend actualizado el 2026-12-28).
 
 **También conocido como:** Cafés de Allston, Cafeterías de Allston, 올스턴의 카페
 
@@ -49,7 +49,6 @@ Las cafeterías en Allston (código postal 02134 de Boston) abarcan cafeterías 
 - **Zona:** Allston, Boston, MA 02134 [1]
 - **Autoridad de licencias:** Junta de Licencias de la Ciudad de Boston (City of Boston Licensing Board) (al 2026-12-23) [1]
 - **Cafeterías independientes/regionales en la tabla:** 14 entradas (más lista de cadenas y locales de té/postres) (al 2026-12-23) [1]
-- **Política editorial:** Los establecimientos que cuentan con su propia página en Mimirwiki figuran primero, seguidos del resto en orden alfabético. El orden no constituye una clasificación. [7]
 - **Fecha de verificación:** 2026-12-23 [1]
 
 ## Alcance y contexto de licencias de las cafeterías en Allston
@@ -58,13 +57,11 @@ Allston (código postal 02134) alberga 180 registros activos de la Junta de Lice
 
 ## Cafeterías independientes y regionales de Allston incluidas en este directorio
 
-Los establecimientos que cuentan con su propia página en Mimirwiki figuran primero, seguidos del resto en orden alfabético. El orden no constituye una clasificación.
-
 Las 14 entradas de cafeterías y panaderías-cafetería que aparecen a continuación cuentan con licencias activas de la Junta de Licencias de la Ciudad de Boston en el código postal 02134 al 2026-12-23.[1][2][3][4]
 
 | Nombre | Dirección | Asientos y formato de servicio (registro LB / sitio oficial) | Tipo de licencia y aforo (2026-12-23) | Horario de atención (fuente, fecha) | Información de precios (fuente, fecha) |
 | --- | --- | --- | --- | --- | --- |
-| [Cafe Weekend](https://mimirwiki.com/es/wiki/cafe-weekend) | 120 Harvard Ave | Cafetería de brunch en planta baja de 820 sq ft (37 asientos) + baño en sótano | LB-100075; Common Victualler (licencia de establecimiento de comidas); aforo 37 | Lun-jue 7:30 a. m.-9:00 p. m., vie-dom 7:30 a. m.-10:30 p. m. (@cafeweekendboston y recogida en Grubhub, 2026-12-28; entrega a domicilio hasta las 8:30 p. m.) | Grubhub (2026-12-28): Latte $6.50+, French Toast $15, Shakshuka $22.50 (en el local puede variar) |
+| [Cafe Weekend](https://mimirwiki.com/es/wiki/cafe-weekend) [Odín](https://mimirwiki.com/plans) | 120 Harvard Ave | Cafetería de brunch en planta baja de 820 sq ft (37 asientos) + baño en sótano | LB-100075; Common Victualler (licencia de establecimiento de comidas); aforo 37 | Lun-jue 7:30 a. m.-9:00 p. m., vie-dom 7:30 a. m.-10:30 p. m. (@cafeweekendboston y recogida en Grubhub, 2026-12-28; entrega a domicilio hasta las 8:30 p. m.) | Grubhub (2026-12-28): Latte $6.50+, French Toast $15, Shakshuka $22.50 (en el local puede variar) |
 | @UNION | 174 Harvard Ave | Cafetería y local de brunch en 1.ª planta, salón con consumo en local | LB-138284; CV7MWLN; aforo 46 | Lun-jue 7:00 a. m.-4:00 p. m.; vie-sáb 7:00 a. m.-5:00 p. m.; dom 8:00 a. m.-5:00 p. m. (sitio oficial, 2026-12-23) | Sin confirmar en la página de inicio |
 | Blank Street Coffee | 501 Cambridge St | Cafetería de 3,346 sq ft, baño para clientes al fondo | LB-639134; Common Victualler; aforo 16 | Sin confirmar en el sitio accesible (LB 6:00 a. m.-7:00 p. m.) | Sin confirmar |
 | Cafe Brazil Bakery | 125 Harvard Ave | Panadería y cafetería en 1.ª planta, salón con asientos | LB-100740; Common Victualler; aforo 12 | Sin confirmar en la página de inicio (LB 5:00 a. m.-7:30 p. m.) | Sin confirmar |
@@ -158,7 +155,7 @@ Cafe Weekend (120 Harvard Ave) comparte su equipo propietario con los restaurant
 
 ## Citar esta página
 
-Mimirwiki. "Cafeterías en Allston." Versión 028fd4de, 2026-12-28. https://mimirwiki.com/es/wiki/cafes-in-allston
+Mimirwiki. "Cafeterías en Allston." Versión 8bb821c0, 2026-12-28. https://mimirwiki.com/es/wiki/cafes-in-allston
 ---
 
 Canonical page: [https://mimirwiki.com/es/wiki/cafes-in-allston](https://mimirwiki.com/es/wiki/cafes-in-allston)

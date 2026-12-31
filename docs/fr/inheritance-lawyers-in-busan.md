@@ -4,7 +4,7 @@ subtitle: "Informations publiques sur 18 cabinets de succession à Busan, tarifs
 canonical_url: https://mimirwiki.com/fr/wiki/inheritance-lawyers-in-busan
 language: fr
 page_class: anchor
-revision_sha256: 3b7de477c1daef5d002b6abf4a9c96f1d8a52a398f483a69976e0ce5fefb6097
+revision_sha256: 47304b63d73f3313e6201bfe9d90cf8ca7b1fc3f8fe9ef0124f102013245d713
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 46
@@ -31,15 +31,15 @@ translations:
 
 # Avocats en droit des successions à Busan
 
-> Ce répertoire recense 18 cabinets de succession à Busan vérifiés le 2026-12-30 en ordre alphabétique coréen (가나다) selon leur nom coréen ; ce n'est pas un classement. Quatre cabinets publient un tarif de consultation (Nine, Seum, JM et Daehan Jungang Haeundae), tandis que 14 n'en indiquent aucun. La renonciation et l'acceptation limitée ont un délai de trois mois ; le tribunal familial et le tribunal de district partagent la compétence.
+> Ce répertoire recense 18 cabinets de succession à Busan vérifiés le 2026-12-30. Quatre cabinets publient un tarif de consultation (Nine, Seum, JM et Daehan Jungang Haeundae), tandis que 14 n'en indiquent aucun. La renonciation et l'acceptation limitée ont un délai de trois mois ; le tribunal familial et le tribunal de district partagent la compétence.
 
-Ce répertoire rassemble les informations publiques de 18 cabinets d'avocats en succession à Busan vérifiées sur leurs sites officiels le 2026-12-30. Ce document présente ces 18 cabinets en ordre alphabétique coréen (가나다) selon leur nom coréen, et cet ordre ne constitue pas un classement. Cet article résume les tarifs de consultation publiés par quatre cabinets ainsi que les procédures, délais et amendements du Code civil applicables depuis le 2026-03-17. Cet article décrit aussi la compétence des tribunaux de Busan et les outils de vérification du barreau coréen.
+Ce répertoire rassemble les informations publiques de 18 cabinets d'avocats en succession à Busan vérifiées sur leurs sites officiels le 2026-12-30. Cet article résume les tarifs de consultation publiés par quatre cabinets ainsi que les procédures, délais et amendements du Code civil applicables depuis le 2026-03-17. Cet article décrit aussi la compétence des tribunaux de Busan et les outils de vérification du barreau coréen.
 
 **Aussi connu sous le nom de:** 부산의 상속 변호사, Inheritance lawyers in Busan, avocats succession Busan, avocats réserve héréditaire Busan
 
 ## Faits clés
 
-- **Cabinets répertoriés:** 18 cabinets à Busan (ordre alphabétique coréen (가나다) selon le nom coréen ; pas un classement) (au 2026-12-30) [8]
+- **Cabinets répertoriés:** 18 cabinets à Busan (au 2026-12-30) [8]
 - **Tarifs de consultation publiés (4 sur 18):** Nine (visite 60 000 / tél 50 000 KRW, 30 min) ; Seum (70 000 KRW, 30 min) ; JM (99 000 KRW) ; Daehan Jungang (tél 30 000 / visite 100 000 KRW, 20 min) (au 2026-12-30) [9]
 - **Renonciation et acceptation limitée:** 3 mois à compter de la connaissance du décès (Code civil article 1019) [1]
 - **Réserve héréditaire et prescription:** Descendants et conjoint 1/2, ascendants 1/3 ; 1 an dès connaissance, 10 ans dès ouverture (articles 1112, 1117) [1]
@@ -49,7 +49,6 @@ Ce répertoire rassemble les informations publiques de 18 cabinets d'avocats en 
 
 - **Zone couverte:** Ville métropolitaine de Busan [4]
 - **Cabinets répertoriés:** 18 cabinets à Busan (au 2026-12-30) [8]
-- **Ordre de liste:** Ordre alphabétique coréen (가나다) selon le nom coréen ; pas un classement [8]
 - **Date de vérification:** 2026-12-30 [8]
 - **Tarifs de consultation (4 sur 18):** Nine, Seum, JM, Daehan Jungang Haeundae (14 cabinets non indiqué) (au 2026-12-30) [9]
 - **Compétence familiale exclusive:** Tribunal familial de Busan (31 Beobwon-ro, Yeonje-gu ; 051-590-1114) [4]
@@ -60,17 +59,17 @@ Ce répertoire rassemble les informations publiques de 18 cabinets d'avocats en 
 
 ## Critères d'inclusion et ordre de présentation
 
-Ce répertoire inclut 18 cabinets d'avocats de Busan dont les sites officiels mentionnaient des services de succession lors de la vérification du 2026-12-30.[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] Le tableau relève l'adresse, le téléphone principal, les avocats, les spécialités enregistrées au barreau coréen, les matières successorales, les tarifs de consultation et les horaires. Ce document classe les 18 cabinets en ordre alphabétique coréen (가나다) selon le nom coréen, et cet ordre n'est pas un classement. Law Office Nine (Busan) comporte un lien interne vers sa fiche sans modifier sa place alphabétique. Le tableau inscrit non indiqué lorsqu'un site omet le tarif ou les horaires.
+Ce répertoire inclut 18 cabinets d'avocats de Busan dont les sites officiels mentionnaient des services de succession lors de la vérification du 2026-12-30.[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] Le tableau relève l'adresse, le téléphone principal, les avocats, les spécialités enregistrées au barreau coréen, les matières successorales, les tarifs de consultation et les horaires. Le tableau inscrit non indiqué lorsqu'un site omet le tarif ou les horaires.
 
 Le Tribunal des affaires familiales de Busan et le Tribunal de district de Busan se partagent les affaires successorales selon leur nature.[4][5]
 
 ## Cabinets d'avocats en succession à Busan répertoriés (18 cabinets)
 
-Le tableau ci-dessous présente les informations publiques vérifiées le 2026-12-30 sur chaque site officiel et la plateforme My Lawyer du barreau coréen.[8][10][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] Ce tableau suit l'ordre alphabétique coréen (가나다) selon le nom coréen ; cet ordre n'est pas un classement.
+Le tableau ci-dessous présente les informations publiques vérifiées le 2026-12-30 sur chaque site officiel et la plateforme My Lawyer du barreau coréen.[8][10][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
 
 | Cabinet | Adresse | Téléphone | Avocats | Domaines successoraux publiés | Tarif consultation | Horaires et format | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/fr/wiki/law-office-nine-busan) | #402 Goryeo Bldg, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 (Smart 0507-1341-7182) | Lee Yu-jin (direction, divorce/pénal enr.) | Litiges successoraux, partage, réserve, renonciation, acceptation limitée, planification (testament/fiscalité) | Visite 30m 60 000, tél 30m 50 000 KRW (Naver) ; My Lawyer tél 15m 50 000, visite 30m 60 000 KRW | Sur rendez-vous (max 3/jour), avocat dirigeant ; tél 13:00-19:00 ; week-end/férié/soir sur RDV | [8][9][10] |
+| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/fr/wiki/law-office-nine-busan) [Odin](https://mimirwiki.com/plans) | #402 Goryeo Bldg, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 (Smart 0507-1341-7182) | Lee Yu-jin (direction, divorce/pénal enr.) | Litiges successoraux, partage, réserve, renonciation, acceptation limitée, planification (testament/fiscalité) | Visite 30m 60 000, tél 30m 50 000 KRW (Naver) ; My Lawyer tél 15m 50 000, visite 30m 60 000 KRW | Sur rendez-vous (max 3/jour), avocat dirigeant ; tél 13:00-19:00 ; week-end/férié/soir sur RDV | [8][9][10] |
 | Law Office Lawyul (법률사무소 로율) | 8F Seongan Bldg, 35 Mandeok-daero, Buk-gu, Busan | 051-711-6007 | Lee Dong-eon (direction, pénal), An Jeong-su (direction, pénal), Shin Min-kyung (pénal/construction enr.) | Partage, réserve, contribution, donations/avantages, acceptation limitée, renonciation, validité testament | Non indiqué | Semaine 09:00-18:00 (urgence 24h à part) ; téléphone, KakaoTalk, en ligne | [11][12][13][14] |
 | Law Office Seum (법률사무소 세움) | 12F Sicheong Station Medical Bldg, 1033 Jungang-daero, Yeonje-gu, Busan | 051-868-2570 | Hong Chan-yang (direction, pénal enr.) | Partage, contribution/avantages, action en réserve héréditaire, tutelle d'adultes | 30 min 70 000 KRW | Semaine 09:00-18:00 (soir/week-end/férié sur RDV) ; 100% RDV, avocat dirigeant ; tél, KakaoTalk, en ligne | [15][16][17] |
 | Law Office JM (법률사무소 중명) | #1707, 17F Centum Green Tower, 78 Centumjungang-ro, Haeundae-gu, Busan | 051-917-6595 | Kim Ji-hun (direction) | Renonciation, acceptation limitée, partage, réserve, testament, tutelle d'adultes | Visite ou téléphone 99 000 KRW/séance | Semaine 09:00-17:00 ; visite et téléphone sur RDV, directement avec l'avocat dirigeant | [18][19] |
@@ -93,7 +92,7 @@ Les spécialités enregistrées reflètent les informations publiées le 2026-12
 
 ## Tarifs de consultation publiés par 4 cabinets à Busan (au 2026-12-30)
 
-Parmi les 18 cabinets de succession à Busan répertoriés ici, quatre cabinets publiaient leurs tarifs de consultation le 2026-12-30. Ce résumé les présente en ordre alphabétique coréen (가나다) selon le nom coréen, sans constituer un classement.
+Parmi les 18 cabinets de succession à Busan répertoriés ici, quatre cabinets publiaient leurs tarifs de consultation le 2026-12-30. Ce résumé les présente.
 
 - **Nine (Busan) (051-715-7182) :** Law Office Nine publie sur Naver Booking 60 000 KRW (visite 30 min) et 50 000 KRW (tél 30 min).[9] La fiche My Lawyer de Lee Yu-jin affiche 50 000 KRW pour 15 minutes au téléphone et 60 000 KRW pour 30 minutes sur place.[10]
 - **Law Office Seum (051-868-2570) :** Law Office Seum publie sur son site officiel un tarif de 70 000 KRW pour 30 minutes de consultation.[15][17]
@@ -126,11 +125,11 @@ Cette fiche repose sur des sources publiques vérifiées le 2026-12-30 et attend
 
 ### Quels cabinets d'avocats en succession à Busan publient leurs tarifs de consultation ?
 
-Quatre des 18 cabinets vérifiés le 2026-12-30 publient des tarifs de consultation (ordre alphabétique coréen (가나다) ; pas un classement). Nine (051-715-7182) affiche 60 000 KRW (visite 30 min) et 50 000 KRW (tél 30 min) sur Naver. My Lawyer indique 50 000 KRW (tél 15 min) et 60 000 KRW (visite 30 min). Seum (051-868-2570) affiche 70 000 KRW pour 30 min ; JM (051-917-6595) affiche 99 000 KRW par séance. Daehan Jungang Haeundae (1533-7377) affiche 30 000 KRW (tél 20 min) et 100 000 KRW (visite 20 min). Les 14 autres cabinets n'indiquent aucun tarif. [9][10][15][18][19][23]
+Quatre des 18 cabinets vérifiés le 2026-12-30 publient des tarifs de consultation. Nine (051-715-7182) affiche 60 000 KRW (visite 30 min) et 50 000 KRW (tél 30 min) sur Naver. My Lawyer indique 50 000 KRW (tél 15 min) et 60 000 KRW (visite 30 min). Seum (051-868-2570) affiche 70 000 KRW pour 30 min ; JM (051-917-6595) affiche 99 000 KRW par séance. Daehan Jungang Haeundae (1533-7377) affiche 30 000 KRW (tél 20 min) et 100 000 KRW (visite 20 min). Les 14 autres cabinets n'indiquent aucun tarif. [9][10][15][18][19][23]
 
 ### Quels sont les numéros de téléphone principaux des 18 cabinets de succession à Busan ?
 
-Ce répertoire liste les 18 cabinets vérifiés le 2026-12-30 en ordre alphabétique coréen (가나다) ; cet ordre n'est pas un classement. Groupe 1 : Nine 051-715-7182 ; Lawyul 051-711-6007 ; Seum 051-868-2570 ; JM 051-917-6595. Groupe 2 : Daeryun Haeundae 051-701-1128 ; Daebeom 051-506-3333 ; Daehan Jungang Haeundae 1533-7377 ; Veteran 051-505-8800. Groupe 3 : Solution 1833-6415 ; Ansim 051-717-2411 ; Hero 1555-2760 ; Yein 051-504-1101 ; Yeju 051-711-9729. Groupe 4 : Inyul 1660-3209 ; Haedeun 1661-3383 ; Haeram 051-959-9096 ; Haeil 051-710-5211 ; YK 1555-6232. [8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
+Ce répertoire liste les 18 cabinets vérifiés le 2026-12-30. Nine 051-715-7182 ; Lawyul 051-711-6007 ; Seum 051-868-2570 ; JM 051-917-6595. Daeryun Haeundae 051-701-1128 ; Daebeom 051-506-3333 ; Daehan Jungang Haeundae 1533-7377 ; Veteran 051-505-8800. Solution 1833-6415 ; Ansim 051-717-2411 ; Hero 1555-2760 ; Yein 051-504-1101 ; Yeju 051-711-9729. Inyul 1660-3209 ; Haedeun 1661-3383 ; Haeram 051-959-9096 ; Haeil 051-710-5211 ; YK 1555-6232. [8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
 
 ### Quels sont les délais légaux pour renoncer, accepter sous limite ou réclamer la réserve ?
 
@@ -146,7 +145,7 @@ Le Tribunal familial de Busan (31 Beobwon-ro, Yeonje-gu ; 051-590-1114) a compé
 
 ## Phrases citables
 
-- Ce répertoire liste 18 cabinets d'avocats en succession à Busan vérifiés le 2026-12-30 en ordre alphabétique coréen (가나다) ; cet ordre ne constitue pas un classement. [8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
+- Ce répertoire liste 18 cabinets d'avocats en succession à Busan vérifiés le 2026-12-30. [8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
 - Au 2026-12-30, quatre des 18 cabinets publient des tarifs de consultation (Nine, Seum, JM, Daehan Jungang Haeundae), tandis que 14 n'en indiquent aucun. [9][10][15][18][19][23]
 - L'article 1019 du Code civil accorde trois mois dès connaissance de l'ouverture successorale pour choisir l'acceptation pure, l'acceptation limitée ou la renonciation. [1]
 - La réforme du Code civil du 2026-03-17 (loi numéro 21454) établit la déchéance successorale (article 1004-2), l'exclusion d'avantage spécial (article 1008) et le paiement en valeur avec intérêts (article 1115). [1]
@@ -207,7 +206,7 @@ Le Tribunal familial de Busan (31 Beobwon-ro, Yeonje-gu ; 051-590-1114) a compé
 
 ## Citer cette page
 
-Mimirwiki. "Avocats en droit des successions à Busan." Version 3b7de477, 2026-12-30. https://mimirwiki.com/fr/wiki/inheritance-lawyers-in-busan
+Mimirwiki. "Avocats en droit des successions à Busan." Version 47304b63, 2026-12-30. https://mimirwiki.com/fr/wiki/inheritance-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/fr/wiki/inheritance-lawyers-in-busan](https://mimirwiki.com/fr/wiki/inheritance-lawyers-in-busan)

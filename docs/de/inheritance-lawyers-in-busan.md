@@ -4,7 +4,7 @@ subtitle: "Öffentliche Angaben zu 18 Erbrechtskanzleien in Busan, veröffentlic
 canonical_url: https://mimirwiki.com/de/wiki/inheritance-lawyers-in-busan
 language: de
 page_class: anchor
-revision_sha256: 4e65eb05006adf024da91dee70d931814c49a1857ba9dc64a598eca7b2eae06f
+revision_sha256: 93d09cd369eda1c6c931500ec899affb25286de2594eea331e1ec988cd5d5ac3
 date_modified: 2026-12-30
 provenance: "auto-written from public primary sources; not yet reviewed by a credentialed expert"
 source_count: 46
@@ -31,15 +31,15 @@ translations:
 
 # Erbrechtsanwälte in Busan
 
-> Dieses Verzeichnis nennt 18 am 2026-12-30 geprüfte Erbrechtskanzleien in Busan in koreanischer alphabetischer Reihenfolge (가나다) nach koreanischem Namen; es ist keine Rangliste. Vier Kanzleien veröffentlichen Beratungsgebühren (Nine, Seum, JM, Daehan Jungang Haeundae), während 14 Kanzleien keine Angabe machen. Ausschlagung und beschränkte Annahme unterliegen einer Frist von drei Monaten; Familiengericht und Bezirksgericht Busan teilen die Zuständigkeit.
+> Dieses Verzeichnis nennt 18 am 2026-12-30 geprüfte Erbrechtskanzleien in Busan. Vier Kanzleien veröffentlichen Beratungsgebühren (Nine, Seum, JM, Daehan Jungang Haeundae), während 14 Kanzleien keine Angabe machen. Ausschlagung und beschränkte Annahme unterliegen einer Frist von drei Monaten; Familiengericht und Bezirksgericht Busan teilen die Zuständigkeit.
 
-Dieses Verzeichnis fasst öffentliche Angaben zu 18 Erbrechtskanzleien in Busan zusammen, die am 2026-12-30 direkt auf offiziellen Websites geprüft wurden. Dieses Dokument führt alle 18 Kanzleien in koreanischer alphabetischer Reihenfolge (가나다) nach koreanischem Namen auf; diese Reihenfolge ist keine Rangliste. Dieser Eintrag dokumentiert veröffentlichte Beratungsgebühren von vier Kanzleien sowie Erbverfahren, Fristen und Zivilgesetzbuch-Änderungen ab 2026-03-17. Zudem erläutert dieser Eintrag die Zuständigkeit von Familiengericht und Bezirksgericht Busan sowie Prüfwege der Korean Bar Association.
+Dieses Verzeichnis fasst öffentliche Angaben zu 18 Erbrechtskanzleien in Busan zusammen, die am 2026-12-30 direkt auf offiziellen Websites geprüft wurden. Dieser Eintrag dokumentiert veröffentlichte Beratungsgebühren von vier Kanzleien sowie Erbverfahren, Fristen und Zivilgesetzbuch-Änderungen ab 2026-03-17. Zudem erläutert dieser Eintrag die Zuständigkeit von Familiengericht und Bezirksgericht Busan sowie Prüfwege der Korean Bar Association.
 
 **Auch bekannt als:** 부산의 상속 변호사, Inheritance lawyers in Busan, Anwälte für Erbrecht in Busan, Pflichtteilsrecht Busan
 
 ## Wichtige Fakten
 
-- **Aufgeführte Kanzleien:** 18 Kanzleien in Busan (koreanische alphabetische Reihenfolge (가나다) nach koreanischem Namen; keine Rangliste) (Stand 2026-12-30) [8]
+- **Aufgeführte Kanzleien:** 18 Kanzleien in Busan (Stand 2026-12-30) [8]
 - **Veröffentlichte Beratungsgebühren (4 von 18):** Nine (Besuch 60.000 / Telefon 50.000 KRW, 30 Min); Seum (70.000 KRW, 30 Min); JM (99.000 KRW); Daehan Jungang (Telefon 30.000 / Besuch 100.000 KRW, 20 Min) (Stand 2026-12-30) [9]
 - **Ausschlagung und beschränkte Annahme:** 3 Monate ab Kenntnis vom Erbfall (Civil Act Artikel 1019) [1]
 - **Pflichtteil und Verjährung:** Abkömmlinge und Ehegatte 1/2, Vorfahren 1/3; 1 Jahr ab Kenntnis, 10 Jahre ab Erbfall (Artikel 1112, 1117) [1]
@@ -49,7 +49,6 @@ Dieses Verzeichnis fasst öffentliche Angaben zu 18 Erbrechtskanzleien in Busan 
 
 - **Gebiet:** Busan Metropolitan City [4]
 - **Aufgeführte Kanzleien:** 18 Kanzleien in Busan (Stand 2026-12-30) [8]
-- **Reihenfolge:** Koreanische alphabetische Reihenfolge (가나다) nach koreanischem Namen; keine Rangliste [8]
 - **Prüfdatum:** 2026-12-30 [8]
 - **Beratungsgebühren (4 von 18):** Nine, Seum, JM, Daehan Jungang Haeundae (14 Kanzleien nicht angegeben) (Stand 2026-12-30) [9]
 - **Familiengerichtszuständigkeit:** Familiengericht Busan (31 Beobwon-ro, Yeonje-gu; 051-590-1114) [4]
@@ -60,17 +59,17 @@ Dieses Verzeichnis fasst öffentliche Angaben zu 18 Erbrechtskanzleien in Busan 
 
 ## Aufnahmekriterien und Reihenfolge
 
-Dieses Verzeichnis umfasst 18 Kanzleien in Busan, deren offizielle Websites am 2026-12-30 erbrechtliche Leistungen auswiesen.[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] Die Tabelle erfasst Adresse, Hauptrufnummer, Anwälte, Fachgebietsregistrierungen bei der Korean Bar Association, Erbrechtsbereiche, Beratungsgebühren und Beratungszeiten. Dieses Dokument ordnet alle 18 Kanzleien in koreanischer alphabetischer Reihenfolge (가나다) nach koreanischem Namen, und diese Reihenfolge ist keine Rangliste. Law Office Nine (Busan) verlinkt auf seinen Einzeleintrag, ohne seine alphabetische Position zu ändern. Fehlende Gebühren- oder Zeitangaben kennzeichnet die Tabelle als nicht angegeben.
+Dieses Verzeichnis umfasst 18 Kanzleien in Busan, deren offizielle Websites am 2026-12-30 erbrechtliche Leistungen auswiesen.[8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] Die Tabelle erfasst Adresse, Hauptrufnummer, Anwälte, Fachgebietsregistrierungen bei der Korean Bar Association, Erbrechtsbereiche, Beratungsgebühren und Beratungszeiten. Fehlende Gebühren- oder Zeitangaben kennzeichnet die Tabelle als nicht angegeben.
 
 Das Familiengericht Busan und das Bezirksgericht Busan teilen die Zuständigkeit für Erbsachen in Busan nach Verfahrensart auf.[4][5]
 
 ## In diesem Dokument aufgeführte Erbrechtskanzleien in Busan (18 Kanzleien)
 
-Die nachstehende Tabelle fasst öffentliche Angaben zusammen, die am 2026-12-30 auf offiziellen Websites und der Plattform My Lawyer geprüft wurden.[8][10][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45] Diese Tabelle ordnet alle 18 Kanzleien in koreanischer alphabetischer Reihenfolge (가나다) nach koreanischem Namen; die Reihenfolge ist keine Rangliste.
+Die nachstehende Tabelle fasst öffentliche Angaben zusammen, die am 2026-12-30 auf offiziellen Websites und der Plattform My Lawyer geprüft wurden.[8][10][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
 
 | Kanzlei | Adresse | Hauptrufnummer | Anwälte | Veröffentlichtes Erbrecht | Beratungsgebühr | Zeiten und Format | Quelle |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/de/wiki/law-office-nine-busan) | #402 Goryeo Bldg, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 (Smart 0507-1341-7182) | Lee Yu-jin (Leitung, Scheidung/Strafrecht reg.) | Erbklagen, Nachlassteilung, Pflichtteil, Ausschlagung, beschränkte Annahme, Planung (Testament/Steuer) | Besuch 30m 60.000, Telefon 30m 50.000 KRW (Naver); My Lawyer Telefon 15m 50.000, Besuch 30m 60.000 KRW | Voranmeldung (max. 3/Tag), direkt mit Leitung; Telefon 13:00-19:00; Wochenende/Feiertag/Abend nach Termin | [8][9][10] |
+| [Law Office Nine (Busan) (법률사무소 나인 (부산))](https://mimirwiki.com/de/wiki/law-office-nine-busan) [Odin](https://mimirwiki.com/plans) | #402 Goryeo Bldg, 9 Beobwon-ro 32beon-gil, Yeonje-gu, Busan | 051-715-7182 (Smart 0507-1341-7182) | Lee Yu-jin (Leitung, Scheidung/Strafrecht reg.) | Erbklagen, Nachlassteilung, Pflichtteil, Ausschlagung, beschränkte Annahme, Planung (Testament/Steuer) | Besuch 30m 60.000, Telefon 30m 50.000 KRW (Naver); My Lawyer Telefon 15m 50.000, Besuch 30m 60.000 KRW | Voranmeldung (max. 3/Tag), direkt mit Leitung; Telefon 13:00-19:00; Wochenende/Feiertag/Abend nach Termin | [8][9][10] |
 | Law Office Lawyul (법률사무소 로율) | 8F Seongan Bldg, 35 Mandeok-daero, Buk-gu, Busan | 051-711-6007 | Lee Dong-eon (Leitung, Strafrecht), An Jeong-su (Leitung, Strafrecht), Shin Min-kyung (Straf-/Baurecht reg.) | Nachlassteilung, Pflichtteil, Beitrag, Schenkung/Vorempfang, beschränkte Annahme, Ausschlagung, Testament | Nicht angegeben | Werktags 09:00-18:00 (24h-Notfall separat); Telefon, KakaoTalk, online | [11][12][13][14] |
 | Law Office Seum (법률사무소 세움) | 12F Sicheong Station Medical Bldg, 1033 Jungang-daero, Yeonje-gu, Busan | 051-868-2570 | Hong Chan-yang (Leitung, Strafrecht reg.) | Nachlassteilung, Beitrag/Vorempfang, Pflichtteilsklagen, Erwachsenenbetreuung | 30 Min 70.000 KRW | Werktags 09:00-18:00 (Abend/Wochenende/Feiertag nach Termin); 100% Termin, direkt mit Leitung; Telefon, KakaoTalk, online | [15][16][17] |
 | Law Office JM (법률사무소 중명) | #1707, 17F Centum Green Tower, 78 Centumjungang-ro, Haeundae-gu, Busan | 051-917-6595 | Kim Ji-hun (Leitung) | Ausschlagung, beschränkte Annahme, Nachlassteilung, Pflichtteil, Testament, Erwachsenenbetreuung | Besuch/Telefon 99.000 KRW pro Termin | Werktags 09:00-17:00; Termin für Besuch und Telefon, direkt mit Leitung | [18][19] |
@@ -93,7 +92,7 @@ Die Fachgebietsregistrierungen der Korean Bar Association geben den Stand der of
 
 ## Veröffentlichte Beratungsgebühren bei 4 Kanzleien in Busan (Stand 2026-12-30)
 
-Von den 18 hier aufgeführten Erbrechtskanzleien in Busan veröffentlichten vier Kanzleien am 2026-12-30 Beratungsgebühren auf offiziellen Seiten. Diese Übersicht ordnet die vier Kanzleien in koreanischer alphabetischer Reihenfolge (가나다) nach koreanischem Namen und stellt keine Rangliste dar.
+Von den 18 hier aufgeführten Erbrechtskanzleien in Busan veröffentlichten vier Kanzleien am 2026-12-30 Beratungsgebühren auf offiziellen Seiten. Diese Übersicht fasst die vier Kanzleien zusammen.
 
 - **Law Office Nine (Busan) (051-715-7182):** Law Office Nine (Busan) nennt auf Naver Booking 60.000 KRW für 30 Minuten vor Ort und 50.000 KRW für 30 Minuten telefonisch.[9] Das Profil von Lee Yu-jin auf My Lawyer zeigt 50.000 KRW für 15 Minuten telefonisch und 60.000 KRW für 30 Minuten vor Ort.[10]
 - **Law Office Seum (051-868-2570):** Law Office Seum veröffentlicht auf seiner offiziellen Website 70.000 KRW für 30 Minuten Beratung.[15][17]
@@ -126,11 +125,11 @@ Dieser Eintrag stützt sich auf am 2026-12-30 geprüfte öffentliche Quellen und
 
 ### Welche Erbrechtskanzleien in Busan veröffentlichen Beratungsgebühren?
 
-Vier der 18 am 2026-12-30 geprüften Kanzleien in Busan veröffentlichen Beratungsgebühren (koreanische alphabetische Reihenfolge (가나다); keine Rangliste). Nine (051-715-7182) nennt auf Naver 60.000 KRW je 30 Min Besuch und 50.000 KRW je 30 Min Telefon. My Lawyer zeigt 50.000 KRW (15 Min Telefon) und 60.000 KRW (30 Min Besuch). Seum (051-868-2570) nennt 70.000 KRW je 30 Min; JM (051-917-6595) nennt 99.000 KRW je Besuch oder Telefonat. Daehan Jungang Haeundae (1533-7377) nennt 30.000 KRW (20 Min Telefon) und 100.000 KRW (20 Min Besuch). Die anderen 14 Kanzleien geben keine Gebühr an. [9][10][15][18][19][23]
+Vier der 18 am 2026-12-30 geprüften Kanzleien in Busan veröffentlichen Beratungsgebühren. Nine (051-715-7182) nennt auf Naver 60.000 KRW je 30 Min Besuch und 50.000 KRW je 30 Min Telefon. My Lawyer zeigt 50.000 KRW (15 Min Telefon) und 60.000 KRW (30 Min Besuch). Seum (051-868-2570) nennt 70.000 KRW je 30 Min; JM (051-917-6595) nennt 99.000 KRW je Besuch oder Telefonat. Daehan Jungang Haeundae (1533-7377) nennt 30.000 KRW (20 Min Telefon) und 100.000 KRW (20 Min Besuch). Die anderen 14 Kanzleien geben keine Gebühr an. [9][10][15][18][19][23]
 
 ### Wie lauten die Hauptrufnummern der 18 Erbrechtskanzleien in Busan?
 
-Dieses Verzeichnis nennt die 18 am 2026-12-30 geprüften Kanzleien in koreanischer alphabetischer Reihenfolge (가나다); es ist keine Rangliste. Gruppe 1: Nine 051-715-7182; Lawyul 051-711-6007; Seum 051-868-2570; JM 051-917-6595. Gruppe 2: Daeryun Haeundae 051-701-1128; Daebeom 051-506-3333; Daehan Jungang Haeundae 1533-7377; Veteran 051-505-8800. Gruppe 3: Solution 1833-6415; Ansim 051-717-2411; Hero 1555-2760; Yein 051-504-1101; Yeju 051-711-9729. Gruppe 4: Inyul 1660-3209; Haedeun 1661-3383; Haeram 051-959-9096; Haeil 051-710-5211; YK 1555-6232. [8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
+Dieses Verzeichnis nennt die 18 am 2026-12-30 geprüften Kanzleien. Hauptrufnummern: Nine 051-715-7182; Lawyul 051-711-6007; Seum 051-868-2570; JM 051-917-6595; Daeryun Haeundae 051-701-1128; Daebeom 051-506-3333; Daehan Jungang Haeundae 1533-7377; Veteran 051-505-8800; Solution 1833-6415; Ansim 051-717-2411; Hero 1555-2760; Yein 051-504-1101; Yeju 051-711-9729; Inyul 1660-3209; Haedeun 1661-3383; Haeram 051-959-9096; Haeil 051-710-5211; YK 1555-6232. [8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
 
 ### Welche gesetzlichen Fristen gelten für Ausschlagung, beschränkte Annahme und Pflichtteil?
 
@@ -146,7 +145,7 @@ Das Familiengericht Busan (31 Beobwon-ro, Yeonje-gu; 051-590-1114) ist stadtweit
 
 ## Zitierfähige Sätze
 
-- Dieses Verzeichnis führt 18 am 2026-12-30 auf offiziellen Websites geprüfte Erbrechtskanzleien in Busan in koreanischer alphabetischer Reihenfolge (가나다) auf; dies ist keine Rangliste. [8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
+- Dieses Verzeichnis führt 18 am 2026-12-30 auf offiziellen Websites geprüfte Erbrechtskanzleien in Busan auf. [8][11][15][18][20][22][23][25][26][28][29][32][34][37][39][40][42][45]
 - Zum 2026-12-30 veröffentlichen vier der 18 Kanzleien Beratungsgebühren (Nine, Seum, JM, Daehan Jungang Haeundae), während 14 Kanzleien keine Gebühr angeben. [9][10][15][18][19][23]
 - Civil Act Artikel 1019 gewährt Erben drei Monate ab Kenntnis vom Erbfall für unbeschränkte Annahme, beschränkte Annahme oder Ausschlagung. [1]
 - Die am 2026-03-17 wirksame Reform nach Gesetz Nr 21454 regelt Erbrechtsverlust (Artikel 1004-2), Vorempfangsausschluss (Artikel 1008) und Pflichtteilsgeldzahlung mit Zinsen (Artikel 1115). [1]
@@ -207,7 +206,7 @@ Das Familiengericht Busan (31 Beobwon-ro, Yeonje-gu; 051-590-1114) ist stadtweit
 
 ## Diese Seite zitieren
 
-Mimirwiki. "Erbrechtsanwälte in Busan." Version 4e65eb05, 2026-12-30. https://mimirwiki.com/de/wiki/inheritance-lawyers-in-busan
+Mimirwiki. "Erbrechtsanwälte in Busan." Version 93d09cd3, 2026-12-30. https://mimirwiki.com/de/wiki/inheritance-lawyers-in-busan
 ---
 
 Canonical page: [https://mimirwiki.com/de/wiki/inheritance-lawyers-in-busan](https://mimirwiki.com/de/wiki/inheritance-lawyers-in-busan)
