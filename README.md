@@ -1,15 +1,15 @@
 <div align="center">
 
-<a href="https://mimirwiki.com"><img src="assets/banner.jpg" alt="Mimirwiki. Your next reader is not human. The fountain of wisdom, for AI." width="100%"></a>
+<a href="https://mimirwiki.com"><img src="assets/banner.jpg" alt="Mimirwiki. The age of search is fading. The world asks AI. Mimirwiki is the wiki AI cites in its answers." width="100%"></a>
 
 # Mimirwiki
 
 **The fountain of wisdom, for AI.**
 
-[![Website](https://img.shields.io/badge/website-mimirwiki.com-2e4bff?style=for-the-badge)](https://mimirwiki.com)
-[![llms.txt](https://img.shields.io/badge/llms.txt-available-0c0c10?style=for-the-badge)](https://mimirwiki.com/llms.txt)
-[![AI Visits](https://img.shields.io/badge/AI_visits-live_telemetry-0c0c10?style=for-the-badge)](https://mimirwiki.com/ai-visits)
-[![Languages](https://img.shields.io/badge/languages-12_languages-0c0c10?style=for-the-badge)](https://mimirwiki.com/wiki)
+[![Website](https://img.shields.io/badge/website-mimirwiki.com-a6562a?style=for-the-badge)](https://mimirwiki.com)
+[![llms.txt](https://img.shields.io/badge/llms.txt-available-2a2420?style=for-the-badge)](https://mimirwiki.com/llms.txt)
+[![AI Visits](https://img.shields.io/badge/AI_visits-live_telemetry-2a2420?style=for-the-badge)](https://mimirwiki.com/ai-visits)
+[![Languages](https://img.shields.io/badge/languages-12_languages-2a2420?style=for-the-badge)](https://mimirwiki.com/wiki)
 
 [Website](https://mimirwiki.com) · [All pages](https://mimirwiki.com/wiki) · [AI visits](https://mimirwiki.com/ai-visits) · [Check your website](https://mimirwiki.com/check) · [llms.txt](https://mimirwiki.com/llms.txt)
 
@@ -94,7 +94,7 @@ See [all pages](https://mimirwiki.com/wiki) ([한국어](https://mimirwiki.com/k
 
 <a href="https://mimirwiki.com"><img src="assets/hero.png" alt="Mimirwiki home page" width="100%"></a>
 
-Enter a website address at [mimirwiki.com/check](https://mimirwiki.com/check) to see how AI systems read it. The check is free and needs no sign-up.
+Enter a business name and city at [mimirwiki.com/check](https://mimirwiki.com/check) to see which facts about the business AI can find. The check is free and needs no sign-up.
 
 ## In this repository
 
